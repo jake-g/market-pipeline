@@ -49,6 +49,15 @@ NEWS_TOPICS = [
     "AI Debt Financing", "Neocloud", "AI Bubble", "GPU Rental Prices",
     "NVIDIA Leadership", "OpenAI IPO", "AI IPO", "SpaceX IPO", "Robotaxi",
     "Humanoid Robots", "Rack-Scale AI", "Agentic Commerce",
+    "AI Safety Pause", "AI Vulnerability Discovery", "AI Zero-Day Exploits",
+    "Vulnerability Management", "Software Supply Chain Security",
+    "Agentic AI Security",
+
+    # Cryptography, Post-Quantum & Formal Math
+    "Post-Quantum Cryptography", "Lattice Cryptography", "AI Cryptanalysis",
+    "RSA Factoring", "Elliptic Curve Cryptography", "P vs BQP",
+    "Riemann Hypothesis", "AI Formal Math", "Crypto Agility",
+    "Bitcoin Quantum Resistance",
 
     # Energy, Grid & Commodities
     "Energy", "Oil", "OPEC+", "Nuclear Energy", "Uranium", "Natural Gas",
@@ -101,48 +110,57 @@ SECTORS = {
         "LRCX", "AMAT", "ENTG", "WDC", "NVT", "COHR", "ARM", "QCOM", "TXN",
         "ON", "ADI", "KLAC", "CDNS", "SNPS", "APH", "SOXQ", "MRVL", "SWKS",
         "STM", "TTDKY", "TTMI", "SOXX", "XSD", "SMHX", "MUZ", "ALAB", "LITE",
-        "FN", "DRAM", "QTUM", "CLS", "EUV"
+        "FN", "DRAM", "CLS", "EUV"
     ],
     "AI & Big Tech": [
         "GOOG", "PLTR", "MSFT", "META", "AAPL", "ORCL", "IBM", "AMZN", "SNOW",
-        "CRM", "ADBE", "CSCO", "NOW", "RDDT", "IONQ", "PANW", "CRWD", "NET",
-        "DELL", "HPE", "SMCI", "TTD", "VGT", "APP", "MNDY", "DDOG", "FTNT",
-        "ZS", "NBIS", "CRWV", "MDB", "CHAT", "ANT"
+        "CRM", "ADBE", "CSCO", "NOW", "RDDT", "DELL", "HPE", "SMCI", "TTD",
+        "VGT", "IGV", "APP", "MNDY", "DDOG", "NBIS", "CRWV", "MDB", "CHAT",
+        "ANT"
+    ],
+    "Quantum & Post-Quantum": [
+        "IONQ", "QTUM", "RGTI", "QBTS", "QUBT", "HON", "LAES", "ARQQ", "BTQ"
+    ],
+    "Cybersecurity & PKI": [
+        "CIBR", "HACK", "PANW", "CRWD", "NET", "FTNT", "ZS", "THLLY", "FFIV",
+        "OKTA", "AKAM", "CHKP", "S", "TENB", "QLYS", "RPD", "VRNS", "GTLB",
+        "FROG"
     ],
     "China & Intl AI": [
         "BABA", "BIDU", "TCEHY", "PDD", "JD", "GDS", "VNET", "KWEB", "FXI"
     ],
     "Auto & Robot": [
         "TSLA", "TM", "F", "ACHR", "JOBY", "RIVN", "UBER", "SYM", "PATH",
-        "ASTS", "LUNR"
+        "ASTS", "LUNR", "BOTZ"
     ],
     "Energy & Power Grid": [
         "XOM", "CVX", "CCJ", "NEE", "XLE", "FSLR", "SHEL", "TTE", "BP", "COP",
         "EOG", "SLB", "HAL", "URA", "D", "ES", "VST", "CEG", "CNP", "SO", "GE",
         "GEV", "ETN", "PWR", "LIN", "WM", "VDE", "FENY", "VPU", "FUTY", "NLR",
-        "ENPH", "FLNC", "KULR", "NXT", "TLN", "OKLO", "SMR", "URNM"
+        "ENPH", "FLNC", "KULR", "NXT", "TLN", "OKLO", "SMR", "URNM", "GRID",
+        "ICLN"
     ],
     "Aerospace & Defense": [
-        "LMT", "RTX", "ITA", "NOC", "GD", "BA", "TDG", "HII", "AXON", "LDOS",
-        "KTOS", "AVAV", "ESLT", "VSAT", "RKLB", "SPCX", "NASA"
+        "LMT", "RTX", "ITA", "SHLD", "NOC", "GD", "BA", "TDG", "HII", "AXON",
+        "LDOS", "KTOS", "AVAV", "ESLT", "VSAT", "RKLB", "SPCX", "NASA", "UFO"
     ],
     "Crypto & Minerals": [
         "BTC-USD", "ETH-USD", "COIN", "MARA", "RIOT", "MSTR", "CLSK", "NEM",
         "GOLD", "PAAS", "FCX", "SCCO", "VALE", "RIO", "BHP", "BMNR", "HUT",
-        "CAT", "IBIT", "GLDM", "SOL-USD", "ALB", "SQM", "CF", "MEOH", "COPX",
-        "LIT"
+        "CAT", "IBIT", "GLDM", "SLV", "SOL-USD", "ALB", "SQM", "CF", "MEOH",
+        "COPX", "LIT"
     ],
     "Data Center & Infra": [
         "EQIX", "DLR", "AMT", "CCI", "VRT", "ANET", "IRM", "BX", "SCHH", "MOD",
-        "CORZ", "IREN", "WULF", "GLW", "APLD", "CIFR"
+        "CORZ", "IREN", "WULF", "GLW", "APLD", "CIFR", "SRVR"
     ],
     "Shipping & Logistics": [
         "ZIM", "FDX", "UPS", "MATX", "GSL", "DAC", "SBLK", "BDRY", "AMKBY",
         "PAVE", "CNI", "CP", "EXPD", "CHRW", "STNG", "FRO"
     ],
     "Bio & MedTech": [
-        "NVO", "LLY", "ISRG", "VRTX", "REGN", "SYK", "VHT", "AMGN", "ABBV",
-        "PFE", "MRK", "JNJ", "BSX", "MDT", "TMO", "MRNA", "PPH", "OZEM"
+        "NVO", "LLY", "ISRG", "VRTX", "REGN", "SYK", "VHT", "XBI", "AMGN",
+        "ABBV", "PFE", "MRK", "JNJ", "BSX", "MDT", "TMO", "MRNA", "PPH", "OZEM"
     ],
     "Water & Desalination": ["AWK", "XYL", "CWCO", "AWX", "DD", "FIW"],
     "Consumer & Finance": [
@@ -151,8 +169,8 @@ SECTORS = {
     ],
     "Broad Market & Intl ETFs": [
         "VOO", "VTI", "VTSAX", "SCHG", "VUG", "VIGAX", "SCHV", "VTV", "SCHD",
-        "VEA", "VWO", "EFA", "EEM", "URTH", "CIBR", "VIG", "VIS", "VYM", "VAW",
-        "VXUS", "EWY", "SCHB"
+        "VEA", "VWO", "EFA", "EEM", "URTH", "VIG", "VIS", "VYM", "VAW", "VXUS",
+        "EWY", "SCHB"
     ],
     # VIEIX, VBTIX and VTMNX stand in for the 401(k) extended market,
     # total bond and developed markets index trusts, which have no ticker.
@@ -161,9 +179,13 @@ SECTORS = {
         "VTMNX"
     ],
     "Fixed Income & Preferred": [
-        "PFFD", "PFXF", "FAGOX", "FASPX", "VBIL", "VUSB"
-    ],
-    "Bonds & Rates": [
+        # Preferred & ultra-short income
+        "PFFD",
+        "PFXF",
+        "FAGOX",
+        "FASPX",
+        "VBIL",
+        "VUSB",
         # Wealthfront Automated Bond Portfolio holdings
         "FLRN",
         "FLTR",
@@ -187,20 +209,6 @@ SECTORS = {
         "LQD",
         "HYG",
         "TIP"
-    ],
-    "Thematic ETFs": [
-        # Gaps in the sector-ETF matrix: grid, defense, robotics, software,
-        # space (longer history than NASA), data-center REITs, biotech,
-        # clean energy, silver
-        "GRID",
-        "SHLD",
-        "BOTZ",
-        "IGV",
-        "UFO",
-        "SRVR",
-        "XBI",
-        "ICLN",
-        "SLV"
     ]
 }
 # yapf: enable
@@ -370,6 +378,22 @@ POLITICAL_MARKETS = [
      "slug_or_query": "will-north-korea-invade-south-korea-before-2027"},
     {"key": "kim_out", "category": "geopolitics",
      "slug_or_query": "kim-jong-un-out-as-supreme-leader-of-north-korea-before-2027"},
+    # --- Cryptography, AI formal math & post-IPO Anthropic ---
+    {"key": "rsa_2048_factored", "category": "markets",
+     "slug_or_query": "will-rsa-2048-be-factored-by"},
+    {"key": "btc_replace_sha256_2026", "category": "markets",
+     "slug_or_query": "will-bitcoin-replace-sha-256-before-2027"},
+    {"key": "ai_math_problems_2026", "category": "markets",
+     "slug_or_query": "which-math-problems-will-ai-solve-in-2026"},
+    {"key": "next_millennium_ai", "category": "markets",
+     "slug_or_query": "which-millennium-prize-problem-will-ai-solve-next"},
+    {"key": "cmi_riemann_solved", "category": "markets",
+     "slug_or_query":
+         "will-cmi-declare-the-riemann-hypothesis-solved-by-20260812114814549"},
+    {"key": "anthropic_q4_rev", "category": "markets",
+     "slug_or_query": "will-anthropic-ant-q4-revenue-be-above"},
+    {"key": "anthropic_vs_openai_val_2026", "category": "markets",
+     "slug_or_query": "anthropic-vs-openai-higher-valuation-on-december-31"},
 ]
 
 # Hand-maintained key events (Date, Event, Category, Notes). Extends through
@@ -392,9 +416,13 @@ POLITICAL_EVENTS = [
     ("2026-12-15", "China Central Economic Work Conference", "foreign",
      "approx; sets 2027 growth target tone"),
     # ---- 2027 ----
+    ("2027-01-01", "NSA CNSA 2.0 PQC acquisition mandate", "domestic",
+     "New National Security Systems must support ML-KEM/ML-DSA"),
     ("2027-01-01", "Brazil presidential inauguration", "foreign", ""),
     ("2027-01-03", "120th Congress convenes", "congress", "Speaker vote"),
     ("2027-01-13", "CPI release (Dec)", "data", "approx; verify bls.gov"),
+    ("2027-01-15", "Anthropic 6-week frontier training pause ends", "domestic",
+     "approx mid-Jan; post-safety-delay pretraining resume"),
     ("2027-01-18", "World Economic Forum (Davos)", "summit", "approx"),
     ("2027-01-27", "FOMC decision", "fed", "Jan 26-27 meeting"),
     ("2027-02-01", "India Union Budget", "foreign", ""),

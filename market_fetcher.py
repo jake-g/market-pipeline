@@ -247,6 +247,22 @@ TICKER_SEARCH_TERMS: Dict[str, str] = {
         '"Roundhill Generative AI & Technology ETF" OR "CHAT ETF"',
     "ANT":
         '"Anthropic stock" OR "ANT stock"',
+    "HACK":
+        '"Amplify Cybersecurity ETF" OR "HACK ETF"',
+    "S":
+        '"SentinelOne stock" OR "SentinelOne cybersecurity"',
+    "HON":
+        '"Honeywell stock" OR "Honeywell Quantinuum"',
+    "THLLY":
+        '"Thales stock" OR "Thales cybersecurity" OR "Thales HSM" OR "THLLY"',
+    "LAES":
+        '"SEALSQ stock" OR "SEALSQ post-quantum" OR "LAES stock"',
+    "ARQQ":
+        '"Arqit Quantum stock" OR "ARQQ stock"',
+    "BTQ":
+        '"BTQ Technologies" OR "BTQ stock"',
+    "FROG":
+        '"JFrog stock" OR "JFrog security"',
 
     # News Topic Search Overrides to prevent generic noise in Google News
     "AI":
@@ -312,7 +328,39 @@ TICKER_SEARCH_TERMS: Dict[str, str] = {
     "Interest Rates":
         '"Fed interest rates" OR "Central bank rates"',
     "Tariffs":
-        '"Customs tariffs" OR "Trade tariffs"'
+        '"Customs tariffs" OR "Trade tariffs"',
+    "Post-Quantum Cryptography":
+        '("post-quantum cryptography" OR "NIST PQC" OR "ML-KEM" OR "ML-DSA")',
+    "Lattice Cryptography":
+        '("lattice cryptography" OR "Ring-LWE" OR "Module-LWE" OR "ML-KEM" OR "ML-DSA")',
+    "AI Cryptanalysis":
+        '("AI cryptanalysis" OR "AI cryptography" OR "Anthropic cryptography" OR "AI encryption")',
+    "RSA Factoring":
+        '("RSA factoring" OR "RSA-2048" OR "integer factorization" OR "Shor algorithm")',
+    "Elliptic Curve Cryptography":
+        '("elliptic curve cryptography" OR "ECDSA" OR "bitcoin cryptography")',
+    "P vs BQP":
+        '("P=BQP" OR "P vs BQP" OR "factoring in P" OR "quantum complexity" OR "P vs NP")',
+    "Riemann Hypothesis":
+        '("Riemann hypothesis" OR "Riemann hypothesis proof" OR "Levent Alpoge")',
+    "AI Formal Math":
+        '("Lean 4" OR "formal math verification" OR "AI theorem prover" OR "Millennium Prize")',
+    "Crypto Agility":
+        '("crypto agility" OR "CNSA 2.0" OR "hardware security module" OR "post-quantum migration")',
+    "AI Vulnerability Discovery":
+        '("AI vulnerability" OR "AI-discovered vulnerabilities" OR "automated CVE" OR "AI bug hunting")',
+    "AI Zero-Day Exploits":
+        '("AI zero-day" OR "Claude Mythos" OR "Project Glasswing" OR "autonomous exploit")',
+    "Vulnerability Management":
+        '("vulnerability management" OR "CVE surge" OR "CTEM" OR "exposure management")',
+    "Software Supply Chain Security":
+        '("software supply chain security" OR "DevSecOps" OR "package registry exploit")',
+    "Agentic AI Security":
+        '("agentic AI security" OR "AI agent security" OR "runtime AI security")',
+    "AI Safety Pause":
+        '("AI safety pause" OR "Anthropic delay" OR "Dario Amodei" OR "frontier AI safety")',
+    "Bitcoin Quantum Resistance":
+        '("Bitcoin quantum" OR "BIP 360" OR "P2MR" OR "quantum resistant bitcoin")'
 }
 
 # FRED Economic Data Series
@@ -512,7 +560,7 @@ SKIP_EARNINGS: List[str] = [
 
     # Sector & Thematic ETFs
     "SMH", "SOXQ", "IBIT", "GLDM", "PAVE", "ITA", "URA", "NLR", "XLE",
-    "VDE", "FENY", "VPU", "FUTY", "VHT", "VDC", "SCHH", "CIBR", "PPH",
+    "VDE", "FENY", "VPU", "FUTY", "VHT", "VDC", "SCHH", "CIBR", "HACK", "PPH",
     "SOXX", "XSD", "MUZ", "SPCX", "OZEM", "SMHX", "EWY", "FXI", "KWEB",
     "DRAM", "FIW", "LIT", "NASA", "QTUM", "URNM", "EUV", "CHAT",
 
@@ -532,7 +580,7 @@ SKIP_EARNINGS: List[str] = [
     "BDRY", "COPX", "XLU",
 
     # ADRs / Foreign Listings (Irregular Financials)
-    "ASML", "BHP", "GOLD", "HUT", "NEM", "RIO", "TSM",
+    "ARQQ", "ASML", "BHP", "GOLD", "HUT", "LAES", "NEM", "RIO", "THLLY", "TSM",
 
     # Corporate Exclusions (Missing/Empty Financials)
     "AWX", "BAH", "BB", "NUE", "STRL", "VSAT"
@@ -543,12 +591,12 @@ SKIP_INSIDER: List[str] = SKIP_EARNINGS + [
     "AMKBY", # OTC/Foreign often lacks CIK mapping
     "PAVE", "ITA", "SMH", "URA", "XLE", "CIBR", "VIG", "VIS", "VYM", # Sector ETFs
     # Foreign / ADRs (No Form 4)
-    "ARM", "BMNR", "BP", "CCJ", "CNI", "CP", "GDS", "JD", "MEOH", "PAAS", "SHEL", "TCEHY", "TTE", "TTDKY", "ZIM",
+    "ARM", "BMNR", "BP", "BTQ", "CCJ", "CHKP", "CNI", "CP", "GDS", "JD", "MEOH", "PAAS", "SHEL", "TCEHY", "TTE", "TTDKY", "ZIM",
     # Specific Corporate Exclusions (Missing/404 on SEC Edgar or no CIK mapping)
     # Note: Even with CIK overrides, some of these may fail depending on SEC database availability
     "ALB", "AMGN", "AWK", "BSX", "CF", "CORZ", "CWCO", "DD", "ESLT", "FLNC", "FRO",
-    "LDOS", "LLY", "LMT", "MA", "MATX", "MNDY", "O", "PFE", "PLD", "SMCI", "SO",
-    "SQM", "UPS", "V", "VRT", "XYL"
+    "LDOS", "LLY", "LMT", "MA", "MATX", "MNDY", "O", "PFE", "PLD", "QBTS",
+    "SMCI", "SO", "SQM", "UPS", "V", "VRT", "XYL"
 ]
 # yapf: enable
 
@@ -1389,7 +1437,9 @@ class MarketFetcher:
                 'spdr', 'tips', 'fixed income', 'credit', 'caterpillar', 'ford',
                 'realty', 'agilent', 'servicenow', 'bloom', 'fastenal',
                 'keysight', 'plug', 'cloudflare', 'allstate', 'lowe',
-                'waste management', 'dominion', 'halliburton', 'applovin'
+                'waste management', 'dominion', 'halliburton', 'applovin',
+                'sentinelone', 'honeywell', 'thales', 'sealsq', 'arqit', 'btq',
+                'jfrog', 'cybersecurity', 'quantum'
             ]
             if not any(kw in text_lower for kw in fin_kw):
               continue
