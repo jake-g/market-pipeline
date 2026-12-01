@@ -22,12 +22,12 @@ This report documents the file structures and column data types used in `market_
 ### `news.tsv` - News Data (RSS + AlphaVantage Sentiment)
 | Column | Type | Example |
 |---|---|---|
-| Date | str | 2026-11-30 |
-| Source | str | Google |
-| Sentiment | float64 | 0.0 |
-| Headline | str | FXI Dec 2026 30.000 call (FXI261224C00030000) s... |
-| Summary | str | Investing.com -- The Trump administration warne... |
-| URL | str | https://news.google.com/rss/articles/CBMiZEFVX3... |
+| Date | str | 2026-12-01 |
+| Source | str | Yahoo |
+| Sentiment | float64 | 0.167 |
+| Headline | str | China rejects US business risk warning, accuses... |
+| Summary | str | Investing.com -- China’s Ministry of Commerce o... |
+| URL | str | https://finance.yahoo.com/economy/policy/articl... |
 
 ## 2. Topic Files (Example: `Data Center Power`)
 ### `news.tsv` - Topic News
@@ -67,7 +67,7 @@ This report documents the file structures and column data types used in `market_
 | RD_INVESTMENT | float64 | 976.858 |
 | US_BIRTH_RATE | float64 | 10.6 |
 | LIFE_EXPECTANCY | float64 | 78.8902 |
-| US_POPULATION | float64 | 343230.822 |
+| US_POPULATION | float64 | 343289.575 |
 | DISPOSABLE_INCOME | float64 | 18460.3 |
 | HOUSEHOLD_NET_WORTH | float64 | 195870496.0 |
 | CREDIT_CARD_DELINQUENCY | float64 | 2.62 |

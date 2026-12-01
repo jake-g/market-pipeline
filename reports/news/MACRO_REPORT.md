@@ -1,6 +1,6 @@
 # Macroeconomic Regime Report
 
-*Generated 2026-11-30. All statistics are computed on
+*Generated 2026-12-01. All statistics are computed on
 native FRED observations (not the forward-filled daily grid); Δ columns are
 percentage changes for levels and percentage-point (pp) changes for rates,
 spreads and ratios.*
@@ -49,14 +49,14 @@ right rebases commodities and the dollar to 100 at the window start.
 - **US10Y** & **USD_INDEX**: `+0.61`
 - **HY_SPREAD** & **ST_LOUIS_FIN_STRESS**: `+0.44`
 - **CHICAGO_FED_ACTIVITY** & **TECH_PULSE**: `+0.42`
-- **CPI_YOY** & **WTI_CRUDE**: `+0.41`
+- **CPI_YOY** & **WTI_CRUDE**: `+0.39`
 - **ST_LOUIS_FIN_STRESS** & **USD_INDEX**: `+0.30`
 
 ### Move opposite (top −)
 - **YC_10Y_2Y** & **FEDFUNDS**: `-0.33`
-- **YC_10Y_2Y** & **TECH_PULSE**: `-0.31`
+- **YC_10Y_2Y** & **TECH_PULSE**: `-0.32`
 - **COPPER_PRICE** & **USD_INDEX**: `-0.29`
-- **FEDFUNDS** & **COPPER_PRICE**: `-0.24`
+- **FEDFUNDS** & **COPPER_PRICE**: `-0.23`
 - **HY_SPREAD** & **UMICH_SENTIMENT**: `-0.23`
 
 ![Correlation Matrix](rendered/macro_correlation.png)
@@ -102,7 +102,7 @@ right rebases commodities and the dollar to 100 at the window start.
 |------------------------|--------------|---------|---------|---------|--------|----------|------|------------|
 | HY_SPREAD              |  3.68        | +0.50pp | +1.05pp | +0.68pp |    1.9 |       95 | ↑    | 2026-11-27 |
 | BAA_SPREAD             |  1.56        | +0.11pp | -0.04pp | -0.22pp |   -0.9 |       18 | →    | 2026-11-27 |
-| AAA_SPREAD             |  1.12        | +0.15pp | -0.05pp | -0.05pp |    0.7 |       70 | →    | 2026-11-27 |
+| AAA_SPREAD             |  1.12        | +0.15pp | -0.05pp | -0.05pp |    0.7 |       71 | →    | 2026-11-27 |
 | CORP_SPREAD            |  0.97        | +0.09pp | +0.18pp | +0.15pp |    0.9 |       80 | ↑    | 2026-11-27 |
 | ST_LOUIS_FIN_STRESS    | -0.07        | +0.56pp | +0.76pp | +0.43pp |    1.2 |       89 | ↑    | 2026-11-20 |
 | KANSAS_CITY_FIN_STRESS | -0.89        | +0.10pp | -0.05pp | -0.35pp |   -1.3 |        3 | ↓    | 2026-10-01 |
@@ -141,7 +141,7 @@ right rebases commodities and the dollar to 100 at the window start.
 
 | Indicator       |    Latest | Δ1M     | Δ3M     | Δ1Y     | 5Y Z   | 5Y pct   | 3M   | As of      |
 |-----------------|-----------|---------|---------|---------|--------|----------|------|------------|
-| US_POPULATION   | 343231    | +0.0%   | +0.1%   | +0.2%   | +1.3   | 98       | →    | 2026-11-01 |
+| US_POPULATION   | 343290    | +0.0%   | +0.1%   | +0.2%   | +1.3   | 98       | →    | 2026-12-01 |
 | US_BIRTH_RATE   |     10.6  | -0.10pp | -0.10pp | -0.10pp | —      | —        | ↓    | 2024-01-01 |
 | LIFE_EXPECTANCY |     78.89 | +0.6%   | +0.6%   | +0.6%   | —      | —        | ↑    | 2024-01-01 |
 
