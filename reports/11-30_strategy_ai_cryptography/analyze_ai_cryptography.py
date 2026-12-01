@@ -1,16 +1,3 @@
-# Copyright 2026 The Market Pipeline Authors. All Rights Reserved.
-#
-# Licensed under the Apache License, Version 2.0 (the "License");
-# you may not use this file except in compliance with the License.
-# You may obtain a copy of the License at
-#
-#     http://www.apache.org/licenses/LICENSE-2.0
-#
-# Unless required by applicable law or agreed to in writing, software
-# distributed under the License is distributed on an "AS IS" BASIS,
-# WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
-# See the License for the specific language governing permissions and
-# limitations under the License.
 """Public thematic analysis: AI Cryptanalysis, Post-Quantum Shock & Cyber.
 
 Quantifies cross-asset impacts of the late-November 2026 cryptographic and
@@ -34,7 +21,8 @@ import pandas as pd
 import seaborn as sns
 from tabulate import tabulate
 
-PROJECT_ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "../.."))
+REPORT_DIR = os.path.dirname(os.path.abspath(__file__))
+PROJECT_ROOT = os.path.abspath(os.path.join(REPORT_DIR, "..", ".."))
 if PROJECT_ROOT not in sys.path:
   sys.path.insert(0, PROJECT_ROOT)
 
@@ -45,11 +33,10 @@ from reports.report_utils import load_macro_snapshot
 from reports.report_utils import setup_decision_tree_aesthetics
 from reports.report_utils import setup_plot_aesthetics
 
-logging.basicConfig(level=logging.INFO,
-                    format="%(asctime)s - %(levelname)s - %(message)s")
+logging.basicConfig(format="%(asctime)s - %(levelname)s - %(message)s",
+                    level=logging.INFO)
 logger = logging.getLogger(__name__)
 
-REPORT_DIR = os.path.dirname(os.path.abspath(__file__))
 PLOTS_DIR = os.path.join(REPORT_DIR, "plots")
 MARKET_DATA_DIR = os.path.join(PROJECT_ROOT, "market_data")
 TICKERS_DIR = os.path.join(MARKET_DATA_DIR, "tickers")
@@ -644,19 +631,19 @@ def plot_ewma_correlation(close_df: pd.DataFrame) -> Tuple[str, pd.DataFrame]:
   corr = compute_ewma_corr(rets, decay=0.94)
 
   fig, ax = plt.subplots(figsize=(12.2, 9.8))
-  mask = np.triu(np.ones_like(corr, dtype=bool), k=1)
-  sns.heatmap(corr,
-              mask=mask,
-              annot=True,
-              fmt=".2f",
+  upper_mask = np.triu(np.ones(corr.shape, dtype=bool), k=1)
+  sns.heatmap(data=corr,
+              ax=ax,
+              mask=upper_mask,
               cmap="RdBu_r",
               center=0.0,
               vmin=-0.6,
               vmax=1.0,
+              annot=True,
+              fmt=".2f",
               linewidths=0.5,
               annot_kws={"size": 8.0},
-              cbar_kws={"shrink": 0.78},
-              ax=ax)
+              cbar_kws={"shrink": 0.78})
   ax.set_title(
       "EWMA Cross-Pillar Return Correlation Matrix (λ = 0.94, Trailing 180D "
       "thru Nov 30, 2026)",
