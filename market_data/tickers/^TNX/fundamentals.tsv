@@ -1,5 +1,5 @@
 Metric	Value
-52WeekChange	22.888554
+52WeekChange	20.507812
 allTimeHigh	15.84
 allTimeLow	0.398
 ask	0.0
@@ -14,30 +14,30 @@ corporateActions	[]
 cryptoTradeable	False
 currency	USD
 customPriceAlertConfidence	LOW
-dayHigh	4.92
-dayLow	4.878
+dayHigh	4.984
+dayLow	4.923
 displayName	CBOE Interest Rate 10 Year T
 esgPopulated	False
 exchange	CGI
 exchangeDataDelayedBy	15
 exchangeTimezoneName	America/Chicago
 exchangeTimezoneShortName	CST
-fiftyDayAverage	5.07596
-fiftyDayAverageChange	-0.17195988
-fiftyDayAverageChangePercent	-0.03387731
-fiftyTwoWeekChangePercent	22.888554
+fiftyDayAverage	5.07074
+fiftyDayAverageChange	-0.14774036
+fiftyDayAverageChangePercent	-0.029135857
+fiftyTwoWeekChangePercent	20.507812
 fiftyTwoWeekHigh	5.364
-fiftyTwoWeekHighChange	-0.45999956
-fiftyTwoWeekHighChangePercent	-0.085756816
+fiftyTwoWeekHighChange	-0.44099998
+fiftyTwoWeekHighChangePercent	-0.082214765
 fiftyTwoWeekLow	3.956
-fiftyTwoWeekLowChange	0.9480002
-fiftyTwoWeekLowChangePercent	0.23963603
+fiftyTwoWeekLowChange	0.96699977
+fiftyTwoWeekLowChangePercent	0.24443877
 fiftyTwoWeekRange	3.956 - 5.364
 firstTradeDateMilliseconds	-252326400000
 fullExchangeName	Cboe Indices
-fulldayChange	-0.013999939
-fulldayChangePercent	-0.2846673
-fulldayPrice	4.9040003
+fulldayChange	-0.013000011
+fulldayChangePercent	-0.26337138
+fulldayPrice	4.923
 gmtOffSetMilliseconds	-21600000
 hasPrePostMarketData	False
 isCMEFuture	False
@@ -47,20 +47,20 @@ market	usir_market
 marketState	POSTPOST
 maxAge	86400
 messageBoardId	finmb_INDEXTNX
-open	4.8900003
-previousClose	4.918
+open	4.934
+previousClose	4.936
 priceHint	4
 quoteType	INDEX
 region	US
-regularMarketChange	-0.013999939
-regularMarketChangePercent	-0.2846673
-regularMarketDayHigh	4.92
-regularMarketDayLow	4.878
-regularMarketDayRange	4.878 - 4.92
-regularMarketOpen	4.8900003
-regularMarketPreviousClose	4.918
-regularMarketPrice	4.9040003
-regularMarketTime	1795550393
+regularMarketChange	-0.013000011
+regularMarketChangePercent	-0.26337138
+regularMarketDayHigh	4.984
+regularMarketDayLow	4.923
+regularMarketDayRange	4.923 - 4.984
+regularMarketOpen	4.934
+regularMarketPreviousClose	4.936
+regularMarketPrice	4.923
+regularMarketTime	1796068793
 regularMarketVolume	0
 shortName	CBOE Interest Rate 10 Year T No
 sourceInterval	15
@@ -68,8 +68,8 @@ symbol	^TNX
 tradeable	False
 trailingPegRatio	None
 triggerable	False
-twoHundredDayAverage	4.606495
-twoHundredDayAverageChange	0.29750538
-twoHundredDayAverageChangePercent	0.0645839
+twoHundredDayAverage	4.61735
+twoHundredDayAverageChange	0.30564976
+twoHundredDayAverageChangePercent	0.06619593
 typeDisp	Index
 volume	0

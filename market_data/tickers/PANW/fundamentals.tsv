@@ -1,6 +1,6 @@
 Metric	Value
-52WeekChange	0.89740694
-SandP52WeekChange	0.06965685
+52WeekChange	0.9536568
+SandP52WeekChange	0.07117081
 address1	3000 Tannery Way
 allTimeHigh	432.33
 allTimeLow	6.513333
@@ -8,10 +8,10 @@ ask	333.0
 askSize	3
 auditRisk	1
 averageAnalystRating	1.6 - Buy
-averageDailyVolume10Day	9281120
-averageDailyVolume3Month	6739795
-averageVolume	6739795
-averageVolume10days	9281120
+averageDailyVolume10Day	9509890
+averageDailyVolume3Month	6776060
+averageVolume	6776060
+averageVolume10days	9509890
 beta	0.97
 bid	300.0
 bidSize	1
@@ -25,12 +25,12 @@ corporateActions	[]
 country	United States
 cryptoTradeable	False
 currency	USD
-currentPrice	352.99
+currentPrice	403.96
 currentRatio	0.656
 customPriceAlertConfidence	HIGH
-dateShortInterest	1793318400
-dayHigh	358.88
-dayLow	346.44
+dateShortInterest	1794528000
+dayHigh	411.85
+dayLow	378.01
 debtToEquity	9.461
 discount_to_intrinsic_value	-438.26
 displayName	Palo Alto Networks
@@ -44,12 +44,12 @@ earningsTimestampEnd	1802811600
 earningsTimestampStart	1802811600
 ebitda	1624999936
 ebitdaMargins	0.13051
-enterpriseToEbitda	178.13
-enterpriseToRevenue	23.248
-enterpriseValue	289461796864
+enterpriseToEbitda	185.087
+enterpriseToRevenue	24.156
+enterpriseValue	300766953472
 epsCurrentYear	4.28006
 epsForward	4.92208
-epsTrailingTwelveMonths	0.57
+epsTrailingTwelveMonths	0.59
 eps_normalized_growth	0.8935782952806159
 esgPopulated	False
 exchange	NMS
@@ -57,28 +57,28 @@ exchangeDataDelayedBy	15
 exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
-fiftyDayAverage	367.0114
-fiftyDayAverageChange	-14.021423
-fiftyDayAverageChangePercent	-0.038204324
-fiftyTwoWeekChangePercent	89.74069
+fiftyDayAverage	366.0132
+fiftyDayAverageChange	37.946777
+fiftyDayAverageChangePercent	0.10367598
+fiftyTwoWeekChangePercent	95.36568
 fiftyTwoWeekHigh	432.33
-fiftyTwoWeekHighChange	-79.34
-fiftyTwoWeekHighChangePercent	-0.18351722
+fiftyTwoWeekHighChange	-28.369995
+fiftyTwoWeekHighChangePercent	-0.06562116
 fiftyTwoWeekLow	139.57
-fiftyTwoWeekLowChange	213.41998
-fiftyTwoWeekLowChangePercent	1.529125
+fiftyTwoWeekLowChange	264.38998
+fiftyTwoWeekLowChangePercent	1.8943181
 fiftyTwoWeekRange	139.57 - 432.33
 financialCurrency	USD
 firstTradeDateMilliseconds	1342791000000
 floatShares	815548560
 forwardEps	4.92208
-forwardPE	71.715614
+forwardPE	82.07099
 freeCashflow	4480000000
 fullExchangeName	NasdaqGS
 fullTimeEmployees	22339
-fulldayChange	-2.151001
-fulldayChangePercent	-0.60860735
-fulldayPrice	351.279
+fulldayChange	11.73999
+fulldayChangePercent	3.2964535
+fulldayPrice	400.0684
 gmtOffSetMilliseconds	-18000000
 governanceEpochDate	1793491200
 graham_intrinsic_value	61.67
@@ -86,14 +86,14 @@ grossMargins	0.68958
 grossProfits	8585999872
 hasPrePostMarketData	True
 heldPercentInsiders	0.00656
-heldPercentInstitutions	0.84206
+heldPercentInstitutions	0.84198
 impliedSharesOutstanding	821000000
 industry	Software - Infrastructure
 industryDisp	Software - Infrastructure
 industryKey	software-infrastructure
 ipoExpectedDate	2021-10-25
 isCMEFuture	False
-isEarningsDateEstimate	True
+isEarningsDateEstimate	False
 language	en-US
 lastFiscalYearEnd	1785456000
 lastSplitDate	1734307200
@@ -101,7 +101,7 @@ lastSplitFactor	2:1
 longBusinessSummary	Palo Alto Networks, Inc. provides cybersecurity solutions in the Americas, Europe, the Middle East, Africa, the Asia Pacific, and Japan. It offers Prisma Access, a secure access service edge solution; Strata Cloud Manager, a network security management solution; and Prisma AIRS to protect customers' entire AI ecosystem. It provides a comprehensive cloud native application protection platform; and Code to Cloud platform, as well as offers VM-Series and CN-Series virtual firewalls for inline network security on multi- and hybrid-cloud environments. It provides security operation solutions through the Cortex platform that includes Cortex XSIAM, an AI-driven security operations platform; Cortex XDR to prevent, detect, and respond to cybersecurity attacks; and Cortex XSOAR for security orchestration, automation, and response; and Cortex Xpanse for attack surface management, as well as offers threat intelligence and advisory services under the Unit 42 name. It provides subscription services covering the areas of threat prevention, malware and persistent threat, URL filtering, laptop and mobile device protection, DNS security, Internet of Things security, SaaS security API, and SaaS security inline; and threat intelligence, data loss prevention, services to resolve network disruptions, and sensitive data protection. It offers professional services, including architecture design and planning, implementation, configuration, and firewall migration; education services, such as certifications, as well as online and in-classroom training; and support services. It sells its products and services through its channel partners, as well as directly to enterprises, service providers, and government entities operating in various industries, including education, energy, financial services, government entities, healthcare, Internet and media, manufacturing, public sector, and telecommunications. The company was incorporated in 2005 and is headquartered in Santa Clara, California.
 longName	Palo Alto Networks, Inc.
 market	us_market
-marketCap	289804779520
+marketCap	331651153920
 marketState	POST
 maxAge	86400
 messageBoardId	finmb_25460099
@@ -110,22 +110,22 @@ netIncomeToCommon	455000000
 nextFiscalYearEnd	1816992000
 nonDilutedMarketCap	290166030000
 numberOfAnalystOpinions	51
-open	347.755
+open	379.005
 operatingCashflow	4711000064
 operatingMargins	0.04947
 overallRisk	9
 payoutRatio	0.0
-pegRatio	1.82
+pegRatio	11.93
 phone	408 753 4000
-postMarketChange	-1.7109985
-postMarketChangePercent	-0.48471588
-postMarketPrice	351.279
-postMarketTime	1795565794
-previousClose	353.43
-priceEpsCurrentYear	82.473145
+postMarketChange	-3.8916016
+postMarketChangePercent	-0.9633631
+postMarketPrice	400.0684
+postMarketTime	1796081280
+previousClose	366.76
+priceEpsCurrentYear	94.38186
 priceHint	2
-priceToBook	10.085428
-priceToSalesTrailing12Months	23.275621
+priceToBook	11.541714
+priceToSalesTrailing12Months	26.636507
 profitMargins	0.03654
 quickRatio	0.502
 quoteSourceName	Nasdaq Real Time Price
@@ -133,16 +133,16 @@ quoteType	EQUITY
 recommendationKey	buy
 recommendationMean	1.62963
 region	US
-regularMarketChange	-0.44000244
-regularMarketChangePercent	-0.12449494
-regularMarketDayHigh	358.88
-regularMarketDayLow	346.44
-regularMarketDayRange	346.44 - 358.88
-regularMarketOpen	347.755
-regularMarketPreviousClose	353.43
-regularMarketPrice	352.99
-regularMarketTime	1795554000
-regularMarketVolume	5982076
+regularMarketChange	37.19998
+regularMarketChangePercent	10.142867
+regularMarketDayHigh	411.85
+regularMarketDayLow	378.01
+regularMarketDayRange	378.01 - 411.85
+regularMarketOpen	379.005
+regularMarketPreviousClose	366.76
+regularMarketPrice	403.96
+regularMarketTime	1796072400
+regularMarketVolume	12208402
 returnOnAssets	0.0106
 returnOnEquity	0.02438
 revenueGrowth	0.392
@@ -152,13 +152,13 @@ sectorDisp	Technology
 sectorKey	technology
 shareHolderRightsRisk	9
 sharesOutstanding	821000000
-sharesPercentSharesOut	0.0252
-sharesShort	20623882
-sharesShortPreviousMonthDate	1790726400
-sharesShortPriorMonth	21608068
+sharesPercentSharesOut	0.024400001
+sharesShort	20025723
+sharesShortPreviousMonthDate	1792022400
+sharesShortPriorMonth	21268455
 shortName	Palo Alto Networks, Inc.
-shortPercentOfFloat	0.0254
-shortRatio	3.78
+shortPercentOfFloat	0.024600001
+shortRatio	3.27
 sourceInterval	15
 state	CA
 symbol	PANW
@@ -173,14 +173,14 @@ totalRevenue	12451000320
 tradeable	False
 trailingAnnualDividendRate	0.0
 trailingAnnualDividendYield	0.0
-trailingEps	0.57
-trailingPE	619.2807
+trailingEps	0.59
+trailingPE	684.678
 trailingPegRatio	1.8235
 triggerable	True
-twoHundredDayAverage	282.35474
-twoHundredDayAverageChange	70.635254
-twoHundredDayAverageChangePercent	0.25016493
+twoHundredDayAverage	285.25015
+twoHundredDayAverageChange	118.70984
+twoHundredDayAverageChangePercent	0.41616046
 typeDisp	Equity
-volume	5982076
+volume	12208402
 website	https://www.paloaltonetworks.com
 zip	95054

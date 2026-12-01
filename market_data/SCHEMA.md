@@ -22,12 +22,12 @@ This report documents the file structures and column data types used in `market_
 ### `news.tsv` - News Data (RSS + AlphaVantage Sentiment)
 | Column | Type | Example |
 |---|---|---|
-| Date | str | 2026-11-25 |
-| Source | str | Yahoo |
-| Sentiment | float64 | 0.052 |
-| Headline | str | Liberation Day Round 2.0? The Next Wave of Trum... |
-| Summary | str | Washington is reportedly readying tariffs on 16... |
-| URL | str | https://247wallst.com/investing/2026/11/25/libe... |
+| Date | str | 2026-11-30 |
+| Source | str | Google |
+| Sentiment | float64 | 0.0 |
+| Headline | str | FXI Dec 2026 30.000 call (FXI261224C00030000) s... |
+| Summary | str | Investing.com -- The Trump administration warne... |
+| URL | str | https://news.google.com/rss/articles/CBMiZEFVX3... |
 
 ## 2. Topic Files (Example: `Data Center Power`)
 ### `news.tsv` - Topic News
@@ -49,60 +49,60 @@ This report documents the file structures and column data types used in `market_
 | TRUCK_PPI | float64 | 230.994 |
 | WAREHOUSE_PPI | float64 | 168.507 |
 | MFG_CONST | float64 | 170217.0 |
-| TECH_PULSE | float64 | 95.6264 |
+| TECH_PULSE | float64 | 104.5491 |
 | CHINA_IMPORTS | float64 | 31484.5938 |
 | TARIFFS | float64 | 275.296 |
-| USD_INDEX | float64 | 123.5978 |
-| USD_CNY | float64 | 6.677 |
-| USD_EUR | float64 | 1.0981 |
-| USD_JPY | float64 | 158.76 |
+| USD_INDEX | float64 | 123.9881 |
+| USD_CNY | float64 | 6.6643 |
+| USD_EUR | float64 | 1.0894 |
+| USD_JPY | float64 | 159.28 |
 | FOOD_CPI | float64 | 352.359 |
 | CORN_PRICE | float64 | 236.9161 |
 | WHEAT_PRICE | float64 | 246.8518 |
 | SUGAR_PRICE | float64 | 17.9371 |
-| WTI_CRUDE | float64 | 89.53 |
+| WTI_CRUDE | float64 | 82.24 |
 | NAT_GAS_PRICE | float64 | 2.9538 |
 | COPPER_PRICE | float64 | 14473.0559 |
-| ELECTRIC_POWER_INDEX | float64 | 117.7056 |
-| RD_INVESTMENT | float64 | 977.7 |
+| ELECTRIC_POWER_INDEX | float64 | 108.4495 |
+| RD_INVESTMENT | float64 | 976.858 |
 | US_BIRTH_RATE | float64 | 10.6 |
 | LIFE_EXPECTANCY | float64 | 78.8902 |
 | US_POPULATION | float64 | 343230.822 |
-| DISPOSABLE_INCOME | float64 | 18366.1 |
+| DISPOSABLE_INCOME | float64 | 18460.3 |
 | HOUSEHOLD_NET_WORTH | float64 | 195870496.0 |
 | CREDIT_CARD_DELINQUENCY | float64 | 2.62 |
-| GDP | float64 | 33010.036 |
-| REAL_GDP | float64 | 24611.077 |
+| GDP | float64 | 33056.203 |
+| REAL_GDP | float64 | 24665.201 |
 | UNRATE | float64 | 4.1 |
 | HOUSING_STARTS | float64 | 1309.0 |
 | RECESSION_PROB | float64 | 0.4 |
 | UMICH_SENTIMENT | float64 | 48.0 |
-| SAVINGS_RATE | float64 | 3.8 |
-| M2_MONEY | float64 | 23413.9 |
-| M2_VELOCITY | float64 | 1.417 |
-| FED_ASSETS | float64 | 6741452.0 |
+| SAVINGS_RATE | float64 | 4.1 |
+| M2_MONEY | float64 | 23532.8 |
+| M2_VELOCITY | float64 | 1.419 |
+| FED_ASSETS | float64 | 6732044.0 |
 | CPI | float64 | 337.476 |
 | FEDFUNDS | float64 | 3.88 |
-| US02Y | float64 | 4.63 |
-| US10Y | float64 | 4.92 |
-| US30Y | float64 | 5.31 |
-| HY_SPREAD | float64 | 3.76 |
-| CORP_SPREAD | float64 | 0.98 |
-| BAA_SPREAD | float64 | 1.61 |
-| AAA_SPREAD | float64 | 1.15 |
+| US02Y | float64 | 4.69 |
+| US10Y | float64 | 4.94 |
+| US30Y | float64 | 5.33 |
+| HY_SPREAD | float64 | 3.68 |
+| CORP_SPREAD | float64 | 0.97 |
+| BAA_SPREAD | float64 | 1.56 |
+| AAA_SPREAD | float64 | 1.12 |
 | FEDFUNDS_UPPER | float64 | 4.0 |
-| SOFR | float64 | 3.92 |
-| US03M | float64 | 4.32 |
-| US01Y | float64 | 4.51 |
-| US05Y | float64 | 4.71 |
-| US10Y_REAL | float64 | 2.77 |
-| BREAKEVEN_10Y | float64 | 2.13 |
-| TERM_PREMIUM_10Y | float64 | 0.9864 |
-| HY_YIELD | float64 | 8.46 |
-| CORP_YIELD | float64 | 5.84 |
-| US_POLICY_UNCERTAINTY | float64 | 259.27 |
-| EUROPE_POLICY_UNCERTAINTY | float64 | 373.5523 |
+| SOFR | float64 | 3.98 |
+| US03M | float64 | 4.35 |
+| US01Y | float64 | 4.61 |
+| US05Y | float64 | 4.74 |
+| US10Y_REAL | float64 | 2.79 |
+| BREAKEVEN_10Y | float64 | 2.15 |
+| TERM_PREMIUM_10Y | float64 | 0.8888 |
+| HY_YIELD | float64 | 8.42 |
+| CORP_YIELD | float64 | 5.86 |
+| US_POLICY_UNCERTAINTY | float64 | 541.39 |
+| EUROPE_POLICY_UNCERTAINTY | float64 | 408.0419 |
 | GLOBAL_POLICY_UNCERTAINTY | float64 | 241.6905 |
-| ST_LOUIS_FIN_STRESS | float64 | -0.8655 |
+| ST_LOUIS_FIN_STRESS | float64 | -0.0697 |
 | KANSAS_CITY_FIN_STRESS | float64 | -0.885 |
 | CHICAGO_FED_ACTIVITY | float64 | -0.06 |

@@ -1,20 +1,20 @@
 Metric	Value
-52WeekChange	-0.047908425
-SandP52WeekChange	0.06965685
+52WeekChange	0.02925706
+SandP52WeekChange	0.07117081
 address1	2980 Fairview Park Drive
 allTimeHigh	774.0
 allTimeLow	5.910396
-ask	555.87
-askSize	120
+ask	558.86
+askSize	40
 auditRisk	10
 averageAnalystRating	1.9 - Buy
-averageDailyVolume10Day	759670
-averageDailyVolume3Month	927560
-averageVolume	927560
-averageVolume10days	759670
+averageDailyVolume10Day	737970
+averageDailyVolume3Month	932315
+averageVolume	932315
+averageVolume10days	737970
 beta	-0.136
-bid	551.0
-bidSize	200
+bid	558.02
+bidSize	120
 boardRisk	4
 bookValue	131.511
 city	Falls Church
@@ -25,18 +25,18 @@ corporateActions	[{'header': 'Dividend', 'message': 'NOC announced a cash divide
 country	United States
 cryptoTradeable	False
 currency	USD
-currentPrice	550.84
+currentPrice	558.59
 currentRatio	1.234
 customPriceAlertConfidence	HIGH
-dateShortInterest	1793318400
-dayHigh	558.83
-dayLow	538.9955
+dateShortInterest	1794528000
+dayHigh	560.47
+dayLow	555.0
 debtToEquity	93.127
-discount_to_intrinsic_value	-128.74
+discount_to_intrinsic_value	-132.9
 displayName	Northrop Grumman
 dividendDate	1797379200
 dividendRate	9.88
-dividendYield	1.82
+dividendYield	1.76
 earningsCallTimestampEnd	1792503000
 earningsCallTimestampStart	1792503000
 earningsGrowth	0.029
@@ -46,11 +46,11 @@ earningsTimestampEnd	1800970200
 earningsTimestampStart	1800970200
 ebitda	7312999936
 ebitdaMargins	0.16775998
-enterpriseToEbitda	12.568
-enterpriseToRevenue	2.108
-enterpriseValue	91909799936
+enterpriseToEbitda	12.775
+enterpriseToRevenue	2.143
+enterpriseValue	93419945984
 epsCurrentYear	29.75058
-epsForward	29.94077
+epsForward	29.9315
 epsTrailingTwelveMonths	31.68
 eps_normalized_growth	-0.02503439305731603
 esgPopulated	False
@@ -60,37 +60,37 @@ exchangeDataDelayedBy	20
 exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
-fiftyDayAverage	523.4868
-fiftyDayAverageChange	27.35321
-fiftyDayAverageChangePercent	0.052251957
-fiftyTwoWeekChangePercent	-4.7908425
+fiftyDayAverage	525.1282
+fiftyDayAverageChange	33.461853
+fiftyDayAverageChangePercent	0.06372131
+fiftyTwoWeekChangePercent	2.925706
 fiftyTwoWeekHigh	774.0
-fiftyTwoWeekHighChange	-223.15997
-fiftyTwoWeekHighChangePercent	-0.2883204
+fiftyTwoWeekHighChange	-215.40997
+fiftyTwoWeekHighChangePercent	-0.27830747
 fiftyTwoWeekLow	470.06
-fiftyTwoWeekLowChange	80.78003
-fiftyTwoWeekLowChangePercent	0.17185047
+fiftyTwoWeekLowChange	88.53003
+fiftyTwoWeekLowChangePercent	0.18833773
 fiftyTwoWeekRange	470.06 - 774.0
 financialCurrency	USD
 firstTradeDateMilliseconds	378657000000
 fiveYearAvgDividendYield	1.54
 floatShares	141592835
-forwardEps	29.94077
-forwardPE	18.397657
+forwardEps	29.9315
+forwardPE	18.662281
 freeCashflow	3143124992
 fullExchangeName	NYSE
 fullTimeEmployees	95000
-fulldayChange	13.686096
-fulldayChangePercent	2.524458
-fulldayPrice	555.826
+fulldayChange	-0.40997314
+fulldayChangePercent	-0.07334045
+fulldayPrice	558.59
 gmtOffSetMilliseconds	-18000000
 governanceEpochDate	1793491200
-graham_intrinsic_value	240.82
+graham_intrinsic_value	239.84
 grossMargins	0.20025
 grossProfits	8728999936
 hasPrePostMarketData	True
 heldPercentInsiders	0.0027700001
-heldPercentInstitutions	0.83911
+heldPercentInstitutions	0.83910006
 impliedSharesOutstanding	142064489
 industry	Aerospace & Defense
 industryDisp	Aerospace & Defense
@@ -107,7 +107,7 @@ lastSplitFactor	10000:9035
 longBusinessSummary	Northrop Grumman Corporation operates as an aerospace and defense technology company in the United States, Asia/Pacific, Europe, and internationally. It operates through four segments: Aeronautics Systems, Defense Systems, Mission Systems and Space Systems. The Aeronautics Systems segment designs, develops, produces, integrates, sustains, and modernizes aircraft systems. This segment also offers unmanned autonomous aircraft systems, including high-altitude long-endurance strategic, surveillance and reconnaissance systems; and strategic long-range strike aircraft, tactical fighter and air dominance aircraft, and airborne battle management and command and control systems. Its Defense Systems segment designs, develops, integrates, and produces strategic deterrent systems, tactical weapons, and missile defense solutions; and provides sustainment, modernization, and training services for manned and unmanned aircraft and electronics systems. This segment also offers strategic missiles; integrated all-domain command and control systems; precision strike weapons; tactical solid rocket motors, and high-speed air-breathing and hypersonic systems; high-performance gun systems, ammunition, precision munitions, and advanced fuzes; and sustainment, operation, and modernization. The Mission Systems segment provides command, control, communication and computer, intelligence, surveillance, and reconnaissance systems; radar, electro-optical/infrared, and acoustic sensors; electronic warfare systems; advanced communications and network systems; microelectronics; navigation and positioning sensors; maritime power, propulsion, and payload launch systems; cyber solutions; and intelligence processing systems. Its Space Systems segment offers satellites, spacecraft systems, subsystems, sensors, and payloads; ground systems; missile defense systems and interceptors; and launch vehicles and related propulsion systems. The company was founded in 1939 and is based in Falls Church, Virginia.
 longName	Northrop Grumman Corporation
 market	us_market
-marketCap	78254809088
+marketCap	79355813888
 marketState	POST
 maxAge	86400
 messageBoardId	finmb_97199
@@ -116,39 +116,39 @@ netIncomeToCommon	4520000000
 nextFiscalYearEnd	1798675200
 nonDilutedMarketCap	77018842066
 numberOfAnalystOpinions	25
-open	545.83
+open	559.01
 operatingCashflow	5265999872
 operatingMargins	0.1328
 overallRisk	3
 payoutRatio	0.3018
-pegRatio	4.06
+pegRatio	8.29
 phone	703 280 2900
-postMarketChange	4.985962
-postMarketChangePercent	0.905156
-postMarketPrice	555.826
-postMarketTime	1795566012
-previousClose	542.14
-priceEpsCurrentYear	18.51527
+postMarketChange	0.0
+postMarketChangePercent	0.0
+postMarketPrice	558.59
+postMarketTime	1796077731
+previousClose	559.0
+priceEpsCurrentYear	18.77577
 priceHint	2
-priceToBook	4.188547
-priceToSalesTrailing12Months	1.7952056
+priceToBook	4.2474775
+priceToSalesTrailing12Months	1.8204633
 profitMargins	0.103690006
 quickRatio	1.071
-quoteSourceName	Nasdaq Real Time Price
+quoteSourceName	Delayed Quote
 quoteType	EQUITY
 recommendationKey	buy
 recommendationMean	1.88889
 region	US
-regularMarketChange	8.70001
-regularMarketChangePercent	1.60475
-regularMarketDayHigh	558.83
-regularMarketDayLow	538.9955
-regularMarketDayRange	538.9955 - 558.83
-regularMarketOpen	545.83
-regularMarketPreviousClose	542.14
-regularMarketPrice	550.84
-regularMarketTime	1795554002
-regularMarketVolume	678551
+regularMarketChange	-0.409973
+regularMarketChangePercent	-0.0733405
+regularMarketDayHigh	560.47
+regularMarketDayLow	555.0
+regularMarketDayRange	555.0 - 560.47
+regularMarketOpen	559.01
+regularMarketPreviousClose	559.0
+regularMarketPrice	558.59
+regularMarketTime	1796072402
+regularMarketVolume	961917
 returnOnAssets	0.071090005
 returnOnEquity	0.26073998
 revenueGrowth	0.067
@@ -158,13 +158,13 @@ sectorDisp	Industrials
 sectorKey	industrials
 shareHolderRightsRisk	2
 sharesOutstanding	142064489
-sharesPercentSharesOut	0.0150999995
-sharesShort	2150073
-sharesShortPreviousMonthDate	1790726400
-sharesShortPriorMonth	2276557
+sharesPercentSharesOut	0.0155
+sharesShort	2195016
+sharesShortPreviousMonthDate	1792022400
+sharesShortPriorMonth	2312455
 shortName	Northrop Grumman Corporation
-shortPercentOfFloat	0.0152
-shortRatio	1.92
+shortPercentOfFloat	0.0155
+shortRatio	2.16
 sourceInterval	15
 state	VA
 symbol	NOC
@@ -178,15 +178,15 @@ totalDebt	17398999040
 totalRevenue	43591000064
 tradeable	False
 trailingAnnualDividendRate	9.56
-trailingAnnualDividendYield	0.017633822
+trailingAnnualDividendYield	0.017101968
 trailingEps	31.68
-trailingPE	17.387627
+trailingPE	17.632261
 trailingPegRatio	4.0011
 triggerable	True
-twoHundredDayAverage	580.0172
-twoHundredDayAverageChange	-29.177185
-twoHundredDayAverageChangePercent	-0.050304
+twoHundredDayAverage	578.04846
+twoHundredDayAverageChange	-19.458435
+twoHundredDayAverageChangePercent	-0.03366229
 typeDisp	Equity
-volume	678551
+volume	961917
 website	https://www.northropgrumman.com
 zip	22042
