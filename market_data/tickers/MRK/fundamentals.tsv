@@ -1,21 +1,21 @@
 Metric	Value
-52WeekChange	0.3878032
-SandP52WeekChange	0.07117081
+52WeekChange	0.37968123
+SandP52WeekChange	0.08094931
 address1	126 East Lincoln Avenue
 allTimeHigh	156.92
 allTimeLow	0.265055
-ask	142.13
-askSize	100
+ask	142.71
+askSize	300
 auditRisk	7
 averageAnalystRating	1.8 - Buy
-averageDailyVolume10Day	10417630
-averageDailyVolume3Month	9786815
-averageVolume	9786815
-averageVolume10days	10417630
+averageDailyVolume10Day	13131510
+averageDailyVolume3Month	10143653
+averageVolume	10143653
+averageVolume10days	13131510
 beta	0.12
-bid	142.04
-bidSize	400
-boardRisk	7
+bid	142.98
+bidSize	100
+boardRisk	8
 bookValue	18.199
 city	Rahway
 companyOfficers	[{'maxAge': 1, 'name': 'Mr. Robert M. Davis J.D.', 'age': 58, 'title': 'Chairman, President & CEO', 'yearBorn': 1967, 'fiscalYear': 2025, 'totalPay': 4629860, 'exercisedValue': 0, 'unexercisedValue': 12892902}, {'maxAge': 1, 'name': 'Ms. Caroline A. Litchfield', 'age': 56, 'title': 'Executive VP & CFO', 'yearBorn': 1969, 'fiscalYear': 2025, 'totalPay': 2400632, 'exercisedValue': 0, 'unexercisedValue': 8697230}, {'maxAge': 1, 'name': 'Ms. Jennifer L. Zachary J.D.', 'age': 47, 'title': 'Executive VP & General Counsel', 'yearBorn': 1978, 'fiscalYear': 2025, 'totalPay': 2170688, 'exercisedValue': 0, 'unexercisedValue': 3271681}, {'maxAge': 1, 'name': 'Dr. Dean Y. Li M.D., Ph.D.', 'age': 62, 'title': 'Executive VP & President of Merck Research Laboratories', 'yearBorn': 1963, 'fiscalYear': 2025, 'totalPay': 2997187, 'exercisedValue': 0, 'unexercisedValue': 6329359}, {'maxAge': 1, 'name': 'Mr. Dalton E. Smart III', 'age': 58, 'title': 'Senior VP of Finance, Principal Accounting Officer & Global Controller', 'yearBorn': 1967, 'fiscalYear': 2025, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Gaurav K. Gupta', 'title': 'Executive Vice President and Chief Information & Digital Officer', 'fiscalYear': 2025, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Peter  Dannenbaum', 'title': 'Vice President of Investor Relations', 'fiscalYear': 2025, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Chirfi  Guindo', 'age': 59, 'title': 'Executive Vice President of Strategic Access, Policy & Communications', 'yearBorn': 1966, 'fiscalYear': 2025, 'totalPay': 1541708, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Ms. Betty D. Larson', 'age': 49, 'title': 'Executive VP & Chief Human Resources Officer', 'yearBorn': 1976, 'fiscalYear': 2025, 'totalPay': 2294965, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Richard R. DeLuca Jr.', 'age': 62, 'title': 'Executive VP & President of Merck Animal Health', 'yearBorn': 1963, 'fiscalYear': 2025, 'totalPay': 2169938, 'exercisedValue': 0, 'unexercisedValue': 5823540}]
@@ -25,12 +25,12 @@ corporateActions	[{'header': 'Dividend', 'message': 'MRK announced a cash divide
 country	United States
 cryptoTradeable	False
 currency	USD
-currentPrice	142.16
+currentPrice	142.72
 currentRatio	1.352
 customPriceAlertConfidence	HIGH
 dateShortInterest	1794528000
-dayHigh	143.39
-dayLow	139.32
+dayHigh	145.75
+dayLow	141.835
 debtToEquity	119.928
 discount_to_intrinsic_value	-353.11
 displayName	Merck
@@ -46,9 +46,9 @@ earningsTimestampEnd	1801575000
 earningsTimestampStart	1801575000
 ebitda	29492000768
 ebitdaMargins	0.43771
-enterpriseToEbitda	13.315
-enterpriseToRevenue	5.828
-enterpriseValue	392694530048
+enterpriseToEbitda	13.297
+enterpriseToRevenue	5.82
+enterpriseValue	392152154112
 epsCurrentYear	2.78767
 epsForward	8.95594
 epsTrailingTwelveMonths	1.0
@@ -60,37 +60,37 @@ exchangeDataDelayedBy	20
 exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
-fiftyDayAverage	144.8356
-fiftyDayAverageChange	-2.6755981
-fiftyDayAverageChangePercent	-0.018473346
-fiftyTwoWeekChangePercent	38.78032
+fiftyDayAverage	144.5734
+fiftyDayAverageChange	-1.8533936
+fiftyDayAverageChangePercent	-0.012819742
+fiftyTwoWeekChangePercent	37.968124
 fiftyTwoWeekHigh	156.92
-fiftyTwoWeekHighChange	-14.7599945
-fiftyTwoWeekHighChangePercent	-0.09406064
+fiftyTwoWeekHighChange	-14.199997
+fiftyTwoWeekHighChangePercent	-0.09049195
 fiftyTwoWeekLow	96.06
-fiftyTwoWeekLowChange	46.100006
-fiftyTwoWeekLowChangePercent	0.47990847
+fiftyTwoWeekLowChange	46.660004
+fiftyTwoWeekLowChangePercent	0.48573813
 fiftyTwoWeekRange	96.06 - 156.92
 financialCurrency	USD
 firstTradeDateMilliseconds	-252322200000
 fiveYearAvgDividendYield	2.86
 floatShares	2461227338
 forwardEps	8.95594
-forwardPE	15.873264
+forwardPE	15.935792
 freeCashflow	14024250368
 fullExchangeName	NYSE
 fullTimeEmployees	73000
-fulldayChange	0.83999634
-fulldayChangePercent	0.5943931
-fulldayPrice	142.16
+fulldayChange	1.4199982
+fulldayChangePercent	1.0063771
+fulldayPrice	142.52
 gmtOffSetMilliseconds	-18000000
-governanceEpochDate	1793491200
+governanceEpochDate	1796083200
 graham_intrinsic_value	28.25
 grossMargins	0.75198
 grossProfits	50666999808
 hasPrePostMarketData	True
 heldPercentInsiders	0.00112
-heldPercentInstitutions	0.82377
+heldPercentInstitutions	0.82391
 impliedSharesOutstanding	2465245688
 industry	Drug Manufacturers - General
 industryDisp	Drug Manufacturers - General
@@ -107,7 +107,7 @@ lastSplitFactor	1048:1000
 longBusinessSummary	Merck & Co., Inc. operates as a healthcare company worldwide. It offers human health pharmaceutical for various areas under the Keytruda, Keytruda Qlex, Welireg, Gardasil, ProQuad, M-M-R II, Varivax, Vaxneuvance, Capvaxive, RotaTeq, Pneumovax 23, Bridion, Prevymis, Dificid, Zerbaxa, Winrevair, Adempas/ Verquvo, Ohtuvayre, Lagevrio, Isentress/Isentress HD, Delstrigo, Pifeltro, Belsomra, Januvia, and Janumet brands. The company also provides veterinary pharmaceuticals, vaccines and health management solutions and services, such as livestock products under the Nuflor, Bovilis/Vista, Bovilis Cryptium, Banamine, Estrumate, Matrix, Resflor, Zuprevo, Revalor, Safe-Guard, M+Pac, Porcilis, Circumvent, Nobilis/Innovax, Paracox and Coccivac, Exzolt, Slice, Imvixa, Clynav, Aquavac/Norvax, Aquaflor, Flexolt brands; Allflex Livestock Intelligence solutions; and companion animal products under the Bravecto One-Month, Bravecto Injectable/Quantum, Bravecto TriUNO, Bravecto Plus, Sentinel Spectrum, Sentinel Flavor Tabs, Numelvi, Optimmune, Nobivac NXT, GilvetMab, Otomax, Mometamax, Mometamax Ultra, Posatex, Caninsulin/Vetsulin, Panacur, Safeguard, Regumate, Prestige, Scalibor/Exspot, Sure Petcare, and Home Again brands. It has development and commercialization agreement for three of Daiichi Sankyo's deruxtecan ADC candidates; AstraZeneca PLC to co-development and co-commercialize AstraZeneca's Lynparza products for multiple cancer types; licensed to develop, manufacture and commercialize LM-299, a novel investigational PD-1/VEGF bispecific antibody from LaNova; and collaboration agreement with Eisai Co., Ltd., Bayer AG, and Ridgeback Biotherapeutics LP, as well Moderna, Inc. Merck & Co., Inc. has strategic collaboration with Infinimmune, Inc. to discover and develop antibodies against multiple therapeutic targets. The company was founded in 1891 and is headquartered in Rahway, New Jersey.
 longName	Merck & Co., Inc.
 market	us_market
-marketCap	350459330560
+marketCap	351839879168
 marketState	POST
 maxAge	86400
 messageBoardId	finmb_288502
@@ -116,39 +116,39 @@ netIncomeToCommon	2452999936
 nextFiscalYearEnd	1798675200
 nonDilutedMarketCap	333966833353
 numberOfAnalystOpinions	26
-open	140.0
+open	142.89
 operatingCashflow	18702999552
 operatingMargins	0.35161
-overallRisk	3
+overallRisk	4
 payoutRatio	3.4343
-pegRatio	10.5
+pegRatio	10.64
 phone	908 740 4000
-postMarketChange	0.0
-postMarketChangePercent	0.0
-postMarketPrice	142.16
-postMarketTime	1796078560
-previousClose	141.32
-priceEpsCurrentYear	50.995995
+postMarketChange	-0.19999695
+postMarketChangePercent	-0.14013238
+postMarketPrice	142.52
+postMarketTime	1796251956
+previousClose	141.1
+priceEpsCurrentYear	51.19688
 priceHint	2
-priceToBook	7.8114185
-priceToSalesTrailing12Months	5.201391
+priceToBook	7.8421893
+priceToSalesTrailing12Months	5.221881
 profitMargins	0.03641
 quickRatio	0.809
-quoteSourceName	Delayed Quote
+quoteSourceName	Nasdaq Real Time Price
 quoteType	EQUITY
 recommendationKey	buy
 recommendationMean	1.82143
 region	US
-regularMarketChange	0.839996
-regularMarketChangePercent	0.594393
-regularMarketDayHigh	143.39
-regularMarketDayLow	139.32
-regularMarketDayRange	139.32 - 143.39
-regularMarketOpen	140.0
-regularMarketPreviousClose	141.32
-regularMarketPrice	142.16
-regularMarketTime	1796072611
-regularMarketVolume	28389977
+regularMarketChange	1.62
+regularMarketChangePercent	1.14812
+regularMarketDayHigh	145.75
+regularMarketDayLow	141.835
+regularMarketDayRange	141.835 - 145.75
+regularMarketOpen	142.89
+regularMarketPreviousClose	141.1
+regularMarketPrice	142.72
+regularMarketTime	1796245359
+regularMarketVolume	9438103
 returnOnAssets	0.11289
 returnOnEquity	0.05057
 revenueGrowth	0.047
@@ -170,7 +170,7 @@ state	NJ
 symbol	MRK
 targetHighPrice	186.0
 targetLowPrice	105.0
-targetMeanPrice	161.525
+targetMeanPrice	161.56346
 targetMedianPrice	165.0
 totalCash	9649999872
 totalCashPerShare	3.914
@@ -178,15 +178,15 @@ totalDebt	53902999552
 totalRevenue	67377999872
 tradeable	False
 trailingAnnualDividendRate	3.36
-trailingAnnualDividendYield	0.023775825
+trailingAnnualDividendYield	0.023812898
 trailingEps	1.0
-trailingPE	142.16
-trailingPegRatio	3.2367
+trailingPE	142.72
+trailingPegRatio	None
 triggerable	True
-twoHundredDayAverage	129.63104
-twoHundredDayAverageChange	12.528961
-twoHundredDayAverageChangePercent	0.096650936
+twoHundredDayAverage	129.8441
+twoHundredDayAverageChange	12.8759
+twoHundredDayAverageChangePercent	0.09916431
 typeDisp	Equity
-volume	28389977
+volume	9438103
 website	https://www.merck.com
 zip	07065

@@ -1,21 +1,21 @@
 Metric	Value
-52WeekChange	-0.07832456
-SandP52WeekChange	0.07117081
+52WeekChange	-0.099648714
+SandP52WeekChange	0.08094931
 address1	Bank of America Corporate Center
 address2	100 North Tryon Street
 allTimeHigh	65.23
 allTimeLow	0.828125
-ask	48.79
-askSize	4400
-auditRisk	10
-averageAnalystRating	1.5 - Strong Buy
-averageDailyVolume10Day	34036160
-averageDailyVolume3Month	38166479
-averageVolume	38166479
-averageVolume10days	34036160
+ask	48.6
+askSize	2500
+auditRisk	7
+averageAnalystRating	1.5 - Buy
+averageDailyVolume10Day	37849130
+averageDailyVolume3Month	38657091
+averageVolume	38657091
+averageVolume10days	37849130
 beta	1.192
-bid	48.83
-bidSize	13600
+bid	48.52
+bidSize	4700
 boardRisk	5
 bookValue	39.255
 city	Charlotte
@@ -26,16 +26,16 @@ corporateActions	[{'header': 'Dividend', 'message': 'BAC announced a cash divide
 country	United States
 cryptoTradeable	False
 currency	USD
-currentPrice	48.64
+currentPrice	48.5
 customPriceAlertConfidence	HIGH
 dateShortInterest	1794528000
-dayHigh	49.125
-dayLow	48.545
+dayHigh	49.35
+dayLow	48.5
 discount_to_intrinsic_value	-51.52
 displayName	Bank of America
 dividendDate	1798070400
 dividendRate	1.28
-dividendYield	2.61
+dividendYield	2.63
 earningsCallTimestampEnd	1800019800
 earningsCallTimestampStart	1800019800
 earningsGrowth	-0.125
@@ -45,11 +45,11 @@ earningsTimestampEnd	1800019800
 earningsTimestampStart	1800019800
 ebitdaMargins	0.0
 enterpriseToEbitda	-
-enterpriseToRevenue	2.63
-enterpriseValue	302117257216
-epsCurrentYear	4.50548
-epsForward	5.1801
-epsTrailingTwelveMonths	4.24
+enterpriseToRevenue	2.608
+enterpriseValue	299564171264
+epsCurrentYear	4.51283
+epsForward	5.18062
+epsTrailingTwelveMonths	4.2
 eps_normalized_growth	-0.03542231864698597
 esgPopulated	False
 exDividendDate	1796342400
@@ -58,36 +58,36 @@ exchangeDataDelayedBy	20
 exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
-fiftyDayAverage	51.8766
-fiftyDayAverageChange	-3.236599
-fiftyDayAverageChangePercent	-0.062390346
-fiftyTwoWeekChangePercent	-7.8324556
+fiftyDayAverage	51.5096
+fiftyDayAverageChange	-3.0096016
+fiftyDayAverageChangePercent	-0.05842797
+fiftyTwoWeekChangePercent	-9.964871
 fiftyTwoWeekHigh	65.23
-fiftyTwoWeekHighChange	-16.590004
-fiftyTwoWeekHighChangePercent	-0.25433087
+fiftyTwoWeekHighChange	-16.730003
+fiftyTwoWeekHighChangePercent	-0.25647712
 fiftyTwoWeekLow	46.12
-fiftyTwoWeekLowChange	2.5200005
-fiftyTwoWeekLowChangePercent	0.05464008
+fiftyTwoWeekLowChange	2.380001
+fiftyTwoWeekLowChangePercent	0.051604535
 fiftyTwoWeekRange	46.12 - 65.23
 financialCurrency	USD
 firstTradeDateMilliseconds	99153000000
 fiveYearAvgDividendYield	2.32
 floatShares	6873505197
-forwardEps	5.1801
-forwardPE	9.38978
+forwardEps	5.18062
+forwardPE	9.361814
 fullExchangeName	NYSE
 fullTimeEmployees	210000
-fulldayChange	-0.26929855
-fulldayChangePercent	-0.5488049
-fulldayPrice	48.8007
+fulldayChange	-0.17000198
+fulldayChangePercent	-0.34908006
+fulldayPrice	48.53
 gmtOffSetMilliseconds	-18000000
-governanceEpochDate	1793491200
+governanceEpochDate	1796083200
 graham_intrinsic_value	32.1
 grossMargins	0.0
 grossProfits	114874998784
 hasPrePostMarketData	True
 heldPercentInsiders	0.067329995
-heldPercentInstitutions	0.71742994
+heldPercentInstitutions	0.71753
 impliedSharesOutstanding	6900209006
 industry	Banks - Diversified
 industryDisp	Banks - Diversified
@@ -104,7 +104,7 @@ lastSplitFactor	2:1
 longBusinessSummary	Bank of America Corporation, through its subsidiaries, provides various financial products and services for individual consumers, small and middle-market businesses, institutional investors, large corporations, and governments worldwide. It operates through four segments: Consumer Banking, Global Wealth & Investment Management (GWIM), Global Banking, and Global Markets. The Consumer Banking segment offers traditional and money market savings accounts, certificates of deposit and IRAs, checking accounts, and investment accounts and products; credit and debit cards; residential mortgages and home equity loans; and direct and indirect loans. The GWIM segment provides investment management, brokerage, banking, and trust and retirement products and services; wealth management solutions; and customized solutions, including specialty asset management services. The Global Banking segment offers lending products and services, including commercial loans, leases, commitment facilities, trade finance, and commercial real estate and asset-based lending; treasury solutions, and underwriting and advisory services. The Global Markets segment provides market-making, financing, securities clearing, settlement, and custody services; securities and derivative products; and risk management products using interest rate, equity, credit, currency and commodity derivatives, foreign exchange, fixed-income, and mortgage-related products. Bank of America Corporation was founded in 1784 and is based in Charlotte, North Carolina.
 longName	Bank of America Corporation
 market	us_market
-marketCap	335626174464
+marketCap	334660141056
 marketState	POST
 maxAge	86400
 messageBoardId	finmb_19049
@@ -112,39 +112,39 @@ mostRecentQuarter	1790726400
 netIncomeToCommon	30762999808
 nextFiscalYearEnd	1798675200
 nonDilutedMarketCap	324585831642
-numberOfAnalystOpinions	22
-open	48.985
+numberOfAnalystOpinions	23
+open	49.09
 operatingCashflow	41369001984
 operatingMargins	0.35306
-overallRisk	6
+overallRisk	3
 payoutRatio	0.2762
 pegRatio	2.5
 phone	(704) 386-5681
-postMarketChange	0.16070175
-postMarketChangePercent	0.33039013
-postMarketPrice	48.8007
-postMarketTime	1796080741
-previousClose	49.07
-priceEpsCurrentYear	10.795742
+postMarketChange	0.02999878
+postMarketChangePercent	0.06185315
+postMarketPrice	48.53
+postMarketTime	1796254362
+previousClose	48.7
+priceEpsCurrentYear	10.747137
 priceHint	2
-priceToBook	1.2390778
-priceToSalesTrailing12Months	2.9216642
+priceToBook	1.2355114
+priceToSalesTrailing12Months	2.9132547
 profitMargins	0.28064
 quoteSourceName	Nasdaq Real Time Price
 quoteType	EQUITY
-recommendationKey	strong_buy
-recommendationMean	1.48
+recommendationKey	buy
+recommendationMean	1.53846
 region	US
-regularMarketChange	-0.43
-regularMarketChangePercent	-0.8763
-regularMarketDayHigh	49.125
-regularMarketDayLow	48.545
-regularMarketDayRange	48.545 - 49.125
-regularMarketOpen	48.985
-regularMarketPreviousClose	49.07
-regularMarketPrice	48.64
-regularMarketTime	1796072403
-regularMarketVolume	47222208
+regularMarketChange	-0.200001
+regularMarketChangePercent	-0.410679
+regularMarketDayHigh	49.35
+regularMarketDayLow	48.5
+regularMarketDayRange	48.5 - 49.35
+regularMarketOpen	49.09
+regularMarketPreviousClose	48.7
+regularMarketPrice	48.5
+regularMarketTime	1796245203
+regularMarketVolume	34684796
 returnOnAssets	0.00944
 returnOnEquity	0.1073
 revenueGrowth	0.034
@@ -165,8 +165,8 @@ sourceInterval	15
 state	NC
 symbol	BAC
 targetHighPrice	71.0
-targetLowPrice	56.0
-targetMeanPrice	62.47727
+targetLowPrice	54.0
+targetMeanPrice	62.1087
 targetMedianPrice	62.0
 totalCash	820671021056
 totalCashPerShare	118.934
@@ -174,15 +174,15 @@ totalDebt	759198973952
 totalRevenue	114874998784
 tradeable	False
 trailingAnnualDividendRate	1.16
-trailingAnnualDividendYield	0.023639698
-trailingEps	4.24
-trailingPE	11.471699
-trailingPegRatio	0.8567
+trailingAnnualDividendYield	0.023819301
+trailingEps	4.2
+trailingPE	11.54762
+trailingPegRatio	None
 triggerable	True
-twoHundredDayAverage	54.5772
-twoHundredDayAverageChange	-5.9372025
-twoHundredDayAverageChangePercent	-0.1087854
+twoHundredDayAverage	54.53855
+twoHundredDayAverageChange	-6.0385513
+twoHundredDayAverageChangePercent	-0.11072078
 typeDisp	Equity
-volume	47222208
+volume	34684796
 website	https://www.bankofamerica.com
 zip	28255

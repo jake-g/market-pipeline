@@ -22,12 +22,12 @@ This report documents the file structures and column data types used in `market_
 ### `news.tsv` - News Data (RSS + AlphaVantage Sentiment)
 | Column | Type | Example |
 |---|---|---|
-| Date | str | 2026-12-01 |
+| Date | str | 2026-12-02 |
 | Source | str | Yahoo |
-| Sentiment | float64 | 0.167 |
-| Headline | str | China rejects US business risk warning, accuses... |
-| Summary | str | Investing.com -- China’s Ministry of Commerce o... |
-| URL | str | https://finance.yahoo.com/economy/policy/articl... |
+| Sentiment | float64 | 0.108 |
+| Headline | str | The 10-Year Treasury Yield Is Back Above 5%, an... |
+| Summary | str | Strong jobs and factory data just pushed borrow... |
+| URL | str | https://247wallst.com/investing/2026/12/02/the-... |
 
 ## 2. Topic Files (Example: `Data Center Power`)
 ### `news.tsv` - Topic News
@@ -48,7 +48,7 @@ This report documents the file structures and column data types used in `market_
 | AIR_PPI | float64 | 182.539 |
 | TRUCK_PPI | float64 | 230.994 |
 | WAREHOUSE_PPI | float64 | 168.507 |
-| MFG_CONST | float64 | 170217.0 |
+| MFG_CONST | float64 | 168637.0 |
 | TECH_PULSE | float64 | 104.5491 |
 | CHINA_IMPORTS | float64 | 31484.5938 |
 | TARIFFS | float64 | 275.296 |
@@ -57,12 +57,12 @@ This report documents the file structures and column data types used in `market_
 | USD_EUR | float64 | 1.0894 |
 | USD_JPY | float64 | 159.28 |
 | FOOD_CPI | float64 | 352.359 |
-| CORN_PRICE | float64 | 236.9161 |
-| WHEAT_PRICE | float64 | 246.8518 |
-| SUGAR_PRICE | float64 | 17.9371 |
-| WTI_CRUDE | float64 | 82.24 |
-| NAT_GAS_PRICE | float64 | 2.9538 |
-| COPPER_PRICE | float64 | 14473.0559 |
+| CORN_PRICE | float64 | 216.9233 |
+| WHEAT_PRICE | float64 | 217.4911 |
+| SUGAR_PRICE | float64 | 20.2186 |
+| WTI_CRUDE | float64 | 86.72 |
+| NAT_GAS_PRICE | float64 | 2.9995 |
+| COPPER_PRICE | float64 | 14507.9736 |
 | ELECTRIC_POWER_INDEX | float64 | 108.4495 |
 | RD_INVESTMENT | float64 | 976.858 |
 | US_BIRTH_RATE | float64 | 10.6 |
@@ -75,7 +75,7 @@ This report documents the file structures and column data types used in `market_
 | REAL_GDP | float64 | 24665.201 |
 | UNRATE | float64 | 4.1 |
 | HOUSING_STARTS | float64 | 1309.0 |
-| RECESSION_PROB | float64 | 0.4 |
+| RECESSION_PROB | float64 | 1.18 |
 | UMICH_SENTIMENT | float64 | 48.0 |
 | SAVINGS_RATE | float64 | 4.1 |
 | M2_MONEY | float64 | 23532.8 |
@@ -83,26 +83,26 @@ This report documents the file structures and column data types used in `market_
 | FED_ASSETS | float64 | 6732044.0 |
 | CPI | float64 | 337.476 |
 | FEDFUNDS | float64 | 3.88 |
-| US02Y | float64 | 4.69 |
-| US10Y | float64 | 4.94 |
-| US30Y | float64 | 5.33 |
-| HY_SPREAD | float64 | 3.68 |
-| CORP_SPREAD | float64 | 0.97 |
+| US02Y | float64 | 4.84 |
+| US10Y | float64 | 5.06 |
+| US30Y | float64 | 5.41 |
+| HY_SPREAD | float64 | 3.51 |
+| CORP_SPREAD | float64 | 0.95 |
 | BAA_SPREAD | float64 | 1.56 |
-| AAA_SPREAD | float64 | 1.12 |
+| AAA_SPREAD | float64 | 1.07 |
 | FEDFUNDS_UPPER | float64 | 4.0 |
-| SOFR | float64 | 3.98 |
-| US03M | float64 | 4.35 |
-| US01Y | float64 | 4.61 |
-| US05Y | float64 | 4.74 |
-| US10Y_REAL | float64 | 2.79 |
-| BREAKEVEN_10Y | float64 | 2.15 |
-| TERM_PREMIUM_10Y | float64 | 0.8888 |
+| SOFR | float64 | 4.02 |
+| US03M | float64 | 4.32 |
+| US01Y | float64 | 4.69 |
+| US05Y | float64 | 4.89 |
+| US10Y_REAL | float64 | 2.88 |
+| BREAKEVEN_10Y | float64 | 2.16 |
+| TERM_PREMIUM_10Y | float64 | 0.8733 |
 | HY_YIELD | float64 | 8.42 |
-| CORP_YIELD | float64 | 5.86 |
+| CORP_YIELD | float64 | 5.98 |
 | US_POLICY_UNCERTAINTY | float64 | 541.39 |
 | EUROPE_POLICY_UNCERTAINTY | float64 | 408.0419 |
 | GLOBAL_POLICY_UNCERTAINTY | float64 | 241.6905 |
-| ST_LOUIS_FIN_STRESS | float64 | -0.0697 |
+| ST_LOUIS_FIN_STRESS | float64 | -0.143 |
 | KANSAS_CITY_FIN_STRESS | float64 | -0.885 |
 | CHICAGO_FED_ACTIVITY | float64 | -0.06 |
