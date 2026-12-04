@@ -22,12 +22,12 @@ This report documents the file structures and column data types used in `market_
 ### `news.tsv` - News Data (RSS + AlphaVantage Sentiment)
 | Column | Type | Example |
 |---|---|---|
-| Date | str | 2026-12-02 |
-| Source | str | Yahoo |
-| Sentiment | float64 | 0.108 |
-| Headline | str | The 10-Year Treasury Yield Is Back Above 5%, an... |
+| Date | str | 2026-12-03 |
+| Source | str | Google |
+| Sentiment | float64 | 0.0 |
+| Headline | str | Factor XI Inhibitors Enter Clinical Practice: W... |
 | Summary | str | Strong jobs and factory data just pushed borrow... |
-| URL | str | https://247wallst.com/investing/2026/12/02/the-... |
+| URL | str | https://news.google.com/rss/articles/CBMirgFBVV... |
 
 ## 2. Topic Files (Example: `Data Center Power`)
 ### `news.tsv` - Topic News

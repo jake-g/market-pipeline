@@ -1,20 +1,20 @@
 Metric	Value
-52WeekChange	-0.008437157
-SandP52WeekChange	0.08094931
+52WeekChange	-0.0014823079
+SandP52WeekChange	0.07935405
 address1	Pier 1, Bay 1
 allTimeHigh	174.54
 allTimeLow	8.73
-ask	128.22
-askSize	200
+ask	0.0
+askSize	400
 auditRisk	2
 averageAnalystRating	1.7 - Buy
-averageDailyVolume10Day	3922550
-averageDailyVolume3Month	3823498
-averageVolume	3823498
-averageVolume10days	3922550
+averageDailyVolume10Day	3902500
+averageDailyVolume3Month	3819885
+averageVolume	3819885
+averageVolume10days	3902500
 beta	1.294
-bid	127.48
-bidSize	900
+bid	0.0
+bidSize	400
 boardRisk	4
 bookValue	58.76
 city	San Francisco
@@ -25,12 +25,12 @@ corporateActions	[]
 country	United States
 cryptoTradeable	False
 currency	USD
-currentPrice	127.99
+currentPrice	127.94
 currentRatio	0.727
 customPriceAlertConfidence	HIGH
 dateShortInterest	1794528000
-dayHigh	128.66
-dayLow	126.41
+dayHigh	127.99
+dayLow	126.58
 debtToEquity	62.131
 discount_to_intrinsic_value	46.45
 displayName	Prologis
@@ -46,12 +46,12 @@ earningsTimestampEnd	1800451800
 earningsTimestampStart	1800451800
 ebitda	6906196992
 ebitdaMargins	0.69804
-enterpriseToEbitda	23.379
-enterpriseToRevenue	16.319
-enterpriseValue	161457864704
+enterpriseToEbitda	23.357
+enterpriseToRevenue	16.304
+enterpriseValue	161305772032
 epsCurrentYear	3.965
 epsForward	3.6025
-epsTrailingTwelveMonths	4.59
+epsTrailingTwelveMonths	4.54
 eps_normalized_growth	0.5016588936457522
 esgPopulated	False
 exDividendDate	1789516800
@@ -61,29 +61,29 @@ exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
 fax	415 394 9001
-fiftyDayAverage	128.5186
-fiftyDayAverageChange	-0.5286026
-fiftyDayAverageChangePercent	-0.0041130437
-fiftyTwoWeekChangePercent	-0.84371567
+fiftyDayAverage	128.3608
+fiftyDayAverageChange	-0.42079163
+fiftyDayAverageChangePercent	-0.0032781942
+fiftyTwoWeekChangePercent	-0.14823079
 fiftyTwoWeekHigh	153.35
-fiftyTwoWeekHighChange	-25.360008
-fiftyTwoWeekHighChangePercent	-0.16537337
+fiftyTwoWeekHighChange	-25.410004
+fiftyTwoWeekHighChangePercent	-0.1656994
 fiftyTwoWeekLow	122.18
-fiftyTwoWeekLowChange	5.8099976
-fiftyTwoWeekLowChangePercent	0.047552772
+fiftyTwoWeekLowChange	5.760002
+fiftyTwoWeekLowChangePercent	0.047143575
 fiftyTwoWeekRange	122.18 - 153.35
 financialCurrency	USD
 firstTradeDateMilliseconds	880122600000
 fiveYearAvgDividendYield	2.75
 floatShares	945922022
 forwardEps	3.6025
-forwardPE	35.528107
+forwardPE	35.51423
 freeCashflow	5681334784
 fullExchangeName	NYSE
 fullTimeEmployees	2802
-fulldayChange	-0.11000824
-fulldayChangePercent	-0.085876845
-fulldayPrice	127.99
+fulldayChange	-0.049995422
+fulldayChangePercent	-0.039061975
+fulldayPrice	127.94
 gmtOffSetMilliseconds	-18000000
 governanceEpochDate	1796083200
 graham_intrinsic_value	236.56
@@ -91,7 +91,7 @@ grossMargins	0.75709
 grossProfits	7490385920
 hasPrePostMarketData	True
 heldPercentInsiders	0.0031400002
-heldPercentInstitutions	0.99288005
+heldPercentInstitutions	0.99289
 impliedSharesOutstanding	972271000
 industry	REIT - Industrial
 industryDisp	REIT - Industrial
@@ -106,8 +106,8 @@ lastFiscalYearEnd	1767139200
 longBusinessSummary	Prologis, Inc. don't just lead the industry, they define it. The firm creates the intelligent infrastructure that powers global commerce, seamlessly connecting the digital and physical worlds. From agile supply chains to clean energy solutions, their ecosystems help your business move faster, operate smarter and grow sustainably. With unmatched scale, innovation and expertise, Prologis is a category of onenot just shaping the future of logistics but building what comes next. Prologis, Inc. was established in 1983 and is incorporated in Maryland.
 longName	Prologis, Inc.
 market	us_market
-marketCap	124440961024
-marketState	POST
+marketCap	124392349696
+marketState	POSTPOST
 maxAge	86400
 messageBoardId	finmb_330123
 mostRecentQuarter	1790726400
@@ -115,22 +115,22 @@ netIncomeToCommon	4255280896
 nextFiscalYearEnd	1798675200
 nonDilutedMarketCap	118947196820
 numberOfAnalystOpinions	14
-open	127.48
+open	127.35
 operatingCashflow	5551144960
 operatingMargins	0.41502
 overallRisk	7
 payoutRatio	0.9295
-pegRatio	2.45
+pegRatio	2.48
 phone	415 394 9000
 postMarketChange	0.0
 postMarketChangePercent	0.0
-postMarketPrice	127.99
-postMarketTime	1796245523
-previousClose	128.1
-priceEpsCurrentYear	32.27995
+postMarketPrice	127.94
+postMarketTime	1796335119
+previousClose	127.99
+priceEpsCurrentYear	32.26734
 priceHint	2
-priceToBook	2.1781824
-priceToSalesTrailing12Months	12.577797
+priceToBook	2.1773317
+priceToSalesTrailing12Months	12.572884
 profitMargins	0.43068
 quickRatio	0.572
 quoteSourceName	Delayed Quote
@@ -138,16 +138,16 @@ quoteType	EQUITY
 recommendationKey	buy
 recommendationMean	1.70588
 region	US
-regularMarketChange	-0.110008
-regularMarketChangePercent	-0.0858768
-regularMarketDayHigh	128.66
-regularMarketDayLow	126.41
-regularMarketDayRange	126.41 - 128.66
-regularMarketOpen	127.48
-regularMarketPreviousClose	128.1
-regularMarketPrice	127.99
-regularMarketTime	1796245202
-regularMarketVolume	3245463
+regularMarketChange	-0.0499954
+regularMarketChangePercent	-0.039062
+regularMarketDayHigh	127.99
+regularMarketDayLow	126.58
+regularMarketDayRange	126.58 - 127.99
+regularMarketOpen	127.35
+regularMarketPreviousClose	127.99
+regularMarketPrice	127.94
+regularMarketTime	1796331673
+regularMarketVolume	2413598
 returnOnAssets	0.02538
 returnOnEquity	0.07709
 revenueGrowth	0.102
@@ -177,15 +177,15 @@ totalDebt	37490782208
 totalRevenue	9893700608
 tradeable	False
 trailingAnnualDividendRate	4.22
-trailingAnnualDividendYield	0.03294301
-trailingEps	4.59
-trailingPE	27.884531
+trailingAnnualDividendYield	0.032971326
+trailingEps	4.54
+trailingPE	28.180618
 trailingPegRatio	None
 triggerable	True
-twoHundredDayAverage	137.31155
-twoHundredDayAverageChange	-9.321556
-twoHundredDayAverageChangePercent	-0.06788617
+twoHundredDayAverage	137.24265
+twoHundredDayAverageChange	-9.302643
+twoHundredDayAverageChangePercent	-0.067782454
 typeDisp	Equity
-volume	3245463
+volume	2413598
 website	https://www.prologis.com
 zip	94111

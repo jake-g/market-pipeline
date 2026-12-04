@@ -1,20 +1,20 @@
 Metric	Value
-52WeekChange	-0.45623726
-SandP52WeekChange	0.08094931
+52WeekChange	-0.46332568
+SandP52WeekChange	0.07935405
 address1	2225 Lawson Lane
 allTimeHigh	239.618
 allTimeLow	4.524
-ask	88.1
-askSize	700
+ask	0.0
+askSize	200
 auditRisk	2
 averageAnalystRating	1.4 - Strong Buy
-averageDailyVolume10Day	17296580
-averageDailyVolume3Month	15307361
-averageVolume	15307361
-averageVolume10days	17296580
+averageDailyVolume10Day	16513770
+averageDailyVolume3Month	15274682
+averageVolume	15274682
+averageVolume10days	16513770
 beta	0.984
-bid	88.0
-bidSize	300
+bid	0.0
+bidSize	200
 boardRisk	9
 bookValue	12.618
 city	Santa Clara
@@ -25,12 +25,12 @@ corporateActions	[]
 country	United States
 cryptoTradeable	False
 currency	USD
-currentPrice	90.04
+currentPrice	87.75
 currentRatio	0.719
 customPriceAlertConfidence	HIGH
 dateShortInterest	1794528000
-dayHigh	91.3406
-dayLow	88.53
+dayHigh	88.29
+dayLow	83.985
 debtToEquity	64.256
 discount_to_intrinsic_value	-761.69
 displayName	ServiceNow
@@ -44,9 +44,9 @@ earningsTimestampEnd	1801083600
 earningsTimestampStart	1801083600
 ebitda	3235000064
 ebitdaMargins	0.20964001
-enterpriseToEbitda	30.239
-enterpriseToRevenue	6.339
-enterpriseValue	97822523392
+enterpriseToEbitda	29.331
+enterpriseToRevenue	6.149
+enterpriseValue	94885216256
 epsCurrentYear	3.95277
 epsForward	4.80519
 epsTrailingTwelveMonths	1.39
@@ -57,28 +57,28 @@ exchangeDataDelayedBy	20
 exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
-fiftyDayAverage	122.1586
-fiftyDayAverageChange	-32.1186
-fiftyDayAverageChangePercent	-0.26292542
-fiftyTwoWeekChangePercent	-45.623726
+fiftyDayAverage	121.2194
+fiftyDayAverageChange	-33.4694
+fiftyDayAverageChangePercent	-0.27610597
+fiftyTwoWeekChangePercent	-46.33257
 fiftyTwoWeekHigh	175.0
-fiftyTwoWeekHighChange	-84.96
-fiftyTwoWeekHighChangePercent	-0.4854857
+fiftyTwoWeekHighChange	-87.25
+fiftyTwoWeekHighChangePercent	-0.49857143
 fiftyTwoWeekLow	81.24
-fiftyTwoWeekLowChange	8.800003
-fiftyTwoWeekLowChangePercent	0.10832106
+fiftyTwoWeekLowChange	6.510002
+fiftyTwoWeekLowChangePercent	0.08013297
 fiftyTwoWeekRange	81.24 - 175.0
 financialCurrency	USD
 firstTradeDateMilliseconds	1340976600000
 floatShares	1035280691
 forwardEps	4.80519
-forwardPE	18.738073
+forwardPE	18.261505
 freeCashflow	5754250240
 fullExchangeName	NYSE
 fullTimeEmployees	29187
-fulldayChange	-2.4800034
-fulldayChangePercent	-2.7379148
-fulldayPrice	88.1
+fulldayChange	-2.4700012
+fulldayChangePercent	-2.7432265
+fulldayPrice	87.75
 gmtOffSetMilliseconds	-18000000
 governanceEpochDate	1796083200
 graham_intrinsic_value	10.52
@@ -86,7 +86,7 @@ grossMargins	0.73080003
 grossProfits	11276999680
 hasPrePostMarketData	True
 heldPercentInsiders	0.0019400001
-heldPercentInstitutions	0.85249
+heldPercentInstitutions	0.85251
 impliedSharesOutstanding	1037917000
 industry	Software - Application
 industryDisp	Software - Application
@@ -100,8 +100,8 @@ lastSplitFactor	5:1
 longBusinessSummary	ServiceNow, Inc. provides cloud-based solution for digital workflows in the North America, Brazil, Europe, the Middle East and Africa, Asia Pacific, and internationally. The company provides asset management, integrated risk management, IT service management, Operational Technology management, Security Operations, strategic portfolio management, IT operations management products; customer service management product; field service management applications; and sales and order management services. It also offers human resources delivery; legal and contract operations; workplace service delivery products; app engine product; automation engine; platform privacy and security product; and source-to-pay operations. In addition, the company provides RaptorDB, a database built to manage workloads at scale; ServiceNow Impact that provides customers with software tools, guided plans, and AI-driven recommendations; customer support; and workflow data fabric. It serves government, financial services, healthcare and life science, manufacturing, Public Sector, retail, technology, and Telecom sectors through service providers and resale partners. The company has a strategic collaboration with Cohesity, Inc. to develop, operate, and safeguard autonomous AI agents and data with enterprise-grade reliability; and with ServiceNow to Advance Ai-Powered Solution for Mission-Critical Infrastructure Monitoring. The company was formerly known as Service-now.com and changed its name to ServiceNow, Inc. in May 2012. ServiceNow, Inc. has a strategic alliance with Accenture for integrated risk management and third-party risk management solutions, and with Tech Mahindra to validate and deliver production-ready, industry-specific enterprise AI and automation solutions at scale. ServiceNow, Inc. was founded in 2004 and is headquartered in Santa Clara, California.
 longName	ServiceNow, Inc.
 market	us_market
-marketCap	93454049280
-marketState	POST
+marketCap	91077214208
+marketState	POSTPOST
 maxAge	86400
 messageBoardId	finmb_22967487
 mostRecentQuarter	1790726400
@@ -109,22 +109,22 @@ netIncomeToCommon	1444999936
 nextFiscalYearEnd	1798675200
 nonDilutedMarketCap	95197747240
 numberOfAnalystOpinions	46
-open	90.58
+open	87.0
 operatingCashflow	5334000128
 operatingMargins	0.12753999
 overallRisk	5
 payoutRatio	0.0
-pegRatio	1.45
+pegRatio	1.44
 phone	408 501 8550
-postMarketChange	-1.9400024
-postMarketChangePercent	-2.1546006
-postMarketPrice	88.1
-postMarketTime	1796254716
-previousClose	90.58
-priceEpsCurrentYear	22.778963
+postMarketChange	0.12689972
+postMarketChangePercent	0.14461507
+postMarketPrice	87.8769
+postMarketTime	1796345945
+previousClose	90.04
+priceEpsCurrentYear	22.199621
 priceHint	2
-priceToBook	7.1358376
-priceToSalesTrailing12Months	6.0562534
+priceToBook	6.954351
+priceToSalesTrailing12Months	5.9022236
 profitMargins	0.09364
 quickRatio	0.579
 quoteSourceName	Nasdaq Real Time Price
@@ -132,16 +132,16 @@ quoteType	EQUITY
 recommendationKey	strong_buy
 recommendationMean	1.44898
 region	US
-regularMarketChange	-0.540001
-regularMarketChangePercent	-0.596159
-regularMarketDayHigh	91.3406
-regularMarketDayLow	88.53
-regularMarketDayRange	88.53 - 91.3406
-regularMarketOpen	90.58
-regularMarketPreviousClose	90.58
-regularMarketPrice	90.04
-regularMarketTime	1796245203
-regularMarketVolume	14862991
+regularMarketChange	-2.29
+regularMarketChangePercent	-2.54332
+regularMarketDayHigh	88.29
+regularMarketDayLow	83.985
+regularMarketDayRange	83.985 - 88.29
+regularMarketOpen	87.0
+regularMarketPreviousClose	90.04
+regularMarketPrice	87.75
+regularMarketTime	1796331602
+regularMarketVolume	27072611
 returnOnAssets	0.045879997
 returnOnEquity	0.11846
 revenueGrowth	0.205
@@ -173,13 +173,13 @@ tradeable	False
 trailingAnnualDividendRate	0.0
 trailingAnnualDividendYield	0.0
 trailingEps	1.39
-trailingPE	64.77698
+trailingPE	63.129498
 trailingPegRatio	None
 triggerable	True
-twoHundredDayAverage	112.88465
-twoHundredDayAverageChange	-22.84465
-twoHundredDayAverageChangePercent	-0.20237163
+twoHundredDayAverage	112.8053
+twoHundredDayAverageChange	-25.055298
+twoHundredDayAverageChangePercent	-0.222111
 typeDisp	Equity
-volume	14862991
+volume	27072611
 website	https://www.servicenow.com
 zip	95054

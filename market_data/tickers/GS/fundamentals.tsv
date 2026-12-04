@@ -1,20 +1,20 @@
 Metric	Value
-52WeekChange	0.014882207
-SandP52WeekChange	0.08094931
+52WeekChange	0.010885239
+SandP52WeekChange	0.07935405
 address1	200 West Street
 allTimeHigh	1153.99
 allTimeLow	47.41
-ask	849.48
-askSize	120
+ask	0.0
+askSize	80
 auditRisk	6
 averageAnalystRating	2.3 - Buy
-averageDailyVolume10Day	2817410
-averageDailyVolume3Month	2313750
-averageVolume	2313750
-averageVolume10days	2817410
+averageDailyVolume10Day	2864700
+averageDailyVolume3Month	2323501
+averageVolume	2323501
+averageVolume10days	2864700
 beta	1.272
-bid	845.53
-bidSize	80
+bid	0.0
+bidSize	160
 boardRisk	9
 bookValue	366.927
 city	New York
@@ -25,12 +25,12 @@ corporateActions	[{'header': 'Dividend', 'message': 'GS announced a cash dividen
 country	United States
 cryptoTradeable	False
 currency	USD
-currentPrice	846.95
+currentPrice	842.57
 currentRatio	1.606
 customPriceAlertConfidence	HIGH
 dateShortInterest	1794528000
-dayHigh	859.01
-dayLow	837.94
+dayHigh	848.48
+dayLow	830.8
 debtToEquity	756.014
 discount_to_intrinsic_value	77.42
 displayName	Goldman Sachs
@@ -45,9 +45,9 @@ earningsTimestamp	1800365400
 earningsTimestampEnd	1800365400
 earningsTimestampStart	1800365400
 ebitdaMargins	0.0
-enterpriseToRevenue	0.798
-enterpriseValue	56674185216
-epsCurrentYear	71.68242
+enterpriseToRevenue	0.771
+enterpriseValue	54739001344
+epsCurrentYear	71.54781
 epsForward	74.34921
 epsTrailingTwelveMonths	70.58
 eps_normalized_growth	0.5275727317526693
@@ -58,28 +58,28 @@ exchangeDataDelayedBy	20
 exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
-fiftyDayAverage	887.7776
-fiftyDayAverageChange	-40.827576
-fiftyDayAverageChangePercent	-0.04598852
-fiftyTwoWeekChangePercent	1.4882207
+fiftyDayAverage	885.7268
+fiftyDayAverageChange	-43.1568
+fiftyDayAverageChangePercent	-0.04872473
+fiftyTwoWeekChangePercent	1.0885239
 fiftyTwoWeekHigh	1153.99
-fiftyTwoWeekHighChange	-307.03998
-fiftyTwoWeekHighChangePercent	-0.26606816
+fiftyTwoWeekHighChange	-311.41998
+fiftyTwoWeekHighChangePercent	-0.26986367
 fiftyTwoWeekLow	772.74
-fiftyTwoWeekLowChange	74.21002
-fiftyTwoWeekLowChangePercent	0.09603492
+fiftyTwoWeekLowChange	69.83002
+fiftyTwoWeekLowChangePercent	0.09036677
 fiftyTwoWeekRange	772.74 - 1153.99
 financialCurrency	USD
 firstTradeDateMilliseconds	925824600000
 fiveYearAvgDividendYield	2.13
 floatShares	298414334
 forwardEps	74.34921
-forwardPE	11.391513
+forwardPE	11.332602
 fullExchangeName	NYSE
 fullTimeEmployees	47500
-fulldayChange	2.2199707
-fulldayChangePercent	0.26302347
-fulldayPrice	846.24
+fulldayChange	-4.23999
+fulldayChangePercent	-0.5006187
+fulldayPrice	842.57
 gmtOffSetMilliseconds	-18000000
 governanceEpochDate	1796083200
 graham_intrinsic_value	3677.59
@@ -95,14 +95,14 @@ industryKey	capital-markets
 isCMEFuture	False
 isEarningsDateEstimate	False
 language	en-US
-lastDividendDate	1788220800
+lastDividendDate	1796169600
 lastDividendValue	5.0
 lastFiscalYearEnd	1767139200
 longBusinessSummary	The Goldman Sachs Group, Inc., a financial institution, provides a range of financial services for corporations, financial institutions, governments, and individuals in the Americas, Europe, the Middle East, Africa, and Asia. It operates through three segments: Global Banking & Markets, Asset & Wealth Management, and Platform Solutions. The Global Banking & Markets segment provides financial advisory services, including strategic advisory assignments related to mergers and acquisitions, divestitures, corporate defense activities, restructurings, and spin-offs; equity and debt underwriting of public offerings and private placements; relationship lending and acquisition financing; secured lending through structured credit and asset-backed lending, such as warehouse, residential and commercial mortgage, corporate, consumer, auto, and student loans; financing through securities purchased under agreements to resell; and commodity financing through structured transactions. This segment also offers client execution activities for cash and derivative instruments; credit and interest rate products; and provision of mortgages, currencies, commodities, and equities related products. Its Asset & Wealth Management segment manages assets across various classes, including equity, fixed income, hedge funds, credit funds, private equity, real estate, currencies, commodities, and asset allocation strategies; and provides customized investment advisory solutions, wealth advisory services, personalized financial planning, and private banking services, as well as invests in corporate equity, credit, real estate, and infrastructure assets. The Platform Solutions segment offers credit cards; and transaction banking and other services, such as deposit-taking, payment solutions, and other cash management services for corporate and institutional clients. The Goldman Sachs Group, Inc. was founded in 1869 and is headquartered in New York, New York.
 longName	The Goldman Sachs Group, Inc.
 market	us_market
-marketCap	244289683456
-marketState	POST
+marketCap	243026329600
+marketState	POSTPOST
 maxAge	86400
 messageBoardId	finmb_398625
 mostRecentQuarter	1790726400
@@ -110,22 +110,22 @@ netIncomeToCommon	21241999360
 nextFiscalYearEnd	1798675200
 nonDilutedMarketCap	237560491250
 numberOfAnalystOpinions	21
-open	840.0
+open	831.52
 operatingCashflow	-37858000896
 operatingMargins	0.39498
 overallRisk	9
 payoutRatio	0.2588
-pegRatio	4.32
+pegRatio	4.4
 phone	212 902 1000
-postMarketChange	-0.710022
-postMarketChangePercent	-0.08383281
-postMarketPrice	846.24
-postMarketTime	1796253289
-previousClose	844.02
-priceEpsCurrentYear	11.8153105
+postMarketChange	-0.5700073
+postMarketChangePercent	-0.06765103
+postMarketPrice	842.0
+postMarketTime	1796342988
+previousClose	846.95
+priceEpsCurrentYear	11.77632
 priceHint	2
-priceToBook	2.308225
-priceToSalesTrailing12Months	3.438956
+priceToBook	2.2962878
+priceToSalesTrailing12Months	3.4211712
 profitMargins	0.31208
 quickRatio	1.432
 quoteSourceName	Nasdaq Real Time Price
@@ -133,16 +133,16 @@ quoteType	EQUITY
 recommendationKey	buy
 recommendationMean	2.34615
 region	US
-regularMarketChange	2.92999
-regularMarketChangePercent	0.347147
-regularMarketDayHigh	859.01
-regularMarketDayLow	837.94
-regularMarketDayRange	837.94 - 859.01
-regularMarketOpen	840.0
-regularMarketPreviousClose	844.02
-regularMarketPrice	846.95
-regularMarketTime	1796245202
-regularMarketVolume	2211882
+regularMarketChange	-4.38
+regularMarketChangePercent	-0.51715
+regularMarketDayHigh	848.48
+regularMarketDayLow	830.8
+regularMarketDayRange	830.8 - 848.48
+regularMarketOpen	831.52
+regularMarketPreviousClose	846.95
+regularMarketPrice	842.57
+regularMarketTime	1796331602
+regularMarketVolume	1762774
 returnOnAssets	0.01112
 returnOnEquity	0.17712
 revenueGrowth	0.233
@@ -172,15 +172,15 @@ totalDebt	949425012736
 totalRevenue	71036002304
 tradeable	False
 trailingAnnualDividendRate	18.0
-trailingAnnualDividendYield	0.021326508
+trailingAnnualDividendYield	0.02125273
 trailingEps	70.58
-trailingPE	11.999858
+trailingPE	11.9378
 trailingPegRatio	None
 triggerable	True
-twoHundredDayAverage	950.79425
-twoHundredDayAverageChange	-103.84424
-twoHundredDayAverageChangePercent	-0.10921841
+twoHundredDayAverage	950.4488
+twoHundredDayAverageChange	-107.878784
+twoHundredDayAverageChangePercent	-0.113502994
 typeDisp	Equity
-volume	2211882
+volume	1762774
 website	https://www.goldmansachs.com
 zip	10282

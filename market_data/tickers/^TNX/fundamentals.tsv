@@ -1,5 +1,5 @@
 Metric	Value
-52WeekChange	24.574804
+52WeekChange	23.563778
 allTimeHigh	15.84
 allTimeLow	0.398
 ask	0.0
@@ -14,18 +14,18 @@ corporateActions	[]
 cryptoTradeable	False
 currency	USD
 customPriceAlertConfidence	LOW
-dayHigh	5.0889997
-dayLow	5.0439997
+dayHigh	5.097
+dayLow	5.02
 displayName	CBOE Interest Rate 10 Year T
 esgPopulated	False
 exchange	CGI
 exchangeDataDelayedBy	15
 exchangeTimezoneName	America/Chicago
 exchangeTimezoneShortName	CST
-fiftyDayAverage	5.07106
-fiftyDayAverageChange	0.004939556
-fiftyDayAverageChangePercent	0.0009740677
-fiftyTwoWeekChangePercent	24.574804
+fiftyDayAverage	5.07322
+fiftyDayAverageChange	0.0027799606
+fiftyDayAverageChangePercent	0.00054796773
+fiftyTwoWeekChangePercent	23.563778
 fiftyTwoWeekHigh	5.364
 fiftyTwoWeekHighChange	-0.2880001
 fiftyTwoWeekHighChangePercent	-0.053691298
@@ -35,8 +35,8 @@ fiftyTwoWeekLowChangePercent	0.28311417
 fiftyTwoWeekRange	3.956 - 5.364
 firstTradeDateMilliseconds	-252326400000
 fullExchangeName	Cboe Indices
-fulldayChange	0.021999836
-fulldayChangePercent	0.43529552
+fulldayChange	0.0
+fulldayChangePercent	0.0
 fulldayPrice	5.0759997
 gmtOffSetMilliseconds	-21600000
 hasPrePostMarketData	False
@@ -47,20 +47,20 @@ market	usir_market
 marketState	POSTPOST
 maxAge	86400
 messageBoardId	finmb_INDEXTNX
-open	5.048
-previousClose	5.054
+open	5.024
+previousClose	5.0759997
 priceHint	2
 quoteType	INDEX
 region	US
-regularMarketChange	0.021999836
-regularMarketChangePercent	0.43529552
-regularMarketDayHigh	5.0889997
-regularMarketDayLow	5.0439997
-regularMarketDayRange	5.0439997 - 5.0889997
-regularMarketOpen	5.048
-regularMarketPreviousClose	5.054
+regularMarketChange	0.0
+regularMarketChangePercent	0.0
+regularMarketDayHigh	5.097
+regularMarketDayLow	5.02
+regularMarketDayRange	5.02 - 5.097
+regularMarketOpen	5.024
+regularMarketPreviousClose	5.0759997
 regularMarketPrice	5.0759997
-regularMarketTime	1796241594
+regularMarketTime	1796327995
 regularMarketVolume	0
 shortName	CBOE Interest Rate 10 Year T No
 sourceInterval	15
@@ -68,8 +68,8 @@ symbol	^TNX
 tradeable	False
 trailingPegRatio	None
 triggerable	False
-twoHundredDayAverage	4.626435
-twoHundredDayAverageChange	0.44956493
-twoHundredDayAverageChangePercent	0.09717308
+twoHundredDayAverage	4.631555
+twoHundredDayAverageChange	0.44444466
+twoHundredDayAverageChangePercent	0.09596013
 typeDisp	Index
 volume	0

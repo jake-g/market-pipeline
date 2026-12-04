@@ -1,20 +1,20 @@
 Metric	Value
-52WeekChange	0.29455018
-SandP52WeekChange	0.08094931
+52WeekChange	0.3212663
+SandP52WeekChange	0.07935405
 address1	One Johnson & Johnson Plaza
 allTimeHigh	290.25
 allTimeLow	0.142361
-ask	267.41
-askSize	80
+ask	0.0
+askSize	120
 auditRisk	4
 averageAnalystRating	2.0 - Buy
-averageDailyVolume10Day	9243850
-averageDailyVolume3Month	7553182
-averageVolume	7553182
-averageVolume10days	9243850
+averageDailyVolume10Day	9139110
+averageDailyVolume3Month	7585211
+averageVolume	7585211
+averageVolume10days	9139110
 beta	0.2
-bid	267.3
-bidSize	120
+bid	0.0
+bidSize	80
 boardRisk	7
 bookValue	33.87
 city	New Brunswick
@@ -25,17 +25,17 @@ corporateActions	[]
 country	United States
 cryptoTradeable	False
 currency	USD
-currentPrice	267.53
+currentPrice	264.38
 currentRatio	1.016
 customPriceAlertConfidence	HIGH
 dateShortInterest	1794528000
-dayHigh	271.07
-dayLow	266.8
+dayHigh	267.44
+dayLow	262.61
 debtToEquity	54.767
 discount_to_intrinsic_value	-439.82
 dividendDate	1796688000
 dividendRate	5.36
-dividendYield	2.02
+dividendYield	2.0
 earningsCallTimestampEnd	1791894600
 earningsCallTimestampStart	1791894600
 earningsGrowth	-0.959
@@ -45,12 +45,12 @@ earningsTimestampEnd	1800970200
 earningsTimestampStart	1800970200
 ebitda	34502000640
 ebitdaMargins	0.34733
-enterpriseToEbitda	19.341
-enterpriseToRevenue	6.718
-enterpriseValue	667310161920
+enterpriseToEbitda	19.241
+enterpriseToRevenue	6.683
+enterpriseValue	663867686912
 epsCurrentYear	10.99501
-epsForward	11.56501
-epsTrailingTwelveMonths	6.46
+epsForward	11.56196
+epsTrailingTwelveMonths	6.59
 eps_normalized_growth	-0.9202587564017523
 esgPopulated	False
 exDividendDate	1795478400
@@ -59,29 +59,29 @@ exchangeDataDelayedBy	20
 exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
-fiftyDayAverage	267.873
-fiftyDayAverageChange	-0.34298706
-fiftyDayAverageChangePercent	-0.0012804093
-fiftyTwoWeekChangePercent	29.455017
+fiftyDayAverage	267.8398
+fiftyDayAverageChange	-3.4598083
+fiftyDayAverageChangePercent	-0.012917453
+fiftyTwoWeekChangePercent	32.12663
 fiftyTwoWeekHigh	290.25
-fiftyTwoWeekHighChange	-22.720001
-fiftyTwoWeekHighChangePercent	-0.07827735
+fiftyTwoWeekHighChange	-25.869995
+fiftyTwoWeekHighChangePercent	-0.089130044
 fiftyTwoWeekLow	199.91
-fiftyTwoWeekLowChange	67.619995
-fiftyTwoWeekLowChangePercent	0.3382522
+fiftyTwoWeekLowChange	64.47
+fiftyTwoWeekLowChangePercent	0.32249513
 fiftyTwoWeekRange	199.91 - 290.25
 financialCurrency	USD
 firstTradeDateMilliseconds	-252322200000
 fiveYearAvgDividendYield	2.66
 floatShares	2403554862
-forwardEps	11.56501
-forwardPE	23.132708
+forwardEps	11.56196
+forwardPE	22.866365
 freeCashflow	18501875712
 fullExchangeName	NYSE
 fullTimeEmployees	138200
-fulldayChange	1.7900085
-fulldayChangePercent	0.67341655
-fulldayPrice	267.6
+fulldayChange	-3.1700134
+fulldayChangePercent	-1.1849189
+fulldayPrice	264.38
 gmtOffSetMilliseconds	-18000000
 governanceEpochDate	1796083200
 graham_intrinsic_value	50.19
@@ -89,7 +89,7 @@ grossMargins	0.67775
 grossProfits	67323998208
 hasPrePostMarketData	True
 heldPercentInsiders	0.00078
-heldPercentInstitutions	0.77222997
+heldPercentInstitutions	0.77226996
 impliedSharesOutstanding	2407310266
 industry	Drug Manufacturers - General
 industryDisp	Drug Manufacturers - General
@@ -106,8 +106,8 @@ lastSplitFactor	2:1
 longBusinessSummary	Johnson & Johnson, together with its subsidiaries, engages in the research and development, manufacture, and sale of a range of products in the healthcare field worldwide. It operates in two segments, Innovative Medicine and MedTech. The Innovative Medicine segment offers products for various therapeutic areas, such as oncology, immunology, neuroscience, pulmonary hypertension, infectious diseases, and cardiovascular and metabolism distributed through retailers, wholesalers, distributors, hospitals, and healthcare professionals for prescription use. The MedTech segment provides a portfolio of products used in the surgery, orthopedic, cardiovascular, and vision fields distributed through wholesalers, hospitals and retailers, and used in the professional fields by physicians, nurses, hospitals, eye care professionals and clinics. This segment also offers products and enabling technologies that support joint reconstruction, trauma, spine, sports related injuries, and others, as well as open, laparoscopic, and robotic surgical procedures; instrumentation, energy devices, stapling systems, wound closure, biosurgery products, and digital and robotic technologies; breast aesthetics and reconstruction; contact lenses under the ACUVUE brand; intraocular lenses for cataract surgery, and other products used in cataract and refractive procedures under the TECNIS brand. The company was founded in 1886 and is based in New Brunswick, New Jersey.
 longName	Johnson & Johnson
 market	us_market
-marketCap	644027711488
-marketState	POST
+marketCap	636444737536
+marketState	POSTPOST
 maxAge	86400
 messageBoardId	finmb_139677
 mostRecentQuarter	1790467200
@@ -115,22 +115,22 @@ netIncomeToCommon	16094999552
 nextFiscalYearEnd	1798416000
 nonDilutedMarketCap	650094137333
 numberOfAnalystOpinions	22
-open	267.195
+open	266.74
 operatingCashflow	26158999552
 operatingMargins	0.26588
 overallRisk	4
 payoutRatio	0.80120003
-pegRatio	7.68
+pegRatio	7.59
 phone	732 524 0400
-postMarketChange	0.070007324
-postMarketChangePercent	0.026168028
-postMarketPrice	267.6
-postMarketTime	1796254007
-previousClose	265.81
-priceEpsCurrentYear	24.331945
+postMarketChange	-0.0039978027
+postMarketChangePercent	-0.0015121426
+postMarketPrice	264.376
+postMarketTime	1796345547
+previousClose	267.53
+priceEpsCurrentYear	24.045452
 priceHint	2
-priceToBook	7.8987308
-priceToSalesTrailing12Months	6.483392
+priceToBook	7.805728
+priceToSalesTrailing12Months	6.4070544
 profitMargins	0.16203
 quickRatio	0.653
 quoteSourceName	Nasdaq Real Time Price
@@ -138,16 +138,16 @@ quoteType	EQUITY
 recommendationKey	buy
 recommendationMean	2.0
 region	US
-regularMarketChange	1.72
-regularMarketChangePercent	0.647079
-regularMarketDayHigh	271.07
-regularMarketDayLow	266.8
-regularMarketDayRange	266.8 - 271.07
-regularMarketOpen	267.195
-regularMarketPreviousClose	265.81
-regularMarketPrice	267.53
-regularMarketTime	1796245202
-regularMarketVolume	7775525
+regularMarketChange	-3.14999
+regularMarketChangePercent	-1.17744
+regularMarketDayHigh	267.44
+regularMarketDayLow	262.61
+regularMarketDayRange	262.61 - 267.44
+regularMarketOpen	266.74
+regularMarketPreviousClose	267.53
+regularMarketPrice	264.38
+regularMarketTime	1796331602
+regularMarketVolume	5755934
 returnOnAssets	0.0846
 returnOnEquity	0.20018
 revenueGrowth	0.059
@@ -177,15 +177,15 @@ totalDebt	44650999808
 totalRevenue	99334995968
 tradeable	False
 trailingAnnualDividendRate	5.28
-trailingAnnualDividendYield	0.019863814
-trailingEps	6.46
-trailingPE	41.41331
+trailingAnnualDividendYield	0.019736106
+trailingEps	6.59
+trailingPE	40.118362
 trailingPegRatio	None
 triggerable	True
-twoHundredDayAverage	251.76195
-twoHundredDayAverageChange	15.768051
-twoHundredDayAverageChangePercent	0.062630795
+twoHundredDayAverage	251.88295
+twoHundredDayAverageChange	12.497055
+twoHundredDayAverageChangePercent	0.049614534
 typeDisp	Equity
-volume	7775525
+volume	5755934
 website	https://www.jnj.com
 zip	08933

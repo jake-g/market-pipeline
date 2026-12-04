@@ -1,21 +1,21 @@
 Metric	Value
-52WeekChange	0.04705429
-SandP52WeekChange	0.08094931
+52WeekChange	0.038887143
+SandP52WeekChange	0.07935405
 address1	Eaton House
 address2	30 Pembroke Road
 allTimeHigh	478.0
 allTimeLow	0.8677
-ask	353.48
-askSize	80
+ask	0.0
+askSize	120
 auditRisk	3
 averageAnalystRating	1.6 - Buy
-averageDailyVolume10Day	3219950
-averageDailyVolume3Month	2677511
-averageVolume	2677511
-averageVolume10days	3219950
+averageDailyVolume10Day	3085220
+averageDailyVolume3Month	2687479
+averageVolume	2687479
+averageVolume10days	3085220
 beta	1.139
-bid	353.38
-bidSize	120
+bid	0.0
+bidSize	200
 boardRisk	1
 bookValue	53.992
 city	Dublin
@@ -26,12 +26,12 @@ corporateActions	[]
 country	Ireland
 cryptoTradeable	False
 currency	USD
-currentPrice	352.11
+currentPrice	356.01
 currentRatio	1.234
 customPriceAlertConfidence	HIGH
 dateShortInterest	1794528000
-dayHigh	356.0
-dayLow	347.86
+dayHigh	362.94
+dayLow	352.25
 debtToEquity	99.52
 discount_to_intrinsic_value	-325.01
 displayName	Eaton
@@ -47,12 +47,12 @@ earningsTimestampEnd	1801575000
 earningsTimestampStart	1801575000
 ebitda	7057999872
 ebitdaMargins	0.22067
-enterpriseToEbitda	22.195
-enterpriseToRevenue	4.898
-enterpriseValue	156654354432
+enterpriseToEbitda	22.451
+enterpriseToRevenue	4.954
+enterpriseValue	158460887040
 epsCurrentYear	13.77166
 epsForward	16.49259
-epsTrailingTwelveMonths	10.64
+epsTrailingTwelveMonths	10.01
 eps_normalized_growth	-0.07622760863803457
 esgPopulated	False
 exDividendDate	1794268800
@@ -61,29 +61,29 @@ exchangeDataDelayedBy	20
 exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
-fiftyDayAverage	383.3222
-fiftyDayAverageChange	-31.21222
-fiftyDayAverageChangePercent	-0.08142555
-fiftyTwoWeekChangePercent	4.705429
+fiftyDayAverage	381.5146
+fiftyDayAverageChange	-25.504578
+fiftyDayAverageChangePercent	-0.066850856
+fiftyTwoWeekChangePercent	3.8887143
 fiftyTwoWeekHigh	478.0
-fiftyTwoWeekHighChange	-125.890015
-fiftyTwoWeekHighChangePercent	-0.26336822
+fiftyTwoWeekHighChange	-121.98999
+fiftyTwoWeekHighChangePercent	-0.25520918
 fiftyTwoWeekLow	301.43
-fiftyTwoWeekLowChange	50.679993
-fiftyTwoWeekLowChangePercent	0.16813189
+fiftyTwoWeekLowChange	54.580017
+fiftyTwoWeekLowChangePercent	0.1810703
 fiftyTwoWeekRange	301.43 - 478.0
 financialCurrency	USD
 firstTradeDateMilliseconds	76253400000
 fiveYearAvgDividendYield	1.37
 floatShares	387827895
 forwardEps	16.49259
-forwardPE	21.349586
+forwardPE	21.586058
 freeCashflow	3034749952
 fullExchangeName	NYSE
 fullTimeEmployees	97303
-fulldayChange	-1.3599854
-fulldayChangePercent	-0.38706324
-fulldayPrice	350.0
+fulldayChange	4.0
+fulldayChangePercent	1.1360086
+fulldayPrice	356.01
 gmtOffSetMilliseconds	-18000000
 governanceEpochDate	1796083200
 graham_intrinsic_value	77.75
@@ -91,7 +91,7 @@ grossMargins	0.35154998
 grossProfits	11244000256
 hasPrePostMarketData	True
 heldPercentInsiders	0.0013600001
-heldPercentInstitutions	0.88481003
+heldPercentInstitutions	0.88485
 impliedSharesOutstanding	388500000
 industry	Specialty Industrial Machinery
 industryDisp	Specialty Industrial Machinery
@@ -108,8 +108,8 @@ lastSplitFactor	2:1
 longBusinessSummary	Eaton Corporation plc operates as a power management company in the United States, Canada, Latin America, Europe, and the Asia Pacific. It operates through Electrical Americas, Electrical Global, Aerospace, Vehicle, and eMobility segments. The company offers electrical and industrial components, power distribution and assemblies, residential products, single- and three-phase power quality and connectivity products, wiring devices, circuit protection products, utility power distribution products, and power reliability equipment; and hazardous duty electrical equipment, emergency lighting, fire detection, intrinsically safe explosion-proof instrumentation, and structural support systems. It also provides pumps, motors, hydraulic power units, hoses and fittings, and electro-hydraulic pumps; valves, cylinders, electronic controls, electromechanical actuators, sensors, aircraft flap and slat systems, and nose wheel steering systems; hose and thermoplastic tubing products, fittings, adapters, couplings, and sealing and ducting products; air-to-air refueling systems, fuel pumps, fuel inerting products, sensors, and adapters and regulators; oxygen generation systems, payload carriages, and thermal management products; wiring connectors and cables; and hydraulic and bag filters, strainers and cartridges, and golf grips for manufacturers of commercial and military aircraft, related aftermarket customers, and industrial applications. In addition, the company offers transmissions, clutches, hybrid power systems, superchargers, engine valves and valve actuation systems, locking and limited slip differentials, transmission controls, and fuel vapor components for the vehicle industry; and voltage inverters, converters, fuses, circuit protection units, vehicle controls, power distribution systems, fuel tank isolation valves, and commercial vehicle hybrid systems. The company was formerly known as Abeiron Limited. The company was founded in 1911 and is based in Dublin, Ireland.
 longName	Eaton Corporation plc
 market	us_market
-marketCap	136794726400
-marketState	POST
+marketCap	138309894144
+marketState	POSTPOST
 maxAge	86400
 messageBoardId	finmb_175265
 mostRecentQuarter	1790726400
@@ -117,22 +117,22 @@ netIncomeToCommon	3896999936
 nextFiscalYearEnd	1798675200
 nonDilutedMarketCap	130668090000
 numberOfAnalystOpinions	27
-open	348.38
+open	355.19
 operatingCashflow	4908000256
 operatingMargins	0.17721
 overallRisk	2
 payoutRatio	0.4336
-pegRatio	2.32
+pegRatio	2.47
 phone	353 1 637 2900
-postMarketChange	-2.1099854
-postMarketChangePercent	-0.5992404
-postMarketPrice	350.0
-postMarketTime	1796254104
-previousClose	351.36
-priceEpsCurrentYear	25.567722
+postMarketChange	2.4700012
+postMarketChangePercent	0.69380105
+postMarketPrice	358.48
+postMarketTime	1796341820
+previousClose	352.11
+priceEpsCurrentYear	25.850916
 priceHint	2
-priceToBook	6.5215216
-priceToSalesTrailing12Months	4.2769737
+priceToBook	6.593755
+priceToSalesTrailing12Months	4.324346
 profitMargins	0.12184
 quickRatio	0.702
 quoteSourceName	Nasdaq Real Time Price
@@ -140,16 +140,16 @@ quoteType	EQUITY
 recommendationKey	buy
 recommendationMean	1.60714
 region	US
-regularMarketChange	0.75
-regularMarketChangePercent	0.213456
-regularMarketDayHigh	356.0
-regularMarketDayLow	347.86
-regularMarketDayRange	347.86 - 356.0
-regularMarketOpen	348.38
-regularMarketPreviousClose	351.36
-regularMarketPrice	352.11
-regularMarketTime	1796245202
-regularMarketVolume	2094360
+regularMarketChange	3.90002
+regularMarketChangePercent	1.10762
+regularMarketDayHigh	362.94
+regularMarketDayLow	352.25
+regularMarketDayRange	352.25 - 362.94
+regularMarketOpen	355.19
+regularMarketPreviousClose	352.11
+regularMarketPrice	356.01
+regularMarketTime	1796331602
+regularMarketVolume	1987717
 returnOnAssets	0.07222
 returnOnEquity	0.19549999
 revenueGrowth	0.28
@@ -170,7 +170,7 @@ sourceInterval	15
 symbol	ETN
 targetHighPrice	556.0
 targetLowPrice	333.0
-targetMeanPrice	465.66666
+targetMeanPrice	462.25925
 targetMedianPrice	480.0
 totalCash	818000000
 totalCashPerShare	2.106
@@ -178,15 +178,15 @@ totalDebt	20921999360
 totalRevenue	31984001024
 tradeable	False
 trailingAnnualDividendRate	4.34
-trailingAnnualDividendYield	0.012352005
-trailingEps	10.64
-trailingPE	33.093044
+trailingAnnualDividendYield	0.012325695
+trailingEps	10.01
+trailingPE	35.565434
 trailingPegRatio	None
 triggerable	True
-twoHundredDayAverage	395.4887
-twoHundredDayAverageChange	-43.378723
-twoHundredDayAverageChangePercent	-0.10968385
+twoHundredDayAverage	395.2918
+twoHundredDayAverageChange	-39.2818
+twoHundredDayAverageChangePercent	-0.09937418
 typeDisp	Equity
-volume	2094360
+volume	1987717
 website	https://www.eaton.com
 zip	D04 Y0C2

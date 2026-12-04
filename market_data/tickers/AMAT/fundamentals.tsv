@@ -1,6 +1,6 @@
 Metric	Value
-52WeekChange	0.28637898
-SandP52WeekChange	0.08094931
+52WeekChange	0.22932744
+SandP52WeekChange	0.07935405
 address1	3050 Bowers Avenue
 address2	P.O. Box 58039
 allTimeHigh	739.67
@@ -9,12 +9,12 @@ ask	334.94
 askSize	1
 auditRisk	2
 averageAnalystRating	1.5 - Strong Buy
-averageDailyVolume10Day	8889230
-averageDailyVolume3Month	7526254
-averageVolume	7526254
-averageVolume10days	8889230
+averageDailyVolume10Day	8923560
+averageDailyVolume3Month	7545441
+averageVolume	7545441
+averageVolume10days	8923560
 beta	1.673
-bid	334.0
+bid	342.0
 bidSize	1
 boardRisk	3
 bookValue	32.921
@@ -26,18 +26,18 @@ corporateActions	[]
 country	United States
 cryptoTradeable	False
 currency	USD
-currentPrice	331.23
+currentPrice	344.08
 currentRatio	2.344
 customPriceAlertConfidence	HIGH
 dateShortInterest	1794528000
-dayHigh	339.9699
-dayLow	326.26
+dayHigh	350.0
+dayLow	330.0
 debtToEquity	25.021
 discount_to_intrinsic_value	51.27
 displayName	Applied Materials
 dividendDate	1796860800
 dividendRate	2.12
-dividendYield	0.61
+dividendYield	0.64
 earningsCallTimestampEnd	1794519000
 earningsCallTimestampStart	1794519000
 earningsGrowth	0.431
@@ -47,12 +47,12 @@ earningsTimestampEnd	1802379600
 earningsTimestampStart	1802379600
 ebitda	11918999552
 ebitdaMargins	0.34602
-enterpriseToEbitda	22.755
-enterpriseToRevenue	7.874
-enterpriseValue	271222079488
-epsCurrentYear	19.28061
-epsForward	24.7743
-epsTrailingTwelveMonths	13.15
+enterpriseToEbitda	22.657
+enterpriseToRevenue	7.84
+enterpriseValue	270048444416
+epsCurrentYear	19.28089
+epsForward	24.76466
+epsTrailingTwelveMonths	12.62
 eps_normalized_growth	0.46204552024544254
 esgPopulated	False
 exDividendDate	1795046400
@@ -61,29 +61,29 @@ exchangeDataDelayedBy	15
 exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
-fiftyDayAverage	413.5202
-fiftyDayAverageChange	-82.29019
-fiftyDayAverageChangePercent	-0.19899921
-fiftyTwoWeekChangePercent	28.637897
+fiftyDayAverage	410.6956
+fiftyDayAverageChange	-66.6156
+fiftyDayAverageChangePercent	-0.1622019
+fiftyTwoWeekChangePercent	22.932743
 fiftyTwoWeekHigh	739.67
-fiftyTwoWeekHighChange	-408.43997
-fiftyTwoWeekHighChangePercent	-0.55219215
+fiftyTwoWeekHighChange	-395.59
+fiftyTwoWeekHighChangePercent	-0.5348196
 fiftyTwoWeekLow	246.92
-fiftyTwoWeekLowChange	84.31001
-fiftyTwoWeekLowChangePercent	0.34144667
+fiftyTwoWeekLowChange	97.15999
+fiftyTwoWeekLowChangePercent	0.39348772
 fiftyTwoWeekRange	246.92 - 739.67
 financialCurrency	USD
 firstTradeDateMilliseconds	322151400000
 fiveYearAvgDividendYield	0.7
 floatShares	789923160
-forwardEps	24.7743
-forwardPE	13.3699045
+forwardEps	24.76466
+forwardPE	13.893992
 freeCashflow	2520250112
 fullExchangeName	NasdaqGS
 fullTimeEmployees	41500
-fulldayChange	-17.806488
-fulldayChangePercent	-5.152937
-fulldayPrice	327.7535
+fulldayChange	11.539978
+fulldayChangePercent	3.483977
+fulldayPrice	344.08
 gmtOffSetMilliseconds	-18000000
 governanceEpochDate	1796083200
 graham_intrinsic_value	680.49
@@ -91,7 +91,7 @@ grossMargins	0.49988
 grossProfits	17219000320
 hasPrePostMarketData	True
 heldPercentInsiders	0.00373
-heldPercentInstitutions	0.85086
+heldPercentInstitutions	0.85092
 impliedSharesOutstanding	793597443
 industry	Semiconductor Equipment & Materials
 industryDisp	Semiconductor Equipment & Materials
@@ -108,8 +108,8 @@ lastSplitFactor	2:1
 longBusinessSummary	Applied Materials, Inc. provides materials engineering solutions, equipment, services, and software to the semiconductor and related industries in the United States, China, Korea, Taiwan, Japan, Southeast Asia, Europe, and internationally. The company operates through Semiconductor Systems and Applied Global Services (AGS) segments. The Semiconductor Systems segment includes semiconductor capital equipment to enable materials engineering steps, including etch, rapid thermal processing, deposition, chemical mechanical planarization, metrology and inspection, wafer packaging, and ion implantation. The AGS segment offers integrated solutions to optimize equipment and fab performance and productivity comprising spares, upgrades, services, and 200 millimeter and other equipment and factory automation software for semiconductor and other products. It serves manufacturers of semiconductor wafers and chips, and other electronic devices. Applied Materials, Inc. was incorporated in 1967 and is headquartered in Santa Clara, California.
 longName	Applied Materials, Inc.
 market	us_market
-marketCap	262863290368
-marketState	POST
+marketCap	273061003264
+marketState	POSTPOST
 maxAge	86400
 messageBoardId	finmb_251230
 mostRecentQuarter	1792886400
@@ -117,22 +117,22 @@ netIncomeToCommon	10087999488
 nextFiscalYearEnd	1824422400
 nonDilutedMarketCap	275275145053
 numberOfAnalystOpinions	35
-open	338.66
+open	334.87
 operatingCashflow	8867999744
 operatingMargins	0.32944
 overallRisk	1
 payoutRatio	0.16479999
-pegRatio	1.81
+pegRatio	1.8
 phone	408 727 5555
-postMarketChange	-3.4765015
-postMarketChangePercent	-1.0495732
-postMarketPrice	327.7535
-postMarketTime	1796254383
-previousClose	345.56
-priceEpsCurrentYear	17.179438
+postMarketChange	1.1400146
+postMarketChangePercent	0.33132258
+postMarketPrice	345.22
+postMarketTime	1796345822
+previousClose	331.23
+priceEpsCurrentYear	17.84565
 priceHint	2
-priceToBook	10.061358
-priceToSalesTrailing12Months	7.6311703
+priceToBook	10.451687
+priceToSalesTrailing12Months	7.9272194
 profitMargins	0.29286
 quickRatio	1.584
 quoteSourceName	Nasdaq Real Time Price
@@ -140,16 +140,16 @@ quoteType	EQUITY
 recommendationKey	strong_buy
 recommendationMean	1.45
 region	US
-regularMarketChange	-14.329987
-regularMarketChangePercent	-4.1468883
-regularMarketDayHigh	339.9699
-regularMarketDayLow	326.26
-regularMarketDayRange	326.26 - 339.9699
-regularMarketOpen	338.66
-regularMarketPreviousClose	345.56
-regularMarketPrice	331.23
-regularMarketTime	1796245200
-regularMarketVolume	7131957
+regularMarketChange	12.85
+regularMarketChangePercent	3.87947
+regularMarketDayHigh	350.0
+regularMarketDayLow	330.0
+regularMarketDayRange	330.0 - 350.0
+regularMarketOpen	334.87
+regularMarketPreviousClose	331.23
+regularMarketPrice	344.08
+regularMarketTime	1796331601
+regularMarketVolume	5707600
 returnOnAssets	0.17363001
 returnOnEquity	0.4337
 revenueGrowth	0.531
@@ -171,7 +171,7 @@ state	CA
 symbol	AMAT
 targetHighPrice	900.0
 targetLowPrice	358.0
-targetMeanPrice	557.37146
+targetMeanPrice	553.6
 targetMedianPrice	570.0
 totalCash	9338999808
 totalCashPerShare	11.777
@@ -180,14 +180,14 @@ totalRevenue	34446000128
 tradeable	False
 trailingAnnualDividendRate	0.0
 trailingAnnualDividendYield	0.0
-trailingEps	13.15
-trailingPE	25.188595
+trailingEps	12.62
+trailingPE	27.264658
 trailingPegRatio	None
 triggerable	True
-twoHundredDayAverage	447.02985
-twoHundredDayAverageChange	-115.799835
-twoHundredDayAverageChangePercent	-0.25904274
+twoHundredDayAverage	446.89035
+twoHundredDayAverageChange	-102.81036
+twoHundredDayAverageChangePercent	-0.23005725
 typeDisp	Equity
-volume	7131957
+volume	5707600
 website	https://www.appliedmaterials.com
 zip	95052-8039

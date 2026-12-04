@@ -1,20 +1,20 @@
 Metric	Value
-52WeekChange	-0.1853149
-SandP52WeekChange	0.08094931
+52WeekChange	-0.1796487
+SandP52WeekChange	0.07935405
 address1	One New Orchard Road
 allTimeHigh	332.46
 allTimeLow	3.824092
-ask	252.91
-askSize	100
+ask	0.0
+askSize	300
 auditRisk	8
 averageAnalystRating	2.2 - Buy
-averageDailyVolume10Day	4952000
-averageDailyVolume3Month	5253832
-averageVolume	5253832
-averageVolume10days	4952000
-beta	0.764
-bid	252.86
-bidSize	300
+averageDailyVolume10Day	4883860
+averageDailyVolume3Month	5251712
+averageVolume	5251712
+averageVolume10days	4883860
+beta	0.777
+bid	0.0
+bidSize	100
 boardRisk	7
 bookValue	37.6
 city	Armonk
@@ -25,18 +25,18 @@ corporateActions	[]
 country	United States
 cryptoTradeable	False
 currency	USD
-currentPrice	252.66
+currentPrice	274.67
 currentRatio	0.855
 customPriceAlertConfidence	HIGH
 dateShortInterest	1794528000
-dayHigh	253.815
-dayLow	247.43
+dayHigh	277.58
+dayLow	261.16
 debtToEquity	185.439
 discount_to_intrinsic_value	-171.3
 displayName	IBM
 dividendDate	1796860800
 dividendRate	6.76
-dividendYield	2.74
+dividendYield	2.68
 earningsCallTimestampEnd	1792616400
 earningsCallTimestampStart	1792616400
 earningsGrowth	0.25
@@ -46,12 +46,12 @@ earningsTimestampEnd	1801083600
 earningsTimestampStart	1801083600
 ebitda	16634000384
 ebitdaMargins	0.23808001
-enterpriseToEbitda	17.42
-enterpriseToRevenue	4.147
-enterpriseValue	289761067008
+enterpriseToEbitda	19.018
+enterpriseToRevenue	4.528
+enterpriseValue	316347318272
 epsCurrentYear	12.41639
 epsForward	13.24268
-epsTrailingTwelveMonths	11.78
+epsTrailingTwelveMonths	11.72
 eps_normalized_growth	-0.18917381864852378
 esgPopulated	False
 exDividendDate	1794268800
@@ -60,29 +60,29 @@ exchangeDataDelayedBy	20
 exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
-fiftyDayAverage	237.702
-fiftyDayAverageChange	14.958008
-fiftyDayAverageChangePercent	0.06292757
-fiftyTwoWeekChangePercent	-18.53149
+fiftyDayAverage	238.1276
+fiftyDayAverageChange	36.54242
+fiftyDayAverageChangePercent	0.15345731
+fiftyTwoWeekChangePercent	-17.96487
 fiftyTwoWeekHigh	332.46
-fiftyTwoWeekHighChange	-79.79999
-fiftyTwoWeekHighChangePercent	-0.24002884
+fiftyTwoWeekHighChange	-57.789978
+fiftyTwoWeekHighChangePercent	-0.17382537
 fiftyTwoWeekLow	199.19
-fiftyTwoWeekLowChange	53.47
-fiftyTwoWeekLowChangePercent	0.26843718
+fiftyTwoWeekLowChange	75.48001
+fiftyTwoWeekLowChangePercent	0.37893474
 fiftyTwoWeekRange	199.19 - 332.46
 financialCurrency	USD
 firstTradeDateMilliseconds	-252322200000
 fiveYearAvgDividendYield	3.42
 floatShares	943202210
 forwardEps	13.24268
-forwardPE	19.07922
+forwardPE	20.741272
 freeCashflow	12354875392
 fullExchangeName	NYSE
 fullTimeEmployees	264300
-fulldayChange	5.0900116
-fulldayChangePercent	2.0645785
-fulldayPrice	251.63
+fulldayChange	22.040009
+fulldayChangePercent	8.723188
+fulldayPrice	274.67
 gmtOffSetMilliseconds	-18000000
 governanceEpochDate	1796083200
 graham_intrinsic_value	90.4
@@ -90,7 +90,7 @@ grossMargins	0.57965
 grossProfits	40498999296
 hasPrePostMarketData	True
 heldPercentInsiders	0.00162
-heldPercentInstitutions	0.64605004
+heldPercentInstitutions	0.64606005
 impliedSharesOutstanding	945120805
 industry	Information Technology Services
 industryDisp	Information Technology Services
@@ -107,8 +107,8 @@ lastSplitFactor	1046:1000
 longBusinessSummary	International Business Machines Corporation, together with its subsidiaries, provides integrated solutions and services in the Americas, Europe, the Middle East, Africa, and the Asia Pacific. It operates through Software, Consulting, Infrastructure, and Financing segments. The Software segment offers hybrid cloud and AI platforms that allow clients to realize their digital and AI transformations across the applications, data, and environments in which they operate. The Consulting segment delivers strategy and technology services and intelligent operations, providing business transformation, technology implementation, managed services, application modernization, and AI-powered solutions. The Infrastructure segment provides on-premises and cloud-based server, and storage solutions, as well as life-cycle services for hybrid cloud infrastructure deployment. The Financing segment offers client and commercial financing, and facilitates IBM clients' acquisition of hardware, software, and services. It operates a data streaming platform. The company has partnerships with various companies, including hyperscalers, service providers, global system integrators, and software and hardware vendors that include Adobe, Amazon Web Services, Microsoft, Oracle, Salesforce, Samsung Electronics and SAP, and others. It also has a collaboration with Arm Holdings plc to develop new dual-architecture hardware for AI and data intensive workloads; partnership with three.ws to advance ai-powered 3d agent technology; and collaboration with Lightwell to help strengthen open source software supply chain. Additionally, it offers operational resilience, logistics, and future-ready technology to the UK Ministry of Defence through Team ORION. The company was formerly known as Computing-Tabulating-Recording Co. and changed its name to International Business Machines Corporation in 1924. International Business Machines Corporation was incorporated in 1911 and is headquartered in Armonk, New York.
 longName	International Business Machines Corporation
 market	us_market
-marketCap	238794227712
-marketState	POST
+marketCap	259596353536
+marketState	POSTPOST
 maxAge	86400
 messageBoardId	finmb_112350
 mostRecentQuarter	1790726400
@@ -116,22 +116,22 @@ netIncomeToCommon	11160000512
 nextFiscalYearEnd	1798675200
 nonDilutedMarketCap	220213147565
 numberOfAnalystOpinions	24
-open	248.0
+open	265.0
 operatingCashflow	15831000064
 operatingMargins	0.18383
 overallRisk	5
 payoutRatio	0.5751
-pegRatio	0.83
+pegRatio	0.86
 phone	914 499 1900
-postMarketChange	-1.0299988
-postMarketChangePercent	-0.40766197
-postMarketPrice	251.63
-postMarketTime	1796252590
-previousClose	246.54
-priceEpsCurrentYear	20.34891
+postMarketChange	0.22998047
+postMarketChangePercent	0.08372974
+postMarketPrice	274.9
+postMarketTime	1796345762
+previousClose	252.66
+priceEpsCurrentYear	22.121567
 priceHint	2
-priceToBook	6.7196813
-priceToSalesTrailing12Months	3.417791
+priceToBook	7.3050537
+priceToSalesTrailing12Months	3.7155256
 profitMargins	0.15989
 quickRatio	0.681
 quoteSourceName	Delayed Quote
@@ -139,16 +139,16 @@ quoteType	EQUITY
 recommendationKey	buy
 recommendationMean	2.23077
 region	US
-regularMarketChange	6.12001
-regularMarketChangePercent	2.48236
-regularMarketDayHigh	253.815
-regularMarketDayLow	247.43
-regularMarketDayRange	247.43 - 253.815
-regularMarketOpen	248.0
-regularMarketPreviousClose	246.54
-regularMarketPrice	252.66
-regularMarketTime	1796245202
-regularMarketVolume	4236931
+regularMarketChange	22.01
+regularMarketChangePercent	8.71132
+regularMarketDayHigh	277.58
+regularMarketDayLow	261.16
+regularMarketDayRange	261.16 - 277.58
+regularMarketOpen	265.0
+regularMarketPreviousClose	252.66
+regularMarketPrice	274.67
+regularMarketTime	1796331602
+regularMarketVolume	13448352
 returnOnAssets	0.05328
 returnOnEquity	0.34769002
 revenueGrowth	0.047
@@ -178,15 +178,15 @@ totalDebt	67140001792
 totalRevenue	69868003328
 tradeable	False
 trailingAnnualDividendRate	6.74
-trailingAnnualDividendYield	0.027338363
-trailingEps	11.78
-trailingPE	21.448217
+trailingAnnualDividendYield	0.026676165
+trailingEps	11.72
+trailingPE	23.436007
 trailingPegRatio	None
 triggerable	True
-twoHundredDayAverage	243.82394
-twoHundredDayAverageChange	8.83606
-twoHundredDayAverageChangePercent	0.03623951
+twoHundredDayAverage	243.7957
+twoHundredDayAverageChange	30.874313
+twoHundredDayAverageChangePercent	0.12664011
 typeDisp	Equity
-volume	4236931
+volume	13448352
 website	https://www.ibm.com
 zip	10504

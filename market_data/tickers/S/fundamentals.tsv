@@ -1,21 +1,21 @@
 Metric	Value
-52WeekChange	0.53125
-SandP52WeekChange	0.08094931
+52WeekChange	0.5103123
+SandP52WeekChange	0.07935405
 address1	444 Castro Street
 address2	Suite 400
 allTimeHigh	78.53
 allTimeLow	11.81
-ask	25.81
-askSize	600
+ask	0.0
+askSize	200
 auditRisk	2
 averageAnalystRating	2.1 - Buy
-averageDailyVolume10Day	9959530
-averageDailyVolume3Month	10496446
-averageVolume	10496446
-averageVolume10days	9959530
+averageDailyVolume10Day	10214530
+averageDailyVolume3Month	10417774
+averageVolume	10417774
+averageVolume10days	10214530
 beta	0.565
-bid	25.55
-bidSize	300
+bid	0.0
+bidSize	1000
 boardRisk	6
 bookValue	4.186
 city	Mountain View
@@ -26,12 +26,12 @@ corporateActions	[]
 country	United States
 cryptoTradeable	False
 currency	USD
-currentPrice	25.63
+currentPrice	26.58
 currentRatio	1.449
 customPriceAlertConfidence	HIGH
 dateShortInterest	1794528000
-dayHigh	25.8705
-dayLow	24.69
+dayHigh	27.66
+dayLow	26.45
 displayName	SentinelOne
 dividendYield	0.0
 earningsCallTimestampEnd	1796335200
@@ -41,9 +41,9 @@ earningsTimestampEnd	1796331600
 earningsTimestampStart	1796331600
 ebitda	-237791008
 ebitdaMargins	-0.21643
-enterpriseToEbitda	-35.256
-enterpriseToRevenue	7.63
-enterpriseValue	8383587328
+enterpriseToEbitda	-36.149
+enterpriseToRevenue	7.824
+enterpriseValue	8595897344
 epsCurrentYear	0.31938
 epsForward	0.46091
 epsTrailingTwelveMonths	-1.01
@@ -53,28 +53,28 @@ exchangeDataDelayedBy	20
 exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
-fiftyDayAverage	23.8268
-fiftyDayAverageChange	1.8031998
-fiftyDayAverageChangePercent	0.07567948
-fiftyTwoWeekChangePercent	53.125
-fiftyTwoWeekHigh	26.6
-fiftyTwoWeekHighChange	-0.9700012
-fiftyTwoWeekHighChangePercent	-0.03646621
+fiftyDayAverage	23.8624
+fiftyDayAverageChange	2.7175999
+fiftyDayAverageChangePercent	0.113886274
+fiftyTwoWeekChangePercent	51.03123
+fiftyTwoWeekHigh	27.66
+fiftyTwoWeekHighChange	-1.0799999
+fiftyTwoWeekHighChangePercent	-0.03904555
 fiftyTwoWeekLow	11.81
-fiftyTwoWeekLowChange	13.819999
-fiftyTwoWeekLowChangePercent	1.1701946
-fiftyTwoWeekRange	11.81 - 26.6
+fiftyTwoWeekLowChange	14.7699995
+fiftyTwoWeekLowChangePercent	1.250635
+fiftyTwoWeekRange	11.81 - 27.66
 financialCurrency	USD
 firstTradeDateMilliseconds	1625059800000
 floatShares	313599215
 forwardEps	0.46091
-forwardPE	55.607384
+forwardPE	57.668526
 freeCashflow	296880640
 fullExchangeName	NYSE
 fullTimeEmployees	2800
-fulldayChange	-0.17359924
-fulldayChangePercent	-0.6684607
-fulldayPrice	25.7964
+fulldayChange	4.9800014
+fulldayChangePercent	19.43036
+fulldayPrice	26.58
 gmtOffSetMilliseconds	-18000000
 governanceEpochDate	1796083200
 grossMargins	0.72540003
@@ -94,8 +94,8 @@ lastFiscalYearEnd	1769817600
 longBusinessSummary	SentinelOne, Inc. operates as a cybersecurity provider in the United States and internationally. The company's Singularity Platform delivers an artificial intelligence-powered autonomous threat prevention, detection, and response capabilities across an organization's endpoints, cloud workloads, and identify credentials, which enables seamless and autonomous protection against a spectrum of cyber threats. It also offers generative AI-security agent (Purple AI), security information and event management, endpoint security, cloud security, identity security, exposure and vulnerability management, and threat services. The company has a collaboration with Amazon Web Services (AWS) to deliver unified AI governance for customers building on Amazon Bedrock. The company was formerly known as Sentinel Labs, Inc. and changed its name to SentinelOne, Inc. in March 2021. SentinelOne, Inc. was incorporated in 2013 and is headquartered in Mountain View, California.
 longName	SentinelOne, Inc.
 market	us_market
-marketCap	8920498176
-marketState	POST
+marketCap	9251145728
+marketState	POSTPOST
 maxAge	86400
 messageBoardId	finmb_243722644
 mostRecentQuarter	1785456000
@@ -103,20 +103,20 @@ netIncomeToCommon	-340087008
 nextFiscalYearEnd	1801353600
 nonDilutedMarketCap	8523722874
 numberOfAnalystOpinions	30
-open	25.67
+open	27.17
 operatingCashflow	57333000
 operatingMargins	-0.26049998
 overallRisk	10
 phone	855 868 3733
-postMarketChange	0.16640091
-postMarketChangePercent	0.64924276
-postMarketPrice	25.7964
-postMarketTime	1796252988
-previousClose	25.97
-priceEpsCurrentYear	80.24924
+postMarketChange	3.67
+postMarketChangePercent	13.807374
+postMarketPrice	30.25
+postMarketTime	1796345999
+previousClose	25.63
+priceEpsCurrentYear	83.22375
 priceHint	2
-priceToBook	6.1227903
-priceToSalesTrailing12Months	8.119109
+priceToBook	6.349737
+priceToSalesTrailing12Months	8.420053
 profitMargins	-0.30953
 quickRatio	1.271
 quoteSourceName	Nasdaq Real Time Price
@@ -124,16 +124,16 @@ quoteType	EQUITY
 recommendationKey	buy
 recommendationMean	2.05882
 region	US
-regularMarketChange	-0.34
-regularMarketChangePercent	-1.3092
-regularMarketDayHigh	25.8705
-regularMarketDayLow	24.69
-regularMarketDayRange	24.69 - 25.8705
-regularMarketOpen	25.67
-regularMarketPreviousClose	25.97
-regularMarketPrice	25.63
-regularMarketTime	1796245202
-regularMarketVolume	12066002
+regularMarketChange	0.950001
+regularMarketChangePercent	3.7066
+regularMarketDayHigh	27.66
+regularMarketDayLow	26.45
+regularMarketDayRange	26.45 - 27.66
+regularMarketOpen	27.17
+regularMarketPreviousClose	25.63
+regularMarketPrice	26.58
+regularMarketTime	1796331602
+regularMarketVolume	24614252
 returnOnAssets	-0.07561
 returnOnEquity	-0.23008
 revenueGrowth	0.206
@@ -153,7 +153,7 @@ shortRatio	2.25
 sourceInterval	15
 state	CA
 symbol	S
-syntheticPEG	2.6993875728155343
+syntheticPEG	2.799443009708738
 targetHighPrice	31.0
 targetLowPrice	17.5
 targetMeanPrice	25.41667
@@ -168,10 +168,10 @@ trailingAnnualDividendYield	0.0
 trailingEps	-1.01
 trailingPegRatio	None
 triggerable	True
-twoHundredDayAverage	18.62535
-twoHundredDayAverageChange	7.004648
-twoHundredDayAverageChangePercent	0.3760814
+twoHundredDayAverage	18.6865
+twoHundredDayAverageChange	7.8934994
+twoHundredDayAverageChangePercent	0.4224172
 typeDisp	Equity
-volume	12066002
+volume	24614252
 website	https://www.sentinelone.com
 zip	94041

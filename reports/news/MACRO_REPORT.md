@@ -1,6 +1,6 @@
 # Macroeconomic Regime Report
 
-*Generated 2026-12-02. All statistics are computed on
+*Generated 2026-12-03. All statistics are computed on
 native FRED observations (not the forward-filled daily grid); Δ columns are
 percentage changes for levels and percentage-point (pp) changes for rates,
 spreads and ratios.*
@@ -72,7 +72,7 @@ right rebases commodities and the dollar to 100 at the window start.
 | US10Y         |     5.06 | +0.12pp | +0.27pp | +0.97pp |    1.5 |       98 | →    | 2026-12-01 |
 | US30Y         |     5.41 | +0.10pp | +0.14pp | +0.67pp |    1.4 |       98 | →    | 2026-12-01 |
 | YC_10Y_2Y     |     0.22 | -0.16pp | -0.18pp | -0.33pp |    0.4 |       53 | ↓    | 2026-12-01 |
-| YC_30Y_10Y    |     0.35 | -0.02pp | -0.13pp | -0.30pp |    0.3 |       67 | →    | 2026-12-01 |
+| YC_30Y_10Y    |     0.35 | -0.02pp | -0.13pp | -0.30pp |    0.3 |       66 | →    | 2026-12-01 |
 | REAL_FEDFUNDS |    -0.2  | -0.23pp | -0.53pp | -1.27pp |    0   |       28 | ↓    | 2026-10-01 |
 
 ### Inflation & Growth
@@ -103,7 +103,7 @@ right rebases commodities and the dollar to 100 at the window start.
 |------------------------|--------------|---------|---------|---------|--------|----------|------|------------|
 | HY_SPREAD              |  3.51        | +0.07pp | +0.86pp | +0.57pp |    1.3 |       91 | ↑    | 2026-12-01 |
 | BAA_SPREAD             |  1.56        | +0.03pp | -0.02pp | -0.22pp |   -0.9 |       18 | →    | 2026-12-01 |
-| AAA_SPREAD             |  1.07        | +0.00pp | -0.08pp | -0.10pp |    0.4 |       57 | →    | 2026-12-01 |
+| AAA_SPREAD             |  1.07        | +0.00pp | -0.08pp | -0.10pp |    0.4 |       58 | →    | 2026-12-01 |
 | CORP_SPREAD            |  0.95        | +0.01pp | +0.14pp | +0.13pp |    0.7 |       77 | ↑    | 2026-12-01 |
 | ST_LOUIS_FIN_STRESS    | -0.14        | +0.44pp | +0.67pp | -0.02pp |    1   |       87 | ↑    | 2026-11-27 |
 | KANSAS_CITY_FIN_STRESS | -0.89        | +0.10pp | -0.05pp | -0.35pp |   -1.3 |        3 | ↓    | 2026-10-01 |

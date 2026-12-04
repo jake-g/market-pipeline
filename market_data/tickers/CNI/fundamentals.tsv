@@ -1,36 +1,36 @@
 Metric	Value
-52WeekChange	0.31045318
-SandP52WeekChange	0.08094931
+52WeekChange	0.31199265
+SandP52WeekChange	0.07935405
 address1	935 de La Gauchetiere Street West
 allTimeHigh	137.19
 allTimeLow	2.822917
-ask	132.34
-askSize	200
+ask	0.0
+askSize	400
 auditRisk	2
 averageAnalystRating	2.3 - Buy
-averageDailyVolume10Day	967670
-averageDailyVolume3Month	1206803
-averageVolume	1206803
-averageVolume10days	967670
+averageDailyVolume10Day	1218870
+averageDailyVolume3Month	1234764
+averageVolume	1234764
+averageVolume10days	1218870
 beta	0.953
-bid	127.0
-bidSize	200
+bid	0.0
+bidSize	100
 boardRisk	1
 bookValue	26.000889
 city	Montreal
-companyOfficers	[{'maxAge': 1, 'name': 'Ms. Tracy A. Robinson', 'age': 61, 'title': 'President, CEO & Director', 'yearBorn': 1964, 'fiscalYear': 2025, 'totalPay': 2782371, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Ghislain  Houle C.P.A.', 'age': 61, 'title': 'Executive VP & CFO', 'yearBorn': 1964, 'fiscalYear': 2025, 'totalPay': 1382856, 'exercisedValue': 444706, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Patrick Timothy Whitehead', 'age': 50, 'title': 'Executive VP & COO', 'yearBorn': 1975, 'fiscalYear': 2025, 'totalPay': 1535155, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Bhushan N. Ivaturi', 'title': 'Executive VP and Chief Information & Technology Officer', 'fiscalYear': 2025, 'totalPay': 926509, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Ms. Janet  Drysdale', 'age': 53, 'title': 'Executive VP & Chief Commercial Officer', 'yearBorn': 1972, 'fiscalYear': 2025, 'totalPay': 901988, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Jamie  Lockwood', 'title': 'Vice President of Investor Relations & Special Projects', 'fiscalYear': 2025, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Olivier  Chouc', 'title': 'Senior VP & Chief Legal Officer', 'fiscalYear': 2025, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Ms. Josée  Girard', 'title': 'Senior VP & Chief Human Resources Officer', 'fiscalYear': 2025, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. James  Thompson', 'title': 'Senior Vice-President of Operations', 'fiscalYear': 2025, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Patrick  Lortie', 'title': 'Senior VP & Chief Strategy and Stakeholder Relations Officer', 'fiscalYear': 2025, 'exercisedValue': 0, 'unexercisedValue': 0}]
+companyOfficers	[{'maxAge': 1, 'name': 'Ms. Tracy A. Robinson', 'age': 61, 'title': 'President, CEO & Director', 'yearBorn': 1964, 'fiscalYear': 2025, 'totalPay': 2782371, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Ghislain  Houle CPA', 'age': 61, 'title': 'Executive VP & CFO', 'yearBorn': 1964, 'fiscalYear': 2025, 'totalPay': 1382856, 'exercisedValue': 444706, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Patrick Timothy Whitehead', 'age': 49, 'title': 'Executive VP & COO', 'yearBorn': 1976, 'fiscalYear': 2025, 'totalPay': 1535155, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Bhushan N. Ivaturi', 'title': 'Executive VP and Chief Information & Technology Officer', 'fiscalYear': 2025, 'totalPay': 926509, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Ms. Janet  Drysdale', 'age': 53, 'title': 'Executive VP & Chief Commercial Officer', 'yearBorn': 1972, 'fiscalYear': 2025, 'totalPay': 901988, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Jamie  Lockwood', 'title': 'Vice President of Investor Relations & Special Projects', 'fiscalYear': 2025, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Olivier  Chouc', 'title': 'Senior VP & Chief Legal Officer', 'fiscalYear': 2025, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Ms. Josée  Girard', 'title': 'Senior VP & Chief Human Resources Officer', 'fiscalYear': 2025, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. James  Thompson', 'title': 'Senior Vice-President of Operations', 'fiscalYear': 2025, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Patrick  Lortie', 'title': 'Senior VP & Chief Strategy and Stakeholder Relations Officer', 'fiscalYear': 2025, 'exercisedValue': 0, 'unexercisedValue': 0}]
 compensationAsOfEpochDate	1767139200
 compensationRisk	5
 corporateActions	[{'header': 'Dividend', 'message': 'CNI announced a cash dividend of $0.915 with an ex-date of Dec. 9, 2026', 'meta': {'eventType': 'DIVIDEND', 'dateEpochMs': 1796792400000, 'amount': '0.915'}}]
 country	Canada
 cryptoTradeable	False
 currency	USD
-currentPrice	129.31
+currentPrice	128.8
 currentRatio	0.819
 customPriceAlertConfidence	HIGH
 dateShortInterest	1794528000
-dayHigh	130.46
-dayLow	128.565
+dayHigh	129.25
+dayLow	128.08
 debtToEquity	108.792
 discount_to_intrinsic_value	-0.86
 displayName	Canadian National Railway
@@ -46,9 +46,9 @@ earningsTimestampEnd	1801229400
 earningsTimestampStart	1801229400
 ebitda	9392000000
 ebitdaMargins	0.51135
-enterpriseToEbitda	10.714
-enterpriseToRevenue	5.478
-enterpriseValue	100623228928
+enterpriseToEbitda	10.685
+enterpriseToRevenue	5.464
+enterpriseValue	100353359872
 epsCurrentYear	8.21726
 epsForward	6.416133
 epsTrailingTwelveMonths	5.74
@@ -60,29 +60,29 @@ exchangeDataDelayedBy	20
 exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
-fiftyDayAverage	123.0136
-fiftyDayAverageChange	6.2963943
-fiftyDayAverageChangePercent	0.05118454
-fiftyTwoWeekChangePercent	31.045319
+fiftyDayAverage	123.2094
+fiftyDayAverageChange	5.5906067
+fiftyDayAverageChangePercent	0.04537484
+fiftyTwoWeekChangePercent	31.199265
 fiftyTwoWeekHigh	131.55
-fiftyTwoWeekHighChange	-2.2400055
-fiftyTwoWeekHighChangePercent	-0.017027788
+fiftyTwoWeekHighChange	-2.75
+fiftyTwoWeekHighChangePercent	-0.020904599
 fiftyTwoWeekLow	94.06
-fiftyTwoWeekLowChange	35.25
-fiftyTwoWeekLowChangePercent	0.3747608
+fiftyTwoWeekLowChange	34.740005
+fiftyTwoWeekLowChangePercent	0.36933878
 fiftyTwoWeekRange	94.06 - 131.55
 financialCurrency	CAD
 firstTradeDateMilliseconds	849018600000
 fiveYearAvgDividendYield	2.04
 floatShares	599100300
 forwardEps	6.416133
-forwardPE	20.153883
+forwardPE	20.074398
 freeCashflow	2455500032
 fullExchangeName	NYSE
 fullTimeEmployees	23822
-fulldayChange	0.05999756
-fulldayChangePercent	0.046419773
-fulldayPrice	129.31
+fulldayChange	-0.5192566
+fulldayChangePercent	-0.4015595
+fulldayPrice	128.8
 gmtOffSetMilliseconds	-18000000
 governanceEpochDate	1796083200
 graham_intrinsic_value	125.23
@@ -90,7 +90,7 @@ grossMargins	0.55442
 grossProfits	10183000064
 hasPrePostMarketData	True
 heldPercentInsiders	0.00028
-heldPercentInstitutions	0.73899
+heldPercentInstitutions	0.73890996
 impliedSharesOutstanding	599700000
 industry	Railroads
 industryDisp	Railroads
@@ -106,8 +106,8 @@ lastSplitFactor	2:1
 longBusinessSummary	Canadian National Railway Company, together with its subsidiaries, engages in the rail, intermodal, trucking, and related transportation businesses in Canada and the United States. The company provides rail services, which include equipment, customs brokerage, transloading and warehousing, business development, dimensional loads, and private railcar storage, less-than-truckload, and mexico services; intermodal services, such as temperature controlled multimodal, mobile transport trays, port partnerships, transloading and distribution, logistics parks, trucking, and supply chain services. It also offers connecting to rail, short lines, maps and network services. The company serves automotive, coal, fertilizers, temperature controlled cargo, forest products, dimensional, grain, metal and minerals, petroleum and chemicals, consumer goods, and third party logistics applications. Canadian National Railway Company was incorporated in 1919 and is headquartered in Montreal, Canada.
 longName	Canadian National Railway Company
 market	us_market
-marketCap	77547200512
-marketState	POST
+marketCap	77241360384
+marketState	POSTPOST
 maxAge	86400
 messageBoardId	finmb_353020
 mostRecentQuarter	1790726400
@@ -115,22 +115,22 @@ netIncomeToCommon	4851999744
 nextFiscalYearEnd	1798675200
 nonDilutedMarketCap	73319878450
 numberOfAnalystOpinions	13
-open	129.2
+open	128.53
 operatingCashflow	7007000064
 operatingMargins	0.40671003
 overallRisk	2
 payoutRatio	0.45630002
-pegRatio	5.82
+pegRatio	5.95
 phone	888 888 5909
-postMarketChange	0.0
-postMarketChangePercent	0.0
-postMarketPrice	129.31
-postMarketTime	1796250624
-previousClose	129.25
-priceEpsCurrentYear	15.736388
+postMarketChange	-0.009262085
+postMarketChangePercent	-0.0071910596
+postMarketPrice	128.79074
+postMarketTime	1796336349
+previousClose	129.31
+priceEpsCurrentYear	15.674324
 priceHint	2
-priceToBook	4.9732914
-priceToSalesTrailing12Months	4.222094
+priceToBook	4.9536767
+priceToSalesTrailing12Months	4.2054424
 profitMargins	0.26417
 quickRatio	0.505
 quoteSourceName	Delayed Quote
@@ -138,16 +138,16 @@ quoteType	EQUITY
 recommendationKey	buy
 recommendationMean	2.26667
 region	US
-regularMarketChange	0.0599976
-regularMarketChangePercent	0.0464198
-regularMarketDayHigh	130.46
-regularMarketDayLow	128.565
-regularMarketDayRange	128.565 - 130.46
-regularMarketOpen	129.2
-regularMarketPreviousClose	129.25
-regularMarketPrice	129.31
-regularMarketTime	1796245202
-regularMarketVolume	889669
+regularMarketChange	-0.509995
+regularMarketChangePercent	-0.394397
+regularMarketDayHigh	129.25
+regularMarketDayLow	128.08
+regularMarketDayRange	128.08 - 129.25
+regularMarketOpen	128.53
+regularMarketPreviousClose	129.31
+regularMarketPrice	128.8
+regularMarketTime	1796331602
+regularMarketVolume	667022
 returnOnAssets	0.078660004
 returnOnEquity	0.2245
 revenueGrowth	0.146
@@ -166,25 +166,25 @@ shortRatio	3.22
 sourceInterval	15
 state	QC
 symbol	CNI
-targetHighPrice	147.05528
-targetLowPrice	114.902824
-targetMeanPrice	135.39429
-targetMedianPrice	136.27127
+targetHighPrice	146.67603
+targetLowPrice	114.60649
+targetMeanPrice	135.04509
+targetMedianPrice	135.91983
 totalCash	770000000
 totalCashPerShare	1.284
 totalDebt	23882000384
 totalRevenue	18367000576
 tradeable	False
 trailingAnnualDividendRate	3.633
-trailingAnnualDividendYield	0.028108316
+trailingAnnualDividendYield	0.028095275
 trailingEps	5.74
-trailingPE	22.527876
+trailingPE	22.439026
 trailingPegRatio	None
 triggerable	True
-twoHundredDayAverage	118.14975
-twoHundredDayAverageChange	11.160248
-twoHundredDayAverageChangePercent	0.0944585
+twoHundredDayAverage	118.25395
+twoHundredDayAverageChange	10.546051
+twoHundredDayAverageChangePercent	0.089181386
 typeDisp	Equity
-volume	889669
+volume	667022
 website	https://www.cn.ca
 zip	H3B 2M9

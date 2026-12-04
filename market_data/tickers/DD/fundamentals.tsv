@@ -1,21 +1,21 @@
 Metric	Value
-52WeekChange	0.3233316
-SandP52WeekChange	0.08094931
+52WeekChange	0.312657
+SandP52WeekChange	0.07935405
 address1	Building 730
 address2	974 Centre Road
 allTimeHigh	159.48
 allTimeLow	7.79126
-ask	157.31
-askSize	300
+ask	0.0
+askSize	200
 auditRisk	8
 averageAnalystRating	1.6 - Buy
-averageDailyVolume10Day	1530980
-averageDailyVolume3Month	1161864
-averageVolume	1161864
-averageVolume10days	1530980
+averageDailyVolume10Day	1605130
+averageDailyVolume3Month	1165470
+averageVolume	1165470
+averageVolume10days	1605130
 beta	1.095
-bid	157.0
-bidSize	200
+bid	0.0
+bidSize	100
 boardRisk	7
 bookValue	102.352
 city	Wilmington
@@ -26,17 +26,17 @@ corporateActions	[]
 country	United States
 cryptoTradeable	False
 currency	USD
-currentPrice	156.81
+currentPrice	160.27
 currentRatio	2.356
 customPriceAlertConfidence	HIGH
 dateShortInterest	1794528000
-dayHigh	158.75
-dayLow	155.88
+dayHigh	160.34
+dayLow	153.26
 debtToEquity	23.229
 displayName	DuPont de Nemours
 dividendDate	1797292800
 dividendRate	2.4
-dividendYield	1.52
+dividendYield	1.53
 earningsCallTimestampEnd	1793710800
 earningsCallTimestampStart	1793710800
 earningsGrowth	1.496
@@ -46,12 +46,12 @@ earningsTimestampEnd	1802179800
 earningsTimestampStart	1802179800
 ebitda	1639000064
 ebitdaMargins	0.23211999
-enterpriseToEbitda	13.735
-enterpriseToRevenue	3.188
-enterpriseValue	22512216064
+enterpriseToEbitda	13.963
+enterpriseToRevenue	3.241
+enterpriseValue	22885957632
 epsCurrentYear	7.52418
 epsForward	8.17367
-epsTrailingTwelveMonths	2.92
+epsTrailingTwelveMonths	2.87
 esgPopulated	False
 exDividendDate	1795996800
 exchange	NYQ
@@ -59,29 +59,29 @@ exchangeDataDelayedBy	20
 exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
-fiftyDayAverage	140.5302
-fiftyDayAverageChange	16.2798
-fiftyDayAverageChangePercent	0.11584557
-fiftyTwoWeekChangePercent	32.33316
-fiftyTwoWeekHigh	159.48
-fiftyTwoWeekHighChange	-2.6699982
-fiftyTwoWeekHighChangePercent	-0.0167419
-fiftyTwoWeekLow	118.29
-fiftyTwoWeekLowChange	38.519997
-fiftyTwoWeekLowChangePercent	0.32564035
-fiftyTwoWeekRange	118.29 - 159.48
+fiftyDayAverage	141.0304
+fiftyDayAverageChange	19.239609
+fiftyDayAverageChangePercent	0.13642171
+fiftyTwoWeekChangePercent	31.2657
+fiftyTwoWeekHigh	160.34
+fiftyTwoWeekHighChange	-0.069992065
+fiftyTwoWeekHighChangePercent	-0.0004365228
+fiftyTwoWeekLow	118.65
+fiftyTwoWeekLowChange	41.620003
+fiftyTwoWeekLowChangePercent	0.35077962
+fiftyTwoWeekRange	118.65 - 160.34
 financialCurrency	USD
 firstTradeDateMilliseconds	76253400000
 fiveYearAvgDividendYield	2.01
 floatShares	131953172
 forwardEps	8.17367
-forwardPE	19.184772
+forwardPE	19.608084
 freeCashflow	4748624896
 fullExchangeName	NYSE
 fullTimeEmployees	15000
-fulldayChange	-0.6399994
-fulldayChangePercent	-0.40647787
-fulldayPrice	156.81
+fulldayChange	3.9900055
+fulldayChangePercent	2.5444841
+fulldayPrice	160.27
 gmtOffSetMilliseconds	-18000000
 governanceEpochDate	1796083200
 grossMargins	0.35491002
@@ -104,8 +104,8 @@ lastSplitFactor	1:3
 longBusinessSummary	DuPont de Nemours, Inc. provides technology-based materials and solutions in the United States, Canada, the Asia Pacific, Latin America, Europe, the Middle East, and Africa. It operates through two segments, Healthcare & Water Technologies and Diversified Industrials. The company offers specialty components for medical devices, packaging and garments, and protective suits under the brand TYVEK; provides water filtration and separation solutions, including elements, modules, and systems serving primarily industrial wastewater and energy markets, municipal and desalination applications, and life sciences and specialty sectors. It also offers AMBERLITE ion exchange resins, FILMTEC reverse osmosis and nanofiltration elements, and INGE and ITEGRATEC ultrafiltration modules. In addition, the company offers engineered products and integrated solutions for the non-residential, residential, and repair-and-remodel construction markets, includes TYVEK house wrap, STYROFOAM insulation, and CORIAN solid surface. Further, it engages in the design and production of engineered components, systems, and process solutions used in OEM and operational applications, such as automotive, aerospace, printing, and packaging. Additionally, the company offers Vespel shapes and parts, MOLYKOTE specialty lubricants, BETAFORCE and BETASEAL structural adhesives, and Cyrel flexographic printing plates. The company has a collaboration with Microsoft and NobleAI to expand access to advanced AI tools and resources, including machine learning that helps scientists and engineers innovate faster. The company was formerly known as DowDuPont Inc. and changed its name to DuPont de Nemours, Inc. in June 2019. DuPont de Nemours, Inc. was incorporated in 2015 and is headquartered in Wilmington, Delaware.
 longName	DuPont de Nemours, Inc.
 market	us_market
-marketCap	20782395392
-marketState	POST
+marketCap	21240958976
+marketState	POSTPOST
 maxAge	86400
 messageBoardId	finmb_768440
 mostRecentQuarter	1790726400
@@ -113,39 +113,39 @@ netIncomeToCommon	388000000
 nextFiscalYearEnd	1798675200
 nonDilutedMarketCap	20045516122
 numberOfAnalystOpinions	17
-open	157.75
+open	156.75
 operatingCashflow	903000000
 operatingMargins	0.14389
 overallRisk	5
 payoutRatio	0.8362
 pegRatio	0.51
 phone	302 295 5783
-postMarketChange	0.0
-postMarketChangePercent	0.0
-postMarketPrice	156.81
-postMarketTime	1796250624
-previousClose	157.45
-priceEpsCurrentYear	20.840809
+postMarketChange	0.5299988
+postMarketChangePercent	0.3306912
+postMarketPrice	160.8
+postMarketTime	1796345961
+previousClose	156.81
+priceEpsCurrentYear	21.300661
 priceHint	2
-priceToBook	1.5320659
-priceToSalesTrailing12Months	2.9432652
+priceToBook	1.5658708
+priceToSalesTrailing12Months	3.0082083
 profitMargins	0.042630002
 quickRatio	1.584
-quoteSourceName	Delayed Quote
+quoteSourceName	Nasdaq Real Time Price
 quoteType	EQUITY
 recommendationKey	buy
 recommendationMean	1.61111
 region	US
-regularMarketChange	-0.639999
-regularMarketChangePercent	-0.406478
-regularMarketDayHigh	158.75
-regularMarketDayLow	155.88
-regularMarketDayRange	155.88 - 158.75
-regularMarketOpen	157.75
-regularMarketPreviousClose	157.45
-regularMarketPrice	156.81
-regularMarketTime	1796245203
-regularMarketVolume	1403128
+regularMarketChange	3.46001
+regularMarketChangePercent	2.2065
+regularMarketDayHigh	160.34
+regularMarketDayLow	153.26
+regularMarketDayRange	153.26 - 160.34
+regularMarketOpen	156.75
+regularMarketPreviousClose	156.81
+regularMarketPrice	160.27
+regularMarketTime	1796331603
+regularMarketVolume	861392
 returnOnAssets	0.02158
 returnOnEquity	0.02182
 revenueGrowth	0.041
@@ -175,15 +175,15 @@ totalDebt	3180000000
 totalRevenue	7061000192
 tradeable	False
 trailingAnnualDividendRate	2.4
-trailingAnnualDividendYield	0.015242935
-trailingEps	2.92
-trailingPE	53.702053
+trailingAnnualDividendYield	0.0153051475
+trailingEps	2.87
+trailingPE	55.84321
 trailingPegRatio	None
 triggerable	True
-twoHundredDayAverage	139.9632
-twoHundredDayAverageChange	16.846802
-twoHundredDayAverageChangePercent	0.12036594
+twoHundredDayAverage	139.9842
+twoHundredDayAverageChange	20.285797
+twoHundredDayAverageChangePercent	0.1449149
 typeDisp	Equity
-volume	1403128
+volume	861392
 website	https://www.dupont.com
 zip	19805

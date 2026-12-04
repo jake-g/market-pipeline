@@ -1,21 +1,21 @@
 Metric	Value
-52WeekChange	-0.1742934
-SandP52WeekChange	0.08094931
+52WeekChange	-0.35606062
+SandP52WeekChange	0.07935405
 address1	One Vanderbilt Avenue
 address2	60th Floor
 allTimeHigh	90.0
 allTimeLow	9.2
-ask	11.88
-askSize	2200
+ask	0.0
+askSize	6200
 auditRisk	2
 averageAnalystRating	2.8 - Hold
-averageDailyVolume10Day	27967690
-averageDailyVolume3Month	34423487
-averageVolume	34423487
-averageVolume10days	27967690
+averageDailyVolume10Day	30459200
+averageDailyVolume3Month	34195032
+averageVolume	34195032
+averageVolume10days	30459200
 beta	1.04
-bid	12.02
-bidSize	6900
+bid	0.0
+bidSize	6000
 boardRisk	8
 bookValue	3.74
 city	New York
@@ -26,12 +26,12 @@ corporateActions	[]
 country	United States
 cryptoTradeable	False
 currency	USD
-currentPrice	11.9
+currentPrice	11.41
 currentRatio	2.387
 customPriceAlertConfidence	HIGH
 dateShortInterest	1794528000
-dayHigh	12.38
-dayLow	11.86
+dayHigh	11.656
+dayLow	11.32
 debtToEquity	4.093
 discount_to_intrinsic_value	-134.84
 displayName	UiPath
@@ -45,12 +45,12 @@ earningsTimestampEnd	1796331600
 earningsTimestampStart	1796331600
 ebitda	184616992
 ebitdaMargins	0.10727999
-enterpriseToEbitda	28.114
-enterpriseToRevenue	3.016
-enterpriseValue	5190346752
+enterpriseToEbitda	25.686
+enterpriseToRevenue	2.756
+enterpriseValue	4742153216
 epsCurrentYear	0.78775
 epsForward	0.92241
-epsTrailingTwelveMonths	0.68
+epsTrailingTwelveMonths	0.67
 eps_normalized_growth	-0.9272893318796562
 esgPopulated	False
 exchange	NYQ
@@ -58,28 +58,28 @@ exchangeDataDelayedBy	20
 exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
-fiftyDayAverage	12.9958
-fiftyDayAverageChange	-1.0958004
-fiftyDayAverageChangePercent	-0.08431958
-fiftyTwoWeekChangePercent	-17.42934
+fiftyDayAverage	12.9688
+fiftyDayAverageChange	-1.5587997
+fiftyDayAverageChangePercent	-0.12019615
+fiftyTwoWeekChangePercent	-35.606064
 fiftyTwoWeekHigh	19.84
-fiftyTwoWeekHighChange	-7.9400005
-fiftyTwoWeekHighChangePercent	-0.40020165
+fiftyTwoWeekHighChange	-8.43
+fiftyTwoWeekHighChangePercent	-0.42489922
 fiftyTwoWeekLow	9.2
-fiftyTwoWeekLowChange	2.6999998
-fiftyTwoWeekLowChangePercent	0.29347825
+fiftyTwoWeekLowChange	2.21
+fiftyTwoWeekLowChangePercent	0.2402174
 fiftyTwoWeekRange	9.2 - 19.84
 financialCurrency	USD
 firstTradeDateMilliseconds	1619011800000
 floatShares	388938282
 forwardEps	0.92241
-forwardPE	12.900987
+forwardPE	12.36977
 freeCashflow	474257632
 fullExchangeName	NYSE
 fullTimeEmployees	3981
-fulldayChange	-0.3800001
-fulldayChangePercent	-3.0969853
-fulldayPrice	11.89
+fulldayChange	-1.8299999
+fulldayChangePercent	-15.378152
+fulldayPrice	11.41
 gmtOffSetMilliseconds	-18000000
 governanceEpochDate	1796083200
 graham_intrinsic_value	5.15
@@ -100,50 +100,50 @@ lastFiscalYearEnd	1769817600
 longBusinessSummary	UiPath, Inc. provides an automation platform that offers a range of robotic process automation (RPA) solutions primarily in the United States, Romania, the United Kingdom, the Netherlands, and internationally. It offers the UiPath platform, an integrated enterprise software platform that enables AI agents, robots, people, and models to work together in coordinated workflows. The company's UiPath platform includes the UiPath Maestro process orchestration and process intelligence; UiPath agent builder; RPA and API automation; UiPath intelligent xtraction and processing; UiPath test cloud for testing and quality assurance; UiPath packaged and prebuilt agentic solutions; and centralized governance capabilities that apply across automations, AI agents, and manual tasks. It serves the financial services, healthcare, manufacturing, retail, and public sectors. The company was founded in 2005 and is headquartered in New York, New York.
 longName	UiPath, Inc.
 market	us_market
-marketCap	6201749504
-marketState	POST
+marketCap	5946383360
+marketState	POSTPOST
 maxAge	86400
 messageBoardId	finmb_343303132
 mostRecentQuarter	1785456000
-nameChangeDate	2026-12-02
+nameChangeDate	2026-12-03
 netIncomeToCommon	361915008
 nextFiscalYearEnd	1801353600
 nonDilutedMarketCap	5711863281
 numberOfAnalystOpinions	16
-open	12.28
+open	11.62
 operatingCashflow	373246016
 operatingMargins	0.09368
 overallRisk	8
 payoutRatio	0.0
 pegRatio	0.01
 phone	844 432 0455
-postMarketChange	-0.009999275
-postMarketChangePercent	-0.08402753
-postMarketPrice	11.89
-postMarketTime	1796254672
+postMarketChange	-1.4300003
+postMarketChangePercent	-12.532868
+postMarketPrice	9.98
+postMarketTime	1796345998
 prevName	UiPath Inc.
-previousClose	12.27
-priceEpsCurrentYear	15.106315
+previousClose	11.9
+priceEpsCurrentYear	14.48429
 priceHint	2
-priceToBook	3.181818
-priceToSalesTrailing12Months	3.6038706
+priceToBook	3.050802
+priceToSalesTrailing12Months	3.455476
 profitMargins	0.21031
 quickRatio	2.139
-quoteSourceName	Nasdaq Real Time Price
+quoteSourceName	Delayed Quote
 quoteType	EQUITY
 recommendationKey	none
 recommendationMean	2.85
 region	US
-regularMarketChange	-0.370001
-regularMarketChangePercent	-3.01549
-regularMarketDayHigh	12.38
-regularMarketDayLow	11.86
-regularMarketDayRange	11.86 - 12.38
-regularMarketOpen	12.28
-regularMarketPreviousClose	12.27
-regularMarketPrice	11.9
-regularMarketTime	1796245202
-regularMarketVolume	48411603
+regularMarketChange	-0.49
+regularMarketChangePercent	-4.11765
+regularMarketDayHigh	11.656
+regularMarketDayLow	11.32
+regularMarketDayRange	11.32 - 11.656
+regularMarketOpen	11.62
+regularMarketPreviousClose	11.9
+regularMarketPrice	11.41
+regularMarketTime	1796331602
+regularMarketVolume	61444922
 returnOnAssets	0.03664
 returnOnEquity	0.20027
 revenueGrowth	0.134
@@ -174,14 +174,14 @@ totalRevenue	1720857984
 tradeable	False
 trailingAnnualDividendRate	0.0
 trailingAnnualDividendYield	0.0
-trailingEps	0.68
-trailingPE	17.5
+trailingEps	0.67
+trailingPE	17.02985
 trailingPegRatio	None
 triggerable	True
-twoHundredDayAverage	12.3088
-twoHundredDayAverageChange	-0.40880013
-twoHundredDayAverageChangePercent	-0.03321202
+twoHundredDayAverage	12.3136
+twoHundredDayAverageChange	-0.90359974
+twoHundredDayAverageChangePercent	-0.07338226
 typeDisp	Equity
-volume	48411603
+volume	61444922
 website	https://www.uipath.com
 zip	10017

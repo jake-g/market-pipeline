@@ -1,21 +1,21 @@
 Metric	Value
-52WeekChange	-0.21197122
-SandP52WeekChange	0.08094931
+52WeekChange	-0.20407242
+SandP52WeekChange	0.07935405
 address1	733 Seymour Street
 address2	Suite 2100
 allTimeHigh	69.99
 allTimeLow	2.40625
-ask	35.17
-askSize	600
+ask	0.0
+askSize	700
 auditRisk	3
 averageAnalystRating	2.3 - Buy
-averageDailyVolume10Day	6344240
-averageDailyVolume3Month	4564211
-averageVolume	4564211
-averageVolume10days	6344240
-beta	1.607
-bid	35.1
-bidSize	1300
+averageDailyVolume10Day	6334300
+averageDailyVolume3Month	4566203
+averageVolume	4566203
+averageVolume10days	6334300
+beta	1.618
+bid	0.0
+bidSize	1000
 boardRisk	8
 bookValue	17.945
 city	Vancouver
@@ -26,18 +26,18 @@ corporateActions	[]
 country	Canada
 cryptoTradeable	False
 currency	USD
-currentPrice	35.18
+currentPrice	35.57
 currentRatio	2.718
 customPriceAlertConfidence	HIGH
 dateShortInterest	1794528000
-dayHigh	35.695
-dayLow	34.585
+dayHigh	36.58
+dayLow	35.55
 debtToEquity	11.402
 discount_to_intrinsic_value	83.56
 displayName	Pan American Silver
 dividendDate	1795737600
 dividendRate	0.74
-dividendYield	2.11
+dividendYield	2.1
 earningsCallTimestampEnd	1793890800
 earningsCallTimestampStart	1793890800
 earningsGrowth	0.955
@@ -47,12 +47,12 @@ earningsTimestampEnd	1802898000
 earningsTimestampStart	1802898000
 ebitda	2215000064
 ebitdaMargins	0.4963
-enterpriseToEbitda	6.134
-enterpriseToRevenue	3.044
-enterpriseValue	13586515968
+enterpriseToEbitda	6.236
+enterpriseToRevenue	3.095
+enterpriseValue	13813293056
 epsCurrentYear	3.18875
 epsForward	3.88111
-epsTrailingTwelveMonths	3.81
+epsTrailingTwelveMonths	3.8
 eps_normalized_growth	0.43287477583413647
 esgPopulated	False
 exDividendDate	1794787200
@@ -62,29 +62,29 @@ exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
 fax	604 684 0147
-fiftyDayAverage	41.0488
-fiftyDayAverageChange	-5.868801
-fiftyDayAverageChangePercent	-0.14297132
-fiftyTwoWeekChangePercent	-21.197123
+fiftyDayAverage	40.7354
+fiftyDayAverageChange	-5.1654015
+fiftyDayAverageChangePercent	-0.12680374
+fiftyTwoWeekChangePercent	-20.407242
 fiftyTwoWeekHigh	69.99
-fiftyTwoWeekHighChange	-34.809998
-fiftyTwoWeekHighChangePercent	-0.49735674
+fiftyTwoWeekHighChange	-34.42
+fiftyTwoWeekHighChangePercent	-0.49178454
 fiftyTwoWeekLow	29.43
-fiftyTwoWeekLowChange	5.75
-fiftyTwoWeekLowChangePercent	0.19537887
+fiftyTwoWeekLowChange	6.1399994
+fiftyTwoWeekLowChangePercent	0.20863062
 fiftyTwoWeekRange	29.43 - 69.99
 financialCurrency	USD
 firstTradeDateMilliseconds	802963800000
 fiveYearAvgDividendYield	1.67
 floatShares	412062237
 forwardEps	3.88111
-forwardPE	9.064417
+forwardPE	9.164904
 freeCashflow	1359325056
 fullExchangeName	NYSE
 fullTimeEmployees	9348
-fulldayChange	0.09000015
-fulldayChangePercent	0.25699642
-fulldayPrice	35.11
+fulldayChange	0.25999832
+fulldayChangePercent	0.7390515
+fulldayPrice	35.57
 gmtOffSetMilliseconds	-18000000
 governanceEpochDate	1796083200
 graham_intrinsic_value	212.59
@@ -92,7 +92,7 @@ grossMargins	0.55165
 grossProfits	2462000128
 hasPrePostMarketData	True
 heldPercentInsiders	0.00062
-heldPercentInstitutions	0.62466
+heldPercentInstitutions	0.61202997
 impliedSharesOutstanding	412322000
 industry	Gold
 industryDisp	Gold
@@ -107,8 +107,8 @@ lastFiscalYearEnd	1767139200
 longBusinessSummary	Pan American Silver Corp. engages in the exploration, mine development, extraction, processing, refining, and reclamation of mines in Chile, Peru, Brazil, Mexico, Canada, Argentina, Bolivia, and Guatemala. The Silver segment includes the La Colorada, Juanicipio, Cerro Moro, Huaron, and San Vicente mines. The Gold segment comprises the Jacobina, El Peñon, Timmins, Shahuindo, Minera Florida, and Dolores mines. It explores silver, gold, zinc, lead, and copper deposits. The company was formerly known as Pan American Minerals Corp. and changed its name to Pan American Silver Corp. in April 1995. Pan American Silver Corp. was incorporated in 1979 and is headquartered in Vancouver, Canada.
 longName	Pan American Silver Corp.
 market	us_market
-marketCap	14505487360
-marketState	POST
+marketCap	14666293248
+marketState	POSTPOST
 maxAge	86400
 messageBoardId	finmb_387933
 mostRecentQuarter	1790726400
@@ -116,39 +116,39 @@ netIncomeToCommon	1568999936
 nextFiscalYearEnd	1798675200
 nonDilutedMarketCap	13370274058
 numberOfAnalystOpinions	7
-open	35.67
+open	36.55
 operatingCashflow	1751000064
 operatingMargins	0.39032
 overallRisk	7
 payoutRatio	0.18
 pegRatio	0.36
 phone	604 684 1175
-postMarketChange	-0.069999695
-postMarketChangePercent	-0.19897582
-postMarketPrice	35.11
-postMarketTime	1796254788
-previousClose	35.02
-priceEpsCurrentYear	11.0325365
+postMarketChange	0.08000183
+postMarketChangePercent	0.22491378
+postMarketPrice	35.65
+postMarketTime	1796345940
+previousClose	35.18
+priceEpsCurrentYear	11.154841
 priceHint	2
-priceToBook	1.9604347
-priceToSalesTrailing12Months	3.2501652
+priceToBook	1.9821677
+priceToSalesTrailing12Months	3.286196
 profitMargins	0.35156
 quickRatio	1.991
-quoteSourceName	Nasdaq Real Time Price
+quoteSourceName	Delayed Quote
 quoteType	EQUITY
 recommendationKey	buy
 recommendationMean	2.25
 region	US
-regularMarketChange	0.16
-regularMarketChangePercent	0.456881
-regularMarketDayHigh	35.695
-regularMarketDayLow	34.585
-regularMarketDayRange	34.585 - 35.695
-regularMarketOpen	35.67
-regularMarketPreviousClose	35.02
-regularMarketPrice	35.18
-regularMarketTime	1796245202
-regularMarketVolume	4479636
+regularMarketChange	0.389999
+regularMarketChangePercent	1.10858
+regularMarketDayHigh	36.58
+regularMarketDayLow	35.55
+regularMarketDayRange	35.55 - 36.58
+regularMarketOpen	36.55
+regularMarketPreviousClose	35.18
+regularMarketPrice	35.57
+regularMarketTime	1796331602
+regularMarketVolume	4117003
 returnOnAssets	0.11269
 returnOnEquity	0.22389
 revenueGrowth	0.177
@@ -177,15 +177,15 @@ totalDebt	844000000
 totalRevenue	4463000064
 tradeable	False
 trailingAnnualDividendRate	0.684
-trailingAnnualDividendYield	0.019531697
-trailingEps	3.81
-trailingPE	9.233596
+trailingAnnualDividendYield	0.019442866
+trailingEps	3.8
+trailingPE	9.360526
 trailingPegRatio	None
 triggerable	True
-twoHundredDayAverage	49.45875
-twoHundredDayAverageChange	-14.278751
-twoHundredDayAverageChangePercent	-0.2887002
+twoHundredDayAverage	49.3542
+twoHundredDayAverageChange	-13.784199
+twoHundredDayAverageChangePercent	-0.2792913
 typeDisp	Equity
-volume	4479636
+volume	4117003
 website	https://www.panamericansilver.com
 zip	V6B 0S6

@@ -1,22 +1,22 @@
 Metric	Value
 allTimeHigh	25.995
 allTimeLow	23.79
-ask	23.87
-askSize	547600
-averageDailyVolume10Day	4618400
-averageDailyVolume3Month	4524245
-averageVolume	4524245
-averageVolume10days	4618400
-beta3Year	0.25
-bid	23.82
-bidSize	212700
+ask	0.0
+askSize	299200
+averageDailyVolume10Day	4635540
+averageDailyVolume3Month	4496241
+averageVolume	4496241
+averageVolume10days	4635540
+beta3Year	0.27
+bid	0.0
+bidSize	253800
 category	Short Government
 companyOfficers	[]
 corporateActions	[]
 cryptoTradeable	False
 currency	USD
 customPriceAlertConfidence	HIGH
-dayHigh	23.84
+dayHigh	23.85
 dayLow	23.83
 displayName	Short-Term U.S. Treasury ETF
 dividendYield	3.82
@@ -26,10 +26,10 @@ exchangeDataDelayedBy	0
 exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
-fiftyDayAverage	23.9056
-fiftyDayAverageChange	-0.06559944
-fiftyDayAverageChangePercent	-0.0027441035
-fiftyTwoWeekChangePercent	-2.134645
+fiftyDayAverage	23.9044
+fiftyDayAverageChange	-0.06439972
+fiftyDayAverageChangePercent	-0.0026940529
+fiftyTwoWeekChangePercent	-2.0944536
 fiftyTwoWeekHigh	24.46
 fiftyTwoWeekHighChange	-0.61999893
 fiftyTwoWeekHighChangePercent	-0.025347464
@@ -38,11 +38,11 @@ fiftyTwoWeekLowChange	0.049999237
 fiftyTwoWeekLowChangePercent	0.0021016912
 fiftyTwoWeekRange	23.79 - 24.46
 firstTradeDateMilliseconds	1281015000000
-fiveYearAverageReturn	0.02081
+fiveYearAverageReturn	0.021090701
 fullExchangeName	NYSEArca
-fulldayChange	-0.005001068
-fulldayChangePercent	-0.020977635
-fulldayPrice	23.835
+fulldayChange	-0.0006008148
+fulldayChangePercent	-0.0025201964
+fulldayPrice	23.84
 fundFamily	Schwab ETFs
 fundInceptionDate	1280966400
 gmtOffSetMilliseconds	-18000000
@@ -53,49 +53,49 @@ legalType	Exchange Traded Fund
 longBusinessSummary	The fund will invest at least 90% of its net assets (including, for this purpose, any borrowings for investment purposes) in securities included in the index. The index includes all publicly-issued U.S. Treasury securities that have a remaining maturity of greater than or equal to one year and less than three years, are rated investment grade, and have $300 million or more of outstanding face value. The securities in the index must be denominated in U.S. dollars and must be fixed-rate and non-convertible.
 longName	Schwab Short-Term U.S. Treasury ETF
 market	us_market
-marketState	POST
+marketState	POSTPOST
 maxAge	86400
 messageBoardId	finmb_111311606
-navPrice	23.84
-netAssets	15741517800.0
+navPrice	23.83
+netAssets	15136021500.0
 netExpenseRatio	0.03
-open	23.83
+open	23.85
 phone	1-800-435-4000
-postMarketChange	-0.005001068
-postMarketChangePercent	-0.020977635
-postMarketPrice	23.835
-postMarketTime	1796249100
+postMarketChange	-0.0006008148
+postMarketChangePercent	-0.0025201964
+postMarketPrice	23.8394
+postMarketTime	1796345016
 previousClose	23.84
 priceHint	2
-quoteSourceName	Delayed Quote
+quoteSourceName	Nasdaq Real Time Price
 quoteType	ETF
 region	US
 regularMarketChange	0.0
 regularMarketChangePercent	0.0
-regularMarketDayHigh	23.84
+regularMarketDayHigh	23.85
 regularMarketDayLow	23.83
-regularMarketDayRange	23.83 - 23.84
-regularMarketOpen	23.83
+regularMarketDayRange	23.83 - 23.85
+regularMarketOpen	23.85
 regularMarketPreviousClose	23.84
 regularMarketPrice	23.84
-regularMarketTime	1796245200
-regularMarketVolume	3991891
+regularMarketTime	1796331600
+regularMarketVolume	3321670
 shortName	Schwab Short-Term U.S. Treasury
 sourceInterval	15
 symbol	SCHO
 threeYearAverageReturn	0.037636098
-totalAssets	15741517824
+totalAssets	15136021504
 tradeable	False
 trailingAnnualDividendRate	0.0
 trailingAnnualDividendYield	0.0
 trailingPegRatio	None
-trailingThreeMonthNavReturns	0.59747
-trailingThreeMonthReturns	0.59747
+trailingThreeMonthNavReturns	0.43826
+trailingThreeMonthReturns	0.43826
 triggerable	True
-twoHundredDayAverage	24.09155
-twoHundredDayAverageChange	-0.25155067
-twoHundredDayAverageChangePercent	-0.010441448
+twoHundredDayAverage	24.08875
+twoHundredDayAverageChange	-0.24875069
+twoHundredDayAverageChangePercent	-0.010326426
 typeDisp	ETF
-volume	3991891
+volume	3321670
 yield	0.0382
-ytdReturn	1.3879
+ytdReturn	1.48531

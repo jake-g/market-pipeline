@@ -17,7 +17,7 @@ cryptoTradeable	False
 currency	USD
 customPriceAlertConfidence	NONE
 displayName	Vanguard Total Bond Mkt Index I
-dividendRate	0.32791
+dividendRate	0.3615
 dividendYield	4.17
 esgPopulated	False
 exchange	NAS
@@ -25,10 +25,10 @@ exchangeDataDelayedBy	15
 exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
-fiftyDayAverage	9.3222
-fiftyDayAverageChange	-0.012199402
-fiftyDayAverageChangePercent	-0.0013086398
-fiftyTwoWeekChangePercent	-5.096841
+fiftyDayAverage	9.3206
+fiftyDayAverageChange	-0.010599136
+fiftyDayAverageChangePercent	-0.0011371733
+fiftyTwoWeekChangePercent	-4.9029646
 fiftyTwoWeekHigh	9.88
 fiftyTwoWeekHighChange	-0.5699997
 fiftyTwoWeekHighChangePercent	-0.057692274
@@ -47,11 +47,11 @@ hasPrePostMarketData	False
 isCMEFuture	False
 language	en-US
 lastCapGain	-7.0
-lastDividendValue	0.32791
+lastDividendValue	0.3615
 longBusinessSummary	This index measures the performance of a wide spectrum of public, investment-grade, taxable, fixed income securities in the United States-including government, corporate, and international dollar-denominated bonds, as well as mortgage-backed and asset-backed securities-all with maturities of more than 1 year. All of the fund's investments will be selected through the sampling process, and at least 80% of its assets will be invested in bonds held in the index.
 longName	Vanguard Total Bond Market Index I
 market	us_market
-marketState	POST
+marketState	POSTPOST
 maxAge	86400
 messageBoardId	finmb_33837570
 morningStarOverallRating	3
@@ -68,7 +68,7 @@ regularMarketChange	0.0
 regularMarketChangePercent	0.0
 regularMarketPreviousClose	9.31
 regularMarketPrice	9.31
-regularMarketTime	1796253795
+regularMarketTime	1796346317
 shortName	Vanguard Bond Index Fund Total 
 sourceInterval	15
 symbol	VBTIX
@@ -77,9 +77,9 @@ tradeable	False
 trailingPegRatio	None
 trailingThreeMonthReturns	0.12024
 triggerable	False
-twoHundredDayAverage	9.54665
-twoHundredDayAverageChange	-0.23664951
-twoHundredDayAverageChangePercent	-0.02478875
+twoHundredDayAverage	9.54395
+twoHundredDayAverageChange	-0.23394966
+twoHundredDayAverageChangePercent	-0.024512876
 typeDisp	Fund
 yield	0.0417
 ytdReturn	-0.44332

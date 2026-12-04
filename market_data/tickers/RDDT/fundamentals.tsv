@@ -1,20 +1,20 @@
 Metric	Value
-52WeekChange	-0.5526173
-SandP52WeekChange	0.08094931
+52WeekChange	-0.5637262
+SandP52WeekChange	0.07935405
 address1	South Tower
 address2	5th Floor 303 2nd Street
 allTimeHigh	282.95
 allTimeLow	37.35
-ask	97.17
-askSize	100
+ask	0.0
+askSize	200
 auditRisk	7
 averageAnalystRating	2.2 - Buy
-averageDailyVolume10Day	4315710
-averageDailyVolume3Month	5560069
-averageVolume	5560069
-averageVolume10days	4315710
+averageDailyVolume10Day	4032920
+averageDailyVolume3Month	5546590
+averageVolume	5546590
+averageVolume10days	4032920
 beta	2.275
-bid	97.0
+bid	0.0
 bidSize	300
 boardRisk	9
 bookValue	18.547
@@ -26,12 +26,12 @@ corporateActions	[]
 country	United States
 cryptoTradeable	False
 currency	USD
-currentPrice	97.18
+currentPrice	97.57
 currentRatio	10.796
 customPriceAlertConfidence	HIGH
 dateShortInterest	1794528000
-dayHigh	99.025
-dayLow	96.18
+dayHigh	97.7
+dayLow	94.2856
 debtToEquity	0.877
 discount_to_intrinsic_value	62.56
 displayName	Reddit
@@ -45,9 +45,9 @@ earningsTimestampEnd	1801774800
 earningsTimestampStart	1801774800
 ebitda	924921024
 ebitdaMargins	0.29944
-enterpriseToEbitda	17.381
-enterpriseToRevenue	5.204
-enterpriseValue	16075637760
+enterpriseToEbitda	17.124
+enterpriseToRevenue	5.127
+enterpriseValue	15838132224
 epsCurrentYear	7.74256
 epsForward	9.10039
 epsTrailingTwelveMonths	4.9
@@ -58,28 +58,28 @@ exchangeDataDelayedBy	20
 exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
-fiftyDayAverage	125.4462
-fiftyDayAverageChange	-28.266197
-fiftyDayAverageChangePercent	-0.22532526
-fiftyTwoWeekChangePercent	-55.26173
+fiftyDayAverage	124.2764
+fiftyDayAverageChange	-26.706398
+fiftyDayAverageChangePercent	-0.21489517
+fiftyTwoWeekChangePercent	-56.37262
 fiftyTwoWeekHigh	263.5
-fiftyTwoWeekHighChange	-166.32
-fiftyTwoWeekHighChangePercent	-0.6311955
+fiftyTwoWeekHighChange	-165.93
+fiftyTwoWeekHighChangePercent	-0.6297153
 fiftyTwoWeekLow	84.595
-fiftyTwoWeekLowChange	12.584999
-fiftyTwoWeekLowChangePercent	0.14876765
+fiftyTwoWeekLowChange	12.974998
+fiftyTwoWeekLowChangePercent	0.15337785
 fiftyTwoWeekRange	84.595 - 263.5
 financialCurrency	USD
 firstTradeDateMilliseconds	1711027800000
-floatShares	141439227
+floatShares	141441158
 forwardEps	9.10039
-forwardPE	10.678662
+forwardPE	10.721518
 freeCashflow	811615232
 fullExchangeName	NYSE
 fullTimeEmployees	2555
-fulldayChange	-2.050003
-fulldayChangePercent	-2.0749018
-fulldayPrice	96.75
+fulldayChange	0.16999817
+fulldayChangePercent	0.17493123
+fulldayPrice	97.57
 gmtOffSetMilliseconds	-18000000
 governanceEpochDate	1796083200
 graham_intrinsic_value	255.32
@@ -100,8 +100,8 @@ lastFiscalYearEnd	1767139200
 longBusinessSummary	Reddit, Inc. operates a digital community in the United States and internationally. The company's platform enables user to engage in conversations, explore passions, research new hobbies, exchange goods and services, create new communities and experiences, share laughs, and find belonging. It also organizes communities based on specific interests that enable users to engage in conversations by sharing experiences, submitting links, uploading images and videos, and replying to one another. Reddit, Inc. was founded in 2005 and is headquartered in San Francisco, California.
 longName	Reddit, Inc.
 market	us_market
-marketCap	18764849152
-marketState	POST
+marketCap	18840154112
+marketState	POSTPOST
 maxAge	86400
 messageBoardId	finmb_29927936
 mostRecentQuarter	1790726400
@@ -109,39 +109,39 @@ netIncomeToCommon	991696000
 nextFiscalYearEnd	1798675200
 nonDilutedMarketCap	16476688065
 numberOfAnalystOpinions	29
-open	98.92
+open	96.0
 operatingCashflow	1204733056
 operatingMargins	0.29397
 overallRisk	10
 payoutRatio	0.0
 pegRatio	0.16
 phone	415 494 8016
-postMarketChange	-0.4300003
-postMarketChangePercent	-0.44247818
-postMarketPrice	96.75
-postMarketTime	1796254568
-previousClose	98.8
-priceEpsCurrentYear	12.551404
+postMarketChange	-0.3199997
+postMarketChangePercent	-0.32796934
+postMarketPrice	97.25
+postMarketTime	1796345953
+previousClose	97.18
+priceEpsCurrentYear	12.601775
 priceHint	2
-priceToBook	5.239661
-priceToSalesTrailing12Months	6.0749683
+priceToBook	5.260689
+priceToSalesTrailing12Months	6.0993476
 profitMargins	0.32105
 quickRatio	10.536
-quoteSourceName	Nasdaq Real Time Price
+quoteSourceName	Delayed Quote
 quoteType	EQUITY
 recommendationKey	buy
 recommendationMean	2.21875
 region	US
-regularMarketChange	-1.62
-regularMarketChangePercent	-1.63968
-regularMarketDayHigh	99.025
-regularMarketDayLow	96.18
-regularMarketDayRange	96.18 - 99.025
-regularMarketOpen	98.92
-regularMarketPreviousClose	98.8
-regularMarketPrice	97.18
-regularMarketTime	1796245449
-regularMarketVolume	3191859
+regularMarketChange	0.389999
+regularMarketChangePercent	0.401317
+regularMarketDayHigh	97.7
+regularMarketDayLow	94.2856
+regularMarketDayRange	94.2856 - 97.7
+regularMarketOpen	96.0
+regularMarketPreviousClose	97.18
+regularMarketPrice	97.57
+regularMarketTime	1796331830
+regularMarketVolume	2674016
 returnOnAssets	0.16598
 returnOnEquity	0.32029998
 revenueGrowth	0.53
@@ -173,13 +173,13 @@ tradeable	False
 trailingAnnualDividendRate	0.0
 trailingAnnualDividendYield	0.0
 trailingEps	4.9
-trailingPE	19.832653
+trailingPE	19.912245
 trailingPegRatio	None
 triggerable	True
-twoHundredDayAverage	150.4032
-twoHundredDayAverageChange	-53.223198
-twoHundredDayAverageChangePercent	-0.35387012
+twoHundredDayAverage	150.19295
+twoHundredDayAverageChange	-52.622948
+twoHundredDayAverageChangePercent	-0.35036898
 typeDisp	Equity
-volume	3191859
+volume	2674016
 website	https://redditinc.com
 zip	94107
