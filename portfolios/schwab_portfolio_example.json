@@ -1,0 +1,145 @@
+[
+  {
+    "securitiesAccount": {
+      "type": "MARGIN",
+      "accountNumber": "99990001",
+      "roundTrips": 0,
+      "isDayTrader": false,
+      "isClosingOnlyRestricted": false,
+      "pfcbFlag": false,
+      "currentBalances": {
+        "cashBalance": 1500.0,
+        "availableFunds": 1500.0,
+        "liquidationValue": 65700.5,
+        "longMarketValue": 64200.5
+      },
+      "positions": [
+        {
+          "shortQuantity": 0.0,
+          "averagePrice": 150.0,
+          "averageLongPrice": 150.0,
+          "taxLotAverageLongPrice": 150.0,
+          "currentDayProfitLoss": 120.0,
+          "currentDayProfitLossPercentage": 0.6,
+          "longQuantity": 100.0,
+          "settledLongQuantity": 100.0,
+          "marketValue": 20000.0,
+          "longOpenProfitLoss": 5000.0,
+          "shortOpenProfitLoss": 0.0,
+          "instrument": {
+            "assetType": "EQUITY",
+            "cusip": "037833100",
+            "symbol": "AAPL",
+            "description": "APPLE INC",
+            "netChange": 1.2
+          }
+        },
+        {
+          "shortQuantity": 0.0,
+          "averagePrice": 200.0,
+          "averageLongPrice": 200.0,
+          "taxLotAverageLongPrice": 200.0,
+          "currentDayProfitLoss": 350.0,
+          "currentDayProfitLossPercentage": 0.88,
+          "longQuantity": 50.0,
+          "settledLongQuantity": 50.0,
+          "marketValue": 14200.5,
+          "longOpenProfitLoss": 4200.5,
+          "shortOpenProfitLoss": 0.0,
+          "instrument": {
+            "assetType": "EQUITY",
+            "cusip": "67066G104",
+            "symbol": "NVDA",
+            "description": "NVIDIA CORP",
+            "netChange": 7.0
+          }
+        },
+        {
+          "shortQuantity": 0.0,
+          "averagePrice": 250.0,
+          "averageLongPrice": 250.0,
+          "taxLotAverageLongPrice": 250.0,
+          "currentDayProfitLoss": 90.0,
+          "currentDayProfitLossPercentage": 0.3,
+          "longQuantity": 100.0,
+          "settledLongQuantity": 100.0,
+          "marketValue": 30000.0,
+          "longOpenProfitLoss": 5000.0,
+          "shortOpenProfitLoss": 0.0,
+          "instrument": {
+            "assetType": "COLLECTIVE_INVESTMENT",
+            "cusip": "922908769",
+            "symbol": "VTI",
+            "description": "VANGUARD TOTAL STOCK MARKET ETF",
+            "netChange": 0.9
+          }
+        }
+      ]
+    }
+  },
+  {
+    "securitiesAccount": {
+      "type": "CASH",
+      "accountNumber": "99990002",
+      "roundTrips": 0,
+      "isDayTrader": false,
+      "isClosingOnlyRestricted": false,
+      "pfcbFlag": false,
+      "currentBalances": {
+        "cashBalance": 250.0,
+        "availableFunds": 250.0,
+        "liquidationValue": 15250.0,
+        "longMarketValue": 15000.0
+      },
+      "positions": [
+        {
+          "shortQuantity": 0.0,
+          "averagePrice": 80.0,
+          "averageLongPrice": 80.0,
+          "currentDayProfitLoss": 50.0,
+          "currentDayProfitLossPercentage": 0.5,
+          "longQuantity": 100.0,
+          "settledLongQuantity": 100.0,
+          "marketValue": 10000.0,
+          "longOpenProfitLoss": 2000.0,
+          "shortOpenProfitLoss": 0.0,
+          "instrument": {
+            "assetType": "COLLECTIVE_INVESTMENT",
+            "cusip": "922908736",
+            "symbol": "VUG",
+            "description": "VANGUARD GROWTH ETF",
+            "netChange": 0.5
+          }
+        },
+        {
+          "shortQuantity": 0.0,
+          "averagePrice": 260.0,
+          "averageLongPrice": 260.0,
+          "currentDayProfitLoss": -40.0,
+          "currentDayProfitLossPercentage": -0.79,
+          "longQuantity": 20.0,
+          "settledLongQuantity": 20.0,
+          "marketValue": 5000.0,
+          "instrument": {
+            "assetType": "COLLECTIVE_INVESTMENT",
+            "cusip": "92189F676",
+            "symbol": "SMH",
+            "description": "VANECK SEMICONDUCTOR ETF",
+            "netChange": -2.0
+          }
+        }
+      ]
+    }
+  },
+  {
+    "securitiesAccount": {
+      "type": "CASH",
+      "accountNumber": "99990003",
+      "currentBalances": {
+        "cashBalance": 0.0,
+        "liquidationValue": 0.0
+      },
+      "positions": []
+    }
+  }
+]

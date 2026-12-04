@@ -16,6 +16,7 @@ sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__),
                                                 "..")))
 
 from portfolios import portfolio_processor
+from portfolios import schwab_portfolio_fetcher
 from portfolios import yahoo_portfolio_fetcher
 
 
@@ -236,6 +237,258 @@ class TestPortfolioPipeline(unittest.TestCase):
       with open(test_auth_file, "r", encoding="utf-8") as f:
         self.assertEqual(f.read(), "curl pending_new_credentials")
       mock_logger.error.assert_called()
+
+  @patch("portfolios.yahoo_portfolio_fetcher.logger")
+  def test_prune_stale_portfolio_tsvs(self, mock_logger):
+    """Closed/stale account TSVs are removed while system/examples stay."""
+    tsvs_dir = os.path.join(self.temp_dir, "tsvs")
+    files = [
+        "active_account.tsv",
+        "closed_merged_account.tsv",
+        "_combined_active_portfolio.tsv",
+        "_k401_history.tsv",
+        "example_active_account.tsv",
+    ]
+    for fname in files:
+      with open(os.path.join(tsvs_dir, fname), "w", encoding="utf-8") as f:
+        f.write("Ticker\nAAPL\n")
+
+    # Empty written_files must be a safe no-op.
+    self.assertEqual(
+        yahoo_portfolio_fetcher.prune_stale_portfolio_tsvs(tsvs_dir, set()),
+        [],
+    )
+    self.assertTrue(
+        os.path.exists(os.path.join(tsvs_dir, "closed_merged_account.tsv")))
+
+    removed = yahoo_portfolio_fetcher.prune_stale_portfolio_tsvs(
+        tsvs_dir,
+        {"active_account.tsv"},
+    )
+    self.assertEqual(removed, ["closed_merged_account.tsv"])
+    self.assertFalse(
+        os.path.exists(os.path.join(tsvs_dir, "closed_merged_account.tsv")))
+    for kept in (
+        "active_account.tsv",
+        "_combined_active_portfolio.tsv",
+        "_k401_history.tsv",
+        "example_active_account.tsv",
+    ):
+      self.assertTrue(os.path.exists(os.path.join(tsvs_dir, kept)))
+
+  @patch("portfolios.yahoo_portfolio_fetcher.logger")
+  def test_save_credentials_to_env_preserves_other_vars(self, mock_logger):
+    """Updating Yahoo creds must preserve ACTIVE_TRADING_PORTFOLIOS & SCHWAB."""
+    env_path = os.path.join(self.temp_dir, ".env")
+    with open(env_path, "w", encoding="utf-8") as f:
+      f.write('YF_COOKIE="old"\n')
+      f.write('YF_CRUMB="old_crumb"\n')
+      f.write('ACTIVE_TRADING_PORTFOLIOS="Acct A"\n')
+      f.write('SCHWAB_CLIENT_ID="my_schwab_id"\n')
+      f.write('SCHWAB_REDIRECT_URI="https://127.0.0.1:8182"\n')
+
+    with patch.dict(os.environ, {}, clear=False):
+      yahoo_portfolio_fetcher.save_credentials_to_env(env_path, "new_cookie",
+                                                      "new_crumb", "uid_1")
+
+    with open(env_path, "r", encoding="utf-8") as f:
+      content = f.read()
+    self.assertIn('YF_COOKIE="new_cookie"', content)
+    self.assertIn('ACTIVE_TRADING_PORTFOLIOS="Acct A"', content)
+    self.assertIn('SCHWAB_CLIENT_ID="my_schwab_id"', content)
+    self.assertIn('SCHWAB_REDIRECT_URI="https://127.0.0.1:8182"', content)
+
+
+class TestSchwabPortfolioFetcher(unittest.TestCase):
+  """Unit tests for the Charles Schwab Trader API starter fetcher."""
+
+  def setUp(self):
+    self.test_dir = os.path.dirname(os.path.abspath(__file__))
+    self.mock_schwab_json = os.path.join(
+        self.test_dir,
+        "schwab_portfolio_example.json",
+    )
+    self.temp_dir = tempfile.mkdtemp()
+    os.makedirs(os.path.join(self.temp_dir, "tsvs"), exist_ok=True)
+
+  def tearDown(self):
+    shutil.rmtree(self.temp_dir)
+
+  def test_build_auth_url_and_extract_code(self):
+    """OAuth URL construction and redirect callback code extraction."""
+    url = schwab_portfolio_fetcher.build_authorization_url(
+        "test_client_id",
+        "https://127.0.0.1:8182",
+    )
+    self.assertIn("client_id=test_client_id", url)
+    self.assertIn("response_type=code", url)
+
+    callback = ("https://127.0.0.1:8182/?code=C0.b2F1dGgyLmJkYy5zY2h3YWI%40"
+                "&session=abc123")
+    self.assertEqual(
+        schwab_portfolio_fetcher.extract_auth_code(callback),
+        "C0.b2F1dGgyLmJkYy5zY2h3YWI@",
+    )
+    self.assertEqual(
+        schwab_portfolio_fetcher.extract_auth_code("RAW_CODE%40"),
+        "RAW_CODE@",
+    )
+    with self.assertRaises(ValueError):
+      schwab_portfolio_fetcher.extract_auth_code("https://127.0.0.1:8182/?x=1")
+    with self.assertRaises(ValueError):
+      schwab_portfolio_fetcher.extract_auth_code("   ")
+
+  @patch("portfolios.schwab_portfolio_fetcher.logger")
+  @patch("portfolios.schwab_portfolio_fetcher.requests.post")
+  def test_token_refresh_preserves_seven_day_expiry(
+      self,
+      mock_post,
+      mock_logger,
+  ):
+    """Refreshing access token must not extend the 7-day refresh deadline."""
+    token_path = os.path.join(self.temp_dir, ".schwab_tokens.json")
+    t0 = 1_700_000_000.0
+    seven_days = schwab_portfolio_fetcher.REFRESH_TOKEN_TTL_SECS
+    initial_tokens = {
+        "access_token": "expired_access",
+        "refresh_token": "orig_refresh",
+        "obtained_at": t0,
+        "expires_at": t0 + 1800,
+        "refresh_token_obtained_at": t0,
+        "refresh_token_expires_at": t0 + seven_days,
+    }
+    schwab_portfolio_fetcher.save_tokens(token_path, initial_tokens)
+
+    mock_resp = MagicMock()
+    mock_resp.json.return_value = {
+        "access_token": "fresh_access",
+        "refresh_token": "orig_refresh",
+        "expires_in": 1800,
+    }
+    mock_post.return_value = mock_resp
+
+    # Day 3: access token expired, refresh token still valid.
+    day3 = t0 + 3 * 86400
+    tok = schwab_portfolio_fetcher.ensure_valid_access_token("cid",
+                                                             "csec",
+                                                             token_path,
+                                                             now=day3)
+    self.assertEqual(tok, "fresh_access")
+
+    saved = schwab_portfolio_fetcher.load_tokens(token_path)
+    self.assertIsNotNone(saved)
+    assert saved is not None
+    self.assertEqual(saved["refresh_token_expires_at"], t0 + seven_days)
+
+    # Day 8: 7-day refresh token expired -> must prompt for --auth.
+    day8 = t0 + 8 * 86400
+    with self.assertRaises(RuntimeError):
+      schwab_portfolio_fetcher.ensure_valid_access_token("cid",
+                                                         "csec",
+                                                         token_path,
+                                                         now=day8)
+
+  def test_normalize_position_open_pnl_and_fallback(self):
+    """Position normalization supports explicit open P&L and avg-price math."""
+    explicit = schwab_portfolio_fetcher.normalize_position({
+        "longQuantity": 10.0,
+        "shortQuantity": 0.0,
+        "averageLongPrice": 100.0,
+        "marketValue": 1250.0,
+        "longOpenProfitLoss": 250.0,
+        "currentDayProfitLoss": 25.0,
+        "currentDayProfitLossPercentage": 2.04,
+        "instrument": {
+            "symbol": "AAPL"
+        },
+    })
+    self.assertIsNotNone(explicit)
+    assert explicit is not None
+    self.assertEqual(explicit["Ticker"], "AAPL")
+    self.assertEqual(explicit["Price"], 125.0)
+    self.assertEqual(explicit["Cost_Basis"], 1000.0)
+    self.assertEqual(explicit["Unrealized_PnL_Pct"], 25.0)
+
+    fallback = schwab_portfolio_fetcher.normalize_position({
+        "longQuantity": 20.0,
+        "shortQuantity": 0.0,
+        "averagePrice": 260.0,
+        "marketValue": 5000.0,
+        "currentDayProfitLoss": -40.0,
+        "instrument": {
+            "symbol": "SMH"
+        },
+    })
+    self.assertIsNotNone(fallback)
+    assert fallback is not None
+    self.assertEqual(fallback["Cost_Basis"], 5200.0)
+    self.assertEqual(fallback["Unrealized_PnL_Net"], -200.0)
+    self.assertAlmostEqual(fallback["Unrealized_PnL_Pct"], -3.85, places=2)
+
+  @patch("portfolios.yahoo_portfolio_fetcher.logger")
+  @patch("portfolios.schwab_portfolio_fetcher.logger")
+  @patch("portfolios.portfolio_processor.logger")
+  def test_schwab_fetcher_local_json_and_processor_compat(
+      self,
+      mock_proc_logger,
+      mock_schwab_logger,
+      mock_yahoo_logger,
+  ):
+    """Offline Schwab export generates TSVs consumable by portfolio_processor."""
+    acct_map = json.dumps({
+        "0001": "Charles Schwab : INDIVIDUAL -0001",
+        "0002": "Charles Schwab : ROTH_IRA -0002",
+    })
+    env_overrides = {
+        "PORTFOLIOS_DATA_DIR":
+            self.temp_dir,
+        "SCHWAB_ACCOUNT_NAMES":
+            acct_map,
+        "ACTIVE_TRADING_PORTFOLIOS": ("Charles Schwab : INDIVIDUAL -0001,"
+                                      "Charles Schwab : ROTH_IRA -0002"),
+    }
+    with patch.dict(os.environ, env_overrides):
+      with patch.object(
+          sys,
+          "argv",
+          [
+              "schwab_portfolio_fetcher.py",
+              "--local-json",
+              self.mock_schwab_json,
+          ],
+      ):
+        schwab_portfolio_fetcher.main()
+
+    ind_tsv = os.path.join(self.temp_dir, "tsvs",
+                           "charles_schwab__individual_0001.tsv")
+    roth_tsv = os.path.join(self.temp_dir, "tsvs",
+                            "charles_schwab__roth_ira_0002.tsv")
+    zero_tsv = os.path.join(self.temp_dir, "tsvs",
+                            "charles_schwab__cash_0003.tsv")
+    combined_active = os.path.join(self.temp_dir, "tsvs",
+                                   "_combined_active_portfolio.tsv")
+    summary_tsv = os.path.join(self.temp_dir, "portfolio_summary.tsv")
+
+    self.assertTrue(os.path.exists(ind_tsv))
+    self.assertTrue(os.path.exists(roth_tsv))
+    self.assertFalse(os.path.exists(zero_tsv))
+    self.assertTrue(os.path.exists(combined_active))
+    self.assertTrue(os.path.exists(summary_tsv))
+
+    ind_df = pd.read_csv(ind_tsv, sep="\t")
+    self.assertEqual(len(ind_df), 4)  # AAPL, NVDA, VTI, CASH
+    self.assertIn("CASH", ind_df["Ticker"].values)
+
+    comb_df = pd.read_csv(combined_active, sep="\t")
+    self.assertEqual(len(comb_df), 6)  # AAPL, NVDA, VTI, VUG, SMH, CASH
+    cash_row = comb_df[comb_df["Ticker"] == "CASH"].iloc[0]
+    self.assertAlmostEqual(float(cash_row["Current_Value"]), 1750.0, places=2)
+
+    # Confirm portfolio_processor enriches Schwab-exported TSV cleanly.
+    enriched = portfolio_processor.process_portfolio(ind_tsv)
+    self.assertFalse(enriched.empty)
+    self.assertIn("Portfolio_Weight_Pct", enriched.columns)
+    self.assertIn("Exit_Strategy", enriched.columns)
 
 
 if __name__ == '__main__':

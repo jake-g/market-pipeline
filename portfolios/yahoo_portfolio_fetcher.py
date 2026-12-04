@@ -19,7 +19,7 @@ if PROJECT_ROOT not in sys.path:
   sys.path.insert(0, PROJECT_ROOT)
 
 from pathlib import Path
-from typing import Dict, List, Optional
+from typing import Dict, List, Optional, Set
 from urllib.parse import parse_qs
 from urllib.parse import urlparse
 
@@ -50,6 +50,100 @@ def safe_portfolio_name(name: str) -> str:
   """
   safe = "".join(c for c in name if c.isalnum() or c in (" ", "_")).strip()
   return safe.replace(" ", "_").lower().rstrip("_")
+
+
+def prune_stale_portfolio_tsvs(
+    tsvs_dir: str,
+    written_files: Set[str],
+) -> List[str]:
+  """Removes closed or zero-value account TSVs not written in the latest run.
+
+  Preserves underscore-prefixed system/manual files (e.g. combined aggregates
+  and 401k historical TSVs) and example fixtures. No-op if ``written_files``
+  is empty so transient fetch errors never wipe existing snapshots.
+
+  Args:
+    tsvs_dir (str): Directory containing portfolio TSV exports.
+    written_files (Set[str]): Basenames (``*.tsv``) written by the current run.
+
+  Returns:
+    List[str]: Basenames of pruned TSV files.
+  """
+  if not written_files or not os.path.isdir(tsvs_dir):
+    return []
+
+  removed: List[str] = []
+  for existing_name in sorted(os.listdir(tsvs_dir)):
+    if not existing_name.endswith(".tsv"):
+      continue
+    if existing_name.startswith("_"):
+      continue
+    if "example" in existing_name.lower():
+      continue
+    if existing_name in written_files:
+      continue
+
+    stale_path = os.path.join(tsvs_dir, existing_name)
+    try:
+      os.remove(stale_path)
+      removed.append(existing_name)
+      logger.info("Removed closed/stale portfolio TSV: %s", stale_path)
+    except OSError as exc:
+      logger.warning(
+          "Could not remove stale portfolio TSV %s: %s",
+          stale_path,
+          exc,
+      )
+  return removed
+
+
+def save_combined_portfolio_tsv(
+    pos_dict: Dict[str, Dict[str, float]],
+    out_dir: str,
+    filename: str,
+) -> None:
+  """Aggregates cross-account ticker totals into a combined TSV file.
+
+  Args:
+    pos_dict: Mapping of ticker symbol to summed Quantity, Current_Value,
+      Unrealized_PnL_Net, and Day_Change_Net totals.
+    out_dir: Directory where the combined TSV file should be written.
+    filename: Output TSV filename (e.g. ``_combined_active_portfolio.tsv``).
+  """
+  if not pos_dict:
+    return
+  rows = []
+  for sym, data in pos_dict.items():
+    qty = data["Quantity"]
+    val = data["Current_Value"]
+    unr_net = data["Unrealized_PnL_Net"]
+    day_net = data["Day_Change_Net"]
+
+    avg_price = (val / abs(qty)) if qty != 0 else 0.0
+    cost_basis = val - unr_net
+    unr_pct = (unr_net / cost_basis * 100.0) if cost_basis > 0 else 0.0
+
+    prev_val = val - day_net
+    day_pct = (day_net / prev_val * 100.0) if prev_val > 0 else 0.0
+
+    rows.append({
+        "Ticker": sym,
+        "Price": round(avg_price, 2),
+        "Quantity": qty,
+        "Current_Value": val,
+        "Cost_Basis": cost_basis,
+        "Unrealized_PnL_Net": unr_net,
+        "Unrealized_PnL_Pct": round(unr_pct, 2),
+        "Day_Change_Net": day_net,
+        "Day_Change_Pct": round(day_pct, 2),
+    })
+
+  df = pd.DataFrame(rows)
+  df = df.sort_values(by="Current_Value", ascending=False).round(3)
+  path = os.path.join(out_dir, filename)
+  df.to_csv(path, sep="\t", index=False)
+  logger.info("Saved Combined Portfolio (%d unique tickers) to %s", len(df),
+              path)
 
 
 def parse_curl_command(curl_text: str) -> dict:
@@ -181,13 +275,13 @@ def save_credentials_to_env(
     headers: Optional[dict] = None,
 ) -> None:
   """Saves Yahoo Finance credentials to .env file and updates os.environ."""
-  active_line = None
+  preserved_lines: List[str] = []
+  yf_prefixes = ("YF_COOKIE=", "YF_CRUMB=", "YF_USER_ID=", "YF_HEADERS=")
   if os.path.exists(env_path):
     with open(env_path, "r", encoding="utf-8") as f:
       for line in f:
-        if line.startswith("ACTIVE_TRADING_PORTFOLIOS="):
-          active_line = line
-          break
+        if not line.startswith(yf_prefixes):
+          preserved_lines.append(line)
 
   try:
     with open(env_path, "w", encoding="utf-8") as f:
@@ -196,8 +290,8 @@ def save_credentials_to_env(
       f.write(f'YF_USER_ID="{user_id}"\n')
       if headers:
         f.write(f'YF_HEADERS=\'{json.dumps(headers)}\'\n')
-      if active_line:
-        f.write(active_line)
+      for line in preserved_lines:
+        f.write(line if line.endswith("\n") else f"{line}\n")
 
     logger.info("Successfully saved credentials to %s", env_path)
 
@@ -619,10 +713,9 @@ def main():
       data = fetch_yahoo_portfolios(cookie, crumb, user_id, custom_headers)
 
       # Diff against existing local portfolio.json (if present)
-      json_path = os.path.join(os.path.dirname(__file__), "portfolio.json")
-      if os.path.exists(json_path):
+      if os.path.exists(json_cache_path):
         try:
-          with open(json_path, 'r', encoding="utf-8") as f:
+          with open(json_cache_path, 'r', encoding="utf-8") as f:
             old_data = json.load(f)
 
           old_portfolios = old_data.get("finance",
@@ -632,10 +725,12 @@ def main():
                                     {}).get("result",
                                             [{}])[0].get("portfolios", [])
 
-          old_map = {
-              p.get("pfName", p.get("name", "Unknown")): p
-              for p in old_portfolios
-          }
+          def _pf_key(item: dict) -> str:
+            return str(
+                item.get("pfId") or item.get("id") or
+                item.get("pfName", item.get("name", "Unknown")))
+
+          old_map = {_pf_key(p): p for p in old_portfolios}
 
           live_quotes = {}
           for np_item in new_portfolios:
@@ -652,6 +747,7 @@ def main():
           logger.info("========== Live vs Local Cache Sync Check ==========")
           for p in new_portfolios:
             name = p.get("pfName", p.get("name", "Unknown"))
+            p_key = _pf_key(p)
             la = p.get("linkedAccount") or {}
             status = la.get("status") or {}
             new_sync = la.get("lastSynchronizedAt") or p.get("lastUpdated", 0)
@@ -662,8 +758,8 @@ def main():
                   name,
                   status.get("actionToRefresh", "REFRESH"),
               )
-            if name in old_map:
-              old_p = old_map[name]
+            if p_key in old_map:
+              old_p = old_map[p_key]
               old_la = old_p.get("linkedAccount") or {}
               old_sync = old_la.get("lastSynchronizedAt") or old_p.get(
                   "lastUpdated", 0)
@@ -732,7 +828,8 @@ def main():
         meta_report_rows = []
         combined_positions = {}
         combined_active_positions = {}
-        seen_safe_names: set = set()
+        seen_safe_names: Set[str] = set()
+        written_tsv_files: Set[str] = set()
 
         # Parse Active config from env; normalise with the SAME helper used
         # for TSV filenames so matching is exact.
@@ -893,9 +990,13 @@ def main():
                 "Daily_Gain_Pct": p.get("dailyPercentGain", 0)
             })
 
-            output_file = os.path.join(out_dir, f"{safe_name}.tsv")
+            output_filename = f"{safe_name}.tsv"
+            output_file = os.path.join(out_dir, output_filename)
             df.to_csv(output_file, sep="\t", index=False)
+            written_tsv_files.add(output_filename)
             logger.info("Saved %s positions to %s", len(df), output_file)
+
+        prune_stale_portfolio_tsvs(out_dir, written_tsv_files)
 
         # Write out Meta Summary report
         if meta_report_rows:
@@ -906,46 +1007,10 @@ def main():
           meta_df.to_csv(meta_path, sep="\t", index=False)
           logger.info("Saved Meta Report to %s", meta_path)
 
-        # Helper for saving combined TSVs locally
-        def _save_combined(pos_dict, filename):
-          if not pos_dict:
-            return
-          rows = []
-          for sym, data in pos_dict.items():
-            qty = data["Quantity"]
-            val = data["Current_Value"]
-            unr_net = data["Unrealized_PnL_Net"]
-            day_net = data["Day_Change_Net"]
-
-            avg_price = (val / qty) if qty > 0 else 0
-            cost_basis = val - unr_net
-            unr_pct = (unr_net / cost_basis * 100) if cost_basis > 0 else 0
-
-            prev_val = val - day_net
-            day_pct = (day_net / prev_val * 100) if prev_val > 0 else 0
-
-            rows.append({
-                "Ticker": sym,
-                "Price": round(avg_price, 2),
-                "Quantity": qty,
-                "Current_Value": val,
-                "Cost_Basis": cost_basis,
-                "Unrealized_PnL_Net": unr_net,
-                "Unrealized_PnL_Pct": round(unr_pct, 2),
-                "Day_Change_Net": day_net,
-                "Day_Change_Pct": round(day_pct, 2)
-            })
-
-          df = pd.DataFrame(rows)
-          df = df.sort_values(by="Current_Value", ascending=False).round(3)
-          path = os.path.join(out_dir, filename)
-          df.to_csv(path, sep="\t", index=False)
-          logger.info("Saved Combined Portfolio (%d unique tickers) to %s",
-                      len(df), path)
-
-        _save_combined(combined_positions, "_combined_portfolio.tsv")
-        _save_combined(combined_active_positions,
-                       "_combined_active_portfolio.tsv")
+        save_combined_portfolio_tsv(combined_positions, out_dir,
+                                    "_combined_portfolio.tsv")
+        save_combined_portfolio_tsv(combined_active_positions, out_dir,
+                                    "_combined_active_portfolio.tsv")
 
       except (IndexError, KeyError) as e:
         logger.error(

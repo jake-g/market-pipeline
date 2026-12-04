@@ -89,6 +89,6 @@ This generates `REPORT.md` in the current folder, embedding aggregate metrics, v
 
 While Yahoo Finance acts as a free aggregator for external accounts (like Vanguard and Schwab), it is bound by fragile DOM updates and rate limits. If you wish to build a more robust integration in the future, consider:
 
-1. **Charles Schwab Developer API**: Official and reliable. Provides real-time positions for Schwab-held assets, but requires a formal OAuth app setup. External/linked accounts are not returned.
+1. **Charles Schwab Developer API** *(Migration In Progress — see [SCHWAB_API.md](../apis/schwab/SCHWAB_API.md) and [`schwab_portfolio_fetcher.py`](schwab_portfolio_fetcher.py))*: Official, free (`$0`), and reliable. Provides real-time positions and balances for Schwab-held assets via OAuth 2.0 (with a 7-day refresh token cycle). External/non-Schwab accounts are not returned.
 2. **Plaid Developer API**: The industry standard for aggregation. Connects natively to almost all brokerages uniformly, but requires hosting a Plaid-Link frontend UI to generate the access tokens.
 3. **Browser Automation**: Manual CSV exports via Selenium/Playwright (e.g. logging into Schwab normally), though this is highly susceptible to 2FA restrictions and UI changes.
