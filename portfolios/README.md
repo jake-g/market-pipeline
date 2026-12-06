@@ -31,9 +31,9 @@ pip install curl_cffi
 2. Ensure you are **logged in** to your Yahoo account.
 3. Open **Developer Tools** (`Cmd+Option+I` on Mac or `F12` on Windows), or right-click anywhere on the page and select **Inspect**.
 4. Go to the **Network** tab in Developer Tools.
-5. In the top-left filter box, type `portfolio`.
-6. Refresh the page (`Cmd+R` or `Ctrl+R`). Look for a network request named something like `portfolio?formatted=true...` and click on it.
-7. Right-click on the request, select **Copy**, and then select **Copy as cURL**.
+5. In the top-left filter box, type `portfolio?`.
+6. Refresh the page (`Cmd+R` or `Ctrl+R`). Look for the `portfolio?formatted=true...` request and click it.
+7. Right-click that request, select **Copy**, and then select **Copy as cURL**.
 
 ## Automatic Inline Credential Recovery
 
@@ -85,10 +85,23 @@ This generates `REPORT.md` in the current folder, embedding aggregate metrics, v
 
 ---
 
-# Alternative Portfolio Fetching Approaches
+# Portfolio Fetching Architecture
 
-While Yahoo Finance acts as a free aggregator for external accounts (like Vanguard and Schwab), it is bound by fragile DOM updates and rate limits. If you wish to build a more robust integration in the future, consider:
+Portfolio data stays private (gitignored from public GitHub, synced only to `.private_git`), so `make portfolio` uses **Charles Schwab Hybrid Mode** automatically whenever `portfolios/.schwab_tokens.json` exists:
 
-1. **Charles Schwab Developer API** *(Migration In Progress — see [SCHWAB_API.md](../apis/schwab/SCHWAB_API.md) and [`schwab_portfolio_fetcher.py`](schwab_portfolio_fetcher.py))*: Official, free (`$0`), and reliable. Provides real-time positions and balances for Schwab-held assets via OAuth 2.0 (with a 7-day refresh token cycle). External/non-Schwab accounts are not returned.
-2. **Plaid Developer API**: The industry standard for aggregation. Connects natively to almost all brokerages uniformly, but requires hosting a Plaid-Link frontend UI to generate the access tokens.
-3. **Browser Automation**: Manual CSV exports via Selenium/Playwright (e.g. logging into Schwab normally), though this is highly susceptible to 2FA restrictions and UI changes.
+* **Charles Schwab Trader API** ([SCHWAB_API.md](../apis/schwab/SCHWAB_API.md), [`schwab_portfolio_fetcher.py`](schwab_portfolio_fetcher.py)): Official, free (`$0`), real-time positions and balances for authorized Schwab brokerage accounts (Individual, IRA, Schwab HSBA). Re-authorize weekly via `make schwab-auth` (7-day refresh token) and verify via `make schwab-check-auth`. Off-hours `currentDayProfitLoss` resets are automatically detected and recovered via Level 1 quotes.
+* **Yahoo Finance Aggregator** (`yahoo_portfolio_fetcher.py`): Retained automatically in `make portfolio` for external non-Schwab accounts (e.g., Vanguard, Wealthfront, Coinbase, external HSAs) and corporate equity-award plans. Linking an external account inside Schwab's "External Accounts" UI uses a separate UI-only aggregator and does not expose it to `/trader/v1/accounts` (only Schwab-custodied accounts, including ACATS transfers, appear in the API).
+* **Credentials and Privacy:** `portfolios/.env`, `portfolios/.schwab_tokens.json`, and `portfolios/yahoo_auth_curl.txt` are excluded from both public `.git` and `.private_git` (`make private-add`, per Schwab Section 9.2).
+
+```bash
+# Weekly Schwab OAuth login (7-day refresh token)
+make schwab-auth
+
+# Primary pipeline (Yahoo external accounts + live Schwab overlay)
+make portfolio
+
+# Offline cache mode (no live network fetches)
+make portfolio-offline
+```
+
+*(For manual one-off runs, invoke `venv/bin/python3 -m portfolios.yahoo_portfolio_fetcher` or `venv/bin/python3 -m portfolios.schwab_portfolio_fetcher --prune-stale` directly.)*

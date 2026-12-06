@@ -377,15 +377,16 @@ def update_yahoo_credentials(env_path: str) -> bool:
     print("\n" + "=" * 72)
     print("🔐 Yahoo Finance Auth Expired or Missing")
     print("=" * 72)
-    print("1. In browser DevTools Network tab, filter for 'portfolio'")
-    print("2. Right-click the portfolio request -> Copy -> Copy as cURL")
-    print(f"3. Paste into: {CURL_AUTH_FILE}")
+    print("1. Sign in at https://finance.yahoo.com/portfolios")
+    print("2. In DevTools Network tab, filter for: portfolio?")
+    print("3. Refresh, right-click portfolio?... -> Copy -> Copy as cURL")
+    print(f"4. Paste into: {CURL_AUTH_FILE}")
     print("=" * 72)
     try:
       entry = input(
           "Press Enter once saved to file (or paste cURL directly here): "
       ).strip()
-      if entry.startswith("curl") or "portfolio" in entry:
+      if entry.startswith("curl") or "crumb=" in entry or "portfolio" in entry:
         lines = [entry]
         while select.select([sys.stdin], [], [], 0.4)[0]:
           line = sys.stdin.readline()
@@ -459,9 +460,9 @@ def verify_yahoo_auth(cookie: str,
       logger.error("Yahoo Auth Failed - HTTP %d. Credentials likely stale.",
                    r.status_code)
       logger.error("To update credentials:")
-      logger.error(
-          "  1. In browser DevTools (Network tab), filter for: 'portfolio'")
-      logger.error("  2. Right-click the 'portfolio' request -> Copy as cURL")
+      logger.error("  1. Sign in at finance.yahoo.com/portfolios, open "
+                   "DevTools Network tab, and filter for: 'portfolio?'")
+      logger.error("  2. Refresh; right-click 'portfolio?...' -> Copy as cURL")
       logger.error("  3. Paste into: %s", CURL_AUTH_FILE)
       logger.error("  4. Run 'make yahoo-creds' to update them.")
       return False
@@ -632,9 +633,9 @@ def main():
       logger.error("❌ Yahoo Finance Auth Expired or Invalid")
       logger.error("To update credentials:")
 
-    logger.error(
-        "  1. In browser DevTools (Network tab), filter for: 'portfolio'")
-    logger.error("  2. Right-click the 'portfolio' request -> Copy as cURL")
+    logger.error("  1. Sign in at finance.yahoo.com/portfolios, open "
+                 "DevTools Network tab, and filter for: 'portfolio?'")
+    logger.error("  2. Refresh; right-click 'portfolio?...' -> Copy as cURL")
     logger.error("  3. Paste into: %s", CURL_AUTH_FILE)
     logger.error("  4. Run 'make yahoo-creds' to update them.")
 

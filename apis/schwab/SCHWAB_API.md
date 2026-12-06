@@ -126,68 +126,67 @@ Summary of the **Schwab Trader API Developer Program Agreement (May 2023)** gove
 
 ---
 
-## 5. Account Coverage and Phased Rollout
+## 5. Account Coverage, Hybrid Mode, and Yahoo Replacement Matrix
 
-* **Fully Supported:** Self-directed Schwab Individual taxable brokerage accounts, Roth IRAs, and Traditional IRAs.
-* **Verify on First Live Dump:** Employer-custodied Health Savings Brokerage Accounts (HSBA) and corporate Equity Award / Performance Plan accounts are sometimes excluded from `/trader/v1/accounts`.
-* **Never Returned:** External non-Schwab institutions (employer 401(k) at another custodian, Wealthfront, Coinbase, external HSAs).
-* **Cutover Modes:**
-  * *Full Schwab cutover:* Run `schwab_portfolio_fetcher.py --prune-stale`.
-  * *Hybrid mode (Schwab active + Yahoo external):* Run Yahoo first, then overlay live Schwab account TSVs with `--skip-summary`.
+### Portfolio Account Coverage (Verified Live 2026-12-06)
+* **Returned Live by Schwab `/trader/v1/accounts`:** Self-directed Schwab Individual taxable brokerage accounts, Roth/Traditional IRAs, and Schwab Health Savings Brokerage Accounts (HSBA) — verified with `0.00%` cost-basis drift against Yahoo and real-time fills/DRIPs.
+* **Not Returned by Schwab API (Kept via Yahoo in Hybrid Mode):** Corporate Equity Award / Performance Plan accounts and external non-Schwab institutions (e.g., Vanguard, Wealthfront, Coinbase, external HSAs).
+  * *Note on Schwab "External Accounts":* Linking a non-Schwab account (such as Vanguard) inside Schwab's retail web/mobile app uses a separate UI-only aggregator and does **not** expose it via `/trader/v1/accounts` (which reads strictly from Schwab-custodied brokerage accounts authorized on the OAuth consent screen — an external account would only appear if transferred into Schwab custody via ACATS).
+* **Off-Hours Day P&L Reset Guard:** During weekend/overnight batch maintenance, Schwab's Trader API can return corrupt `currentDayProfitLoss == -costBasis` values. `portfolios/schwab_portfolio_fetcher.py` automatically detects this anomaly and falls back to batch `/marketdata/v1/quotes` `netChange` (or `instrument.netChange` offline).
+* **Pipeline Mode (`portfolios/run_portfolio_pipeline.sh`):**
+  * *Primary (`make portfolio`):* Runs Yahoo first (falling back to cached `portfolio.json` if Yahoo fails), then automatically overlays live Schwab TSVs with `--merge-summary` whenever `portfolios/.schwab_tokens.json` exists, rebuilding unified `portfolio_summary.tsv`, `_combined_portfolio.tsv`, and `_combined_active_portfolio.tsv`.
+  * *Direct CLI overrides (outside `Makefile`):* Run `venv/bin/python3 -m portfolios.schwab_portfolio_fetcher --prune-stale` for Schwab-only cutover, or `venv/bin/python3 -m portfolios.yahoo_portfolio_fetcher` for legacy Yahoo-only runs.
+
+### Market Data Replacement Matrix
+
+> See [YAHOO_TO_SCHWAB_MIGRATION.md](YAHOO_TO_SCHWAB_MIGRATION.md) for the full ticker, metric, and portfolio parity breakdown.
+
+| Data Surface | Schwab API Parity | Can Replace Yahoo? | Key Caveats |
+| :--- | :--- | :--- | :--- |
+| **Schwab Brokerage Portfolios** | Exact cost basis, fresher fills than Yodlee | **Yes (Hybrid Mode)** | Keep Yahoo for external accounts and corporate equity plans. |
+| **Daily OHLCV and Live Quotes** | `0.000%` latest close diff over 20y (`schwab_client.py` translates `^TNX`, `^GSPC`, `CL=F`) | **Local/Private Only** | Section 9.4.2 prohibits pushing Schwab data to public `market_data/`; split-only history; no spot crypto (`BTC-USD`). |
+| **Equity Fundamentals** (`fundamentals.tsv`) | 56 trailing fields on US equities | **Partial (Local Only)** | Missing `forwardPE`; ETF/fund ratios reflect total trust AUM and omit `netExpenseRatio` and `yield`. |
+| **Quarterly Financials** (`financials_quarterly.tsv`) | Not offered | **No** | Keep Yahoo, Alpha Vantage, or SEC EDGAR XBRL. |
+| **Earnings Calendar and Surprises** (`earnings.tsv`) | Not offered (`lastEarningsDate` only) | **No** | Keep Yahoo Finance. |
+| **News Feeds** (`news.tsv`) | Not offered | **No** | Keep Google News RSS and Yahoo RSS. |
 
 ---
 
-## 6. Quick Start Example and CLI Reference
+## 6. Quick Start and CLI Reference
 
-### CLI Commands (`portfolios/schwab_portfolio_fetcher.py`)
+### Makefile and CLI Commands
 
 ```bash
+# Weekly OAuth 2.0 browser authorization (7-day refresh token)
+make schwab-auth
+
+# Verify refresh token TTL and API connectivity
+make schwab-check-auth
+
+# Primary portfolio pipeline (Yahoo external accounts + live Schwab overlay)
+make portfolio
+
 # Offline smoke test using sanitized fixture (no credentials required)
 PORTFOLIOS_DATA_DIR=/tmp/schwab_smoke \
   venv/bin/python3 -m portfolios.schwab_portfolio_fetcher \
   --local-json portfolios/schwab_portfolio_example.json
 
-# First-time or weekly OAuth 2.0 browser authorization
-venv/bin/python3 -m portfolios.schwab_portfolio_fetcher --auth
-
-# Check 7-day refresh token remaining hours and API connectivity
-venv/bin/python3 -m portfolios.schwab_portfolio_fetcher --check-auth
-
 # Dump raw Schwab accounts JSON without modifying portfolios/tsvs/
 venv/bin/python3 -m portfolios.schwab_portfolio_fetcher --dump --force
-
-# Live fetch and export TSVs (bypasses 1-hour cache)
-venv/bin/python3 -m portfolios.schwab_portfolio_fetcher --force
 ```
 
-### Minimal Python Snippet (Accounts and Local Quote)
+### Reusable Python Client (`schwab_client.py`)
 
 ```python
-import requests
+from schwab_client import SchwabClient
 
-ACCESS_TOKEN = "YOUR_OAUTH_BEARER_TOKEN"
-HEADERS = {
-    "Authorization": f"Bearer {ACCESS_TOKEN}",
-    "Accept": "application/json",
-}
+client = SchwabClient.from_env()  # loads portfolios/.env and auto-refreshes OAuth
 
-# 1. Fetch brokerage positions
-acct_resp = requests.get(
-    "https://api.schwabapi.com/trader/v1/accounts",
-    headers=HEADERS,
-    params={"fields": "positions"},
-    timeout=30,
-)
-acct_resp.raise_for_status()
-accounts = acct_resp.json()
+# 1. Brokerage accounts, positions, and recent transactions
+accounts = client.get_accounts(include_positions=True)
 
-# 2. Fetch private/local real-time quotes (do not redistribute publicly)
-quote_resp = requests.get(
-    "https://api.schwabapi.com/marketdata/v1/quotes",
-    headers=HEADERS,
-    params={"symbols": "VTI,VUG"},
-    timeout=30,
-)
-quote_resp.raise_for_status()
-quotes = quote_resp.json()
+# 2. Private/local real-time quotes, candles, and option chains (never push to market_data/)
+quotes = client.get_quotes(["AAPL", "VTI", "^GSPC", "^TNX", "CL=F"])
+candles_df = client.get_price_history("VTI", period_type="year", period=1)
+chain = client.get_option_chain("AAPL", contract_type="CALL", strike_count=10)
 ```

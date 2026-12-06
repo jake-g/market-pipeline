@@ -31,12 +31,24 @@ Pipeline for fetching, backfilling, and analyzing financial data (Prices, News, 
 ## Data Sources
 
 ### APIs
-- **[Yahoo Finance (`yfinance`)](https://pypi.org/project/yfinance/)**: Historical OHLCV options and pricing data.
+- **[Yahoo Finance (`yfinance`)](https://pypi.org/project/yfinance/)**: Public historical OHLCV prices, fundamentals, quarterly financials, and earnings surprises stored in `market_data/`.
+- **[Charles Schwab Developer API](apis/schwab/SCHWAB_API.md)**: Private portfolio ingestion (`portfolios/`, default hybrid mode via `make portfolio`) and private/local real-time Level 1 quotes, options chains, and ad-hoc report queries via [`schwab_client.py`](schwab_client.py).
 - **[FRED (Federal Reserve Economic Data)](https://fred.stlouisfed.org/)**: Macroeconomic indicators (GDP, CPI, Interest Rates).
 - **[SEC Edgar (`sec-edgar-downloader`)](https://pypi.org/project/sec-edgar-downloader/)**: Form 4 extraction for insider trading data.
 - **[Alpha Vantage](https://www.alphavantage.co/)**: Highly enriched historical news and sentiment scoring.
 - **[Benzinga / Google News]**: RSS feeds used for real-time news aggregation.
 - **[AISStream](https://aisstream.io/)**: WebSocket API for real-time global maritime vessel tracking.
+
+### Data Source Routing and Compliance
+`make fetch` pushes `market_data/` to public GitHub (`origin main`), so providers follow strict public-vs-private boundaries:
+
+| Destination | Primary Source | Compliance and Scope |
+|---|---|---|
+| **Public `market_data/` (`market_fetcher.py`)** | Yahoo Finance, FRED, SEC EDGAR, Alpha Vantage, Google News RSS, Polymarket, VoteHub, AISStream | Never write raw Schwab `/marketdata/v1` outputs into `market_data/` (Schwab Section 9.4.2 prohibits redistribution). |
+| **Private Reports and Live Queries** (`reports/`, intraday checks, options) | Charles Schwab ([`schwab_client.py`](schwab_client.py)) | Real-time Level 1 quotes, bid/ask/mark, and option chains with Greeks. Keep Yahoo/public feeds for spot crypto (`BTC-USD`, `ETH-USD`, `SOL-USD`), `forwardPE`, quarterly financials, ETF expense ratios, and earnings surprises. |
+| **Private Portfolios** (`portfolios/`, `.private_git` only) | Schwab Hybrid Mode (`make portfolio`) | Schwab Trader API covers authorized Schwab brokerage accounts; Yahoo covers external non-Schwab accounts and corporate equity plans. |
+
+See [`apis/schwab/SCHWAB_API.md`](apis/schwab/SCHWAB_API.md) and [`apis/schwab/YAHOO_TO_SCHWAB_MIGRATION.md`](apis/schwab/YAHOO_TO_SCHWAB_MIGRATION.md) for setup, symbol mapping (`^TNX -> $TNX * 0.1`), and parity details.
 
 ### Datasets
 - **FNSPID**: Financial News and Stock Price Integration Dataset
@@ -170,11 +182,13 @@ The primary human-readable visualization UI providing fast, interactive analytic
 
 | Directory | Purpose |
 |---|---|
-| `market_data/` | Global output directory for fetched TSVs, metrics, and localized HTML dashboard views. |
-| `portfolios/` | Target CSVs outlining account holdings. Automatically enriched with technicals during pipeline runs. |
-| `reports/` | Individual markdown reports and specialized quantitative analysis scripts (e.g. `03-02_*`, `nvda_earnings`). |
+| `apis/` | API provider reference guides and integration documentation (Markdown only). |
+| `market_data/` | Public output directory for fetched TSVs, metrics, and static dashboard data. |
+| `portfolios/` | Private portfolio fetchers (Schwab Hybrid + Yahoo), metrics processor, and gitignored account TSVs. |
+| `reports/` | Individual markdown reports and specialized quantitative analysis scripts (prefer `SchwabClient` for private real-time quotes/options). |
 | `deploy/` | Systemd service files and dedicated deployment instructions for headless operation. |
 | `backfill/` | Standalone modules to retroactively repair historical news and fundamentals. |
+| `scratch/` / `old/` *(gitignored)* | One-off scripts, parity validators, experiments, and archived legacy prototypes — keep tracked directories restricted to long-term code, tests, and docs. |
 
 ### Data Structure (`market_data/`)
 Organized generically by **Ticker** and **Topic**. View `DATA_SCHEMA.md` for detailed column specs.
@@ -236,16 +250,26 @@ Edit `config.py` to modify:
 
 ## Development Notes
 
-This project follows the **Google Python Style Guide** (2-space indent, strict typing).
+This project follows the **Google Python Style Guide** (2-space indentation, 80-character line limit, alphabetically sorted Google imports, full type hints, Google-style docstrings, and `logging` rather than `print()`). Always run Python and tooling via `venv/bin/python3` and `venv/bin/pre-commit`.
 
-Set up your own `.env` file with your Alpha Vantage API key and other settings, see `.env.example`.
+### Repository Hygiene and Secrets
+- **Long-term files only in tracked dirs:** Place one-off scripts, parity tools, and prototypes in gitignored `scratch/` or `old/`.
+- **Never commit credentials or personal account data:** Keep `.env`, `portfolios/.env`, `portfolios/.schwab_tokens.json`, `portfolios/yahoo_auth_curl.txt`, and raw portfolio outputs out of public `.git`, and keep credentials/tokens excluded from `.private_git` (`make private-add`, per Schwab Section 9.2). Never place personal account numbers, balances, or holdings in tracked docs.
+
+Set up your own `.env` file with your API keys and settings (see `.env.example`).
 
 ```bash
-# Run all style, type, and lint checks (yapf, isort, mypy, pylint)
-make format
+# Fast unit tests and pre-commit checks (yapf, isort, mypy, pylint)
+make test-unit
+venv/bin/pre-commit run --all-files
 
-# Run full test suite
+# Full formatting and integration suite
+make format
 make test
+
+# Schwab OAuth lifecycle (refresh token expires every 7 days)
+make schwab-auth
+make schwab-check-auth
 ```
 
 Install `pre-commit` hooks locally to auto-enforce these rules before every commit:
