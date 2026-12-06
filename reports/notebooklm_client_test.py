@@ -74,24 +74,17 @@ class TestMarketNewsClientPruning(unittest.TestCase):
     ]
     self.mock_sources_api.list.return_value = mock_sources
 
-    # We have 7 sources. If threshold = 5, we prune max(10, 7 - 5 + 2) = 4 sources.
-    # Since we have 5 prune candidates, it should delete the top 4 candidates:
-    # 1. d1 (daily, oldest)
-    # 2. d2 (daily, newer)
-    # 3. w1 (weekly)
-    # 4. u1 (unknown, oldest)
-    # While keeping: m1 (monthly), y1 (yearly), u2 (unknown, newer)
+    # We have 7 sources. If threshold = 5, we prune 7 - 5 + 2 = 4 sources.
+    # Older unknown/custom sources (u1, u2) are retired first, followed by
+    # oldest daily/weekly (d1, d2), while keeping m1 (monthly) and y1 (yearly).
     asyncio.run(self.client._prune_sources_if_needed(threshold=5))
 
-    deleted_ids = [
-        call.args[1] for call in self.mock_sources_api.delete.call_args_list
-    ]
+    deleted_ids = list(self.mock_sources_api.delete_many.call_args.args[1])
 
     self.assertEqual(len(deleted_ids), 4)
-    self.assertEqual(deleted_ids[0], "d1")
-    self.assertEqual(deleted_ids[1], "d2")
-    self.assertEqual(deleted_ids[2], "w1")
-    self.assertEqual(deleted_ids[3], "u1")
+    self.assertEqual(deleted_ids, ["u1", "u2", "d1", "d2"])
+    self.assertNotIn("m1", deleted_ids)
+    self.assertNotIn("y1", deleted_ids)
 
   def test_prune_uses_title_date_when_created_at_missing(self):
     """Server list order is newest-first and created_at is often None.
@@ -111,11 +104,27 @@ class TestMarketNewsClientPruning(unittest.TestCase):
     # 5 sources, threshold 4 => prune 5-4+2 = 3 oldest dailies.
     asyncio.run(self.client._prune_sources_if_needed(threshold=4))
 
-    deleted_ids = [
-        call.args[1] for call in self.mock_sources_api.delete.call_args_list
-    ]
+    deleted_ids = list(self.mock_sources_api.delete_many.call_args.args[1])
     self.assertEqual(deleted_ids, ["old", "pdf", "mid"])
     self.assertNotIn("new", deleted_ids)
+
+  def test_prune_protects_core_living_reports(self):
+    """Core Macro/Political/Shipping/Portfolio PDFs must never be pruned."""
+    mock_sources = [
+        MockSource("c1", "MACRO_REPORT.pdf", None),
+        MockSource("c2", "PORTFOLIO_REPORT.pdf", None),
+        MockSource("c3", "SHIPPING_REPORT.pdf", None),
+        MockSource("c4", "POLITICAL_REPORT.pdf", None),
+        MockSource("d1", "2026-09-24 Daily Market Feed", None),
+        MockSource("u1", "July Custom Strategy.pdf", None),
+    ]
+    self.mock_sources_api.list.return_value = mock_sources
+
+    asyncio.run(self.client._prune_sources_if_needed(threshold=5))
+    deleted_ids = list(self.mock_sources_api.delete_many.call_args.args[1])
+    self.assertEqual(deleted_ids, ["u1", "d1"])
+    for cid in ("c1", "c2", "c3", "c4"):
+      self.assertNotIn(cid, deleted_ids)
 
 
 class TestStudioStubHandling(unittest.TestCase):
@@ -306,6 +315,82 @@ class TestQuantBriefAndMovers(unittest.TestCase):
     self.assertIn("CRWD -9.00%", brief)
     self.assertNotIn("FAGOX", brief)
     self.assertNotIn("MUZ", brief)
+
+
+class TestOverhaulHelpers(unittest.TestCase):
+  """Covers Phase 1-3 correctness, dedupe, holiday, and deep-fetch fixes."""
+
+  def test_nyse_holiday_detection(self):
+    from reports.generate_periodic_reports import is_nyse_holiday
+
+    # Thanksgiving 2026 (4th Thu Nov = Nov 26), Good Friday 2026 (Apr 3)
+    self.assertTrue(is_nyse_holiday(datetime.date(2026, 11, 26)))
+    self.assertTrue(is_nyse_holiday(datetime.date(2026, 4, 3)))
+    self.assertTrue(is_nyse_holiday(datetime.date(2026, 7, 3)))  # Jul 4 Sat
+    self.assertFalse(is_nyse_holiday(datetime.date(2026, 12, 4)))
+
+  def test_headline_signature_and_redirect_filter(self):
+    from reports.report_utils import _headline_signature
+    from reports.report_utils import _is_google_redirect_url
+    s1 = _headline_signature("Nvidia surges 5% on AI demand - Bloomberg")
+    s2 = _headline_signature("Nvidia surges 5% on AI demand | Reuters")
+    self.assertEqual(s1, s2)
+    self.assertTrue(
+        _is_google_redirect_url("https://news.google.com/rss/articles/CBMi" +
+                                "A" * 100))
+    self.assertFalse(
+        _is_google_redirect_url("https://www.reuters.com/markets/nvda"))
+
+  def test_select_deep_fetch_urls_filters_spam_and_balances(self):
+    import pandas as pd
+
+    from reports.notebooklm_report import _select_deep_fetch_urls
+    df = pd.DataFrame([
+        {
+            "Headline": "Harbor Freight Black Friday coupon",
+            "URL": "https://spam.example.com/1",
+            "Source_Label": "Retail",
+            "Sentiment": 0.99,
+        },
+        {
+            "Headline": "NVDA guides lower on export curbs",
+            "URL": "https://news.example.com/nvda",
+            "Source_Label": "NVDA (Semis)",
+            "Sentiment": -0.85,
+        },
+        {
+            "Headline": "Fed signals rate hold",
+            "URL": "https://news.example.com/fed",
+            "Source_Label": "Topic: Federal Reserve",
+            "Sentiment": 0.40,
+        },
+    ])
+    urls = _select_deep_fetch_urls(df, ("NVDA",), limit=5)
+    self.assertNotIn("https://spam.example.com/1", urls)
+    self.assertEqual(urls[0], "https://news.example.com/nvda")
+    self.assertIn("https://news.example.com/fed", urls)
+
+  def test_collect_historical_reports_uses_filename_dates(self):
+    from reports.notebooklm_report import _collect_historical_reports
+    with tempfile.TemporaryDirectory() as tmp:
+      news_dir = os.path.join(tmp, "news")
+      os.makedirs(news_dir, exist_ok=True)
+      for name in ("11-28_WEEKLY_REPORT.md", "12-01_DAILY_REPORT.md",
+                   "12-02_DAILY_REPORT.md", "11-10_DAILY_REPORT.md"):
+        with open(os.path.join(news_dir, name), "w", encoding="utf-8") as f:
+          f.write("# Report\n")
+      picked = [
+          fn for _, fn in _collect_historical_reports(
+              mode="weekly",
+              reports_dir=tmp,
+              target_start=datetime.datetime(2026, 11, 29),
+              target_end=datetime.datetime(2026, 12, 5),
+          )
+      ]
+      self.assertIn("11-28_WEEKLY_REPORT.md", picked)
+      self.assertIn("12-01_DAILY_REPORT.md", picked)
+      self.assertIn("12-02_DAILY_REPORT.md", picked)
+      self.assertNotIn("11-10_DAILY_REPORT.md", picked)
 
 
 if __name__ == "__main__":

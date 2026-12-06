@@ -21316,8 +21316,8 @@
         "type": "file",
         "name": "schwab_portfolio_fetcher.py",
         "path": "portfolios/schwab_portfolio_fetcher.py",
-        "size": 27744,
-        "lines": 738
+        "size": 27946,
+        "lines": 747
       },
       {
         "type": "file",
@@ -23832,6 +23832,20 @@
           },
           {
             "type": "file",
+            "name": "12-04_DAILY_REPORT.md",
+            "path": "reports/news/12-04_DAILY_REPORT.md",
+            "size": 21778,
+            "lines": 226
+          },
+          {
+            "type": "file",
+            "name": "12-05_WEEKLY_REPORT.md",
+            "path": "reports/news/12-05_WEEKLY_REPORT.md",
+            "size": 17920,
+            "lines": 141
+          },
+          {
+            "type": "file",
             "name": "2018_YEARLY_REPORT.md",
             "path": "reports/news/2018_YEARLY_REPORT.md",
             "size": 6865,
@@ -23955,36 +23969,36 @@
         "type": "file",
         "name": "generate_periodic_reports.py",
         "path": "reports/generate_periodic_reports.py",
-        "size": 11280,
-        "lines": 304
+        "size": 14092,
+        "lines": 378
       },
       {
         "type": "file",
         "name": "notebooklm_client.py",
         "path": "reports/notebooklm_client.py",
-        "size": 27307,
-        "lines": 704
+        "size": 33181,
+        "lines": 834
       },
       {
         "type": "file",
         "name": "notebooklm_client_test.py",
         "path": "reports/notebooklm_client_test.py",
-        "size": 12476,
-        "lines": 312
+        "size": 16331,
+        "lines": 397
       },
       {
         "type": "file",
         "name": "notebooklm_report.py",
         "path": "reports/notebooklm_report.py",
-        "size": 65515,
-        "lines": 1401
+        "size": 82312,
+        "lines": 1825
       },
       {
         "type": "file",
         "name": "report_utils.py",
         "path": "reports/report_utils.py",
-        "size": 115795,
-        "lines": 3305
+        "size": 116855,
+        "lines": 3355
       },
       {
         "type": "file",
@@ -24013,8 +24027,8 @@
     "type": "file",
     "name": "market_fetcher.py",
     "path": "market_fetcher.py",
-    "size": 105933,
-    "lines": 2845
+    "size": 105983,
+    "lines": 2847
   },
   {
     "type": "file",
@@ -24041,8 +24055,8 @@
     "type": "file",
     "name": "schwab_client.py",
     "path": "schwab_client.py",
-    "size": 22836,
-    "lines": 656
+    "size": 22885,
+    "lines": 658
   },
   {
     "type": "file",
