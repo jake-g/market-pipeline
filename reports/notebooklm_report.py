@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 import argparse
 import asyncio
+from contextlib import AsyncExitStack
 from datetime import datetime
 from datetime import timedelta
 import glob
@@ -46,6 +47,43 @@ PRIORITY_WATCHLIST = ("NVDA", "TSM", "AMD", "AVGO", "MRVL", "MU", "ANET",
                       "AAPL", "AMZN", "GOOG", "TSLA", "PANW", "HOOD", "NLR",
                       "CCJ", "NVT", "VST", "CEG", "IBIT", "BMNR", "RKLB", "STM",
                       "ENTG", "MRK")
+
+_CASH_TICKERS = frozenset({"SWVXX", "SPAXX", "VMFXX", "MMF", "CASH", "USD"})
+
+_DEEP_FETCH_DENYLIST = (
+    "harbor freight",
+    "ski report",
+    "snow report",
+    "horoscope",
+    "crossword",
+    "recipe",
+    "sweepstakes",
+    "coupon",
+)
+
+
+def get_effective_watchlist(
+    market_data_dir: Optional[str] = None) -> tuple[str, ...]:
+  """Unions PRIORITY_WATCHLIST with active portfolio tickers."""
+  seen = set(PRIORITY_WATCHLIST)
+  ordered = list(PRIORITY_WATCHLIST)
+  root = (os.path.dirname(os.path.abspath(market_data_dir)) if market_data_dir
+          else os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+  active_tsv = os.path.join(root, "portfolios", "tsvs",
+                            "_combined_active_portfolio.tsv")
+  if os.path.exists(active_tsv):
+    try:
+      df = pd.read_csv(active_tsv, sep="\t")
+      if "Ticker" in df.columns:
+        for raw in df["Ticker"].dropna():
+          t = str(raw).strip().upper()
+          if t and t not in _CASH_TICKERS and t not in seen:
+            seen.add(t)
+            ordered.append(t)
+    except Exception:  # pylint: disable=broad-except
+      pass
+  return tuple(ordered)
+
 
 REGIME_BENCHMARKS = ("SPY", "QQQ", "SOXX", "SMH", "IWM", "DIA", "TLT", "^VIX",
                      "^TNX", "BTC-USD", "GC=F", "CL=F")
@@ -149,24 +187,24 @@ CRITICAL FORMATTING RULES:
 2. Highlight major anticipated moments of the year and provide concrete, numerical evidence when available.
 3. You MUST include a numbered '## References' appendix at the very end of your response. Map every single inline citation (e.g., [1], [2]) to the exact Source URL provided in the uploaded text so the reader can find the original article. Strictly format as Markdown.""" + OUTPUT_RULES
 
-PROMPT_PORTFOLIO = """You are an elite portfolio manager powered by NotebookLM. Review the provided tabular text data representing my exact stock holdings, their recent performance metrics, and the latest news context to answer a basic question based on the portfolio report.
-
-Provide actionable, single-account specific trade advice (Buy/Sell/Exchange) for the Active Trading Portfolios section, categorized by High, Medium, or Low priority.
+PROMPT_PORTFOLIO = """You are an elite buy-side portfolio manager powered by NotebookLM. Review the grounded sources:
+1. "Raw Portfolio Data Tables" (active holdings, weights, valuation decision tree buckets, and compact inactive rollups),
+2. "Active Ticker Intelligence Digest" (recent headlines, 30d SEC insider buys/sells, and next-21d earnings dates),
+3. Latest Daily/Weekly Market Reports and Macro/Political/Shipping Reports.
 
 PRIORITIZE analyzing the **Active Trading Portfolios** section. This is my short-term/tactical allocation where I deploy active liquidity buffers.
 
-Write a concise tactical summary focusing heavily on the Active portfolio's health.
-Identify the top 3 most overextended names (ripe for profit-taking) and the top 3 deepest value traps in the Active section.
-Identify any key portfolio concentrations within the Active holdings.
-Crucially, provide actionable, single-account specific trade advice (buy/sell/hold) for this week and near term regarding the Active positions.
+Write a concise tactical summary focusing on the Active portfolio's health, macro/political alignment, and upcoming earnings/insider catalysts.
+Identify the top 3 most overextended names (ripe for profit-taking) and the top 3 deepest value traps or risk-adjusted adds in the Active section.
+Identify key sector/factor concentrations and provide actionable, single-account specific trade advice (Buy/Sell/Hold) categorized by High, Medium, or Low priority.
 
 CRITICAL INSTRUCTIONS:
 1. MAX 50 words per paragraph. NO FLUFF. Use numbers and terse bullet points.
 2. Ensure strict logical consistency between your advice and the provided data tables. If a stock is up 200%, do not call it a value play.
 3. 🚫 DO NOT suggest Options, Puts, Calls, or Margin trading.
 4. ⚖️ Suggest trades to either deploy known liquid reserve or sell to raise more liquidity.
-5. 🧭 Explicitly call back to the provided decision trees. Agree or contradict the main report's branches based on your analysis.
-6. Keep the output extremely concise and format it using valid Markdown headers. Include a numbered '## References' appendix mapping inline citations (e.g., [1]) to the exact Source Headline and URL provided.""" + OUTPUT_RULES
+5. 🧭 Explicitly reference the Valuation Decision Tree Summary buckets and macro/catalyst context. Agree or contradict branches based on the data.
+6. Format with valid Markdown headers and end with a numbered '## References' appendix mapping inline citations [n] to exact Source Titles/URLs.""" + OUTPUT_RULES
 
 PROMPT_EARNINGS = """You are an elite equity research analyst powered by NotebookLM. Review the provided tabular data, historical price action, Implied Volatility (IV) crush metrics, and the latest news context for this specific earnings event.
 
@@ -220,7 +258,8 @@ def _compute_price_records(market_data_dir: str, start_date: Optional[datetime],
               if end_date else None)
   is_single_day = (start_norm is not None and end_norm is not None and
                    start_norm == end_norm)
-  watchlist_set = set(PRIORITY_WATCHLIST) | set(REGIME_BENCHMARKS)
+  watchlist_set = set(
+      get_effective_watchlist(market_data_dir)) | set(REGIME_BENCHMARKS)
 
   results: List[Dict[str, Any]] = []
   for ticker_path in glob.glob(os.path.join(tickers_dir, "*")):
@@ -356,21 +395,47 @@ def _build_macro_political_snapshot(market_data_dir: str,
       mdf = pd.read_csv(macro_path, sep="\t")
       date_col = "DATE" if "DATE" in mdf.columns else mdf.columns[0]
       mdf["_dt"] = pd.to_datetime(mdf[date_col], errors="coerce")
-      mdf = mdf[mdf["_dt"] <= end_bound]
+      mdf = mdf[mdf["_dt"] <= end_bound].sort_values("_dt")
       wanted_macro = [
           "US10Y", "US02Y", "FEDFUNDS", "HY_SPREAD", "WTI_CRUDE", "USD_INDEX",
-          "CPI", "UNRATE"
+          "UNRATE", "US_POLICY_UNCERTAINTY", "FREIGHT_PPI",
+          "ST_LOUIS_FIN_STRESS", "UMICH_SENTIMENT"
       ]
+      latest_vals: Dict[str, float] = {}
       parts = []
+      regime_alerts = []
       for col in wanted_macro:
         if col in mdf.columns:
           valid = mdf[[date_col, col]].dropna()
           if not valid.empty:
             val = float(valid.iloc[-1][col])
+            latest_vals[col] = val
             parts.append(f"{col}={val:.2f}")
+            tail = valid[col].astype(float).tail(252)
+            if len(tail) >= 30 and tail.std() > 0:
+              z = (val - tail.mean()) / tail.std()
+              if abs(z) >= 2.0:
+                regime_alerts.append(f"{col}({z:+.1f}σ)")
+
+      cpi_yoy: Optional[float] = None
+      if "CPI" in mdf.columns:
+        cpi_valid = mdf[[date_col, "CPI"]].dropna()
+        if len(cpi_valid) >= 13:
+          cur_cpi = float(cpi_valid.iloc[-1]["CPI"])
+          prev_cpi = float(cpi_valid.iloc[-13]["CPI"])
+          if prev_cpi > 0:
+            cpi_yoy = (cur_cpi / prev_cpi - 1.0) * 100.0
+            parts.append(f"CPI_YOY={cpi_yoy:.2f}%")
+      if "US10Y" in latest_vals and "US02Y" in latest_vals:
+        parts.append(
+            f"YC_10Y_2Y={latest_vals['US10Y'] - latest_vals['US02Y']:+.2f}")
+      if "FEDFUNDS" in latest_vals and cpi_yoy is not None:
+        parts.append(f"REAL_FEDFUNDS={latest_vals['FEDFUNDS'] - cpi_yoy:+.2f}%")
       if parts:
         lines.append("FRED Macro: " + ", ".join(parts))
-    except Exception:
+      if regime_alerts:
+        lines.append("Macro >=2σ Regime Alerts: " + ", ".join(regime_alerts))
+    except Exception:  # pylint: disable=broad-except
       pass
 
   ship_path = os.path.join(market_data_dir, "shipping",
@@ -392,7 +457,7 @@ def _build_macro_political_snapshot(market_data_dir: str,
         ]
         lines.append(f"Chokepoints (as of {best_dt.strftime('%Y-%m-%d')}): " +
                      ", ".join(items))
-    except Exception:
+    except Exception:  # pylint: disable=broad-except
       pass
 
   pol_path = os.path.join(market_data_dir, "political", "political_odds.tsv")
@@ -403,25 +468,257 @@ def _build_macro_political_snapshot(market_data_dir: str,
         pdf["_dt"] = pd.to_datetime(pdf["Date"], errors="coerce")
         pdf = pdf[pdf["_dt"] <= end_bound]
         if not pdf.empty:
-          latest_pol = pdf[pdf["_dt"] == pdf["_dt"].max()]
+          latest_dt = pdf["_dt"].max()
+          latest_pol = pdf[pdf["_dt"] == latest_dt]
           focus_keys = ("fed_decision_dec_2026", "fed_cuts_2026",
                         "us_recession_2026", "china_tariff_2026",
-                        "ai_bubble_burst", "hormuz_traffic_normal")
+                        "ai_bubble_burst", "hormuz_traffic_normal",
+                        "taiwan_blockade_2026", "iran_strike_2026")
           pol_items = []
           for key in focus_keys:
             kdf = latest_pol[latest_pol["Key"] == key].sort_values(
                 "Prob", ascending=False)
             if not kdf.empty:
               top = kdf.iloc[0]
-              prob_pct = float(
-                  top["Prob"]) * (100.0 if float(top["Prob"]) <= 1.0 else 1.0)
+              p_val = float(top["Prob"])
+              prob_pct = p_val * (100.0 if p_val <= 1.0 else 1.0)
               pol_items.append(f"{key}[{top['Outcome']}]={prob_pct:.0f}%")
           if pol_items:
             lines.append("Polymarket Odds: " + ", ".join(pol_items))
-    except Exception:
+
+          # Top-5 7d movers with >= $10K volume
+          prior_dt = latest_dt - pd.Timedelta(days=7)
+          prior_df = pdf[pdf["_dt"] <= prior_dt]
+          if not prior_df.empty:
+            prev_snap = prior_df[prior_df["_dt"] == prior_df["_dt"].max()]
+            merged = latest_pol.merge(
+                prev_snap[["Key", "Outcome", "Prob"]],
+                on=["Key", "Outcome"],
+                suffixes=("", "_prev"),
+            )
+            if "Volume_USD" in merged.columns:
+              merged = merged[merged["Volume_USD"].fillna(0) >= 10000]
+            if not merged.empty:
+              scale = 100.0 if merged["Prob"].max() <= 1.0 else 1.0
+              merged["delta_pp"] = (merged["Prob"] -
+                                    merged["Prob_prev"]) * scale
+              movers = merged.reindex(merged["delta_pp"].abs().sort_values(
+                  ascending=False).index).head(5)
+              mv_items = [
+                  f"{r['Key']}[{r['Outcome']}] {r['delta_pp']:+.1f}pp"
+                  for _, r in movers.iterrows()
+                  if abs(float(r["delta_pp"])) >= 0.5
+              ]
+              if mv_items:
+                lines.append("Polymarket 7D Movers: " + ", ".join(mv_items))
+    except Exception:  # pylint: disable=broad-except
+      pass
+
+  events_path = os.path.join(market_data_dir, "political",
+                             "political_events.tsv")
+  if os.path.exists(events_path):
+    try:
+      edf = pd.read_csv(events_path, sep="\t")
+      if {"Date", "Event"}.issubset(edf.columns):
+        edf["_dt"] = pd.to_datetime(edf["Date"], errors="coerce")
+        upcoming = edf[(edf["_dt"] >= end_bound) &
+                       (edf["_dt"] <= end_bound +
+                        pd.Timedelta(days=30))].sort_values("_dt")
+        if not upcoming.empty:
+          ev_items = [
+              f"{r['_dt'].strftime('%m-%d')} {r['Event']}"
+              for _, r in upcoming.head(6).iterrows()
+          ]
+          lines.append("Upcoming Catalysts (30d): " + "; ".join(ev_items))
+    except Exception:  # pylint: disable=broad-except
       pass
 
   return "\n".join(lines)
+
+
+def _read_ticker_catalysts(
+    tdir: str,
+    end_bound: pd.Timestamp,
+    earnings_days: int = 14,
+    insider_days: int = 14,
+) -> Dict[str, Any]:
+  """Reads upcoming/recent earnings and recent insider flows for one ticker."""
+  out: Dict[str, Any] = {
+      "next_earnings": None,
+      "eps_est": None,
+      "recent_surprise": None,
+      "insider_buys": 0.0,
+      "insider_sells": 0.0,
+  }
+  earn_path = os.path.join(tdir, "earnings.tsv")
+  if os.path.exists(earn_path):
+    try:
+      edf = pd.read_csv(earn_path, sep="\t")
+      if "Earnings Date" in edf.columns:
+        edf["_dt"] = (pd.to_datetime(
+            edf["Earnings Date"], utc=True,
+            errors="coerce").dt.tz_localize(None).dt.normalize())
+        fut = edf[(edf["_dt"] >= end_bound) &
+                  (edf["_dt"] <= end_bound + pd.Timedelta(days=earnings_days))]
+        if not fut.empty:
+          out["next_earnings"] = fut.iloc[0]["_dt"]
+          est = fut.iloc[0].get("EPS Estimate")
+          if pd.notna(est):
+            out["eps_est"] = float(est)
+        past = edf[(edf["_dt"] <= end_bound) &
+                   (edf["_dt"] >= end_bound - pd.Timedelta(days=earnings_days))]
+        if not past.empty:
+          surp = past.iloc[0].get("Surprise(%)")
+          if pd.notna(surp):
+            out["recent_surprise"] = float(surp)
+    except Exception:  # pylint: disable=broad-except
+      pass
+
+  ins_path = os.path.join(tdir, "insider_trading.tsv")
+  if os.path.exists(ins_path):
+    try:
+      idf = pd.read_csv(ins_path, sep="\t")
+      if {"Date", "Amount", "BuyFlag"}.issubset(idf.columns):
+        idf["_dt"] = pd.to_datetime(idf["Date"], errors="coerce")
+        rec = idf[(idf["_dt"] >= end_bound - pd.Timedelta(days=insider_days)) &
+                  (idf["_dt"] <= end_bound)]
+        if not rec.empty:
+          out["insider_buys"] = float(rec[rec["BuyFlag"] == 1]["Amount"].sum())
+          out["insider_sells"] = float(rec[rec["BuyFlag"] == 0]["Amount"].sum())
+    except Exception:  # pylint: disable=broad-except
+      pass
+  return out
+
+
+def _build_equities_intelligence_snapshot(
+    market_data_dir: str,
+    end_date: Optional[datetime],
+    watchlist: tuple[str, ...],
+) -> str:
+  """Builds compact earnings, insider-trade, valuation, and news-spike pulse."""
+  end_bound = (pd.Timestamp(end_date).tz_localize(None).normalize()
+               if end_date else pd.Timestamp.now().normalize())
+  tickers_dir = os.path.join(market_data_dir, "tickers")
+  if not os.path.exists(tickers_dir):
+    return ""
+
+  upcoming_earn: List[str] = []
+  recent_surprises: List[str] = []
+  insider_trades: List[str] = []
+  news_spikes: List[str] = []
+  graham_outliers: List[tuple[float, str]] = []
+
+  for t in watchlist:
+    tdir = os.path.join(tickers_dir, t)
+    if not os.path.isdir(tdir):
+      continue
+
+    cat = _read_ticker_catalysts(tdir,
+                                 end_bound,
+                                 earnings_days=14,
+                                 insider_days=14)
+    if cat["next_earnings"] is not None:
+      est_s = (f" (est {cat['eps_est']:.2f})"
+               if cat["eps_est"] is not None else "")
+      upcoming_earn.append(
+          f"{t} {cat['next_earnings'].strftime('%m-%d')}{est_s}")
+    if cat["recent_surprise"] is not None:
+      recent_surprises.append(f"{t} {cat['recent_surprise']:+.1f}%")
+    if cat["insider_buys"] >= 100_000:
+      insider_trades.append(f"{t} BUY ${cat['insider_buys'] / 1e6:.2f}M")
+    if cat["insider_sells"] >= 1_000_000:
+      insider_trades.append(f"{t} SELL ${cat['insider_sells'] / 1e6:.2f}M")
+
+    ns_path = os.path.join(tdir, "news_sentiment.tsv")
+    if os.path.exists(ns_path):
+      try:
+        ndf = pd.read_csv(ns_path, sep="\t")
+        if {"Date", "Sentiment_Daily", "News_Volume"}.issubset(ndf.columns):
+          ndf["_dt"] = pd.to_datetime(ndf["Date"], errors="coerce")
+          ndf = ndf[ndf["_dt"] <= end_bound].sort_values("_dt")
+          if len(ndf) >= 5:
+            last = ndf.iloc[-1]
+            avg_vol = float(ndf["News_Volume"].tail(20).mean())
+            cur_vol = float(last["News_Volume"])
+            if cur_vol >= max(4.0, avg_vol * 2.0):
+              news_spikes.append(
+                  f"{t} ({int(cur_vol)} arts, sent {float(last['Sentiment_Daily']):+.2f})"
+              )
+      except Exception:  # pylint: disable=broad-except
+        pass
+
+    fund_path = os.path.join(tdir, "fundamentals.tsv")
+    if os.path.exists(fund_path):
+      try:
+        fdf = pd.read_csv(fund_path, sep="\t")
+        if {"Metric", "Value"}.issubset(fdf.columns):
+          kv = dict(zip(fdf["Metric"], fdf["Value"]))
+          disc = kv.get("Discount_to_Intrinsic_Value_Pct")
+          if disc is not None:
+            dval = float(disc)
+            if dval >= 25.0 or dval <= -40.0:
+              graham_outliers.append((dval, f"{t} ({dval:+.0f}%)"))
+      except Exception:  # pylint: disable=broad-except
+        pass
+
+  lines: List[str] = []
+  if upcoming_earn:
+    lines.append("Next-14D Earnings: " + ", ".join(upcoming_earn[:12]))
+  if recent_surprises:
+    lines.append("Recent EPS Surprises: " + ", ".join(recent_surprises[:12]))
+  if insider_trades:
+    lines.append("Notable 14D Insider Flow: " + ", ".join(insider_trades[:12]))
+  if graham_outliers:
+    graham_outliers.sort(key=lambda x: x[0], reverse=True)
+    lines.append("Graham Valuation Outliers: " +
+                 ", ".join(x[1] for x in graham_outliers[:10]))
+  if news_spikes:
+    lines.append("News Volume/Sentiment Spikes: " + ", ".join(news_spikes[:10]))
+  return "\n".join(lines)
+
+
+def _select_deep_fetch_urls(
+    combined_df: pd.DataFrame,
+    watchlist: tuple[str, ...],
+    res_df: Optional[pd.DataFrame] = None,
+    limit: int = 15,
+) -> List[str]:
+  """Selects top balanced URLs for deep scraping without lifestyle spam."""
+  if combined_df is None or combined_df.empty or "URL" not in combined_df.columns:
+    return []
+
+  priority_tokens = set(watchlist)
+  if res_df is not None and not res_df.empty:
+    eq = _filter_equity_movers(res_df)
+    priority_tokens.update(eq.head(5)["Ticker"].tolist())
+    priority_tokens.update(
+        eq.sort_values("Return_Pct", ascending=True).head(5)["Ticker"].tolist())
+
+  scored: List[tuple[float, str]] = []
+  seen_urls = set()
+  for _, row in combined_df.iterrows():
+    url = str(row.get("URL", "")).strip()
+    if not url.startswith("http") or url in seen_urls:
+      continue
+    headline = str(row.get("Headline", "")).lower()
+    if any(
+        bad in headline or bad in url.lower() for bad in _DEEP_FETCH_DENYLIST):
+      continue
+    seen_urls.add(url)
+
+    label = str(row.get("Source_Label", ""))
+    is_macro = label.startswith("Topic:")
+    ticker_tok = label.split(" ", 1)[0].strip().upper()
+    is_priority = is_macro or (ticker_tok in priority_tokens)
+    try:
+      abs_sent = abs(float(row.get("Sentiment", 0.0) or 0.0))
+    except (TypeError, ValueError):
+      abs_sent = 0.0
+    score = (10.0 if is_priority else 0.0) + abs_sent
+    scored.append((score, url))
+
+  scored.sort(key=lambda x: x[0], reverse=True)
+  return [u for _, u in scored[:limit]]
 
 
 def build_price_analysis_blob(market_data_dir: str,
@@ -457,8 +754,9 @@ def build_price_analysis_blob(market_data_dir: str,
         tablefmt="pipe") + "\n\n"
 
   # 2. Priority Watchlist Table (with vs-SPY & Valuation)
+  effective_watchlist = get_effective_watchlist(market_data_dir)
   watch_rows = []
-  for w in PRIORITY_WATCHLIST:
+  for w in effective_watchlist:
     if w in by_ticker:
       r = by_ticker[w]
       vs_spy = r["Return_Pct"] - spy_ret
@@ -494,10 +792,14 @@ def build_price_analysis_blob(market_data_dir: str,
         f"(Start: ${row['Start_Price']:.2f}, Close: ${row['End_Price']:.2f}, "
         f"Low: ${row['Low']:.2f})\n")
 
-  # 4. Macro, Shipping & Political Snapshot
+  # 4. Macro, Shipping & Political Snapshot + Equities Intelligence
   macro_snap = _build_macro_political_snapshot(market_data_dir, end_date)
   if macro_snap:
     blob += f"\n#### Macro, Shipping & Prediction Market Pulse\n{macro_snap}\n"
+  eq_intel = _build_equities_intelligence_snapshot(market_data_dir, end_date,
+                                                   effective_watchlist)
+  if eq_intel:
+    blob += f"\n#### Equities Intelligence (Earnings, Insiders, Valuation & Spikes)\n{eq_intel}\n"
 
   # 5. Full Ticker Lookup Table
   blob += "\n### FULL TICKER LOOKUP TABLE\n"
@@ -531,11 +833,12 @@ def build_prompt_quant_brief(market_data_dir: str,
       for b in REGIME_BENCHMARKS
       if b in by_ticker
   ]
+  effective_watchlist = get_effective_watchlist(market_data_dir)
   watch_parts = [
       f"{w} {by_ticker[w]['Return_Pct']:+.2f}% "
       f"(vs SPY {by_ticker[w]['Return_Pct'] - spy_ret:+.2f}pp, "
       f"${by_ticker[w]['End_Price']:.2f})"
-      for w in PRIORITY_WATCHLIST
+      for w in effective_watchlist
       if w in by_ticker
   ]
   eq_df = _filter_equity_movers(res_df)
@@ -559,6 +862,10 @@ def build_prompt_quant_brief(market_data_dir: str,
   macro_snap = _build_macro_political_snapshot(market_data_dir, end_date)
   if macro_snap:
     lines.append(macro_snap)
+  eq_intel = _build_equities_intelligence_snapshot(market_data_dir, end_date,
+                                                   effective_watchlist)
+  if eq_intel:
+    lines.append(eq_intel)
   return "\n".join(lines) + "\n"
 
 
@@ -690,10 +997,6 @@ async def upload_directory_to_notebooklm(dir_path: str,
   latest = pdf_files[:limit]
 
   to_upload = [(p, f) for p, f, _ in latest if manifest.get(f) != _sha256(p)]
-  if not to_upload:
-    logger.info("sync-reports: all %d recent PDFs unchanged; nothing to do.",
-                len(latest))
-    return
 
   logger.info("Connecting to NotebookLM '%s' project...", project_name)
   async with MarketNewsClient(project_name=project_name) as db:
@@ -708,6 +1011,23 @@ async def upload_directory_to_notebooklm(dir_path: str,
       title = getattr(src, "title", "")
       if title:
         by_title.setdefault(title, []).append(src)
+
+    # Reconcile manifest against live server sources so pruned files auto-heal.
+    missing_on_server = [(p, f)
+                         for p, f, _ in latest
+                         if f not in by_title and (p, f) not in to_upload]
+    if missing_on_server:
+      logger.info("Reconciling %d manifest-tracked files missing on server.",
+                  len(missing_on_server))
+      to_upload.extend(missing_on_server)
+
+    if not to_upload:
+      logger.info("sync-reports: all %d recent PDFs unchanged; nothing to do.",
+                  len(latest))
+      return
+
+    if project_name == "Market Reports":
+      await db.configure_chat_persona()
 
     # 1. Collapse duplicate titles (keep one).
     dup_ids = [s.id for srcs in by_title.values() for s in srcs[1:]]
@@ -728,8 +1048,9 @@ async def upload_directory_to_notebooklm(dir_path: str,
             pass
 
     # 3. Prune once, leaving headroom for the whole batch.
+    limit_cap = await db._get_source_limit(default=95)  # pylint: disable=protected-access
     await db._prune_sources_if_needed(  # pylint: disable=protected-access
-        threshold=max(10, 95 - len(to_upload)))
+        threshold=max(10, limit_cap - len(to_upload)))
 
     # 4. Upload deltas (library caps concurrency at 4).
     sem = asyncio.Semaphore(4)
@@ -750,32 +1071,145 @@ async def upload_directory_to_notebooklm(dir_path: str,
 
 
 # pylint: disable=too-many-return-statements
+def _collect_historical_reports(
+    mode: str,
+    reports_dir: str,
+    target_start: Optional[datetime] = None,
+    target_end: Optional[datetime] = None,
+    ref_date: Optional[datetime] = None,
+) -> List[tuple[str, str]]:
+  """Collects deterministic historical reports by parsed filename date."""
+  news_reports_dir = os.path.join(reports_dir, "news")
+  scan_dirs = [news_reports_dir, reports_dir]
+  candidates: List[tuple[Any, str, str]] = []
+  seen_names = set()
+
+  for scan_dir in scan_dirs:
+    if not os.path.exists(scan_dir):
+      continue
+    for fname in os.listdir(scan_dir):
+      if not fname.endswith(".md") or fname == "PORTFOLIO_REPORT.md":
+        continue
+      if fname in seen_names:
+        continue
+      fpath = os.path.join(scan_dir, fname)
+      if not os.path.isfile(fpath):
+        continue
+      fdate = title_date(fname)
+      if fdate is None:
+        continue
+      seen_names.add(fname)
+      candidates.append((fdate, fpath, fname))
+
+  selected: List[tuple[Any, str, str]] = []
+  if mode == "daily":
+    ref_d = (ref_date.date()
+             if isinstance(ref_date, datetime) else datetime.now().date())
+    dailies = sorted(
+        [(d, p, f) for d, p, f in candidates if "DAILY" in f and d < ref_d],
+        key=lambda x: x[0],
+        reverse=True,
+    )[:3]
+    weeklies = sorted(
+        [(d, p, f) for d, p, f in candidates if "WEEKLY" in f and d <= ref_d],
+        key=lambda x: x[0],
+        reverse=True,
+    )[:1]
+    selected = dailies + weeklies
+  elif mode == "weekly" and target_start and target_end:
+    s_d = target_start.date() if isinstance(target_start,
+                                            datetime) else target_start
+    e_d = target_end.date() if isinstance(target_end, datetime) else target_end
+    dailies = [
+        (d, p, f) for d, p, f in candidates if "DAILY" in f and s_d <= d <= e_d
+    ]
+    prior_weeklies = sorted(
+        [(d, p, f) for d, p, f in candidates if "WEEKLY" in f and d < s_d],
+        key=lambda x: x[0],
+        reverse=True,
+    )[:1]
+    selected = dailies + prior_weeklies
+  elif mode == "monthly" and target_start and target_end:
+    s_d = target_start.date() if isinstance(target_start,
+                                            datetime) else target_start
+    e_d = target_end.date() if isinstance(target_end, datetime) else target_end
+    weeklies = [
+        (d, p, f) for d, p, f in candidates if "WEEKLY" in f and s_d <= d <= e_d
+    ]
+    prior_monthlies = sorted(
+        [(d, p, f) for d, p, f in candidates if "MONTHLY" in f and d < s_d],
+        key=lambda x: x[0],
+        reverse=True,
+    )[:1]
+    selected = weeklies + prior_monthlies
+  elif mode in ("yearly", "yearly_prospective") and target_start:
+    yr = target_start.year
+    selected = [(d, p, f)
+                for d, p, f in candidates
+                if ("MONTHLY" in f or str(yr) in f) and d.year == yr]
+
+  selected.sort(key=lambda x: x[0])
+  return [(p, f) for _, p, f in selected]
+
+
+def _build_active_ticker_digest(market_data_dir: str) -> str:
+  """Builds headlines, 30d insider trades, and 21d earnings for active tickers."""
+  from reports.report_utils import get_recent_ticker_news  # pylint: disable=import-outside-toplevel
+  watchlist = get_effective_watchlist(market_data_dir)
+  now = datetime.now()
+  tickers_dir = os.path.join(market_data_dir, "tickers")
+  lines = ["# Active Ticker Intelligence Digest\n"]
+
+  end_bound = pd.Timestamp.now().normalize()
+  for t in watchlist:
+    tdir = os.path.join(tickers_dir, t)
+    if not os.path.isdir(tdir):
+      continue
+    parts: List[str] = []
+    cat = _read_ticker_catalysts(tdir,
+                                 end_bound,
+                                 earnings_days=21,
+                                 insider_days=30)
+    if cat["next_earnings"] is not None:
+      parts.append(
+          f"Next Earnings: {cat['next_earnings'].strftime('%Y-%m-%d')}")
+    if cat["insider_buys"] > 0 or cat["insider_sells"] > 0:
+      parts.append(f"30d Insiders: Buy ${cat['insider_buys'] / 1e6:.2f}M / "
+                   f"Sell ${cat['insider_sells'] / 1e6:.2f}M")
+
+    # 3. Recent headlines (up to 2)
+    news_df = get_recent_ticker_news(t, market_data_dir, limit=2)
+    headlines = []
+    if not news_df.empty and "Headline" in news_df.columns:
+      for _, r in news_df.iterrows():
+        hl = str(r["Headline"]).strip()
+        dt_s = str(r.get("Date", ""))[:10]
+        if hl:
+          headlines.append(f"[{dt_s}] {hl}")
+
+    if parts or headlines:
+      lines.append(f"## {t}")
+      if parts:
+        lines.append("- " + " | ".join(parts))
+      for hl in headlines:
+        lines.append(f"- {hl}")
+      lines.append("")
+
+  return "\n".join(lines)
+
+
 async def generate_report(market_data_dir: str,
                           mode: str,
                           start_date_str: Optional[str] = None,
                           end_date_str: Optional[str] = None,
                           dir_path: Optional[str] = None,
-                          backfill_news: bool = True):
+                          backfill_news: bool = True,
+                          db: Optional[MarketNewsClient] = None):
   """
     Unified entry point for NotebookLM report generation.
     Supports 'daily', 'weekly', 'monthly', 'yearly', 'feed_upload', and 'report_upload' modes.
     """
   urls_to_fetch: List[str] = []
-
-  # State tracking for retrospective sweeps
-  sync_file = os.path.join(
-      os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "logs",
-      ".notebooklm_last_sync.txt")
-  last_sync_date = pd.to_datetime('2000-01-01').tz_localize(
-      None)  # Default faraway past
-  if mode == 'retrospective' and os.path.exists(sync_file):
-    try:
-      with open(sync_file, 'r') as f:
-        date_str = f.read().strip()
-        last_sync_date = pd.to_datetime(date_str).tz_localize(None)
-        logger.info(f"Loaded retrospective sync state: {last_sync_date}")
-    except Exception as e:
-      logger.warning(f"Could not read sync state: {e}")
 
   if mode == 'report_upload':
     logger.info(f"Uploading rendered PDF reports to NotebookLM Market Reports")
@@ -848,7 +1282,7 @@ async def generate_report(market_data_dir: str,
       raise ValueError(
           "Portfolio mode requires a valid --dir pointing to the markdown report."
       )
-    project_name = "Market Pipeline: Portfolio Synthesis"
+    project_name = "Market Reports"
     report_filename = os.path.basename(dir_path)
     prompt = PROMPT_PORTFOLIO
   elif mode == 'earnings':
@@ -870,31 +1304,82 @@ async def generate_report(market_data_dir: str,
   else:
     raise ValueError(f"Unknown mode: {mode}")
 
+  # Stale-session guard for daily reports: refuse to mix yesterday's
+  # SPY returns with today's news.
+  if mode == 'daily':
+    check_dt = pd.to_datetime(start_date_str).tz_localize(
+        None) if start_date_str else pd.Timestamp.now()
+    check_res = _compute_price_records(market_data_dir,
+                                       check_dt.to_pydatetime(),
+                                       check_dt.to_pydatetime())
+    if not check_res.empty:
+      spy_rows = check_res[check_res["Ticker"] == "SPY"]
+      if not spy_rows.empty:
+        spy_as_of = str(spy_rows.iloc[0]["As_Of"])
+        expected_str = check_dt.strftime("%Y-%m-%d")
+        if spy_as_of != expected_str:
+          logger.warning(
+              "Stale-session guard: SPY As_Of=%s != target_date=%s; "
+              "skipping daily synthesis to avoid mixing sessions.",
+              spy_as_of,
+              expected_str,
+          )
+          return
+
   logger.info(
       f"Initializing NotebookLM Client: Mode={mode}, Project={project_name}")
 
   try:
-    async with MarketNewsClient(project_name=project_name) as db:
-      await db.connect()
+    async with AsyncExitStack() as stack:
+      active_db: MarketNewsClient
+      if db is None:
+        active_db = await stack.enter_async_context(
+            MarketNewsClient(project_name=project_name))
+        await active_db.connect()
+      else:
+        active_db = db
 
+      db = active_db
       if mode == 'check_auth':
         logger.info("✅ NotebookLM Auth Valid")
         return
 
-      # Clear sources only for one-off temp projects to ensure freshness
-      if mode in ['portfolio', 'earnings']:
-        await db.clear_sources()
+      # Clear sources only for one-off temp earnings projects.
+      if mode == 'earnings':
+        await active_db.clear_sources()
 
       # Gather TSVs
       full_texts = []
+      uploaded_ids: List[str] = []
 
       # Processing Logic
-      if mode in ['portfolio', 'earnings']:
-        if dir_path:
-          # For portfolio mode, just upload the exact markdown tabular document we are targeting
-          with open(dir_path, 'r') as f:
-            await db.upload_news_text(
-                f.read(), title=f"Raw {mode.capitalize()} Data Tables")
+      if mode == 'portfolio' and dir_path:
+        # Replace stale portfolio & ticker digest sources inside Market Reports
+        for stale_title in ("Raw Portfolio Data Tables",
+                            "Active Ticker Intelligence Digest"):
+          old_ids = await active_db.find_source_ids([stale_title])
+          if old_ids and active_db.client and hasattr(active_db.client,
+                                                      "sources"):
+            try:
+              await active_db.client.sources.delete_many(
+                  active_db.notebook_id, old_ids)
+            except Exception:  # pylint: disable=broad-except
+              for sid in old_ids:
+                await active_db.client.sources.delete(active_db.notebook_id,
+                                                      sid)
+        with open(dir_path, 'r') as f:
+          if await active_db.upload_news_text(
+              f.read(), title="Raw Portfolio Data Tables"):
+            uploaded_ids.extend(active_db.last_uploaded_ids)
+        ticker_digest = _build_active_ticker_digest(market_data_dir)
+        if ticker_digest and await active_db.upload_news_text(
+            ticker_digest, title="Active Ticker Intelligence Digest"):
+          uploaded_ids.extend(active_db.last_uploaded_ids)
+      elif mode == 'earnings' and dir_path:
+        with open(dir_path, 'r') as f:
+          if await active_db.upload_news_text(
+              f.read(), title=f"Raw {mode.capitalize()} Data Tables"):
+            uploaded_ids.extend(active_db.last_uploaded_ids)
       elif mode in ['feed_upload', 'daily']:
         target_date_obj = pd.to_datetime(start_date_str).tz_localize(
             None) if start_date_str else datetime.now()
@@ -924,20 +1409,14 @@ async def generate_report(market_data_dir: str,
                 f"No recent news found for {target_date_obj.strftime('%Y-%m-%d')}."
             )
           else:
-            urls_to_fetch = []
-            if 'URL' in combined_df.columns:
-              # Sort to get the most relevant
-              if 'Sentiment' in combined_df.columns:
-                top_df = combined_df.sort_values(by='Sentiment',
-                                                 ascending=False)
-              else:
-                top_df = combined_df
-
-              urls_to_fetch = [
-                  str(row.get('URL', '')).strip()
-                  for _, row in top_df.iterrows()
-                  if str(row.get('URL', '')).strip().startswith('http')
-              ][:15]
+            eff_watchlist = get_effective_watchlist(market_data_dir)
+            day_res_df = _compute_price_records(market_data_dir,
+                                                target_date_obj,
+                                                target_date_obj)
+            urls_to_fetch = _select_deep_fetch_urls(combined_df,
+                                                    eff_watchlist,
+                                                    res_df=day_res_df,
+                                                    limit=15)
 
             # Deep Fetch (Concurrent)
             logger.info(
@@ -964,6 +1443,7 @@ async def generate_report(market_data_dir: str,
                   full_texts)
             if await db.upload_news_text(final_market_feed_doc,
                                          title=feed_title):
+              uploaded_ids.extend(db.last_uploaded_ids)
               logger.info("✅ Uploaded single aggregated file: %s", feed_title)
             else:
               logger.error("❌ Failed to upload aggregated file: %s", feed_title)
@@ -1022,17 +1502,14 @@ async def generate_report(market_data_dir: str,
           urls_to_fetch = []
           full_texts = []
           if combined_df is not None and not combined_df.empty and 'URL' in combined_df.columns:
-            # Sort to get the most relevant
-            if 'Sentiment' in combined_df.columns:
-              top_df = combined_df.sort_values(by='Sentiment', ascending=False)
-            else:
-              top_df = combined_df
-
-            urls_to_fetch = [
-                str(row.get('URL', '')).strip()
-                for _, row in top_df.iterrows()
-                if str(row.get('URL', '')).strip().startswith('http')
-            ][:15]
+            eff_watchlist = get_effective_watchlist(market_data_dir)
+            period_res_df = _compute_price_records(market_data_dir,
+                                                   target_start.to_pydatetime(),
+                                                   target_end.to_pydatetime())
+            urls_to_fetch = _select_deep_fetch_urls(combined_df,
+                                                    eff_watchlist,
+                                                    res_df=period_res_df,
+                                                    limit=15)
 
             if urls_to_fetch:
               logger.info(
@@ -1072,6 +1549,7 @@ async def generate_report(market_data_dir: str,
               logger.warning(
                   f"Could not deduplicate old periodic feed source: {e}")
           if await db.upload_news_text(final_market_feed_doc, title=feed_title):
+            uploaded_ids.extend(db.last_uploaded_ids)
             logger.info("✅ Uploaded bounded news text: %s", feed_title)
           else:
             logger.error("❌ Failed to upload bounded news text: %s", feed_title)
@@ -1120,106 +1598,19 @@ async def generate_report(market_data_dir: str,
               logger.warning(f"Could not deduplicate old summaries: {e}")
 
           if quant_summary:
-            await db.upload_news_text(quant_summary, title=summary_title)
+            if await db.upload_news_text(quant_summary, title=summary_title):
+              uploaded_ids.extend(db.last_uploaded_ids)
 
-          # Inject recent historical reports to provide longitudinal context
+          # Inject deterministic historical reports by parsed filename date
           historical_context = ""
-
-          if mode in ['weekly', 'monthly', 'yearly', 'yearly_prospective']:
-            logger.info(
-                f"Scanning for {mode} recursive sub-reports to inject as context..."
-            )
-            reports_dir = os.path.dirname(os.path.abspath(__file__))
-            news_reports_dir = os.path.join(reports_dir, 'news')
-
-            # Read from reports/news if it exists, otherwise fallback to reports root during transition
-            scan_dirs = [news_reports_dir, reports_dir]
-            recent_reports = []
-
-            for scan_dir in scan_dirs:
-              if not os.path.exists(scan_dir):
-                continue
-              for report_file in os.listdir(scan_dir):
-                if report_file.endswith(
-                    ".md") and report_file != "PORTFOLIO_REPORT.md":
-                  filepath = os.path.join(scan_dir, report_file)
-                  if os.path.isfile(filepath):
-                    # For recursive injection, we check if the file falls within our bounds based on name or timeframe
-                    # A naive approach: just inject files whose timestamp falls into the window
-                    mtime_dt = datetime.fromtimestamp(
-                        os.path.getmtime(filepath))
-
-                    if target_start and target_end:
-                      if target_start <= mtime_dt <= target_end:
-                        recent_reports.append((filepath, report_file))
-                      elif "DAILY" in report_file and mode == "weekly":
-                        date_str = report_file.split("_")[0]  # MM-DD
-                        year = target_start.year
-                        try:
-                          report_dt = datetime.strptime(f"{year}-{date_str}",
-                                                        "%Y-%m-%d")
-                          if target_start <= report_dt <= target_end:
-                            recent_reports.append((filepath, report_file))
-                        except:
-                          pass
-                      elif "WEEKLY" in report_file and mode == "monthly":
-                        date_str = report_file.split("_")[0]  # MM-DD
-                        year = target_start.year
-                        try:
-                          report_dt = datetime.strptime(f"{year}-{date_str}",
-                                                        "%Y-%m-%d")
-                          if target_start <= report_dt <= target_end:
-                            recent_reports.append((filepath, report_file))
-                        except:
-                          pass
-                      elif mode in ['yearly', 'yearly_prospective'
-                                   ] and ("MONTHLY" in report_file or
-                                          "WEEKLY" in report_file):
-                        # Simple naive check: if the file contains the year or was modified in the year
-                        if target_start.strftime(
-                            "%Y"
-                        ) in report_file or mtime_dt.year == target_start.year:
-                          recent_reports.append((filepath, report_file))
-
-            # Deduplicate just to be safe
-            unique_reports = []
-            seen_files = set()
-            for rp in recent_reports:
-              if rp[1] not in seen_files:
-                seen_files.add(rp[1])
-                unique_reports.append(rp)
-            recent_reports = unique_reports
-
-          else:
-            logger.info(
-                "Scanning for recent historical reports to inject as context..."
-            )
-            reports_dir = os.path.dirname(os.path.abspath(__file__))
-            news_reports_dir = os.path.join(reports_dir, 'news')
-            recent_reports = []
-
-            scan_dirs = [news_reports_dir, reports_dir]
-            for scan_dir in scan_dirs:
-              if not os.path.exists(scan_dir):
-                continue
-              for report_file in os.listdir(scan_dir):
-                if report_file.endswith(
-                    ".md") and report_file != "PORTFOLIO_REPORT.md":
-                  filepath = os.path.join(scan_dir, report_file)
-                  if os.path.isfile(filepath):
-                    match = re.match(r"(\d{2}-\d{2})_", report_file)
-                    if match:
-                      file_date_str = match.group(1)
-                      try:
-                        target_year = te.year if te else datetime.now().year
-                        file_date = datetime.strptime(
-                            f"{target_year}-{file_date_str}", "%Y-%m-%d")
-                        ref_date = te if te else datetime.now()
-                        if file_date < ref_date and (ref_date -
-                                                     file_date).days <= 7:
-                          recent_reports.append((filepath, report_file))
-                      except ValueError:
-                        pass
+          reports_dir = os.path.dirname(os.path.abspath(__file__))
+          recent_reports = _collect_historical_reports(
+              mode=mode,
+              reports_dir=reports_dir,
+              target_start=target_start if 'target_start' in locals() else None,
+              target_end=target_end if 'target_end' in locals() else None,
+              ref_date=te,
+          )
 
           # Deduplicate before uploading
           if recent_reports:
@@ -1248,22 +1639,23 @@ async def generate_report(market_data_dir: str,
                   f"\n\n--- Content from {report_file} ---\n\n{body}")
 
             if historical_context:
-              await db.upload_news_text(historical_context, title=history_title)
+              if await db.upload_news_text(historical_context,
+                                           title=history_title):
+                uploaded_ids.extend(db.last_uploaded_ids)
 
         # Scope retrieval to this period's sources (+ a few recent feeds for
-        # continuity). Querying all ~95 sources through a 200-turn
-        # conversation took ~5 min per report and produced Studio stubs.
-        scoped_ids: List[str] = []
+        # continuity).
+        scoped_ids: List[str] = list(dict.fromkeys(uploaded_ids))
         required_markers: Optional[List[str]] = None
         if mode in [
             'daily', 'weekly', 'monthly', 'yearly', 'yearly_prospective'
         ]:
-          wanted_titles = [
-              feed_title, f"{feed_title} - Quantitative Price Action Summary",
-              "Historical Context: Recent Periodic Reports"
-          ]
-          await asyncio.sleep(3)
-          scoped_ids = await db.find_source_ids(wanted_titles)
+          if not scoped_ids:
+            wanted_titles = [
+                feed_title, f"{feed_title} - Quantitative Price Action Summary",
+                "Historical Context: Recent Periodic Reports"
+            ]
+            scoped_ids = await db.find_source_ids(wanted_titles)
           if mode == 'weekly':
             for sid in await db.recent_feed_source_ids(days=3):
               if sid not in scoped_ids:
@@ -1271,6 +1663,35 @@ async def generate_report(market_data_dir: str,
           required_markers = ["## References"]
           if mode in ['daily', 'weekly']:
             required_markers.append("## Top AI Thematic Insights")
+        elif mode == 'portfolio' and db.client and hasattr(
+            db.client, 'sources'):
+          all_srcs = await db.client.sources.list(db.notebook_id)
+          core_ctx = ("MACRO_REPORT", "POLITICAL_REPORT", "SHIPPING_REPORT")
+          dailies = sorted(
+              [
+                  s for s in all_srcs
+                  if "DAILY_REPORT" in getattr(s, "title", "")
+              ],
+              key=lambda s: title_date(getattr(s, "title", "")) or datetime.min.
+              date(),
+              reverse=True,
+          )[:1]
+          weeklies = sorted(
+              [
+                  s for s in all_srcs
+                  if "WEEKLY_REPORT" in getattr(s, "title", "")
+              ],
+              key=lambda s: title_date(getattr(s, "title", "")) or datetime.min.
+              date(),
+              reverse=True,
+          )[:1]
+          for src in all_srcs:
+            if any(tag in getattr(src, "title", "") for tag in core_ctx):
+              if src.id not in scoped_ids:
+                scoped_ids.append(src.id)
+          for src in dailies + weeklies:
+            if src.id not in scoped_ids:
+              scoped_ids.append(src.id)
 
         logger.info("Requesting LLM Synthesis for %s (%d scoped sources)...",
                     mode, len(scoped_ids))
@@ -1299,48 +1720,38 @@ async def generate_report(market_data_dir: str,
             output_path = os.path.join(reports_dir, report_filename or
                                        "report.md")
 
-        # For portfolios: prepend the AI summary to the existing file
+        # For portfolios: append the AI summary to the existing file
         if mode in ['portfolio', 'earnings']:
           with open(output_path, 'r') as f:
             original_content = f.read()
           with open(output_path, "w") as f:
             new_content = (
-                f"{original_content}\n\n---\n\n# AI Tactical Summary\n"
-                f"> **[View Primary Active Reports Archive directly in NotebookLM](https://notebooklm.google.com/notebook/8bc24a30-b417-4a6e-acdf-1b5588c04bae)**\n\n"
+                f"{original_content}\n\n---\n\n# AI Tactical Summary\n\n"
                 f"{report_content}")
             f.write(clean_md(new_content))
         else:
           # Write the generated report content directly
           raw_content = (
               f"# Market Intelligence Report\n*(Generated via NotebookLM "
-              f"Integration on {datetime.now().strftime('%Y-%m-%d')})*\n"
-              f"> **[View Primary Active Reports Archive directly in "
-              f"NotebookLM](https://notebooklm.google.com/notebook/8bc24a30-b417-4a6e-acdf-1b5588c04bae)**\n\n"
-              + report_content)
+              f"Integration on {datetime.now().strftime('%Y-%m-%d')})*\n\n" +
+              report_content)
           with open(output_path, "w") as f:
             f.write(clean_md(raw_content))
 
-        # Automatically compile the Markdown into a PDF with embedded charts
-        from reports.report_utils import render_markdown_to_pdf
-        pdf_path = render_markdown_to_pdf(output_path)
-
         logger.info(f"✅ Saved MD report to {output_path}")
-        logger.info(f"✅ Rendered PDF report to {pdf_path}")
-        logger.info(f"✅ Ready for bulk upload later.")
+        if mode != 'portfolio':
+          # Single-pass PDF render for Market Reports (portfolio renders in
+          # generate_portfolio_report.py once after AI synthesis).
+          from reports.report_utils import render_markdown_to_pdf
+          pdf_path = render_markdown_to_pdf(output_path)
+          logger.info(f"✅ Rendered PDF report to {pdf_path}")
 
-        # Clean up ONLY for portfolio and earnings (since they use temp projects)
-        if mode in ['portfolio', 'earnings']:
+        # Clean up ONLY for temp earnings projects
+        if mode == 'earnings':
           logger.info(f"Wiping temporary NotebookLM project: {project_name}...")
           await db.delete_project()
 
       elif mode == 'feed_upload':
-        # Safely write the sync state after a successful run
-        try:
-          os.makedirs(os.path.dirname(sync_file), exist_ok=True)
-          with open(sync_file, 'w') as f:
-            f.write(datetime.now().isoformat())
-        except Exception as e:
-          logger.warning(f"Could not save sync state: {e}")
         logger.info("✅ Feed sync complete.")
 
   except NotebookLMQuotaError:
@@ -1348,19 +1759,34 @@ async def generate_report(market_data_dir: str,
   except Exception as e:
     logger.error(f"Failed to run via NotebookLM: {e}")
 
-    # Try to safely clean up any stranded projects during a crash
-    if mode in ['portfolio', 'earnings'] and 'db' in locals():
+    # Try to safely clean up any stranded temp earnings project during a crash
+    if mode == 'earnings' and db is not None:
       try:
         logger.info(
             f"Attempting to wipe crashed NotebookLM project: {project_name}...")
         await db.delete_project()
-      except:
+      except Exception:  # pylint: disable=broad-except
         pass
 
     if "login" in str(e).lower() or "authentication" in str(e).lower():
       logger.error(
           "Please run `notebooklm login` from your terminal to authenticate.")
     sys.exit(1)
+
+
+async def generate_audio_briefing(debate: bool = False) -> None:
+  """Generates an opt-in Audio Overview MP3 from Market Reports."""
+  reports_dir = os.path.dirname(os.path.abspath(__file__))
+  out_name = "portfolio_debate.mp3" if debate else "daily_brief.mp3"
+  out_path = os.path.join(reports_dir, "rendered", out_name)
+  instructions = (
+      "Host a sharp bull-vs-bear debate on the active portfolio holdings, "
+      "valuation decision tree, and macro risks." if debate else
+      "Deliver a concise 4-minute executive market briefing covering today's "
+      "regime, macro/political shifts, and top watchlist movers.")
+  async with MarketNewsClient(project_name="Market Reports") as db:
+    await db.connect()
+    await db.generate_audio_brief(out_path, instructions, debate=debate)
 
 
 if __name__ == "__main__":
@@ -1370,7 +1796,8 @@ if __name__ == "__main__":
                           'daily', 'weekly', 'monthly', 'yearly',
                           'yearly_prospective', 'feed_upload', 'report_upload',
                           'upload', 'list', 'list_sources', 'portfolio',
-                          'earnings', 'check_auth'
+                          'earnings', 'check_auth', 'audio_brief',
+                          'audio_debate'
                       ],
                       required=True,
                       help="Type of operation or 'list' to view projects")
@@ -1392,6 +1819,8 @@ if __name__ == "__main__":
     asyncio.run(list_notebooklm_projects(args.filter_projects))
   elif args.mode == 'list_sources':
     asyncio.run(list_notebooklm_sources(args.project))
+  elif args.mode in ('audio_brief', 'audio_debate'):
+    asyncio.run(generate_audio_briefing(debate=args.mode == 'audio_debate'))
   else:
     root_market_data_dir = os.path.join(
         os.path.dirname(os.path.dirname(os.path.abspath(__file__))),

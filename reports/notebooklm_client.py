@@ -104,9 +104,15 @@ class MarketNewsClient:
     self.notebook_id: Optional[str] = None
     self.client = None
     self.notebook_name = f"TEST {project_name}" if test_mode else project_name
+    self.last_uploaded_ids: List[str] = []
 
   async def __aenter__(self):
-    self.client = await NotebookLMClient.from_storage(timeout=180.0)
+    try:
+      from notebooklm.client import ClientConfig  # pylint: disable=import-outside-toplevel
+      self.client = await NotebookLMClient.from_storage(config=ClientConfig(
+          timeout=180.0))
+    except (ImportError, TypeError):
+      self.client = await NotebookLMClient.from_storage(timeout=180.0)
     await self.client.__aenter__()
     return self
 
@@ -138,8 +144,8 @@ class MarketNewsClient:
         nb = await self.client.notebooks.create(title=self.notebook_name)
         self.notebook_id = nb.id
 
-      # Automatically sync yearly/monthly reports for primary folders
-      if self.notebook_name in ("Market Feed", "Market Reports"):
+      # Only sync yearly/monthly PDFs into "Market Reports", never "Market Feed".
+      if self.notebook_name == "Market Reports":
         await self.sync_yearly_monthly_reports()
 
     except Exception as e:
@@ -185,15 +191,31 @@ class MarketNewsClient:
     except Exception as e:
       logger.warning("Failed to sync yearly/monthly reports: %s", e)
 
-  async def _prune_sources_if_needed(self,
-                                     threshold: int = 95,
-                                     needed: int = 0):
-    """Checks source count and prunes oldest daily/weekly reports if exceeding.
+  async def _get_source_limit(self, default: int = 95) -> int:
+    """Queries dynamic source limit from account settings when available."""
+    client = self.client
+    if client is not None and hasattr(client, "settings"):
+      try:
+        limits = await client.settings.get_account_limits()
+        src_limit = getattr(limits, "source_limit", None)
+        if isinstance(src_limit, int) and src_limit > 10:
+          return max(10, src_limit - 5)
+      except Exception:  # pylint: disable=broad-except
+        pass
+    return default
 
-    Maintains yearly and monthly reports as long as possible.
+  async def _prune_sources_if_needed(self,
+                                     threshold: Optional[int] = None,
+                                     needed: int = 0):
+    """Checks source count and prunes oldest daily/weekly/custom reports.
+
+    Protects core living reports (Macro, Political, Shipping, Portfolio) and
+    Yearly/Monthly/Prospective reports. Retires aging custom/unknown reports
+    before recent 3-day daily/weekly sources, using batched delete_many().
 
     Args:
-      threshold (int): The max allowed sources before pruning starts.
+      threshold (Optional[int]): Max allowed sources before pruning starts.
+        When None, queries ``settings.get_account_limits()`` (default 95).
       needed (int): Extra source slots to reserve ahead of multi-chunk uploads.
     """
     client = self.client
@@ -202,6 +224,8 @@ class MarketNewsClient:
       return
 
     try:
+      if threshold is None:
+        threshold = await self._get_source_limit(default=95)
       sources = await client.sources.list(self.notebook_id)
       if len(sources) + needed < threshold:
         return
@@ -216,10 +240,19 @@ class MarketNewsClient:
 
       from datetime import datetime
 
+      core_tags = (
+          "MACRO_REPORT",
+          "POLITICAL_REPORT",
+          "SHIPPING_REPORT",
+          "PORTFOLIO_REPORT",
+      )
+
       def classify_source(title: str) -> str:
         title_upper = title.upper()
         category = "unknown"
 
+        if any(tag in title_upper for tag in core_tags):
+          return "core"
         # 1. Direct keywords in filename / title
         if "YEARLY" in title_upper or "PROSPECTIVE" in title_upper:
           category = "yearly"
@@ -267,22 +300,15 @@ class MarketNewsClient:
           daily_sources.append(src)
         elif category == "weekly":
           weekly_sources.append(src)
-        elif category in ("monthly", "yearly"):
+        elif category in ("core", "monthly", "yearly"):
           kept_sources_count += 1
         else:
           unknown_sources.append(src)
 
-      # Sort each category chronologically (oldest first). Titles carry
-      # the authoritative date ("2026-10-08 Daily Market Feed",
-      # "10-08_DAILY_REPORT.pdf"); created_at is often None, and str(None)
-      # sorts arbitrarily, which previously deleted the NEWEST sources.
       daily_sources.sort(key=_source_sort_key)
       weekly_sources.sort(key=_source_sort_key)
       unknown_sources.sort(key=_source_sort_key)
 
-      # Combine lists by priority (Daily first, then Weekly, then Unknown),
-      # while deferring active sources from the last 3 days behind older ones.
-      ordered = daily_sources + weekly_sources + unknown_sources
       today = _dt.date.today()
 
       def _is_active_recent(src: Any) -> bool:
@@ -292,28 +318,43 @@ class MarketNewsClient:
         d = title_date(src_title)
         return d is not None and 0 <= (today - d).days <= 3
 
-      older = [s for s in ordered if not _is_active_recent(s)]
-      active = [s for s in ordered if _is_active_recent(s)]
-      prune_candidates = older + active
+      # Retire aging custom/unknown reports and older daily/weekly reports
+      # before touching recent (<=3d) daily/weekly sources.
+      older_unknown = [s for s in unknown_sources if not _is_active_recent(s)]
+      older_daily = [s for s in daily_sources if not _is_active_recent(s)]
+      older_weekly = [s for s in weekly_sources if not _is_active_recent(s)]
+      active_recent = [
+          s for s in (daily_sources + weekly_sources + unknown_sources)
+          if _is_active_recent(s)
+      ]
+      prune_candidates = (older_unknown + older_daily + older_weekly +
+                          active_recent)
 
       if not prune_candidates:
         logger.warning("No prune candidates (daily/weekly/unknown) found, "
-                       "but threshold exceeded! Keeping monthly/yearly.")
+                       "but threshold exceeded! Keeping core/monthly/yearly.")
         return
 
-      # Target: prune enough to get below threshold with safety margin
       safety_margin = min(5, threshold // 2)
       prune_target = len(sources) + needed - threshold + safety_margin
       prune_count = min(prune_target, len(prune_candidates))
-
-      for i in range(prune_count):
-        src_to_delete = prune_candidates[i]
+      to_delete = prune_candidates[:prune_count]
+      delete_ids = [s.id for s in to_delete]
+      for src_to_delete in to_delete:
         logger.info(
-            "Pruning oldest source: %s (ID: %s)",
+            "Pruning source: %s (ID: %s)",
             getattr(src_to_delete, "title", "Untitled"),
             src_to_delete.id,
         )
-        await self.client.sources.delete(self.notebook_id, src_to_delete.id)
+
+      if hasattr(client.sources, "delete_many"):
+        try:
+          await client.sources.delete_many(self.notebook_id, delete_ids)
+          return
+        except Exception as e:  # pylint: disable=broad-except
+          logger.warning("delete_many failed (%s); falling back", e)
+      for sid in delete_ids:
+        await client.sources.delete(self.notebook_id, sid)
 
     except Exception as e:
       logger.warning("Failed to prune sources: %s", e)
@@ -341,22 +382,28 @@ class MarketNewsClient:
       logger.error("Client or sources not available.")
       return False
 
-    async def _add(body: str, name: str) -> bool:
+    self.last_uploaded_ids = []
+
+    async def _add(body: str, name: str, wait: bool = True) -> Optional[str]:
       try:
-        await client.sources.add_text(self.notebook_id,
-                                      title=name,
-                                      content=body,
-                                      wait=True)
-        return True
+        src = await client.sources.add_text(self.notebook_id,
+                                            title=name,
+                                            content=body,
+                                            wait=wait)
+        sid = getattr(src, "id", None)
+        return str(sid) if sid else ""
       except Exception as e:  # pylint: disable=broad-except
         logger.error("Error uploading text '%s': %s", name, e)
-        return False
+        return None
 
     logger.info("Uploading news source to NotebookLM: %s (%d chars)", title,
                 len(text_content))
     if len(text_content) <= max_chars:
       await self._prune_sources_if_needed(needed=1)
-      if await _add(text_content, title):
+      sid = await _add(text_content, title, wait=True)
+      if sid is not None:
+        if sid:
+          self.last_uploaded_ids = [sid]
         return True
 
     # Fallback: split on paragraph boundaries into <= max_chars parts.
@@ -373,10 +420,19 @@ class MarketNewsClient:
       return False
     await self._prune_sources_if_needed(needed=len(parts))
     logger.warning("Retrying '%s' as %d chunked sources", title, len(parts))
-    ok = True
-    for i, part in enumerate(parts, 1):
-      ok = await _add(part, f"{title} (part {i}/{len(parts)})") and ok
-    return ok
+    use_batch = hasattr(client.sources, "wait_all_until_ready")
+    results = await asyncio.gather(
+        *(_add(part, f"{title} (part {i}/{len(parts)})", wait=not use_batch)
+          for i, part in enumerate(parts, 1)))
+    uploaded_ids = [r for r in results if r]
+    if use_batch and uploaded_ids:
+      try:
+        await client.sources.wait_all_until_ready(self.notebook_id,
+                                                  uploaded_ids)
+      except Exception as e:  # pylint: disable=broad-except
+        logger.warning("wait_all_until_ready failed: %s", e)
+    self.last_uploaded_ids = uploaded_ids
+    return all(r is not None for r in results)
 
   async def upload_file(self, file_path: str, prune: bool = True):
     """Uploads a local file (PDF, Markdown, TXT) to the notebook as a source.
@@ -646,11 +702,85 @@ class MarketNewsClient:
     logger.info("Clearing all sources from NotebookLM database...")
     if self.client and hasattr(self.client, 'sources'):
       sources = await self.client.sources.list(self.notebook_id)
+      ids = [src.id for src in sources]
+      if ids and hasattr(self.client.sources, 'delete_many'):
+        try:
+          await self.client.sources.delete_many(self.notebook_id, ids)
+          logger.info("Deleted %d sources.", len(ids))
+          return
+        except Exception as e:  # pylint: disable=broad-except
+          logger.warning("delete_many failed (%s); falling back", e)
       for src in sources:
         await self.client.sources.delete(self.notebook_id, src.id)
       logger.info("Deleted %d sources.", len(sources))
     else:
       logger.error("Client or sources not available.")
+
+  async def configure_chat_persona(
+      self,
+      custom_prompt: Optional[str] = None,
+  ) -> bool:
+    """Configures the persistent buy-side analyst chat persona on the notebook."""
+    client = self.client
+    if not self.notebook_id or client is None or not hasattr(client, "chat"):
+      return False
+    if not hasattr(client.chat, "configure"):
+      return False
+    prompt = custom_prompt or (
+        "You are a senior buy-side equity and macro analyst. Always ground "
+        "claims in the uploaded market reports, macro indicators, and "
+        "portfolio tables with exact numbers, dates, and inline citations. "
+        "Use terse bullets and tables; never fabricate prices or tickers.")
+    try:
+      from notebooklm import ChatGoal  # pylint: disable=import-outside-toplevel
+      from notebooklm import ChatResponseLength  # pylint: disable=import-outside-toplevel
+      await client.chat.configure(self.notebook_id,
+                                  goal=ChatGoal.CUSTOM,
+                                  response_length=ChatResponseLength.LONGER,
+                                  custom_prompt=prompt)
+      logger.info("Configured persistent chat persona for %s",
+                  self.notebook_name)
+      return True
+    except Exception as e:  # pylint: disable=broad-except
+      logger.warning("Could not configure chat persona: %s", e)
+      return False
+
+  async def generate_audio_brief(
+      self,
+      output_path: str,
+      instructions: str,
+      source_ids: Optional[List[str]] = None,
+      debate: bool = False,
+      timeout: float = 420.0,
+  ) -> str:
+    """Generates an opt-in NotebookLM Audio Overview MP3 and downloads it."""
+    client = self.client
+    if not self.notebook_id or client is None or not hasattr(
+        client, "artifacts"):
+      return ""
+    try:
+      from notebooklm import AudioFormat  # pylint: disable=import-outside-toplevel
+      fmt = AudioFormat.DEBATE if debate else AudioFormat.BRIEF
+      status = await client.artifacts.generate_audio(self.notebook_id,
+                                                     source_ids=source_ids or
+                                                     None,
+                                                     instructions=instructions,
+                                                     audio_format=fmt)
+      task_id = getattr(status, "task_id", None)
+      if not task_id:
+        return ""
+      await client.artifacts.wait_for_completion(self.notebook_id,
+                                                 task_id,
+                                                 timeout=timeout)
+      os.makedirs(os.path.dirname(os.path.abspath(output_path)), exist_ok=True)
+      await client.artifacts.download_audio(self.notebook_id,
+                                            output_path,
+                                            artifact_id=task_id)
+      logger.info("Downloaded Audio Overview to %s", output_path)
+      return output_path
+    except Exception as e:  # pylint: disable=broad-except
+      logger.warning("Audio Overview generation failed: %s", e)
+      return ""
 
   async def delete_project(self):
     """Permanently deletes the current NotebookLM project."""

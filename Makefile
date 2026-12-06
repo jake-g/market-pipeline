@@ -186,18 +186,21 @@ fetch-data: setup
 	$(MAKE) shipping-fetch && \
 	$(MAKE) political-fetch && \
 	$(MAKE) reports-macro && \
-	$(MAKE) portfolio && \
+	DISABLE_NOTEBOOKLM_UPLOAD=1 $(MAKE) portfolio && \
 	$(MAKE) backup-reports && \
 	$(MAKE) dashboard-build && \
 	echo "⏱️  [Pipeline] Data Fetch Pipeline completed in $$(($$(date +%s)-t_data_start))s."
 
-# NotebookLM synchronization pipeline (news feed + periodic reports + report upload)
+# NotebookLM synchronization pipeline (news feed + periodic reports + portfolio AI + report upload)
 sync-notebooklm: setup
 	@echo "☁️  Running NotebookLM Synchronization Pipeline..."
 	@t_nlm_start=$$(date +%s); \
 	$(MAKE) sync-news && \
 	$(MAKE) reports-periodic && \
+	$(MAKE) portfolio-ai && \
 	$(MAKE) sync-reports && \
+	$(MAKE) backup-reports && \
+	$(MAKE) dashboard-build && \
 	echo "⏱️  [Pipeline] NotebookLM Sync completed in $$(($$(date +%s)-t_nlm_start))s."
 
 
@@ -260,6 +263,20 @@ backup-reports: setup
 portfolio:
 	@echo "📈 Running Portfolio Pipeline (LIVE mode)..."
 	@./portfolios/run_portfolio_pipeline.sh
+
+# Run NotebookLM AI tactical synthesis + single-pass PDF on existing PORTFOLIO_REPORT.md
+portfolio-ai: setup
+	@echo "🤖 Synthesizing Portfolio AI Tactical Briefing (grounded in latest reports)..."
+	@t_start=$$(date +%s); \
+	venv/bin/python3 reports/generate_portfolio_report.py --ai-only 2>&1 | tee -a logs/generate_portfolio_report.log; \
+	echo "⏱️  [Pipeline] Portfolio AI Synthesis completed in $$(($$(date +%s)-t_start))s."
+
+# Opt-in NotebookLM Audio Overview MP3s (not run during daily make fetch)
+audio-brief: setup
+	@venv/bin/python3 reports/notebooklm_report.py --mode audio_brief
+
+audio-debate: setup
+	@venv/bin/python3 reports/notebooklm_report.py --mode audio_debate
 
 # Run portfolio pipeline (OFFLINE mode)
 portfolio-offline:
