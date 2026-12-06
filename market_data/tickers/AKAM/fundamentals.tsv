@@ -1,19 +1,19 @@
 Metric	Value
-52WeekChange	0.096651316
-SandP52WeekChange	0.07935405
+52WeekChange	0.27543366
+SandP52WeekChange	0.065808654
 address1	145 Broadway
 allTimeHigh	345.5
 allTimeLow	0.56
-ask	107.16
+ask	113.6
 askSize	1
 auditRisk	2
-averageAnalystRating	2.1 - Buy
-averageDailyVolume10Day	5544780
-averageDailyVolume3Month	5998729
-averageVolume	5998729
-averageVolume10days	5544780
-beta	0.664
-bid	96.45
+averageAnalystRating	2.0 - Buy
+averageDailyVolume10Day	5724530
+averageDailyVolume3Month	6159209
+averageVolume	6159209
+averageVolume10days	5724530
+beta	0.65
+bid	103.82
 bidSize	1
 boardRisk	6
 bookValue	35.735
@@ -25,12 +25,12 @@ corporateActions	[]
 country	United States
 cryptoTradeable	False
 currency	USD
-currentPrice	101.44
+currentPrice	108.82
 currentRatio	2.128
 customPriceAlertConfidence	HIGH
 dateShortInterest	1794528000
-dayHigh	104.25
-dayLow	97.07
+dayHigh	110.14
+dayLow	104.15
 debtToEquity	183.511
 discount_to_intrinsic_value	-355.28
 displayName	Akamai
@@ -44,9 +44,9 @@ earningsTimestampEnd	1802984400
 earningsTimestampStart	1802984400
 ebitda	1034856000
 ebitdaMargins	0.23572001
-enterpriseToEbitda	19.867
-enterpriseToRevenue	4.683
-enterpriseValue	20559589376
+enterpriseToEbitda	20.896
+enterpriseToRevenue	4.926
+enterpriseValue	21624000512
 epsCurrentYear	6.54581
 epsForward	6.90914
 epsTrailingTwelveMonths	2.57
@@ -58,28 +58,28 @@ exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
 fax	617 444 3001
-fiftyDayAverage	94.9688
-fiftyDayAverageChange	6.471199
-fiftyDayAverageChangePercent	0.06814026
-fiftyTwoWeekChangePercent	9.665132
+fiftyDayAverage	94.597
+fiftyDayAverageChange	14.223
+fiftyDayAverageChangePercent	0.1503536
+fiftyTwoWeekChangePercent	27.543365
 fiftyTwoWeekHigh	165.45
-fiftyTwoWeekHighChange	-64.009995
-fiftyTwoWeekHighChangePercent	-0.38688424
+fiftyTwoWeekHighChange	-56.629997
+fiftyTwoWeekHighChangePercent	-0.34227863
 fiftyTwoWeekLow	77.37
-fiftyTwoWeekLowChange	24.07
-fiftyTwoWeekLowChangePercent	0.31110248
+fiftyTwoWeekLowChange	31.449997
+fiftyTwoWeekLowChangePercent	0.40648824
 fiftyTwoWeekRange	77.37 - 165.45
 financialCurrency	USD
 firstTradeDateMilliseconds	941203800000
 floatShares	140963826
 forwardEps	6.90914
-forwardPE	14.682001
+forwardPE	15.750151
 freeCashflow	190033248
 fullExchangeName	NasdaqGS
 fullTimeEmployees	11832
-fulldayChange	6.6100006
-fulldayChangePercent	6.960093
-fulldayPrice	101.44
+fulldayChange	5.5
+fulldayChangePercent	5.421924
+fulldayPrice	108.82
 gmtOffSetMilliseconds	-18000000
 governanceEpochDate	1796083200
 graham_intrinsic_value	20.67
@@ -87,7 +87,7 @@ grossMargins	0.56393003
 grossProfits	2475742976
 hasPrePostMarketData	True
 heldPercentInsiders	0.021289999
-heldPercentInstitutions	1.1001999
+heldPercentInstitutions	1.10026
 impliedSharesOutstanding	144229175
 industry	Software - Infrastructure
 industryDisp	Software - Infrastructure
@@ -100,8 +100,8 @@ lastFiscalYearEnd	1767139200
 longBusinessSummary	Akamai Technologies, Inc. engages in the provision of security, delivery, and cloud computing solutions in the United States and internationally. It offers security solutions that include web application and application programming interfaces (API) protection solutions, which protect web, API, and mobile app traffic from attacks; Bot & Abuse portfolio, which provides solutions to help customers protect against threats; full account lifecycle protections including the ability to defend against account takeover and opening abuse, adversarial bot protection, protection against credential stuffing, inventory scalping, and hoarding; and solutions designed to stop persistent scrapers from stealing content; API security, which discovers, audits, and monitors API; and microservice and application component protection that analyzes and protects application traffic that moves between application components. The company also offers cloud computing services, which include compute, storage, and cloud native and networking services; and Akamai App Platform, provides ready-to-run templates that address challenges in deploying, managing and scaling Kubernetes clusters at scale. In addition, it offers delivery solutions that include web and mobile performance solutions, which enables dynamic websites and applications, as well as global traffic management, site acceleration, application load balancing, large-scale load testing, and real-user monitoring; and media delivery solutions, including video streaming and video player services, game and software delivery, broadcast operations, authoritative domain name system, resolution, and data and analytics. The company has a strategic alliance with Deloitte Canada to help organizations achieve platform-based resilience against AI-accelerated cyberthreats. Akamai Technologies, Inc. was incorporated in 1998 and is headquartered in Cambridge, Massachusetts.
 longName	Akamai Technologies, Inc.
 market	us_market
-marketCap	14630606848
-marketState	POSTPOST
+marketCap	15695017984
+marketState	CLOSED
 maxAge	86400
 messageBoardId	finmb_24522
 mostRecentQuarter	1790726400
@@ -109,39 +109,39 @@ netIncomeToCommon	387899008
 nextFiscalYearEnd	1798675200
 nonDilutedMarketCap	12275345084
 numberOfAnalystOpinions	22
-open	97.2
+open	105.15
 operatingCashflow	1438395008
 operatingMargins	0.104899995
 overallRisk	4
 payoutRatio	0.0
-pegRatio	41.65
+pegRatio	44.49
 phone	617 444 3000
-postMarketChange	0.009994507
-postMarketChangePercent	0.009852629
-postMarketPrice	101.45
-postMarketTime	1796340616
-previousClose	94.97
-priceEpsCurrentYear	15.496936
+postMarketChange	-1.8799973
+postMarketChangePercent	-1.7276211
+postMarketPrice	106.94
+postMarketTime	1796429861
+previousClose	101.44
+priceEpsCurrentYear	16.624374
 priceHint	2
-priceToBook	2.8386736
-priceToSalesTrailing12Months	3.332587
+priceToBook	3.0451937
+priceToSalesTrailing12Months	3.5750406
 profitMargins	0.088360004
 quickRatio	1.982
 quoteSourceName	Nasdaq Real Time Price
 quoteType	EQUITY
 recommendationKey	buy
-recommendationMean	2.08333
+recommendationMean	2.0
 region	US
-regularMarketChange	6.47
-regularMarketChangePercent	6.81268
-regularMarketDayHigh	104.25
-regularMarketDayLow	97.07
-regularMarketDayRange	97.07 - 104.25
-regularMarketOpen	97.2
-regularMarketPreviousClose	94.97
-regularMarketPrice	101.44
-regularMarketTime	1796331601
-regularMarketVolume	8795460
+regularMarketChange	7.3799973
+regularMarketChangePercent	7.2752333
+regularMarketDayHigh	110.14
+regularMarketDayLow	104.15
+regularMarketDayRange	104.15 - 110.14
+regularMarketOpen	105.15
+regularMarketPreviousClose	101.44
+regularMarketPrice	108.82
+regularMarketTime	1796418001
+regularMarketVolume	9072985
 returnOnAssets	0.02182
 returnOnEquity	0.07852
 revenueGrowth	0.064
@@ -163,8 +163,8 @@ state	MA
 symbol	AKAM
 targetHighPrice	225.0
 targetLowPrice	73.0
-targetMeanPrice	128.60045
-targetMedianPrice	120.0
+targetMeanPrice	131.87318
+targetMedianPrice	122.5
 totalCash	3519318016
 totalCashPerShare	24.401
 totalDebt	9448298496
@@ -173,13 +173,13 @@ tradeable	False
 trailingAnnualDividendRate	0.0
 trailingAnnualDividendYield	0.0
 trailingEps	2.57
-trailingPE	39.470818
+trailingPE	42.342415
 trailingPegRatio	None
 triggerable	True
-twoHundredDayAverage	111.4982
-twoHundredDayAverageChange	-10.058197
-twoHundredDayAverageChangePercent	-0.0902095
+twoHundredDayAverage	111.455
+twoHundredDayAverageChange	-2.6350021
+twoHundredDayAverageChangePercent	-0.023641847
 typeDisp	Equity
-volume	8795460
+volume	9072985
 website	https://www.akamai.com
 zip	02142

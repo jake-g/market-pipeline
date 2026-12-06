@@ -22,12 +22,12 @@ This report documents the file structures and column data types used in `market_
 ### `news.tsv` - News Data (RSS + AlphaVantage Sentiment)
 | Column | Type | Example |
 |---|---|---|
-| Date | str | 2026-12-03 |
+| Date | str | 2026-12-06 |
 | Source | str | Google |
 | Sentiment | float64 | 0.0 |
-| Headline | str | Factor XI Inhibitors Enter Clinical Practice: W... |
-| Summary | str | Strong jobs and factory data just pushed borrow... |
-| URL | str | https://news.google.com/rss/articles/CBMirgFBVV... |
+| Headline | str | FXI Dec 2026 32.000 call (FXI261211C00032000) i... |
+| Summary | str | Trump says the Fed chair rang him with a glowin... |
+| URL | str | https://news.google.com/rss/articles/CBMibEFVX3... |
 
 ## 2. Topic Files (Example: `Data Center Power`)
 ### `news.tsv` - Topic News
@@ -73,36 +73,36 @@ This report documents the file structures and column data types used in `market_
 | CREDIT_CARD_DELINQUENCY | float64 | 2.62 |
 | GDP | float64 | 33056.203 |
 | REAL_GDP | float64 | 24665.201 |
-| UNRATE | float64 | 4.1 |
+| UNRATE | float64 | 4.0 |
 | HOUSING_STARTS | float64 | 1309.0 |
 | RECESSION_PROB | float64 | 1.18 |
 | UMICH_SENTIMENT | float64 | 48.0 |
 | SAVINGS_RATE | float64 | 4.1 |
 | M2_MONEY | float64 | 23532.8 |
 | M2_VELOCITY | float64 | 1.419 |
-| FED_ASSETS | float64 | 6732044.0 |
+| FED_ASSETS | float64 | 6737773.0 |
 | CPI | float64 | 337.476 |
 | FEDFUNDS | float64 | 3.88 |
-| US02Y | float64 | 4.84 |
-| US10Y | float64 | 5.06 |
-| US30Y | float64 | 5.41 |
-| HY_SPREAD | float64 | 3.51 |
-| CORP_SPREAD | float64 | 0.95 |
-| BAA_SPREAD | float64 | 1.56 |
-| AAA_SPREAD | float64 | 1.07 |
+| US02Y | float64 | 4.86 |
+| US10Y | float64 | 5.08 |
+| US30Y | float64 | 5.42 |
+| HY_SPREAD | float64 | 3.48 |
+| CORP_SPREAD | float64 | 0.93 |
+| BAA_SPREAD | float64 | 1.52 |
+| AAA_SPREAD | float64 | 1.04 |
 | FEDFUNDS_UPPER | float64 | 4.0 |
-| SOFR | float64 | 4.02 |
-| US03M | float64 | 4.32 |
-| US01Y | float64 | 4.69 |
-| US05Y | float64 | 4.89 |
-| US10Y_REAL | float64 | 2.88 |
-| BREAKEVEN_10Y | float64 | 2.16 |
+| SOFR | float64 | 3.93 |
+| US03M | float64 | 4.34 |
+| US01Y | float64 | 4.71 |
+| US05Y | float64 | 4.92 |
+| US10Y_REAL | float64 | 2.95 |
+| BREAKEVEN_10Y | float64 | 2.11 |
 | TERM_PREMIUM_10Y | float64 | 0.8733 |
 | HY_YIELD | float64 | 8.42 |
-| CORP_YIELD | float64 | 5.98 |
-| US_POLICY_UNCERTAINTY | float64 | 541.39 |
+| CORP_YIELD | float64 | 5.99 |
+| US_POLICY_UNCERTAINTY | float64 | 162.43 |
 | EUROPE_POLICY_UNCERTAINTY | float64 | 408.0419 |
 | GLOBAL_POLICY_UNCERTAINTY | float64 | 241.6905 |
 | ST_LOUIS_FIN_STRESS | float64 | -0.143 |
-| KANSAS_CITY_FIN_STRESS | float64 | -0.885 |
+| KANSAS_CITY_FIN_STRESS | float64 | -0.6239 |
 | CHICAGO_FED_ACTIVITY | float64 | -0.06 |

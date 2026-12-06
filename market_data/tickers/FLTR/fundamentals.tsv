@@ -1,15 +1,15 @@
 Metric	Value
 allTimeHigh	26.2
 allTimeLow	19.42
-ask	0.0
-askSize	14000
-averageDailyVolume10Day	1561140
-averageDailyVolume3Month	1642838
-averageVolume	1642838
-averageVolume10days	1561140
+ask	25.46
+askSize	23600
+averageDailyVolume10Day	1442030
+averageDailyVolume3Month	1640003
+averageVolume	1640003
+averageVolume10days	1442030
 beta3Year	0.0
-bid	0.0
-bidSize	32800
+bid	25.45
+bidSize	19600
 category	Ultrashort Bond
 companyOfficers	[]
 corporateActions	[]
@@ -17,7 +17,7 @@ cryptoTradeable	False
 currency	USD
 customPriceAlertConfidence	HIGH
 dayHigh	25.46
-dayLow	25.44
+dayLow	25.45
 dividendYield	3.98
 esgPopulated	False
 exchange	PCX
@@ -25,10 +25,10 @@ exchangeDataDelayedBy	0
 exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
-fiftyDayAverage	25.533
-fiftyDayAverageChange	-0.08300018
-fiftyDayAverageChangePercent	-0.0032507023
-fiftyTwoWeekChangePercent	0.0
+fiftyDayAverage	25.5274
+fiftyDayAverageChange	-0.0773983
+fiftyDayAverageChangePercent	-0.0030319698
+fiftyTwoWeekChangePercent	-0.07852316
 fiftyTwoWeekHigh	25.61
 fiftyTwoWeekHighChange	-0.15999985
 fiftyTwoWeekHighChangePercent	-0.0062475535
@@ -39,8 +39,8 @@ fiftyTwoWeekRange	25.35 - 25.61
 firstTradeDateMilliseconds	1303824600000
 fiveYearAverageReturn	0.0488559
 fullExchangeName	NYSEArca
-fulldayChange	0.0
-fulldayChangePercent	0.0
+fulldayChange	0.00029945374
+fulldayChangePercent	0.0011766355
 fulldayPrice	25.45
 fundFamily	VanEck
 fundInceptionDate	1303689600
@@ -52,47 +52,47 @@ legalType	Exchange Traded Fund
 longBusinessSummary	The fund normally invests at least 80% of its total assets in securities that comprise the fund's benchmark index. The index is comprised of U.S. dollar-denominated floating rate notes issued by corporate entities or similar commercial entities that are public reporting companies in the United States and rated investment grade. The fund is non-diversified.
 longName	VanEck IG Floating Rate ETF
 market	us_market
-marketState	POSTPOST
+marketState	CLOSED
 maxAge	86400
 messageBoardId	finmb_130729142
 navPrice	25.46
 netAssets	3851568130.0
 netExpenseRatio	0.14
-open	25.45
+open	25.452
 phone	888-658-8287
-postMarketChange	0.0
-postMarketChangePercent	0.0
-postMarketPrice	25.45
-postMarketTime	1796337570
+postMarketChange	0.00029945374
+postMarketChangePercent	0.0011766355
+postMarketPrice	25.4503
+postMarketTime	1796423474
 previousClose	25.45
 priceHint	2
-quoteSourceName	Delayed Quote
+quoteSourceName	Nasdaq Real Time Price
 quoteType	ETF
 region	US
 regularMarketChange	0.0
 regularMarketChangePercent	0.0
 regularMarketDayHigh	25.46
-regularMarketDayLow	25.44
-regularMarketDayRange	25.44 - 25.46
-regularMarketOpen	25.45
+regularMarketDayLow	25.45
+regularMarketDayRange	25.45 - 25.46
+regularMarketOpen	25.452
 regularMarketPreviousClose	25.45
 regularMarketPrice	25.45
-regularMarketTime	1796331600
-regularMarketVolume	1154266
+regularMarketTime	1796418000
+regularMarketVolume	1567490
 shortName	VanEck IG Floating Rate ETF
 sourceInterval	15
 symbol	FLTR
-threeYearAverageReturn	0.0570749
+threeYearAverageReturn	0.0573555
 totalAssets	3851568128
 tradeable	False
 trailingPegRatio	None
 trailingThreeMonthNavReturns	0.9251
 trailingThreeMonthReturns	0.9251
 triggerable	True
-twoHundredDayAverage	25.52965
-twoHundredDayAverageChange	-0.07964897
-twoHundredDayAverageChangePercent	-0.0031198615
+twoHundredDayAverage	25.5285
+twoHundredDayAverageChange	-0.07849884
+twoHundredDayAverageChangePercent	-0.0030749491
 typeDisp	ETF
-volume	1154266
+volume	1567490
 yield	0.0398
 ytdReturn	4.0164

@@ -1,15 +1,15 @@
 Metric	Value
 allTimeHigh	109.83
 allTimeLow	8.45
-ask	0.0
-askSize	5900
-averageDailyVolume10Day	31487340
-averageDailyVolume3Month	19452606
-averageVolume	19452606
-averageVolume10days	31487340
+ask	41.8
+askSize	3600
+averageDailyVolume10Day	30426140
+averageDailyVolume3Month	19711490
+averageVolume	19711490
+averageVolume10days	30426140
 beta3Year	1.35
-bid	0.0
-bidSize	9200
+bid	41.77
+bidSize	6500
 bookValue	21.348
 category	Commodities Focused
 companyOfficers	[]
@@ -17,8 +17,8 @@ corporateActions	[]
 cryptoTradeable	False
 currency	USD
 customPriceAlertConfidence	HIGH
-dayHigh	42.235
-dayLow	41.48
+dayHigh	41.93
+dayLow	40.66
 dividendYield	0.0
 epsTrailingTwelveMonths	-3.46
 esgPopulated	False
@@ -27,24 +27,24 @@ exchangeDataDelayedBy	0
 exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
-fiftyDayAverage	48.2006
-fiftyDayAverageChange	-6.670601
-fiftyDayAverageChangePercent	-0.1383925
-fiftyTwoWeekChangePercent	-22.237247
+fiftyDayAverage	47.55
+fiftyDayAverageChange	-5.829998
+fiftyDayAverageChangePercent	-0.122607745
+fiftyTwoWeekChangePercent	-20.849932
 fiftyTwoWeekHigh	109.83
-fiftyTwoWeekHighChange	-68.3
-fiftyTwoWeekHighChangePercent	-0.62187016
+fiftyTwoWeekHighChange	-68.11
+fiftyTwoWeekHighChangePercent	-0.6201402
 fiftyTwoWeekLow	34.48
-fiftyTwoWeekLowChange	7.049999
-fiftyTwoWeekLowChangePercent	0.20446634
+fiftyTwoWeekLowChange	7.2400017
+fiftyTwoWeekLowChangePercent	0.20997685
 fiftyTwoWeekRange	34.48 - 109.83
 financialCurrency	USD
 firstTradeDateMilliseconds	1146231000000
-fiveYearAverageReturn	0.14235501
+fiveYearAverageReturn	0.1488085
 fullExchangeName	NYSEArca
-fulldayChange	0.7099991
-fulldayChangePercent	1.7639729
-fulldayPrice	41.53
+fulldayChange	0.22030258
+fulldayChangePercent	0.53046614
+fulldayPrice	41.72
 fundFamily	iShares
 fundInceptionDate	1145577600
 gmtOffSetMilliseconds	-18000000
@@ -55,38 +55,38 @@ legalType	Exchange Traded Fund
 longBusinessSummary	The Trust seeks to reflect such performance before payment of the Trust's expenses and liabilities. It is not actively managed. The Trust does not engage in any activities designed to obtain a profit from, or to ameliorate losses caused by, changes in the price of silver.
 longName	iShares Silver Trust
 market	us_market
-marketState	POSTPOST
+marketState	CLOSED
 maxAge	86400
 messageBoardId	finmb_22769902
-navPrice	39.57193
+navPrice	39.4039
 netAssets	21983103000.0
 netExpenseRatio	0.5
-open	41.57
-postMarketChange	-0.11389923
-postMarketChangePercent	-0.27425772
-postMarketPrice	41.4161
-postMarketTime	1796345997
-previousClose	40.25
+open	40.82
+postMarketChange	0.049999237
+postMarketChangePercent	0.119844764
+postMarketPrice	41.77
+postMarketTime	1796432360
+previousClose	41.53
 priceHint	2
-priceToBook	1.9453813
-quoteSourceName	Nasdaq Real Time Price
+priceToBook	1.9542816
+quoteSourceName	Delayed Quote
 quoteType	ETF
 region	US
-regularMarketChange	1.28
-regularMarketChangePercent	3.18012
-regularMarketDayHigh	42.235
-regularMarketDayLow	41.48
-regularMarketDayRange	41.48 - 42.235
-regularMarketOpen	41.57
-regularMarketPreviousClose	40.25
-regularMarketPrice	41.53
-regularMarketTime	1796331600
-regularMarketVolume	24864839
+regularMarketChange	0.190002
+regularMarketChangePercent	0.457506
+regularMarketDayHigh	41.93
+regularMarketDayLow	40.66
+regularMarketDayRange	40.66 - 41.93
+regularMarketOpen	40.82
+regularMarketPreviousClose	41.53
+regularMarketPrice	41.72
+regularMarketTime	1796418000
+regularMarketVolume	22890708
 sharesOutstanding	341449984
 shortName	iShares Silver Trust
 sourceInterval	15
 symbol	SLV
-threeYearAverageReturn	0.1993623
+threeYearAverageReturn	0.2292631
 totalAssets	21983102976
 tradeable	False
 trailingAnnualDividendRate	0.0
@@ -95,10 +95,10 @@ trailingPegRatio	None
 trailingThreeMonthNavReturns	-37.9184
 trailingThreeMonthReturns	-37.9184
 triggerable	True
-twoHundredDayAverage	59.92685
-twoHundredDayAverageChange	-18.39685
-twoHundredDayAverageChangePercent	-0.30698845
+twoHundredDayAverage	59.6376
+twoHundredDayAverageChange	-17.917599
+twoHundredDayAverageChangePercent	-0.30044132
 typeDisp	ETF
-volume	24864839
+volume	22890708
 yield	0.0
 ytdReturn	-39.61494

@@ -1,13 +1,13 @@
 Metric	Value
 allTimeHigh	147.27
 allTimeLow	-40.32
-ask	84.26
+ask	83.1
 askSize	1
-averageDailyVolume10Day	241681
-averageDailyVolume3Month	282164
-averageVolume	282164
-averageVolume10days	241681
-bid	84.25
+averageDailyVolume10Day	234198
+averageDailyVolume3Month	278567
+averageVolume	278567
+averageVolume10days	234198
+bid	83.04
 bidSize	0
 contractSymbol	False
 corporateActions	[]
@@ -15,7 +15,7 @@ cryptoTradeable	False
 currency	USD
 customPriceAlertConfidence	NONE
 dayHigh	84.58
-dayLow	84.19
+dayLow	81.65
 esgPopulated	False
 exchange	NYM
 exchangeDataDelayedBy	10
@@ -23,22 +23,22 @@ exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 expireDate	1797811200
 expireIsoDate	2026-12-21T00:00:00Z
-fiftyDayAverage	91.655
-fiftyDayAverageChange	-7.4249954
-fiftyDayAverageChangePercent	-0.08101026
-fiftyTwoWeekChangePercent	45.785152
+fiftyDayAverage	91.2648
+fiftyDayAverageChange	-8.1147995
+fiftyDayAverageChangePercent	-0.088914886
+fiftyTwoWeekChangePercent	41.219425
 fiftyTwoWeekHigh	119.48
-fiftyTwoWeekHighChange	-35.25
-fiftyTwoWeekHighChangePercent	-0.29502845
+fiftyTwoWeekHighChange	-36.33
+fiftyTwoWeekHighChangePercent	-0.30406764
 fiftyTwoWeekLow	54.98
-fiftyTwoWeekLowChange	29.250004
-fiftyTwoWeekLowChangePercent	0.5320117
+fiftyTwoWeekLowChange	28.170002
+fiftyTwoWeekLowChangePercent	0.5123682
 fiftyTwoWeekRange	54.98 - 119.48
 firstTradeDateMilliseconds	967003200000
 fullExchangeName	NY Mercantile
-fulldayChange	-0.12999725
-fulldayChangePercent	-0.15409821
-fulldayPrice	84.23
+fulldayChange	-1.2099991
+fulldayChangePercent	-1.434328
+fulldayPrice	83.15
 gmtOffSetMilliseconds	-18000000
 hasPrePostMarketData	False
 headSymbolAsString	CL=F
@@ -54,26 +54,26 @@ priceHint	2
 quoteSourceName	Delayed Quote
 quoteType	FUTURE
 region	US
-regularMarketChange	-0.12999725
-regularMarketChangePercent	-0.15409821
+regularMarketChange	-1.2099991
+regularMarketChangePercent	-1.434328
 regularMarketDayHigh	84.58
-regularMarketDayLow	84.19
-regularMarketDayRange	84.19 - 84.58
+regularMarketDayLow	81.65
+regularMarketDayRange	81.65 - 84.58
 regularMarketOpen	84.39
 regularMarketPreviousClose	84.36
-regularMarketPrice	84.23
-regularMarketTime	1796349767
-regularMarketVolume	4868
+regularMarketPrice	83.15
+regularMarketTime	1796421598
+regularMarketVolume	192161
 shortName	Crude Oil Jan 27
 sourceInterval	30
 symbol	CL=F
 tradeable	False
 trailingPegRatio	None
 triggerable	False
-twoHundredDayAverage	89.41575
-twoHundredDayAverageChange	-5.1857452
-twoHundredDayAverageChangePercent	-0.057995882
+twoHundredDayAverage	89.60015
+twoHundredDayAverageChange	-6.4501495
+twoHundredDayAverageChangePercent	-0.07198816
 typeDisp	Futures
 underlyingExchangeSymbol	CLF27.NYM
-underlyingSymbol	CLF27.NYM
-volume	4868
+underlyingSymbol	CL.NYM
+volume	192161

@@ -1,16 +1,17 @@
 # Macroeconomic Regime Report
 
-*Generated 2026-12-03. All statistics are computed on
+*Generated 2026-12-06. All statistics are computed on
 native FRED observations (not the forward-filled daily grid); Δ columns are
 percentage changes for levels and percentage-point (pp) changes for rates,
 spreads and ratios.*
 
 ## Regime Read
-**Late-cycle (hot rates).** Growth expansion (CFNAI -0.06), inflation re-accelerating (CPI 4.1% YoY, +0.8pp in 3M); 10Y 5.06% (+0.27pp 3M), curve 10s2s +0.22, real fed funds -0.20%; HY spread 3.51% (+86bp 3M), WTI $87 (-5% 3M); unemployment 4.1%, UMich sentiment 48.
+**Late-cycle (hot rates).** Growth expansion (CFNAI -0.06), inflation re-accelerating (CPI 4.1% YoY, +0.8pp in 3M); 10Y 5.08% (+0.31pp 3M), curve 10s2s +0.22, real fed funds -0.20%; HY spread 3.48% (+82bp 3M), WTI $87 (-5% 3M); unemployment 4.0%, UMich sentiment 48.
 
 ## Alerts
 - ⚠️ **FREIGHT_PPI** at 572.97 is +3.2σ from its 5-year mean (97th percentile).
 - ⚠️ **TRUCK_PPI** at 230.99 is +2.9σ from its 5-year mean (98th percentile).
+- ⏳ **CHINA_IMPORTS** stale: last observation 2026-09-01 (96d; typical cadence 31d).
 - 🚨 **RD_INVESTMENT**: latest move +26.34 is 3.0σ of its 5Y move distribution (now 976.86, 2026-07-01).
 - ⚠️ **RD_INVESTMENT** at 976.86 is +2.0σ from its 5-year mean (95th percentile).
 - 🚨 **HOUSEHOLD_NET_WORTH**: latest move +12803400.00 is 3.0σ of its 5Y move distribution (now 195,870,496.00, 2026-04-01).
@@ -19,20 +20,18 @@ spreads and ratios.*
 - 🚨 **REAL_GDP**: latest move +257.19 is 3.3σ of its 5Y move distribution (now 24,665.20, 2026-07-01).
 - 🚨 **RECESSION_PROB**: latest move +1.00 is 2.8σ of its 5Y move distribution (now 1.18, 2026-10-01).
 - ⚠️ **RECESSION_PROB** at 1.18 is +2.8σ from its 5-year mean (97th percentile).
-- 🚨 **US_POLICY_UNCERTAINTY**: latest move +472.27 is 3.6σ of its 5Y move distribution (now 541.39, 2026-11-29).
-- ⚠️ **US_POLICY_UNCERTAINTY** at 541.39 is +2.1σ from its 5-year mean (95th percentile).
 
 ## Most Extreme vs 5-Year History
-| Indicator             |         Latest |   5Y Z |   pct | Δ3M     | 3M   |
-|-----------------------|----------------|--------|-------|---------|------|
-| FREIGHT_PPI           |   572.97       |    3.2 |    97 | +9.9%   | ↑    |
-| TRUCK_PPI             |   230.99       |    2.9 |    98 | +14.0%  | ↑    |
-| RECESSION_PROB        |     1.18       |    2.8 |    97 | +1.06pp | ↑    |
-| HOUSEHOLD_NET_WORTH   |     1.9587e+08 |    2.1 |    94 | +7.0%   | ↑    |
-| US_POLICY_UNCERTAINTY |   541.39       |    2.1 |    95 | +427.2% | →    |
-| RD_INVESTMENT         |   976.86       |    2   |    95 | +2.8%   | ↑    |
-| GDP                   | 33056.2        |    1.7 |    95 | +1.5%   | ↑    |
-| REAL_GDP              | 24665.2        |    1.6 |    95 | +1.1%   | ↑    |
+| Indicator           |         Latest |   5Y Z |   pct | Δ3M     | 3M   |
+|---------------------|----------------|--------|-------|---------|------|
+| FREIGHT_PPI         |   572.97       |    3.2 |    97 | +9.9%   | ↑    |
+| TRUCK_PPI           |   230.99       |    2.9 |    98 | +14.0%  | ↑    |
+| RECESSION_PROB      |     1.18       |    2.8 |    97 | +1.06pp | ↑    |
+| HOUSEHOLD_NET_WORTH |     1.9587e+08 |    2.1 |    94 | +7.0%   | ↑    |
+| RD_INVESTMENT       |   976.86       |    2   |    95 | +2.8%   | ↑    |
+| GDP                 | 33056.2        |    1.7 |    95 | +1.5%   | ↑    |
+| REAL_GDP            | 24665.2        |    1.6 |    95 | +1.1%   | ↑    |
+| UMICH_SENTIMENT     |    48          |   -1.6 |     2 | -13.0%  | ↓    |
 
 ## Regime Dashboard (5-Year)
 ![Regime 5Y](rendered/macro_regime_5yr.png)
@@ -68,11 +67,11 @@ right rebases commodities and the dollar to 100 at the window start.
 | Indicator     |   Latest | Δ1M     | Δ3M     | Δ1Y     |   5Y Z |   5Y pct | 3M   | As of      |
 |---------------|----------|---------|---------|---------|--------|----------|------|------------|
 | FEDFUNDS      |     3.88 | +0.13pp | +0.25pp | -0.21pp |    0.2 |       42 | ↑    | 2026-10-01 |
-| US02Y         |     4.84 | +0.28pp | +0.45pp | +1.30pp |    1   |       89 | →    | 2026-12-01 |
-| US10Y         |     5.06 | +0.12pp | +0.27pp | +0.97pp |    1.5 |       98 | →    | 2026-12-01 |
-| US30Y         |     5.41 | +0.10pp | +0.14pp | +0.67pp |    1.4 |       98 | →    | 2026-12-01 |
-| YC_10Y_2Y     |     0.22 | -0.16pp | -0.18pp | -0.33pp |    0.4 |       53 | ↓    | 2026-12-01 |
-| YC_30Y_10Y    |     0.35 | -0.02pp | -0.13pp | -0.30pp |    0.3 |       66 | →    | 2026-12-01 |
+| US02Y         |     4.86 | +0.27pp | +0.47pp | +1.35pp |    1   |       90 | →    | 2026-12-02 |
+| US10Y         |     5.08 | +0.13pp | +0.31pp | +1.02pp |    1.5 |       98 | →    | 2026-12-03 |
+| US30Y         |     5.42 | +0.14pp | +0.15pp | +0.68pp |    1.4 |       98 | →    | 2026-12-02 |
+| YC_10Y_2Y     |     0.22 | -0.12pp | -0.21pp | -0.35pp |    0.4 |       53 | ↓    | 2026-12-03 |
+| YC_30Y_10Y    |     0.34 | -0.03pp | -0.14pp | -0.33pp |    0.2 |       63 | →    | 2026-12-03 |
 | REAL_FEDFUNDS |    -0.2  | -0.23pp | -0.53pp | -1.27pp |    0   |       28 | ↓    | 2026-10-01 |
 
 ### Inflation & Growth
@@ -90,7 +89,7 @@ right rebases commodities and the dollar to 100 at the window start.
 ### Labor & Consumer
 | Indicator               |         Latest | Δ1M     | Δ3M     | Δ1Y     |   5Y Z |   5Y pct | 3M   | As of      |
 |-------------------------|----------------|---------|---------|---------|--------|----------|------|------------|
-| UNRATE                  |     4.1        | -0.10pp | +0.00pp | -0.30pp |    0.5 |       52 | →    | 2026-10-01 |
+| UNRATE                  |     4          | -0.10pp | -0.10pp | -0.50pp |    0.2 |       46 | ↓    | 2026-11-01 |
 | UMICH_SENTIMENT         |    48          | -0.2%   | -13.0%  | -10.4%  |   -1.6 |        2 | ↓    | 2026-10-01 |
 | SAVINGS_RATE            |     4.1        | +0.50pp | -0.30pp | -0.80pp |   -0.9 |       18 | ↓    | 2026-10-01 |
 | DISPOSABLE_INCOME       | 18460.3        | +0.5%   | +0.4%   | +1.6%   |    1.2 |       98 | →    | 2026-10-01 |
@@ -101,13 +100,13 @@ right rebases commodities and the dollar to 100 at the window start.
 ### Credit & Stress
 | Indicator              |       Latest | Δ1M     | Δ3M     | Δ1Y     |   5Y Z |   5Y pct | 3M   | As of      |
 |------------------------|--------------|---------|---------|---------|--------|----------|------|------------|
-| HY_SPREAD              |  3.51        | +0.07pp | +0.86pp | +0.57pp |    1.3 |       91 | ↑    | 2026-12-01 |
-| BAA_SPREAD             |  1.56        | +0.03pp | -0.02pp | -0.22pp |   -0.9 |       18 | →    | 2026-12-01 |
-| AAA_SPREAD             |  1.07        | +0.00pp | -0.08pp | -0.10pp |    0.4 |       58 | →    | 2026-12-01 |
-| CORP_SPREAD            |  0.95        | +0.01pp | +0.14pp | +0.13pp |    0.7 |       77 | ↑    | 2026-12-01 |
+| HY_SPREAD              |  3.48        | +0.05pp | +0.82pp | +0.56pp |    1.2 |       90 | ↑    | 2026-12-02 |
+| BAA_SPREAD             |  1.52        | -0.02pp | -0.05pp | -0.25pp |   -1.1 |       13 | →    | 2026-12-03 |
+| AAA_SPREAD             |  1.04        | -0.04pp | -0.11pp | -0.13pp |    0.2 |       49 | →    | 2026-12-03 |
+| CORP_SPREAD            |  0.93        | +0.00pp | +0.12pp | +0.12pp |    0.5 |       70 | ↑    | 2026-12-03 |
 | ST_LOUIS_FIN_STRESS    | -0.14        | +0.44pp | +0.67pp | -0.02pp |    1   |       87 | ↑    | 2026-11-27 |
-| KANSAS_CITY_FIN_STRESS | -0.89        | +0.10pp | -0.05pp | -0.35pp |   -1.3 |        3 | ↓    | 2026-10-01 |
-| FED_ASSETS             |  6.73204e+06 | -0.3%   | -0.2%   | +2.7%   |   -1   |       25 | →    | 2026-11-25 |
+| KANSAS_CITY_FIN_STRESS | -0.62        | +0.26pp | +0.32pp | +0.10pp |   -0.6 |       29 | ↑    | 2026-11-01 |
+| FED_ASSETS             |  6.73777e+06 | -0.1%   | +0.0%   | +2.8%   |   -0.9 |       27 | →    | 2026-12-02 |
 
 ### Commodities & FX
 | Indicator   |   Latest | Δ1M    | Δ3M   | Δ1Y    |   5Y Z |   5Y pct | 3M   | As of      |
@@ -119,14 +118,14 @@ right rebases commodities and the dollar to 100 at the window start.
 | USD_JPY     |   159.28 | +1.5%  | +0.2% | +1.7%  |    1.2 |       93 | →    | 2026-11-23 |
 
 ### Policy & Trade
-| Indicator                 |   Latest | Δ1M    | Δ3M     | Δ1Y     |   5Y Z |   5Y pct | 3M   | As of      |
-|---------------------------|----------|--------|---------|---------|--------|----------|------|------------|
-| US_POLICY_UNCERTAINTY     |   541.39 | +65.0% | +427.2% | +221.8% |    2.1 |       95 | →    | 2026-11-29 |
-| EUROPE_POLICY_UNCERTAINTY |   408.04 | -7.6%  | +15.7%  | -4.4%   |    0.3 |       68 | ↑    | 2026-11-01 |
-| TARIFFS                   |   275.3  | -10.2% | -10.2%  | -17.5%  |    1.1 |       74 | ↓    | 2026-07-01 |
-| CHINA_IMPORTS             | 31484.6  | +16.0% | +25.2%  | +33.9%  |   -0.3 |       37 | ↑    | 2026-09-01 |
-| TECH_PULSE                |   104.55 | +1.1%  | -1.2%   | +5.2%   |    0.5 |       66 | ↓    | 2026-10-01 |
-| RD_INVESTMENT             |   976.86 | +2.8%  | +2.8%   | +11.9%  |    2   |       95 | ↑    | 2026-07-01 |
+| Indicator                 |   Latest | Δ1M    | Δ3M    | Δ1Y    |   5Y Z |   5Y pct | 3M   | As of      |
+|---------------------------|----------|--------|--------|--------|--------|----------|------|------------|
+| US_POLICY_UNCERTAINTY     |   162.43 | -70.7% | -33.9% | -54.6% |   -0.4 |       47 | ↑    | 2026-12-03 |
+| EUROPE_POLICY_UNCERTAINTY |   408.04 | -7.6%  | +15.7% | -4.4%  |    0.3 |       68 | ↑    | 2026-11-01 |
+| TARIFFS                   |   275.3  | -10.2% | -10.2% | -17.5% |    1.1 |       74 | ↓    | 2026-07-01 |
+| CHINA_IMPORTS ⏳          | 31484.6  | +16.0% | +25.2% | +33.9% |   -0.3 |       37 | ↑    | 2026-09-01 |
+| TECH_PULSE                |   104.55 | +1.1%  | -1.2%  | +5.2%  |    0.5 |       66 | ↓    | 2026-10-01 |
+| RD_INVESTMENT             |   976.86 | +2.8%  | +2.8%  | +11.9% |    2   |       95 | ↑    | 2026-07-01 |
 
 ### Logistics & Power
 | Indicator            |    Latest | Δ1M   | Δ3M    | Δ1Y    |   5Y Z |   5Y pct | 3M   | As of      |

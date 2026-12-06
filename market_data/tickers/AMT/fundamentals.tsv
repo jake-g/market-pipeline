@@ -1,43 +1,43 @@
 Metric	Value
-52WeekChange	0.02270317
-SandP52WeekChange	0.07935405
+52WeekChange	0.024999976
+SandP52WeekChange	0.065808654
 address1	222 Berkeley Street
 address2	11th Floor
 allTimeHigh	303.72
 allTimeLow	0.6
-ask	0.0
-askSize	200
+ask	189.83
+askSize	400
 auditRisk	1
 averageAnalystRating	1.5 - Strong Buy
-averageDailyVolume10Day	2679950
-averageDailyVolume3Month	2968045
-averageVolume	2968045
-averageVolume10days	2679950
-beta	0.842
-bid	0.0
-bidSize	200
+averageDailyVolume10Day	2403680
+averageDailyVolume3Month	2956249
+averageVolume	2956249
+averageVolume10days	2403680
+beta	0.835
+bid	186.0
+bidSize	100
 boardRisk	3
 bookValue	7.576
 city	Boston
 companyOfficers	[{'maxAge': 1, 'name': 'Mr. Steven O. Vondran J.D.', 'age': 54, 'title': 'President, CEO & Director', 'yearBorn': 1971, 'fiscalYear': 2025, 'totalPay': 3325757, 'exercisedValue': 0, 'unexercisedValue': 2707355}, {'maxAge': 1, 'name': 'Mr. Rodney M. Smith', 'age': 59, 'title': 'Executive VP, CFO & Treasurer', 'yearBorn': 1966, 'fiscalYear': 2025, 'totalPay': 1647286, 'exercisedValue': 3163067, 'unexercisedValue': 2776813}, {'maxAge': 1, 'name': 'Mr. Eugene M. Noel', 'age': 56, 'title': 'Executive VP & COO', 'yearBorn': 1969, 'fiscalYear': 2025, 'totalPay': 1581269, 'exercisedValue': 0, 'unexercisedValue': 3332160}, {'maxAge': 1, 'name': 'Ms. Ruth T. Dowling', 'age': 55, 'title': 'Executive VP, Chief Administrative Officer, General Counsel & Secretary', 'yearBorn': 1970, 'fiscalYear': 2025, 'totalPay': 1547966, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Paul  Blanchett', 'age': 41, 'title': 'SVP & Chief Accounting Officer', 'yearBorn': 1984, 'fiscalYear': 2025, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Spencer Harris Kurn', 'title': 'Senior Vice President of Investor Relations', 'fiscalYear': 2025, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Ms. Brenna D. Jones', 'title': 'SVP & Chief Human Resources Officer', 'fiscalYear': 2025, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Ms. Colleen Richards Powell', 'title': 'Senior VP & Chief Diversity, Equity and Inclusion Officer', 'fiscalYear': 2025, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Juan A. Font', 'age': 56, 'title': 'Senior VP and President & CEO of Coresite', 'yearBorn': 1969, 'fiscalYear': 2025, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Richard C. Rossi Jr.', 'title': 'Executive VP & President of U.S. Tower', 'fiscalYear': 2025, 'exercisedValue': 0, 'unexercisedValue': 0}]
 compensationAsOfEpochDate	1767139200
 compensationRisk	3
-corporateActions	[]
+corporateActions	[{'header': 'Dividend', 'message': 'AMT announced a cash dividend of $1.79 with an ex-date of Dec. 29, 2026', 'meta': {'eventType': 'DIVIDEND', 'dateEpochMs': 1798520400000, 'amount': '1.79'}}]
 country	United States
 cryptoTradeable	False
 currency	USD
-currentPrice	181.78
+currentPrice	187.78
 currentRatio	0.353
 customPriceAlertConfidence	HIGH
 dateShortInterest	1794528000
-dayHigh	182.7199
-dayLow	181.0
+dayHigh	187.97
+dayLow	184.86
 debtToEquity	463.814
 discount_to_intrinsic_value	-242.88
 displayName	American Tower
-dividendDate	1792454400
+dividendDate	1801440000
 dividendRate	7.16
-dividendYield	3.91
+dividendYield	3.81
 earningsCallTimestampEnd	1793104200
 earningsCallTimestampStart	1793104200
 earningsGrowth	-0.099
@@ -47,44 +47,44 @@ earningsTimestampEnd	1803389400
 earningsTimestampStart	1803389400
 ebitda	7076599808
 ebitdaMargins	0.64277
-enterpriseToEbitda	18.932
-enterpriseToRevenue	12.169
-enterpriseValue	133974237184
+enterpriseToEbitda	19.325
+enterpriseToRevenue	12.422
+enterpriseValue	136756822016
 epsCurrentYear	6.96018
 epsForward	6.97997
 epsTrailingTwelveMonths	7.1
 eps_normalized_growth	-0.054785978233558685
 esgPopulated	False
-exDividendDate	1790726400
+exDividendDate	1798502400
 exchange	NYQ
 exchangeDataDelayedBy	20
 exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
 fax	617 375 7575
-fiftyDayAverage	180.6706
-fiftyDayAverageChange	1.1094055
-fiftyDayAverageChangePercent	0.0061404873
-fiftyTwoWeekChangePercent	2.270317
+fiftyDayAverage	181.301
+fiftyDayAverageChange	6.479004
+fiftyDayAverageChangePercent	0.035736173
+fiftyTwoWeekChangePercent	2.4999976
 fiftyTwoWeekHigh	202.5
-fiftyTwoWeekHighChange	-20.720001
-fiftyTwoWeekHighChangePercent	-0.10232099
+fiftyTwoWeekHighChange	-14.720001
+fiftyTwoWeekHighChangePercent	-0.072691366
 fiftyTwoWeekLow	160.06
-fiftyTwoWeekLowChange	21.720001
-fiftyTwoWeekLowChangePercent	0.13569912
+fiftyTwoWeekLowChange	27.720001
+fiftyTwoWeekLowChangePercent	0.17318507
 fiftyTwoWeekRange	160.06 - 202.5
 financialCurrency	USD
 firstTradeDateMilliseconds	888589800000
 fiveYearAvgDividendYield	3.02
 floatShares	462311975
 forwardEps	6.97997
-forwardPE	26.043093
+forwardPE	26.902695
 freeCashflow	3017250048
 fullExchangeName	NYSE
 fullTimeEmployees	4866
-fulldayChange	-1.1100006
-fulldayChangePercent	-0.6069225
-fulldayPrice	181.78
+fulldayChange	4.220001
+fulldayChangePercent	2.3214881
+fulldayPrice	187.78
 gmtOffSetMilliseconds	-18000000
 governanceEpochDate	1796083200
 graham_intrinsic_value	53.83
@@ -92,7 +92,7 @@ grossMargins	0.73517
 grossProfits	8093899776
 hasPrePostMarketData	True
 heldPercentInsiders	0.001
-heldPercentInstitutions	0.97910005
+heldPercentInstitutions	0.97913
 impliedSharesOutstanding	463763555
 industry	REIT - Specialty
 industryDisp	REIT - Specialty
@@ -107,50 +107,50 @@ lastFiscalYearEnd	1767139200
 longBusinessSummary	American Tower Corporation one of the largest global REITs, is a leading independent owner, operator and developer of multitenant communications real estate with a portfolio of over 147,000 communications sites and a highly interconnected footprint of U.S. data center facilities. American Tower Corporation was incorporated in 1995 in Delaware and is based in Massachusetts, Boston.
 longName	American Tower Corporation
 market	us_market
-marketCap	84302938112
-marketState	POSTPOST
+marketCap	87085522944
+marketState	CLOSED
 maxAge	86400
 messageBoardId	finmb_24766
 mostRecentQuarter	1790726400
-nameChangeDate	2026-12-03
+nameChangeDate	2026-12-05
 netIncomeToCommon	3313499904
 nextFiscalYearEnd	1798675200
 nonDilutedMarketCap	85429884466
 numberOfAnalystOpinions	24
-open	181.36
+open	184.86
 operatingCashflow	5707700224
 operatingMargins	0.45494
 overallRisk	1
 payoutRatio	0.9958
-pegRatio	4.92
+pegRatio	4.89
 phone	617 375 7500
-postMarketChange	0.0
-postMarketChangePercent	0.0
-postMarketPrice	181.78
-postMarketTime	1796334130
+postMarketChange	-1.7799988
+postMarketChangePercent	-0.9479171
+postMarketPrice	186.0
+postMarketTime	1796424411
 prevName	American Tower Corporation (REIT)
-previousClose	182.89
-priceEpsCurrentYear	26.117142
+previousClose	181.78
+priceEpsCurrentYear	26.979187
 priceHint	2
-priceToBook	23.994192
-priceToSalesTrailing12Months	7.6572905
+priceToBook	24.786165
+priceToSalesTrailing12Months	7.910034
 profitMargins	0.30097
 quickRatio	0.306
-quoteSourceName	Nasdaq Real Time Price
+quoteSourceName	Delayed Quote
 quoteType	EQUITY
 recommendationKey	strong_buy
 recommendationMean	1.5
 region	US
-regularMarketChange	-1.11
-regularMarketChangePercent	-0.606923
-regularMarketDayHigh	182.7199
-regularMarketDayLow	181.0
-regularMarketDayRange	181.0 - 182.7199
-regularMarketOpen	181.36
-regularMarketPreviousClose	182.89
-regularMarketPrice	181.78
-regularMarketTime	1796331602
-regularMarketVolume	1717872
+regularMarketChange	6.0
+regularMarketChangePercent	3.30069
+regularMarketDayHigh	187.97
+regularMarketDayLow	184.86
+regularMarketDayRange	184.86 - 187.97
+regularMarketOpen	184.86
+regularMarketPreviousClose	181.78
+regularMarketPrice	187.78
+regularMarketTime	1796418002
+regularMarketVolume	2362701
 returnOnAssets	0.04935
 returnOnEquity	0.32959998
 revenueGrowth	0.025
@@ -172,23 +172,23 @@ state	MA
 symbol	AMT
 targetHighPrice	260.0
 targetLowPrice	188.0
-targetMeanPrice	216.125
-targetMedianPrice	212.5
+targetMeanPrice	217.125
+targetMedianPrice	217.0
 totalCash	1871900032
 totalCashPerShare	4.036
 totalDebt	45294198784
 totalRevenue	11009500160
 tradeable	False
 trailingAnnualDividendRate	7.07
-trailingAnnualDividendYield	0.038657118
+trailingAnnualDividendYield	0.038893167
 trailingEps	7.1
-trailingPE	25.602818
+trailingPE	26.447887
 trailingPegRatio	None
 triggerable	True
-twoHundredDayAverage	178.22845
-twoHundredDayAverageChange	3.5515442
-twoHundredDayAverageChangePercent	0.01992692
+twoHundredDayAverage	178.2192
+twoHundredDayAverageChange	9.560806
+twoHundredDayAverageChangePercent	0.053646334
 typeDisp	Equity
-volume	1717872
+volume	2362701
 website	https://www.americantower.com
 zip	02116

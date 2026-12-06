@@ -1,19 +1,19 @@
 Metric	Value
-52WeekChange	0.03327334
-SandP52WeekChange	0.07935405
+52WeekChange	-0.019670486
+SandP52WeekChange	0.065808654
 address1	19505 Biscayne Blvd
 address2	Suite 2350
 allTimeHigh	212.94
 allTimeLow	5.92
-ask	210.0
-askSize	1
+ask	192.4
+askSize	2
 auditRisk	7
 averageAnalystRating	1.7 - Buy
-averageDailyVolume10Day	23777910
-averageDailyVolume3Month	23899979
-averageVolume	23899979
-averageVolume10days	23777910
-beta	1.61
+averageDailyVolume10Day	23163470
+averageDailyVolume3Month	23555496
+averageVolume	23555496
+averageVolume10days	23163470
+beta	1.637
 bid	167.72
 bidSize	2
 boardRisk	10
@@ -26,12 +26,12 @@ corporateActions	[]
 country	United States
 cryptoTradeable	False
 currency	USD
-currentPrice	181.77
+currentPrice	177.92
 currentRatio	7.102
 customPriceAlertConfidence	HIGH
 dateShortInterest	1794528000
-dayHigh	184.8851
-dayLow	180.93
+dayHigh	184.395
+dayLow	176.8218
 debtToEquity	1.986
 discount_to_intrinsic_value	-127.59
 displayName	Palantir
@@ -45,9 +45,9 @@ earningsTimestampEnd	1801515600
 earningsTimestampStart	1801515600
 ebitda	3355290112
 ebitdaMargins	0.46036997
-enterpriseToEbitda	127.487
-enterpriseToRevenue	58.691
-enterpriseValue	427755208704
+enterpriseToEbitda	124.722
+enterpriseToRevenue	57.418
+enterpriseValue	418478653440
 epsCurrentYear	1.7068
 epsForward	2.56615
 epsTrailingTwelveMonths	1.52
@@ -58,28 +58,28 @@ exchangeDataDelayedBy	15
 exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
-fiftyDayAverage	182.1984
-fiftyDayAverageChange	-0.4283905
-fiftyDayAverageChangePercent	-0.002351231
-fiftyTwoWeekChangePercent	3.327334
+fiftyDayAverage	181.7046
+fiftyDayAverageChange	-3.784607
+fiftyDayAverageChangePercent	-0.02082835
+fiftyTwoWeekChangePercent	-1.9670486
 fiftyTwoWeekHigh	212.94
-fiftyTwoWeekHighChange	-31.169998
-fiftyTwoWeekHighChangePercent	-0.14637925
+fiftyTwoWeekHighChange	-35.020004
+fiftyTwoWeekHighChangePercent	-0.1644595
 fiftyTwoWeekLow	106.37
-fiftyTwoWeekLowChange	75.4
-fiftyTwoWeekLowChangePercent	0.70884645
+fiftyTwoWeekLowChange	71.549995
+fiftyTwoWeekLowChangePercent	0.672652
 fiftyTwoWeekRange	106.37 - 212.94
 financialCurrency	USD
 firstTradeDateMilliseconds	1601472600000
-floatShares	2114888218
+floatShares	2115008693
 forwardEps	2.56615
-forwardPE	70.83374
+forwardPE	69.333435
 freeCashflow	2652487680
 fullExchangeName	NasdaqGS
 fullTimeEmployees	4634
-fulldayChange	-3.3399963
-fulldayChangePercent	-1.8167952
-fulldayPrice	181.77
+fulldayChange	-7.220001
+fulldayChangePercent	-3.9720533
+fulldayPrice	177.92
 gmtOffSetMilliseconds	-18000000
 governanceEpochDate	1796083200
 graham_intrinsic_value	73.99
@@ -87,7 +87,7 @@ grossMargins	0.84744
 grossProfits	6176339968
 hasPrePostMarketData	True
 heldPercentInsiders	0.03509
-heldPercentInstitutions	0.66675
+heldPercentInstitutions	0.66678
 impliedSharesOutstanding	2409497474
 industry	Software - Infrastructure
 industryDisp	Software - Infrastructure
@@ -100,8 +100,8 @@ lastFiscalYearEnd	1767139200
 longBusinessSummary	Palantir Technologies Inc. builds and deploys software platforms for the intelligence community to assist in counterterrorism investigations and operations in the United States, the United Kingdom, and internationally. It provides Palantir Gotham integrates with other platforms for defense offerings which enables users to see, understand, and act in the modern battlespace; operations centers to the tactical edge; integrating data from domains and sensors in near real-time; and situational awareness and accelerating operational decision-making, as well as facilitates the hand-off between analysts and operational users, helping operators plan and execute real-world responses to threats that have been identified within the platform. It also offers Palantir Foundry, a platform that helps organizations operate by creating a central operating system for their data; and allows individual users to integrate and analyze the data they need in one place. In addition, it provides Palantir Apollo, a software that delivers software and updates across the business, as well as enables customers to deploy their software virtually in any environment; and Palantir Artificial Intelligence Platform that provides unified access to open-source, self-hosted, and commercial large language models (LLMs) that can transform structured and unstructured data into LLM-understandable objects and can turn organizations' actions and processes into tools for humans and LLM-driven agents. The company also has a strategic partnership with Ondas Inc. to develop and deploy AI-enabled operational capabilities to scale stratospheric, aerial, and land-based ISR missions. The company has a strategic collaboration with NVIDIA to deliver an intelligent engine for running NVIDIA AI and Nemotron open models in sovereign environments and with PwC to transform critical business operations and deliver measurable enterprise value. The company was incorporated in 2003 and is headquartered in Aventura, Florida.
 longName	Palantir Technologies Inc.
 market	us_market
-marketCap	437974401024
-marketState	POSTPOST
+marketCap	428697812992
+marketState	CLOSED
 maxAge	86400
 messageBoardId	finmb_43580005
 mostRecentQuarter	1790726400
@@ -109,22 +109,22 @@ netIncomeToCommon	3669104896
 nextFiscalYearEnd	1798675200
 nonDilutedMarketCap	383977517455
 numberOfAnalystOpinions	31
-open	183.695
+open	179.83
 operatingCashflow	4097197056
 operatingMargins	0.45638
 overallRisk	10
 payoutRatio	0.0
-pegRatio	1.24
+pegRatio	1.23
 phone	720 358 3679
-postMarketChange	-0.41000366
-postMarketChangePercent	-0.22556178
-postMarketPrice	181.36
-postMarketTime	1796345853
-previousClose	183.84
-priceEpsCurrentYear	106.49754
+postMarketChange	-3.369995
+postMarketChangePercent	-1.894107
+postMarketPrice	174.55
+postMarketTime	1796432355
+previousClose	181.77
+priceEpsCurrentYear	104.24186
 priceHint	2
-priceToBook	38.998074
-priceToSalesTrailing12Months	60.093136
+priceToBook	38.172066
+priceToSalesTrailing12Months	58.820324
 profitMargins	0.50343
 quickRatio	6.923
 quoteSourceName	Nasdaq Real Time Price
@@ -132,16 +132,16 @@ quoteType	EQUITY
 recommendationKey	buy
 recommendationMean	1.72222
 region	US
-regularMarketChange	-2.06999
-regularMarketChangePercent	-1.12597
-regularMarketDayHigh	184.8851
-regularMarketDayLow	180.93
-regularMarketDayRange	180.93 - 184.8851
-regularMarketOpen	183.695
-regularMarketPreviousClose	183.84
-regularMarketPrice	181.77
-regularMarketTime	1796331600
-regularMarketVolume	15267815
+regularMarketChange	-3.850006
+regularMarketChangePercent	-2.1180646
+regularMarketDayHigh	184.395
+regularMarketDayLow	176.8218
+regularMarketDayRange	176.8218 - 184.395
+regularMarketOpen	179.83
+regularMarketPreviousClose	181.77
+regularMarketPrice	177.92
+regularMarketTime	1796418000
+regularMarketVolume	14798275
 returnOnAssets	0.19313999
 returnOnEquity	0.40907001
 revenueGrowth	0.959
@@ -173,13 +173,13 @@ tradeable	False
 trailingAnnualDividendRate	0.0
 trailingAnnualDividendYield	0.0
 trailingEps	1.52
-trailingPE	119.58553
+trailingPE	117.052635
 trailingPegRatio	None
 triggerable	True
-twoHundredDayAverage	155.17548
-twoHundredDayAverageChange	26.594528
-twoHundredDayAverageChangePercent	0.17138357
+twoHundredDayAverage	155.62257
+twoHundredDayAverageChange	22.297424
+twoHundredDayAverageChangePercent	0.14327885
 typeDisp	Equity
-volume	15267815
+volume	14798275
 website	https://www.palantir.com
 zip	33180

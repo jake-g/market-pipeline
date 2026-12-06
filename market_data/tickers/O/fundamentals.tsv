@@ -1,20 +1,20 @@
 Metric	Value
-52WeekChange	0.019412518
-SandP52WeekChange	0.07935405
+52WeekChange	0.051116586
+SandP52WeekChange	0.065808654
 address1	11995 El Camino Real
 allTimeHigh	82.28682
 allTimeLow	7.388566
-ask	0.0
-askSize	700
+ask	60.17
+askSize	600
 auditRisk	5
 averageAnalystRating	2.5 - Hold
-averageDailyVolume10Day	6967700
-averageDailyVolume3Month	7845556
-averageVolume	7845556
-averageVolume10days	6967700
-beta	0.649
-bid	0.0
-bidSize	700
+averageDailyVolume10Day	7048400
+averageDailyVolume3Month	7838969
+averageVolume	7838969
+averageVolume10days	7048400
+beta	0.624
+bid	60.0
+bidSize	400
 boardRisk	1
 bookValue	41.528
 city	San Diego
@@ -25,18 +25,18 @@ corporateActions	[]
 country	United States
 cryptoTradeable	False
 currency	USD
-currentPrice	59.6
+currentPrice	60.25
 currentRatio	2.169
 customPriceAlertConfidence	HIGH
 dateShortInterest	1794528000
-dayHigh	59.635
-dayLow	58.905
+dayHigh	60.515
+dayLow	59.94
 debtToEquity	75.244
 discount_to_intrinsic_value	21.5
 displayName	Realty Income
 dividendDate	1797292800
 dividendRate	3.29
-dividendYield	5.54
+dividendYield	5.46
 earningsCallTimestampEnd	1793656800
 earningsCallTimestampStart	1793656800
 earningsGrowth	0.238
@@ -46,9 +46,9 @@ earningsTimestampEnd	1803416400
 earningsTimestampStart	1803416400
 ebitda	5497138176
 ebitdaMargins	0.8843
-enterpriseToEbitda	16.658
-enterpriseToRevenue	14.73
-enterpriseValue	91568693248
+enterpriseToEbitda	16.77
+enterpriseToRevenue	14.83
+enterpriseValue	92186845184
 epsCurrentYear	1.71007
 epsForward	1.58531
 epsTrailingTwelveMonths	1.46
@@ -61,29 +61,29 @@ exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
 fax	(858) 481-4860
-fiftyDayAverage	56.9488
-fiftyDayAverageChange	2.6511993
-fiftyDayAverageChangePercent	0.04655409
-fiftyTwoWeekChangePercent	1.9412518
+fiftyDayAverage	57.1254
+fiftyDayAverageChange	3.1245995
+fiftyDayAverageChangePercent	0.0546972
+fiftyTwoWeekChangePercent	5.1116586
 fiftyTwoWeekHigh	67.94
-fiftyTwoWeekHighChange	-8.340004
-fiftyTwoWeekHighChangePercent	-0.12275542
+fiftyTwoWeekHighChange	-7.6900024
+fiftyTwoWeekHighChangePercent	-0.11318814
 fiftyTwoWeekLow	53.15
-fiftyTwoWeekLowChange	6.449997
-fiftyTwoWeekLowChangePercent	0.121354595
+fiftyTwoWeekLowChange	7.0999985
+fiftyTwoWeekLowChangePercent	0.13358416
 fiftyTwoWeekRange	53.15 - 67.94
 financialCurrency	USD
 firstTradeDateMilliseconds	782487000000
-fiveYearAvgDividendYield	5.09
+fiveYearAvgDividendYield	5.1
 floatShares	948971424
 forwardEps	1.58531
-forwardPE	37.59517
+forwardPE	38.005184
 freeCashflow	1630956288
 fullExchangeName	NYSE
 fullTimeEmployees	544
-fulldayChange	0.24000168
-fulldayChangePercent	0.4044518
-fulldayPrice	59.6
+fulldayChange	0.42590332
+fulldayChangePercent	0.7146029
+fulldayPrice	60.25
 gmtOffSetMilliseconds	-18000000
 governanceEpochDate	1796083200
 graham_intrinsic_value	75.95
@@ -108,8 +108,8 @@ lastSplitFactor	1032:1000
 longBusinessSummary	Realty Income Corporation, an S&P 500 company, is real estate partner to the world's leading companies. Founded in 1969, they serve their clients as a full-service real estate capital provider. As of June 30, 2026, they have a portfolio of over 15,500 properties in all 50 U.S. states, the U.K., and eight other countries in Europe. They are known as (The Monthly Dividend Company) and have a mission to invest in people and places to deliver dependable monthly dividends that increase over time. Since their founding, they have declared 676 consecutive monthly dividends and are a member of the S&P 500 Dividend Aristocrats index for having increased dividend for over 31 consecutive years. Realty Income Corporation was founded in 1969 and was incorporated in Maryland.
 longName	Realty Income Corporation
 market	us_market
-marketCap	56839258112
-marketState	POSTPOST
+marketCap	57459150848
+marketState	CLOSED
 maxAge	86400
 messageBoardId	finmb_339305
 mostRecentQuarter	1790726400
@@ -117,22 +117,22 @@ netIncomeToCommon	1355747968
 nextFiscalYearEnd	1798675200
 nonDilutedMarketCap	55424107957
 numberOfAnalystOpinions	21
-open	59.04
+open	60.15
 operatingCashflow	4148994048
 operatingMargins	0.46783
 overallRisk	4
 payoutRatio	2.2226
-pegRatio	14.37
+pegRatio	14.44
 phone	(858) 284-5000
-postMarketChange	0.0
-postMarketChangePercent	0.0
-postMarketPrice	59.6
-postMarketTime	1796339422
-previousClose	59.34
-priceEpsCurrentYear	34.852375
+postMarketChange	-0.2240982
+postMarketChangePercent	-0.37194723
+postMarketPrice	60.0259
+postMarketTime	1796432229
+previousClose	59.6
+priceEpsCurrentYear	35.232475
 priceHint	2
-priceToBook	1.4351763
-priceToSalesTrailing12Months	9.143456
+priceToBook	1.4508283
+priceToSalesTrailing12Months	9.243176
 profitMargins	0.21809
 quickRatio	0.521
 quoteSourceName	Nasdaq Real Time Price
@@ -140,16 +140,16 @@ quoteType	EQUITY
 recommendationKey	hold
 recommendationMean	2.52
 region	US
-regularMarketChange	0.259998
-regularMarketChangePercent	0.43815
-regularMarketDayHigh	59.635
-regularMarketDayLow	58.905
-regularMarketDayRange	58.905 - 59.635
-regularMarketOpen	59.04
-regularMarketPreviousClose	59.34
-regularMarketPrice	59.6
-regularMarketTime	1796331602
-regularMarketVolume	6680378
+regularMarketChange	0.650002
+regularMarketChangePercent	1.09061
+regularMarketDayHigh	60.515
+regularMarketDayLow	59.94
+regularMarketDayRange	59.94 - 60.515
+regularMarketOpen	60.15
+regularMarketPreviousClose	59.6
+regularMarketPrice	60.25
+regularMarketTime	1796418002
+regularMarketVolume	5843777
 returnOnAssets	0.024360001
 returnOnEquity	0.03479
 revenueGrowth	0.102
@@ -179,15 +179,15 @@ totalDebt	32109957120
 totalRevenue	6216386048
 tradeable	False
 trailingAnnualDividendRate	3.241
-trailingAnnualDividendYield	0.054617457
+trailingAnnualDividendYield	0.054379195
 trailingEps	1.46
-trailingPE	40.821915
+trailingPE	41.26712
 trailingPegRatio	None
 triggerable	True
-twoHundredDayAverage	61.2664
-twoHundredDayAverageChange	-1.6664009
-twoHundredDayAverageChangePercent	-0.027199263
+twoHundredDayAverage	61.2128
+twoHundredDayAverageChange	-0.9627991
+twoHundredDayAverageChangePercent	-0.015728721
 typeDisp	Equity
-volume	6680378
+volume	5843777
 website	https://www.realtyincome.com
 zip	92130

@@ -1,20 +1,20 @@
 Metric	Value
-52WeekChange	0.04892671
-SandP52WeekChange	0.07935405
+52WeekChange	0.08553696
+SandP52WeekChange	0.065808654
 address1	700 Universe Boulevard
 allTimeHigh	98.75
 allTimeLow	0.84375
-ask	0.0
-askSize	1000
+ask	87.6
+askSize	200
 auditRisk	7
 averageAnalystRating	1.9 - Buy
-averageDailyVolume10Day	10884070
-averageDailyVolume3Month	12278095
-averageVolume	12278095
-averageVolume10days	10884070
-beta	0.6
-bid	0.0
-bidSize	400
+averageDailyVolume10Day	10578380
+averageDailyVolume3Month	12187169
+averageVolume	12187169
+averageVolume10days	10578380
+beta	0.588
+bid	87.0
+bidSize	100
 boardRisk	6
 bookValue	29.322
 city	Juno Beach
@@ -29,8 +29,8 @@ currentPrice	87.44
 currentRatio	0.529
 customPriceAlertConfidence	HIGH
 dateShortInterest	1794528000
-dayHigh	87.9
-dayLow	86.7999
+dayHigh	88.54
+dayLow	87.2
 debtToEquity	153.254
 discount_to_intrinsic_value	70.61
 displayName	NextEra Energy
@@ -50,7 +50,7 @@ enterpriseToEbitda	22.729
 enterpriseToRevenue	10.567
 enterpriseValue	304585441280
 epsCurrentYear	4.02412
-epsForward	4.37701
+epsForward	4.37092
 epsTrailingTwelveMonths	5.55
 eps_normalized_growth	1.2524732149133917
 esgPopulated	False
@@ -60,10 +60,10 @@ exchangeDataDelayedBy	20
 exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
-fiftyDayAverage	81.6184
-fiftyDayAverageChange	5.821602
-fiftyDayAverageChangePercent	0.071327075
-fiftyTwoWeekChangePercent	4.892671
+fiftyDayAverage	82.0632
+fiftyDayAverageChange	5.3768005
+fiftyDayAverageChangePercent	0.06552024
+fiftyTwoWeekChangePercent	8.553696
 fiftyTwoWeekHigh	98.75
 fiftyTwoWeekHighChange	-11.309998
 fiftyTwoWeekHighChangePercent	-0.11453162
@@ -75,13 +75,13 @@ financialCurrency	USD
 firstTradeDateMilliseconds	99153000000
 fiveYearAvgDividendYield	2.52
 floatShares	2092712949
-forwardEps	4.37701
-forwardPE	19.977108
+forwardEps	4.37092
+forwardPE	20.004942
 freeCashflow	-21211250688
 fullExchangeName	NYSE
 fullTimeEmployees	17400
-fulldayChange	0.08999634
-fulldayChangePercent	0.102888234
+fulldayChange	-0.02999878
+fulldayChangePercent	-0.034307845
 fulldayPrice	87.44
 gmtOffSetMilliseconds	-18000000
 governanceEpochDate	1796083200
@@ -107,7 +107,7 @@ longBusinessSummary	NextEra Energy, Inc., through its subsidiaries, generates, s
 longName	NextEra Energy, Inc.
 market	us_market
 marketCap	183388454912
-marketState	POSTPOST
+marketState	CLOSED
 maxAge	86400
 messageBoardId	finmb_270586
 mostRecentQuarter	1790726400
@@ -115,39 +115,39 @@ netIncomeToCommon	11637000192
 nextFiscalYearEnd	1798675200
 nonDilutedMarketCap	176110788934
 numberOfAnalystOpinions	19
-open	86.88
+open	88.54
 operatingCashflow	14821000192
 operatingMargins	0.30025998
 overallRisk	5
 payoutRatio	0.4389
 pegRatio	0.44
 phone	561 694 4000
-postMarketChange	-0.08000183
-postMarketChangePercent	-0.0914934
-postMarketPrice	87.36
-postMarketTime	1796343668
-previousClose	87.47
+postMarketChange	-0.02999878
+postMarketChangePercent	-0.034307845
+postMarketPrice	87.41
+postMarketTime	1796429127
+previousClose	87.44
 priceEpsCurrentYear	21.728975
 priceHint	2
 priceToBook	2.9820614
 priceToSalesTrailing12Months	6.362132
 profitMargins	0.40370998
 quickRatio	0.348
-quoteSourceName	Nasdaq Real Time Price
+quoteSourceName	Delayed Quote
 quoteType	EQUITY
 recommendationKey	buy
 recommendationMean	1.90909
 region	US
-regularMarketChange	-0.0299988
-regularMarketChangePercent	-0.0342961
-regularMarketDayHigh	87.9
-regularMarketDayLow	86.7999
-regularMarketDayRange	86.7999 - 87.9
-regularMarketOpen	86.88
-regularMarketPreviousClose	87.47
+regularMarketChange	0.0
+regularMarketChangePercent	0.0
+regularMarketDayHigh	88.54
+regularMarketDayLow	87.2
+regularMarketDayRange	87.2 - 88.54
+regularMarketOpen	88.54
+regularMarketPreviousClose	87.44
 regularMarketPrice	87.44
-regularMarketTime	1796331603
-regularMarketVolume	9037709
+regularMarketTime	1796418003
+regularMarketVolume	8168634
 returnOnAssets	0.02407
 returnOnEquity	0.14064
 revenueGrowth	0.016
@@ -177,15 +177,15 @@ totalDebt	113932001280
 totalRevenue	28824999936
 tradeable	False
 trailingAnnualDividendRate	2.436
-trailingAnnualDividendYield	0.02784955
+trailingAnnualDividendYield	0.027859103
 trailingEps	5.55
 trailingPE	15.754955
 trailingPegRatio	None
 triggerable	True
-twoHundredDayAverage	87.05465
-twoHundredDayAverageChange	0.3853531
-twoHundredDayAverageChangePercent	0.0044265655
+twoHundredDayAverage	87.01475
+twoHundredDayAverageChange	0.42525482
+twoHundredDayAverageChangePercent	0.004887158
 typeDisp	Equity
-volume	9037709
+volume	8168634
 website	https://www.nexteraenergy.com
 zip	33408

@@ -1,20 +1,20 @@
 Metric	Value
-52WeekChange	1.0144105
-SandP52WeekChange	0.07935405
+52WeekChange	0.9371333
+SandP52WeekChange	0.065808654
 address1	1701 East Mossy Oaks Road
 allTimeHigh	73.56
 allTimeLow	6.756532
-ask	0.0
-askSize	600
+ask	45.05
+askSize	100
 auditRisk	2
 averageAnalystRating	2.0 - Buy
-averageDailyVolume10Day	24575610
-averageDailyVolume3Month	20444553
-averageVolume	20444553
-averageVolume10days	24575610
-beta	1.466
-bid	0.0
-bidSize	600
+averageDailyVolume10Day	25620090
+averageDailyVolume3Month	20185877
+averageVolume	20185877
+averageVolume10days	25620090
+beta	1.52
+bid	44.8
+bidSize	300
 boardRisk	1
 bookValue	20.939
 city	Spring
@@ -25,12 +25,12 @@ corporateActions	[{'header': 'Dividend', 'message': 'HPE announced a cash divide
 country	United States
 cryptoTradeable	False
 currency	USD
-currentPrice	48.01
+currentPrice	46.22
 currentRatio	1.05
 customPriceAlertConfidence	HIGH
 dateShortInterest	1794528000
-dayHigh	48.73
-dayLow	46.27
+dayHigh	46.9437
+dayLow	45.49
 debtToEquity	67.503
 discount_to_intrinsic_value	72.09
 displayName	Hewlett Packard Enterprise
@@ -46,11 +46,11 @@ earningsTimestampEnd	1804021200
 earningsTimestampStart	1804021200
 ebitda	8400000000
 ebitdaMargins	0.17972
-enterpriseToEbitda	9.064
-enterpriseToRevenue	1.629
-enterpriseValue	76138160128
+enterpriseToEbitda	8.784
+enterpriseToRevenue	1.579
+enterpriseValue	73782517760
 epsCurrentYear	5.22173
-epsForward	5.97156
+epsForward	5.97306
 epsTrailingTwelveMonths	3.07
 eps_normalized_growth	5.751732857585688
 esgPopulated	False
@@ -60,29 +60,29 @@ exchangeDataDelayedBy	20
 exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
-fiftyDayAverage	55.5962
-fiftyDayAverageChange	-7.5862007
-fiftyDayAverageChangePercent	-0.13645178
-fiftyTwoWeekChangePercent	101.44105
+fiftyDayAverage	54.9638
+fiftyDayAverageChange	-8.743797
+fiftyDayAverageChangePercent	-0.15908284
+fiftyTwoWeekChangePercent	93.71333
 fiftyTwoWeekHigh	73.56
-fiftyTwoWeekHighChange	-25.55
-fiftyTwoWeekHighChangePercent	-0.34733552
+fiftyTwoWeekHighChange	-27.339996
+fiftyTwoWeekHighChangePercent	-0.37166935
 fiftyTwoWeekLow	19.84
-fiftyTwoWeekLowChange	28.169998
-fiftyTwoWeekLowChangePercent	1.4198588
+fiftyTwoWeekLowChange	26.380001
+fiftyTwoWeekLowChangePercent	1.3296372
 fiftyTwoWeekRange	19.84 - 73.56
 financialCurrency	USD
 firstTradeDateMilliseconds	1445261400000
-fiveYearAvgDividendYield	2.37
+fiveYearAvgDividendYield	2.36
 floatShares	1311315040
-forwardEps	5.97156
-forwardPE	8.039775
+forwardEps	5.97306
+forwardPE	7.738077
 freeCashflow	4289999872
 fullExchangeName	NYSE
 fullTimeEmployees	67000
-fulldayChange	2.0699997
-fulldayChangePercent	4.487318
-fulldayPrice	48.01
+fulldayChange	-3.1899986
+fulldayChangePercent	-6.644447
+fulldayPrice	46.22
 gmtOffSetMilliseconds	-18000000
 governanceEpochDate	1796083200
 graham_intrinsic_value	159.96
@@ -90,7 +90,7 @@ grossMargins	0.37962002
 grossProfits	17742999552
 hasPrePostMarketData	True
 heldPercentInsiders	0.00261
-heldPercentInstitutions	0.89944
+heldPercentInstitutions	0.89943004
 impliedSharesOutstanding	1316000000
 industry	Communication Equipment
 industryDisp	Communication Equipment
@@ -106,8 +106,8 @@ lastSplitFactor	1289:1000
 longBusinessSummary	Hewlett Packard Enterprise Company, together with its subsidiaries, develops intelligent solutions in the United States, the Americas, Europe, the Middle East, Africa, the Asia Pacific, Japan, and internationally. It operates in five segments: Server, Hybrid Cloud, Networking, Financial Services, and Corporate Investments and Other. The company offers general-purpose servers, workload-optimized servers, and integrated systems, including HPE ProLiant Rack and Tower servers; HPE Synergy; HPE Scale Up servers; HPE Edgeline servers; HPE Cray EX; HPE Cray XD; and HPE NonStop. It also provides cloud-native and hybrid solutions, such as HPE Alletra Storage; HPE InfoSight; HPE CloudPhysics; and HPE GreenLake. In addition, the company develops and sells networking and security products and services comprising hardware products, which include Wi-Fi and private cellular access points, MX and PTX routers, and gateways, as well as QFX, EX, and CX switches; software products, such as Mist and Aruba Central; and services comprising professional, maintenance, support services, management software, and education and training programs. Further, it offers investment solutions, including leasing, financing, IT consumption, utility programs, and asset management services, as well as supports financial solutions for on-premise flexible consumption models. The company serves commercial and large enterprise groups, as well as business and public sector enterprises. It sells its products through resellers, distribution partners, master area partners, original equipment manufacturers, independent software vendors, systems integrators, and advisory firms. The company was founded in 1939 and is headquartered in Spring, Texas.
 longName	Hewlett Packard Enterprise Company
 market	us_market
-marketCap	63181156352
-marketState	POSTPOST
+marketCap	60825522176
+marketState	CLOSED
 maxAge	86400
 messageBoardId	finmb_273983758
 mostRecentQuarter	1793404800
@@ -115,22 +115,22 @@ netIncomeToCommon	4317000192
 nextFiscalYearEnd	1824940800
 nonDilutedMarketCap	63744858687
 numberOfAnalystOpinions	21
-open	46.61
+open	45.77
 operatingCashflow	6566000128
 operatingMargins	0.10578
 overallRisk	6
 payoutRatio	0.2874
-pegRatio	4.25
+pegRatio	4.42
 phone	678 259 9860
-postMarketChange	0.49000168
-postMarketChangePercent	1.0206243
-postMarketPrice	48.5
-postMarketTime	1796345839
-previousClose	46.13
-priceEpsCurrentYear	9.19427
+postMarketChange	-1.4000015
+postMarketChangePercent	-3.028995
+postMarketPrice	44.82
+postMarketTime	1796431707
+previousClose	48.01
+priceEpsCurrentYear	8.851473
 priceHint	2
-priceToBook	2.2928507
-priceToSalesTrailing12Months	1.3517866
+priceToBook	2.2073643
+priceToSalesTrailing12Months	1.3013868
 profitMargins	0.094849996
 quickRatio	0.463
 quoteSourceName	Nasdaq Real Time Price
@@ -138,16 +138,16 @@ quoteType	EQUITY
 recommendationKey	buy
 recommendationMean	1.95833
 region	US
-regularMarketChange	1.88
-regularMarketChangePercent	4.07543
-regularMarketDayHigh	48.73
-regularMarketDayLow	46.27
-regularMarketDayRange	46.27 - 48.73
-regularMarketOpen	46.61
-regularMarketPreviousClose	46.13
-regularMarketPrice	48.01
-regularMarketTime	1796331793
-regularMarketVolume	19010275
+regularMarketChange	-1.79
+regularMarketChangePercent	-3.72838
+regularMarketDayHigh	46.9437
+regularMarketDayLow	45.49
+regularMarketDayRange	45.49 - 46.9437
+regularMarketOpen	45.77
+regularMarketPreviousClose	48.01
+regularMarketPrice	46.22
+regularMarketTime	1796418169
+regularMarketVolume	15197799
 returnOnAssets	0.0376
 returnOnEquity	0.16928
 revenueGrowth	0.503
@@ -177,15 +177,15 @@ totalDebt	18645000192
 totalRevenue	46739001344
 tradeable	False
 trailingAnnualDividendRate	0.57
-trailingAnnualDividendYield	0.012356384
+trailingAnnualDividendYield	0.011872527
 trailingEps	3.07
-trailingPE	15.638436
+trailingPE	15.055375
 trailingPegRatio	None
 triggerable	True
-twoHundredDayAverage	43.4494
-twoHundredDayAverageChange	4.5605965
-twoHundredDayAverageChangePercent	0.10496339
+twoHundredDayAverage	43.70585
+twoHundredDayAverageChange	2.5141525
+twoHundredDayAverageChangePercent	0.057524394
 typeDisp	Equity
-volume	19010275
+volume	15197799
 website	https://www.hpe.com
 zip	77389

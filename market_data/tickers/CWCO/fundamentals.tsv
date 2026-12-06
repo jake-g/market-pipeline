@@ -1,20 +1,20 @@
 Metric	Value
-52WeekChange	-0.27498537
-SandP52WeekChange	0.07935405
+52WeekChange	-0.2679835
+SandP52WeekChange	0.065808654
 address1	Regatta Office Park
 address2	Windward Three, 4th Floor West Bay Road PO Box 1114
 allTimeHigh	39.12
 allTimeLow	1.5
-ask	31.5
+ask	32.46
 askSize	2
 auditRisk	9
 averageAnalystRating	1.0 - Strong Buy
-averageDailyVolume10Day	101840
-averageDailyVolume3Month	108911
-averageVolume	108911
-averageVolume10days	101840
-beta	0.547
-bid	17.5
+averageDailyVolume10Day	103480
+averageDailyVolume3Month	109604
+averageVolume	109604
+averageVolume10days	103480
+beta	0.569
+bid	17.58
 bidSize	2
 boardRisk	8
 bookValue	14.12
@@ -22,7 +22,7 @@ city	Grand Cayman
 companyOfficers	[{'maxAge': 1, 'name': 'Mr. Frederick W. McTaggart', 'age': 62, 'title': 'CEO, President & Director', 'yearBorn': 1963, 'fiscalYear': 2025, 'totalPay': 941828, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. David W. Sasnett CPA', 'age': 68, 'title': 'Executive VP & CFO', 'yearBorn': 1957, 'fiscalYear': 2025, 'totalPay': 608786, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Ramjeet  Jerrybandan', 'age': 57, 'title': 'Executive VP, COO & Company Secretary', 'yearBorn': 1968, 'fiscalYear': 2025, 'totalPay': 680028, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Douglas R. Vizzini CPA', 'age': 57, 'title': 'Executive VP, Chief Accounting Officer & Assistant Company Secretary', 'yearBorn': 1968, 'fiscalYear': 2025, 'totalPay': 425844, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Jared  Johnson', 'title': 'Director of Human Resources', 'fiscalYear': 2025, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Sachin  Chawla', 'title': 'Senior Vice President of Strategy & Growth', 'fiscalYear': 2025, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Jason  Carlson', 'title': 'President of Manufacturing', 'fiscalYear': 2025, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Nate  Owen', 'title': 'President of PERC Operations', 'fiscalYear': 2025, 'exercisedValue': 0, 'unexercisedValue': 0}]
 compensationAsOfEpochDate	1767139200
 compensationRisk	3
-corporateActions	[]
+corporateActions	[{'header': 'Dividend', 'message': 'CWCO announced a cash dividend of $0.14 with an ex-date of Jan. 4, 2027', 'meta': {'eventType': 'DIVIDEND', 'dateEpochMs': 1799038800000, 'amount': '0.14'}}]
 country	Cayman Islands
 cryptoTradeable	False
 currency	USD
@@ -30,8 +30,8 @@ currentPrice	24.83
 currentRatio	5.612
 customPriceAlertConfidence	HIGH
 dateShortInterest	1794528000
-dayHigh	24.89
-dayLow	24.4
+dayHigh	25.0
+dayLow	24.445
 debtToEquity	1.12
 discount_to_intrinsic_value	-296.73
 displayName	Consolidated Water
@@ -62,10 +62,10 @@ exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
 fax	345 949 2957
-fiftyDayAverage	27.2332
-fiftyDayAverageChange	-2.4032001
-fiftyDayAverageChangePercent	-0.088245235
-fiftyTwoWeekChangePercent	-27.498537
+fiftyDayAverage	27.108
+fiftyDayAverageChange	-2.2779999
+fiftyDayAverageChangePercent	-0.08403423
+fiftyTwoWeekChangePercent	-26.79835
 fiftyTwoWeekHigh	39.12
 fiftyTwoWeekHighChange	-14.289999
 fiftyTwoWeekHighChangePercent	-0.3652863
@@ -82,8 +82,8 @@ forwardPE	18.257353
 freeCashflow	10740084
 fullExchangeName	NasdaqGS
 fullTimeEmployees	293
-fulldayChange	0.020000458
-fulldayChangePercent	0.0806145
+fulldayChange	0.0
+fulldayChangePercent	0.0
 fulldayPrice	24.83
 gmtOffSetMilliseconds	-18000000
 governanceEpochDate	1796083200
@@ -109,7 +109,7 @@ longBusinessSummary	Consolidated Water Co. Ltd., together with its subsidiaries,
 longName	Consolidated Water Co. Ltd.
 market	us_market
 marketCap	397666688
-marketState	POSTPOST
+marketState	CLOSED
 maxAge	86400
 messageBoardId	finmb_407761
 mostRecentQuarter	1790726400
@@ -117,18 +117,18 @@ netIncomeToCommon	13173917
 nextFiscalYearEnd	1798675200
 nonDilutedMarketCap	394303407
 numberOfAnalystOpinions	1
-open	24.76
+open	25.0
 operatingCashflow	24893312
 operatingMargins	0.09810001
 overallRisk	6
 payoutRatio	0.6747
 pegRatio	0.63
 phone	345 945 4277
-postMarketChange	-0.020000458
-postMarketChangePercent	-0.08048474
+postMarketChange	0.0
+postMarketChangePercent	0.0
 postMarketPrice	24.83
-postMarketTime	1796331601
-previousClose	24.81
+postMarketTime	1796418002
+previousClose	24.83
 priceEpsCurrentYear	27.744564
 priceHint	2
 priceToBook	1.7584985
@@ -140,16 +140,16 @@ quoteType	EQUITY
 recommendationKey	none
 recommendationMean	1.0
 region	US
-regularMarketChange	0.0200005
-regularMarketChangePercent	0.0806145
-regularMarketDayHigh	24.89
-regularMarketDayLow	24.4
-regularMarketDayRange	24.4 - 24.89
-regularMarketOpen	24.76
-regularMarketPreviousClose	24.81
+regularMarketChange	0.0
+regularMarketChangePercent	0.0
+regularMarketDayHigh	25.0
+regularMarketDayLow	24.445
+regularMarketDayRange	24.445 - 25.0
+regularMarketOpen	25.0
+regularMarketPreviousClose	24.83
 regularMarketPrice	24.83
-regularMarketTime	1796331601
-regularMarketVolume	121679
+regularMarketTime	1796418001
+regularMarketVolume	101411
 returnOnAssets	0.028989999
 returnOnEquity	0.060370002
 revenueGrowth	-0.119
@@ -178,15 +178,15 @@ totalDebt	2586625
 totalRevenue	123414800
 tradeable	False
 trailingAnnualDividendRate	0.56
-trailingAnnualDividendYield	0.022571545
+trailingAnnualDividendYield	0.022553364
 trailingEps	0.83
 trailingPE	29.915663
 trailingPegRatio	None
 triggerable	True
-twoHundredDayAverage	30.2781
-twoHundredDayAverageChange	-5.448099
-twoHundredDayAverageChangePercent	-0.1799353
+twoHundredDayAverage	30.15855
+twoHundredDayAverageChange	-5.3285503
+twoHundredDayAverageChangePercent	-0.17668456
 typeDisp	Equity
-volume	121679
+volume	101411
 website	https://www.cwco.com
 zip	KY1-1102

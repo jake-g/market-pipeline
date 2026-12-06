@@ -1,23 +1,23 @@
 Metric	Value
 allTimeHigh	38.53
 allTimeLow	6.0
-ask	0.0
-askSize	9500
-averageDailyVolume10Day	1052770
-averageDailyVolume3Month	1245245
-averageVolume	1245245
-averageVolume10days	1052770
+ask	34.52
+askSize	5800
+averageDailyVolume10Day	892880
+averageDailyVolume3Month	1239087
+averageVolume	1239087
+averageVolume10days	892880
 beta3Year	0.0
-bid	0.0
-bidSize	1500
+bid	33.96
+bidSize	8800
 category	Equity Energy
 companyOfficers	[]
 corporateActions	[]
 cryptoTradeable	False
 currency	USD
 customPriceAlertConfidence	HIGH
-dayHigh	34.7
-dayLow	34.275
+dayHigh	34.38
+dayLow	33.97
 dividendYield	2.32
 epsTrailingTwelveMonths	2.581729
 esgPopulated	False
@@ -26,10 +26,10 @@ exchangeDataDelayedBy	0
 exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
-fiftyDayAverage	35.3148
-fiftyDayAverageChange	-0.99480057
-fiftyDayAverageChangePercent	-0.028169509
-fiftyTwoWeekChangePercent	35.67525
+fiftyDayAverage	35.309
+fiftyDayAverageChange	-0.9889984
+fiftyDayAverageChangePercent	-0.028009813
+fiftyTwoWeekChangePercent	36.02854
 fiftyTwoWeekHigh	38.53
 fiftyTwoWeekHighChange	-4.209999
 fiftyTwoWeekHighChangePercent	-0.109265484
@@ -38,10 +38,10 @@ fiftyTwoWeekLowChange	10.110001
 fiftyTwoWeekLowChangePercent	0.41759607
 fiftyTwoWeekRange	24.21 - 38.53
 firstTradeDateMilliseconds	1382621400000
-fiveYearAverageReturn	0.2196368
+fiveYearAverageReturn	0.21847099
 fullExchangeName	NYSEArca
-fulldayChange	-0.4597969
-fulldayChangePercent	-1.322776
+fulldayChange	-0.3199997
+fulldayChangePercent	-0.93240005
 fulldayPrice	34.32
 fundFamily	Fidelity Investments
 fundInceptionDate	1382313600
@@ -53,36 +53,36 @@ legalType	Exchange Traded Fund
 longBusinessSummary	The fund invests at least 80% of assets in securities included in the fund's underlying index. The fund's underlying index is the MSCI USA IMI Energy 25/50 Index, which represents the performance of the energy sector in the U.S. equity market. It may or may not hold all of the securities in the MSCI USA IMI Energy 25/50 Index. The fund is non-diversified.
 longName	Fidelity MSCI Energy Index ETF
 market	us_market
-marketState	POSTPOST
+marketState	CLOSED
 maxAge	86400
 messageBoardId	finmb_243638582
-navPrice	34.74072
+navPrice	34.32021
 netAssets	2092008830.0
 netExpenseRatio	0.084
-open	34.275
-postMarketChange	-0.019798279
-postMarketChangePercent	-0.05768729
-postMarketPrice	34.3002
-postMarketTime	1796332366
-previousClose	34.76
+open	34.33
+postMarketChange	-0.3199997
+postMarketChangePercent	-0.93240005
+postMarketPrice	34.0
+postMarketTime	1796431853
+previousClose	34.32
 priceHint	2
-quoteSourceName	Nasdaq Real Time Price
+quoteSourceName	Delayed Quote
 quoteType	ETF
 region	US
-regularMarketChange	-0.439999
-regularMarketChangePercent	-1.26582
-regularMarketDayHigh	34.7
-regularMarketDayLow	34.275
-regularMarketDayRange	34.275 - 34.7
-regularMarketOpen	34.275
-regularMarketPreviousClose	34.76
+regularMarketChange	0.0
+regularMarketChangePercent	0.0
+regularMarketDayHigh	34.38
+regularMarketDayLow	33.97
+regularMarketDayRange	33.97 - 34.38
+regularMarketOpen	34.33
+regularMarketPreviousClose	34.32
 regularMarketPrice	34.32
-regularMarketTime	1796331600
-regularMarketVolume	825140
+regularMarketTime	1796418000
+regularMarketVolume	940596
 shortName	Fidelity MSCI Energy Index ETF
 sourceInterval	15
 symbol	FENY
-threeYearAverageReturn	0.1750854
+threeYearAverageReturn	0.17261499
 totalAssets	2092008832
 tradeable	False
 trailingAnnualDividendRate	0.0
@@ -92,10 +92,10 @@ trailingPegRatio	None
 trailingThreeMonthNavReturns	-3.59101
 trailingThreeMonthReturns	-3.59101
 triggerable	True
-twoHundredDayAverage	33.2285
-twoHundredDayAverageChange	1.0914993
-twoHundredDayAverageChangePercent	0.032848287
+twoHundredDayAverage	33.2674
+twoHundredDayAverageChange	1.0526009
+twoHundredDayAverageChangePercent	0.03164061
 typeDisp	ETF
-volume	825140
+volume	940596
 yield	0.0232
 ytdReturn	39.6766

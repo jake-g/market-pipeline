@@ -1,20 +1,20 @@
 Metric	Value
-52WeekChange	0.22875822
-SandP52WeekChange	0.07935405
+52WeekChange	0.20910037
+SandP52WeekChange	0.065808654
 address1	620 8th Avenue
 address2	45th Floor
 allTimeHigh	300.68
 allTimeLow	27.55
-ask	208.23
+ask	190.28
 askSize	1
 auditRisk	7
 averageAnalystRating	1.4 - Strong Buy
-averageDailyVolume10Day	4870330
-averageDailyVolume3Month	3906551
-averageVolume	3906551
-averageVolume10days	4870330
-beta	1.509
-bid	185.43
+averageDailyVolume10Day	5343180
+averageDailyVolume3Month	4022752
+averageVolume	4022752
+averageVolume10days	5343180
+beta	1.587
+bid	172.65
 bidSize	1
 boardRisk	10
 bookValue	13.062
@@ -26,12 +26,12 @@ corporateActions	[]
 country	United States
 cryptoTradeable	False
 currency	USD
-currentPrice	190.53
+currentPrice	186.54
 currentRatio	3.508
 customPriceAlertConfidence	HIGH
 dateShortInterest	1794528000
-dayHigh	198.7999
-dayLow	186.1174
+dayHigh	190.18
+dayLow	178.0
 debtToEquity	27.72
 discount_to_intrinsic_value	-337.22
 displayName	Datadog
@@ -45,9 +45,9 @@ earningsTimestampEnd	1802352600
 earningsTimestampStart	1802352600
 ebitda	170272992
 ebitdaMargins	0.0398
-enterpriseToEbitda	380.936
-enterpriseToRevenue	15.161
-enterpriseValue	64863084544
+enterpriseToEbitda	372.476
+enterpriseToRevenue	14.825
+enterpriseValue	63422521344
 epsCurrentYear	2.74324
 epsForward	3.18868
 epsTrailingTwelveMonths	0.72
@@ -58,28 +58,28 @@ exchangeDataDelayedBy	15
 exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
-fiftyDayAverage	229.3335
-fiftyDayAverageChange	-38.803497
-fiftyDayAverageChangePercent	-0.16920118
-fiftyTwoWeekChangePercent	22.875822
+fiftyDayAverage	226.7067
+fiftyDayAverageChange	-40.166702
+fiftyDayAverageChangePercent	-0.17717475
+fiftyTwoWeekChangePercent	20.910036
 fiftyTwoWeekHigh	300.68
-fiftyTwoWeekHighChange	-110.149994
-fiftyTwoWeekHighChangePercent	-0.3663363
+fiftyTwoWeekHighChange	-114.14
+fiftyTwoWeekHighChangePercent	-0.37960625
 fiftyTwoWeekLow	98.01
-fiftyTwoWeekLowChange	92.52
-fiftyTwoWeekLowChangePercent	0.9439852
+fiftyTwoWeekLowChange	88.52999
+fiftyTwoWeekLowChangePercent	0.9032751
 fiftyTwoWeekRange	98.01 - 300.68
 financialCurrency	USD
 firstTradeDateMilliseconds	1568899800000
-floatShares	335509616
+floatShares	335444629
 forwardEps	3.18868
-forwardPE	59.752
+forwardPE	58.500694
 freeCashflow	1066487872
 fullExchangeName	NasdaqGS
 fullTimeEmployees	8100
-fulldayChange	2.649994
-fulldayChangePercent	1.4095713
-fulldayPrice	190.53
+fulldayChange	-6.1600037
+fulldayChangePercent	-3.2330885
+fulldayPrice	186.54
 gmtOffSetMilliseconds	-18000000
 governanceEpochDate	1796083200
 graham_intrinsic_value	39.08
@@ -87,7 +87,7 @@ grossMargins	0.79609
 grossProfits	3405786880
 hasPrePostMarketData	True
 heldPercentInsiders	0.00557
-heldPercentInstitutions	0.91669
+heldPercentInstitutions	0.91679
 impliedSharesOutstanding	361042545
 industry	Software - Application
 industryDisp	Software - Application
@@ -99,8 +99,8 @@ lastFiscalYearEnd	1767139200
 longBusinessSummary	Datadog, Inc. operates an observability and security platform for cloud applications in the United States and internationally. The company's products comprise infrastructure and application performance monitoring, log management, observability pipelines, synthetics, real user monitoring, product analytics, continuous profiler, database monitoring, data observability, LLM observability, error tracking, network monitoring, incident response, workflow automation and App builder, event management, bits AI SRE, cloud cost management, cloud security, code security, cloud SIEM, threat management, sensitive data scanner, and CI visibility. Datadog, Inc. was incorporated in 2010 and is headquartered in New York, New York.
 longName	Datadog, Inc.
 market	us_market
-marketCap	68789436416
-marketState	POSTPOST
+marketCap	67348877312
+marketState	CLOSED
 maxAge	86400
 messageBoardId	finmb_134521275
 mostRecentQuarter	1790726400
@@ -108,22 +108,22 @@ netIncomeToCommon	262015008
 nextFiscalYearEnd	1798675200
 nonDilutedMarketCap	56817265306
 numberOfAnalystOpinions	48
-open	192.775
+open	186.37
 operatingCashflow	1267515008
 operatingMargins	0.02358
 overallRisk	10
 payoutRatio	0.0
-pegRatio	5.93
+pegRatio	6.01
 phone	866 329 4466
-postMarketChange	-0.13200378
-postMarketChangePercent	-0.06928241
-postMarketPrice	190.398
-postMarketTime	1796343842
-previousClose	188.0
-priceEpsCurrentYear	69.45436
+postMarketChange	-2.1699982
+postMarketChangePercent	-1.1632885
+postMarketPrice	184.37
+postMarketTime	1796432312
+previousClose	190.53
+priceEpsCurrentYear	67.99988
 priceHint	2
-priceToBook	14.586587
-priceToSalesTrailing12Months	16.079195
+priceToBook	14.28112
+priceToSalesTrailing12Months	15.742473
 profitMargins	0.061240003
 quickRatio	3.393
 quoteSourceName	Nasdaq Real Time Price
@@ -131,16 +131,16 @@ quoteType	EQUITY
 recommendationKey	strong_buy
 recommendationMean	1.40816
 region	US
-regularMarketChange	2.53
-regularMarketChangePercent	1.34574
-regularMarketDayHigh	198.7999
-regularMarketDayLow	186.1174
-regularMarketDayRange	186.1174 - 198.7999
-regularMarketOpen	192.775
-regularMarketPreviousClose	188.0
-regularMarketPrice	190.53
-regularMarketTime	1796331601
-regularMarketVolume	7524833
+regularMarketChange	-3.9900055
+regularMarketChangePercent	-2.0941613
+regularMarketDayHigh	190.18
+regularMarketDayLow	178.0
+regularMarketDayRange	178.0 - 190.18
+regularMarketOpen	186.37
+regularMarketPreviousClose	190.53
+regularMarketPrice	186.54
+regularMarketTime	1796418000
+regularMarketVolume	6065140
 returnOnAssets	0.00908
 returnOnEquity	0.06426
 revenueGrowth	0.352
@@ -172,13 +172,13 @@ tradeable	False
 trailingAnnualDividendRate	0.0
 trailingAnnualDividendYield	0.0
 trailingEps	0.72
-trailingPE	264.625
+trailingPE	259.0833
 trailingPegRatio	None
 triggerable	True
-twoHundredDayAverage	204.23387
-twoHundredDayAverageChange	-13.703873
-twoHundredDayAverageChangePercent	-0.06709892
+twoHundredDayAverage	204.90732
+twoHundredDayAverageChange	-18.367325
+twoHundredDayAverageChangePercent	-0.089637235
 typeDisp	Equity
-volume	7524833
+volume	6065140
 website	https://www.datadoghq.com
 zip	10018

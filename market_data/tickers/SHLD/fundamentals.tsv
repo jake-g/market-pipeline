@@ -1,23 +1,23 @@
 Metric	Value
 allTimeHigh	78.493
 allTimeLow	23.7
-ask	0.0
-askSize	200
-averageDailyVolume10Day	1876600
-averageDailyVolume3Month	1648995
-averageVolume	1648995
-averageVolume10days	1876600
+ask	63.19
+askSize	1200
+averageDailyVolume10Day	1211870
+averageDailyVolume3Month	1639777
+averageVolume	1639777
+averageVolume10days	1211870
 beta3Year	0.61
-bid	0.0
-bidSize	200
+bid	62.7
+bidSize	500
 category	Industrials
 companyOfficers	[]
 corporateActions	[]
 cryptoTradeable	False
 currency	USD
 customPriceAlertConfidence	HIGH
-dayHigh	63.61
-dayLow	62.48
+dayHigh	64.05
+dayLow	63.1801
 dividendYield	0.7
 earningsTimestampEnd	1527760807
 earningsTimestampStart	1527760807
@@ -29,10 +29,10 @@ exchangeDataDelayedBy	0
 exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
-fiftyDayAverage	60.501
-fiftyDayAverageChange	2.8689995
-fiftyDayAverageChangePercent	0.047420695
-fiftyTwoWeekChangePercent	-2.0430803
+fiftyDayAverage	60.5576
+fiftyDayAverageChange	2.8124008
+fiftyDayAverageChangePercent	0.04644175
+fiftyTwoWeekChangePercent	-0.6584108
 fiftyTwoWeekHigh	78.493
 fiftyTwoWeekHighChange	-15.122997
 fiftyTwoWeekHighChangePercent	-0.19266684
@@ -43,8 +43,8 @@ fiftyTwoWeekRange	55.135 - 78.493
 firstTradeDateMilliseconds	1694698200000
 forwardPE	-6.4795504
 fullExchangeName	NYSEArca
-fulldayChange	0.11000061
-fulldayChangePercent	0.17785063
+fulldayChange	-0.6800003
+fulldayChangePercent	-1.0730635
 fulldayPrice	63.37
 fundFamily	Global X Funds
 fundInceptionDate	1694390400
@@ -56,48 +56,48 @@ legalType	Exchange Traded Fund
 longBusinessSummary	The fund invests at least 80% of its net assets, plus borrowings for investment purposes (if any), in the securities of the Global X Defense Tech Index, which may include common stocks, American Depositary Receipts ("ADRs") and Global Depositary Receipts ("GDRs") based on the securities in the underlying index. The underlying index is owned and was developed by Global X Management Company LLC, an affiliate of the fund and the fund's investment adviser. The fund is non-diversified.
 longName	Global X Defense Tech ETF
 market	us_market
-marketState	POSTPOST
+marketState	CLOSED
 maxAge	86400
 messageBoardId	finmb_1838113289
-navPrice	61.87
+navPrice	63.41
 netAssets	5002949100.0
 netExpenseRatio	0.5
-open	62.48
+open	63.54
 phone	+1 8884938631
-postMarketChange	-1.4099998
-postMarketChangePercent	-2.2250273
-postMarketPrice	61.96
-postMarketTime	1796345671
-previousClose	61.85
+postMarketChange	-0.6800003
+postMarketChangePercent	-1.0730635
+postMarketPrice	62.69
+postMarketTime	1796426007
+previousClose	63.37
 priceHint	2
-quoteSourceName	Nasdaq Real Time Price
+quoteSourceName	Delayed Quote
 quoteType	ETF
 region	US
-regularMarketChange	1.52
-regularMarketChangePercent	2.45756
-regularMarketDayHigh	63.61
-regularMarketDayLow	62.48
-regularMarketDayRange	62.48 - 63.61
-regularMarketOpen	62.48
-regularMarketPreviousClose	61.85
+regularMarketChange	0.0
+regularMarketChangePercent	0.0
+regularMarketDayHigh	64.05
+regularMarketDayLow	63.1801
+regularMarketDayRange	63.1801 - 64.05
+regularMarketOpen	63.54
+regularMarketPreviousClose	63.37
 regularMarketPrice	63.37
-regularMarketTime	1796331600
-regularMarketVolume	963266
+regularMarketTime	1796418000
+regularMarketVolume	866357
 shortName	Global X Defense Tech ETF
 sourceInterval	15
 symbol	SHLD
-threeYearAverageReturn	0.3175519
+threeYearAverageReturn	0.32926738
 totalAssets	5002949120
 tradeable	False
 trailingPE	28.136871
 trailingPegRatio	None
-trailingThreeMonthNavReturns	-7.88268
-trailingThreeMonthReturns	-7.88268
+trailingThreeMonthNavReturns	-7.89795
+trailingThreeMonthReturns	-7.89795
 triggerable	True
-twoHundredDayAverage	65.6134
-twoHundredDayAverageChange	-2.2434044
-twoHundredDayAverageChangePercent	-0.03419125
+twoHundredDayAverage	65.49755
+twoHundredDayAverageChange	-2.127552
+twoHundredDayAverageChangePercent	-0.032482926
 typeDisp	ETF
-volume	963266
+volume	866357
 yield	0.0069999998
-ytdReturn	-6.76374
+ytdReturn	-6.7792

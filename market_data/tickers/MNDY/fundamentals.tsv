@@ -1,18 +1,18 @@
 Metric	Value
-52WeekChange	-0.5242957
-SandP52WeekChange	0.07935405
+52WeekChange	-0.5733778
+SandP52WeekChange	0.065808654
 address1	6 Yitzhak Sadeh Street
 allTimeHigh	450.0
 allTimeLow	57.5
-ask	88.94
+ask	87.88
 askSize	2
 averageAnalystRating	2.2 - Buy
-averageDailyVolume10Day	649860
-averageDailyVolume3Month	1074174
-averageVolume	1074174
-averageVolume10days	649860
-beta	1.055
-bid	51.12
+averageDailyVolume10Day	614650
+averageDailyVolume3Month	1061166
+averageVolume	1061166
+averageVolume10days	614650
+beta	1.105
+bid	51.69
 bidSize	2
 bookValue	16.168
 city	Tel Aviv-Yafo
@@ -22,12 +22,12 @@ corporateActions	[]
 country	Israel
 cryptoTradeable	False
 currency	USD
-currentPrice	70.13
+currentPrice	69.1
 currentRatio	1.649
 customPriceAlertConfidence	HIGH
 dateShortInterest	1794528000
-dayHigh	71.9
-dayLow	69.11
+dayHigh	73.23
+dayLow	68.11
 debtToEquity	28.023
 discount_to_intrinsic_value	-249.62
 displayName	monday.com
@@ -41,9 +41,9 @@ earningsTimestampEnd	1802093400
 earningsTimestampStart	1802093400
 ebitda	95554000
 ebitdaMargins	0.06695
-enterpriseToEbitda	21.771
-enterpriseToRevenue	1.458
-enterpriseValue	2080330880
+enterpriseToEbitda	21.312
+enterpriseToRevenue	1.427
+enterpriseValue	2036464256
 epsCurrentYear	6.40651
 epsForward	7.51114
 epsTrailingTwelveMonths	2.9
@@ -54,34 +54,34 @@ exchangeDataDelayedBy	15
 exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
-fiftyDayAverage	85.496
-fiftyDayAverageChange	-15.366005
-fiftyDayAverageChangePercent	-0.17972776
-fiftyTwoWeekChangePercent	-52.42957
+fiftyDayAverage	84.8314
+fiftyDayAverageChange	-15.7314
+fiftyDayAverageChangePercent	-0.18544312
+fiftyTwoWeekChangePercent	-57.33778
 fiftyTwoWeekHigh	164.49
-fiftyTwoWeekHighChange	-94.36001
-fiftyTwoWeekHighChangePercent	-0.5736519
+fiftyTwoWeekHighChange	-95.39001
+fiftyTwoWeekHighChangePercent	-0.5799137
 fiftyTwoWeekLow	57.5
-fiftyTwoWeekLowChange	12.629997
-fiftyTwoWeekLowChangePercent	0.21965213
+fiftyTwoWeekLowChange	11.599998
+fiftyTwoWeekLowChangePercent	0.2017391
 fiftyTwoWeekRange	57.5 - 164.49
 financialCurrency	USD
 firstTradeDateMilliseconds	1623331800000
-floatShares	33389320
+floatShares	33388468
 forwardEps	7.51114
-forwardPE	9.336799
+forwardPE	9.199669
 freeCashflow	237002496
 fullExchangeName	NasdaqGS
 fullTimeEmployees	3155
-fulldayChange	-3.4200058
-fulldayChangePercent	-4.6454844
-fulldayPrice	70.13
+fulldayChange	-1.0299988
+fulldayChangePercent	-1.4686993
+fulldayPrice	69.1
 gmtOffSetMilliseconds	-18000000
 graham_intrinsic_value	21.96
 grossMargins	0.88548
 grossProfits	1263840000
 hasPrePostMarketData	True
-heldPercentInsiders	0.15969
+heldPercentInsiders	0.15970999
 heldPercentInstitutions	0.78611
 impliedSharesOutstanding	42274119
 industry	Software - Application
@@ -95,8 +95,8 @@ lastFiscalYearEnd	1767139200
 longBusinessSummary	monday.com Ltd., together with its subsidiaries, develops software applications in the United States, Europe, the Middle East, Africa, the United Kingdom, and internationally. The company provides Work Operating System (Work OS), a cloud-based visual work OS that consists of modular building blocks used and assembled to create software applications and work management tools. Its products include monday work management that manages workflows, projects, and portfolios for team collaboration and productivity; monday CRM, which tracks and manages various sales cycle; monday dev that builds agile product and software development workflows; monday service, which creates seamless connection between service desks and their data; WorkCanvas, a digital whiteboard; and WorkForms, which allows users to create personalized forms or surveys and gain organizational insights. The company serves organizations, educational or government institution, and distinct business unit of an organization. The company was formerly known as DaPulse Labs Ltd. and changed its name to monday.com Ltd. in December 2017. monday.com Ltd. was incorporated in 2012 and is headquartered in Tel Aviv-Yafo, Israel.
 longName	monday.com Ltd.
 market	us_market
-marketCap	2964684032
-marketState	POSTPOST
+marketCap	2921141504
+marketState	CLOSED
 maxAge	86400
 messageBoardId	finmb_214992529
 mostRecentQuarter	1790726400
@@ -104,21 +104,21 @@ netIncomeToCommon	143384000
 nextFiscalYearEnd	1798675200
 nonDilutedMarketCap	3120252723
 numberOfAnalystOpinions	23
-open	71.62
+open	70.61
 operatingCashflow	240130000
 operatingMargins	0.058280002
 payoutRatio	0.0
-pegRatio	0.19
+pegRatio	0.18
 phone	972 5 5939 7720
-postMarketChange	0.20000458
-postMarketChangePercent	0.2851912
-postMarketPrice	70.33
-postMarketTime	1796338920
-previousClose	73.62
-priceEpsCurrentYear	10.946677
+postMarketChange	0.0
+postMarketChangePercent	0.0
+postMarketPrice	69.1
+postMarketTime	1796418013
+previousClose	70.13
+priceEpsCurrentYear	10.785904
 priceHint	2
-priceToBook	4.33758
-priceToSalesTrailing12Months	2.077129
+priceToBook	4.2738743
+priceToSalesTrailing12Months	2.046622
 profitMargins	0.10045999
 quickRatio	1.493
 quoteSourceName	Nasdaq Real Time Price
@@ -126,16 +126,16 @@ quoteType	EQUITY
 recommendationKey	buy
 recommendationMean	2.23077
 region	US
-regularMarketChange	-3.49001
-regularMarketChangePercent	-4.74057
-regularMarketDayHigh	71.9
-regularMarketDayLow	69.11
-regularMarketDayRange	69.11 - 71.9
-regularMarketOpen	71.62
-regularMarketPreviousClose	73.62
-regularMarketPrice	70.13
-regularMarketTime	1796331601
-regularMarketVolume	697431
+regularMarketChange	-1.0299988
+regularMarketChangePercent	-1.4686993
+regularMarketDayHigh	73.23
+regularMarketDayLow	68.11
+regularMarketDayRange	68.11 - 73.23
+regularMarketOpen	70.61
+regularMarketPreviousClose	70.13
+regularMarketPrice	69.1
+regularMarketTime	1796418001
+regularMarketVolume	500929
 returnOnAssets	0.028269999
 returnOnEquity	0.14661999
 revenueGrowth	0.192
@@ -165,13 +165,13 @@ tradeable	False
 trailingAnnualDividendRate	0.0
 trailingAnnualDividendYield	0.0
 trailingEps	2.9
-trailingPE	24.182756
+trailingPE	23.827585
 trailingPegRatio	None
 triggerable	True
-twoHundredDayAverage	80.48218
-twoHundredDayAverageChange	-10.3521805
-twoHundredDayAverageChangePercent	-0.12862699
+twoHundredDayAverage	80.41332
+twoHundredDayAverageChange	-11.313324
+twoHundredDayAverageChangePercent	-0.14068967
 typeDisp	Equity
-volume	697431
+volume	500929
 website	https://www.monday.com
 zip	6777506

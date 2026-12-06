@@ -1,23 +1,23 @@
 Metric	Value
 allTimeHigh	23.92
 allTimeLow	6.32
-ask	0.0
-askSize	17500
-averageDailyVolume10Day	10961050
-averageDailyVolume3Month	9719683
-averageVolume	9719683
-averageVolume10days	10961050
+ask	8.38
+askSize	8600
+averageDailyVolume10Day	12711560
+averageDailyVolume3Month	9830184
+averageVolume	9830184
+averageVolume10days	12711560
 beta3Year	0.0
-bid	0.0
-bidSize	25000
+bid	8.31
+bidSize	20500
 category	Trading--Inverse Equity
 companyOfficers	[]
 corporateActions	[]
 cryptoTradeable	False
 currency	USD
 customPriceAlertConfidence	HIGH
-dayHigh	7.94
-dayLow	7.055
+dayHigh	8.44
+dayLow	7.7114
 displayName	Daily Target 2X Short MU ETF
 esgPopulated	False
 exchange	PCX
@@ -25,22 +25,22 @@ exchangeDataDelayedBy	0
 exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
-fiftyDayAverage	9.16
-fiftyDayAverageChange	-1.8399997
-fiftyDayAverageChangePercent	-0.20087333
-fiftyTwoWeekChangePercent	-60.04808
+fiftyDayAverage	9.196
+fiftyDayAverageChange	-1.1960001
+fiftyDayAverageChangePercent	-0.13005656
+fiftyTwoWeekChangePercent	-61.53846
 fiftyTwoWeekHigh	23.92
-fiftyTwoWeekHighChange	-16.6
-fiftyTwoWeekHighChangePercent	-0.6939799
+fiftyTwoWeekHighChange	-15.92
+fiftyTwoWeekHighChangePercent	-0.66555184
 fiftyTwoWeekLow	6.32
-fiftyTwoWeekLowChange	1.0
-fiftyTwoWeekLowChangePercent	0.15822785
+fiftyTwoWeekLowChange	1.6799998
+fiftyTwoWeekLowChangePercent	0.26582274
 fiftyTwoWeekRange	6.32 - 23.92
 firstTradeDateMilliseconds	1781011800000
 fullExchangeName	NYSEArca
-fulldayChange	-1.0700006
-fulldayChangePercent	-12.8760605
-fulldayPrice	7.32
+fulldayChange	1.02
+fulldayChangePercent	13.934426
+fulldayPrice	8.0
 fundFamily	Defiance ETFs LLC
 fundInceptionDate	1780876800
 gmtOffSetMilliseconds	-18000000
@@ -51,32 +51,32 @@ legalType	Exchange Traded Fund
 longBusinessSummary	The fund is an actively managed exchange traded fund that attempts to achieve 2 times the inverse (-200%) of the daily percentage change in the price of the Underlying Security by employing derivatives, namely swap agreements and/or listed options contracts. It is non-diversified.
 longName	Defiance Daily Target 2X Short MU ETF
 market	us_market
-marketState	POSTPOST
+marketState	CLOSED
 maxAge	86400
 messageBoardId	finmb_1967452949
-navPrice	8.3454
+navPrice	8.0307
 netAssets	5966477.0
 netExpenseRatio	1.31
-open	7.895
-postMarketChange	-0.20959997
-postMarketChangePercent	-2.8633876
-postMarketPrice	7.1104
-postMarketTime	1796345997
-previousClose	8.31
+open	8.15
+postMarketChange	0.3699999
+postMarketChangePercent	4.6249986
+postMarketPrice	8.37
+postMarketTime	1796432371
+previousClose	7.32
 priceHint	2
-quoteSourceName	Nasdaq Real Time Price
+quoteSourceName	Delayed Quote
 quoteType	ETF
 region	US
-regularMarketChange	-0.99
-regularMarketChangePercent	-11.9134
-regularMarketDayHigh	7.94
-regularMarketDayLow	7.055
-regularMarketDayRange	7.055 - 7.94
-regularMarketOpen	7.895
-regularMarketPreviousClose	8.31
-regularMarketPrice	7.32
-regularMarketTime	1796331600
-regularMarketVolume	15647075
+regularMarketChange	0.68
+regularMarketChangePercent	9.28961
+regularMarketDayHigh	8.44
+regularMarketDayLow	7.7114
+regularMarketDayRange	7.7114 - 8.44
+regularMarketOpen	8.15
+regularMarketPreviousClose	7.32
+regularMarketPrice	8.0
+regularMarketTime	1796418000
+regularMarketVolume	13446732
 shortName	Defiance Daily Target 2X Short 
 sourceInterval	15
 symbol	MUZ
@@ -86,8 +86,8 @@ trailingPegRatio	None
 trailingThreeMonthNavReturns	-0.24777
 trailingThreeMonthReturns	-0.24777
 triggerable	True
-twoHundredDayAverage	10.755528
-twoHundredDayAverageChange	-3.4355283
-twoHundredDayAverageChangePercent	-0.31941974
+twoHundredDayAverage	10.706
+twoHundredDayAverageChange	-2.7060003
+twoHundredDayAverageChangePercent	-0.2527555
 typeDisp	ETF
-volume	15647075
+volume	13446732

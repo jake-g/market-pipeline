@@ -1,6 +1,6 @@
 Metric	Value
-52WeekChange	0.093672514
-SandP52WeekChange	0.07935405
+52WeekChange	0.15661907
+SandP52WeekChange	0.065808654
 address1	120 Causeway Street
 address2	Suite 400
 allTimeHigh	145.0
@@ -8,11 +8,12 @@ allTimeLow	4.97
 ask	14.01
 askSize	2
 auditRisk	7
-averageDailyVolume10Day	1478960
-averageDailyVolume3Month	1833696
-averageVolume	1833696
-averageVolume10days	1478960
-beta	0.907
+averageAnalystRating	3.3 - Hold
+averageDailyVolume10Day	1403090
+averageDailyVolume3Month	1824655
+averageVolume	1824655
+averageVolume10days	1403090
+beta	0.874
 bid	8.0
 bidSize	2
 boardRisk	10
@@ -25,12 +26,12 @@ corporateActions	[]
 country	United States
 cryptoTradeable	False
 currency	USD
-currentPrice	18.14
+currentPrice	18.61
 currentRatio	0.831
 customPriceAlertConfidence	HIGH
 dateShortInterest	1794528000
-dayHigh	19.1
-dayLow	18.0151
+dayHigh	18.9038
+dayLow	18.15
 debtToEquity	433.865
 discount_to_intrinsic_value	-987.5
 displayName	Rapid7
@@ -44,9 +45,9 @@ earningsTimestampEnd	1802293200
 earningsTimestampStart	1802293200
 ebitda	70657000
 ebitdaMargins	0.08309
-enterpriseToEbitda	20.796
-enterpriseToRevenue	1.728
-enterpriseValue	1469416832
+enterpriseToEbitda	21.252
+enterpriseToRevenue	1.766
+enterpriseValue	1501628672
 epsCurrentYear	1.94529
 epsForward	1.82745
 epsTrailingTwelveMonths	0.21
@@ -58,28 +59,28 @@ exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
 fax	617 457 7929
-fiftyDayAverage	14.38
-fiftyDayAverageChange	3.7599993
-fiftyDayAverageChangePercent	0.26147422
-fiftyTwoWeekChangePercent	9.367251
-fiftyTwoWeekHigh	19.1
-fiftyTwoWeekHighChange	-0.960001
-fiftyTwoWeekHighChangePercent	-0.050261833
+fiftyDayAverage	14.5962
+fiftyDayAverageChange	4.0138006
+fiftyDayAverageChangePercent	0.27498943
+fiftyTwoWeekChangePercent	15.661907
+fiftyTwoWeekHigh	19.11
+fiftyTwoWeekHighChange	-0.5
+fiftyTwoWeekHighChangePercent	-0.026164312
 fiftyTwoWeekLow	4.97
-fiftyTwoWeekLowChange	13.17
-fiftyTwoWeekLowChangePercent	2.6498995
-fiftyTwoWeekRange	4.97 - 19.1
+fiftyTwoWeekLowChange	13.640001
+fiftyTwoWeekLowChangePercent	2.7444673
+fiftyTwoWeekRange	4.97 - 19.11
 financialCurrency	USD
 firstTradeDateMilliseconds	1437139800000
 floatShares	60518454
 forwardEps	1.82745
-forwardPE	9.926399
+forwardPE	10.183589
 freeCashflow	139498496
 fullExchangeName	NasdaqGM
 fullTimeEmployees	2613
-fulldayChange	0.5700016
-fulldayChangePercent	3.2331347
-fulldayPrice	18.14
+fulldayChange	0.80130005
+fulldayChangePercent	4.41731
+fulldayPrice	18.61
 gmtOffSetMilliseconds	-18000000
 governanceEpochDate	1796083200
 graham_intrinsic_value	1.59
@@ -99,8 +100,8 @@ lastFiscalYearEnd	1767139200
 longBusinessSummary	Rapid7, Inc. provides cybersecurity software and services under the Rapid7, Nexpose, and Metasploit brand names. It offers Rapid7 Agent, a software-based agent that is used on assets across on-premises and cloud environments to centralize and monitor data on company's platform; Rapid7 Network Sensor that analyzes raw end-to-end network traffic to increase visibility into user activity, pinpoint real threats, and investigations; Rapid7 Cloud Event Data Harvesting that offers visibility into changes made to cloud resources; and third-party integrations and ecosystem, as well as orchestration and automation solutions. It also offers various platforms, including Rapid7 managed threat complete consisting of managed detection response that delivers end-to-end threat detection and response; Incident Command, a security information and event management, and extended detection and response solution; Incident Response Services to prepare and respond to potential breaches; Threat Intelligence; Managed Digital Risk Protection; Exposure Command, an exposure management to provide attack surface visibility; and Command Essentials to provide strong security for workloads leveraging real-time visibility, identity analysis, and automated remediation. In addition, it provides Surface Command, a Cyber Asset Attack Service Management solution to detect and prioritize security issues from endpoint to cloud; Vector Command, a continuous red-teaming service that validates the external attack surface exposures and tests defenses; Rapid7 Cloud Security, a cloud risk and compliance management solution; Rapid7 Application Security, a dynamic application security testing tool; and Rapid7 Vulnerability Management, a vulnerability management solution that provides visibility across on-premise and remote endpoints for security. Further, it offers offloads day-to-day, advisory, and professional services. The company was incorporated in 2000 and is headquartered in Boston, Massachusetts.
 longName	Rapid7, Inc.
 market	us_market
-marketCap	1243238784
-marketState	POSTPOST
+marketCap	1275450624
+marketState	CLOSED
 maxAge	86400
 messageBoardId	finmb_22790600
 mostRecentQuarter	1790726400
@@ -108,37 +109,38 @@ netIncomeToCommon	13843000
 nextFiscalYearEnd	1798675200
 nonDilutedMarketCap	1054080111
 numberOfAnalystOpinions	20
-open	18.45
+open	18.25
 operatingCashflow	144503008
 operatingMargins	0.03126
 overallRisk	7
 payoutRatio	0.0
 phone	617 247 1717
-postMarketChange	0.8600006
-postMarketChangePercent	4.7409077
-postMarketPrice	19.0
-postMarketTime	1796345520
-previousClose	17.63
-priceEpsCurrentYear	9.325088
+postMarketChange	0.33129883
+postMarketChangePercent	1.7802193
+postMarketPrice	18.9413
+postMarketTime	1796432004
+previousClose	18.14
+priceEpsCurrentYear	9.566697
 priceHint	2
-priceToBook	5.62132
-priceToSalesTrailing12Months	1.4620043
+priceToBook	5.7669663
+priceToSalesTrailing12Months	1.4998842
 profitMargins	0.016280001
 quickRatio	0.763
 quoteSourceName	Nasdaq Real Time Price
 quoteType	EQUITY
-recommendationKey	none
+recommendationKey	hold
+recommendationMean	3.25
 region	US
-regularMarketChange	0.51
-regularMarketChangePercent	2.8928
-regularMarketDayHigh	19.1
-regularMarketDayLow	18.0151
-regularMarketDayRange	18.0151 - 19.1
-regularMarketOpen	18.45
-regularMarketPreviousClose	17.63
-regularMarketPrice	18.14
-regularMarketTime	1796331600
-regularMarketVolume	2163963
+regularMarketChange	0.47000122
+regularMarketChangePercent	2.590966
+regularMarketDayHigh	18.9038
+regularMarketDayLow	18.15
+regularMarketDayRange	18.15 - 18.9038
+regularMarketOpen	18.25
+regularMarketPreviousClose	18.14
+regularMarketPrice	18.61
+regularMarketTime	1796418000
+regularMarketVolume	1013853
 returnOnAssets	0.00976
 returnOnEquity	0.079569995
 revenueGrowth	-0.025
@@ -158,10 +160,10 @@ shortRatio	3.31
 sourceInterval	15
 state	MA
 symbol	RPD
-syntheticPEG	-0.14882157421289355
+syntheticPEG	-0.15267749625187405
 targetHighPrice	20.0
 targetLowPrice	9.0
-targetMeanPrice	15.497
+targetMeanPrice	15.597
 targetMedianPrice	16.0
 totalCash	731566976
 totalCashPerShare	10.674
@@ -171,13 +173,13 @@ tradeable	False
 trailingAnnualDividendRate	0.0
 trailingAnnualDividendYield	0.0
 trailingEps	0.21
-trailingPE	86.38095
+trailingPE	88.61906
 trailingPegRatio	None
 triggerable	True
-twoHundredDayAverage	9.924725
-twoHundredDayAverageChange	8.215275
-twoHundredDayAverageChangePercent	0.8277585
+twoHundredDayAverage	10.037325
+twoHundredDayAverageChange	8.572676
+twoHundredDayAverageChangePercent	0.8540797
 typeDisp	Equity
-volume	2163963
+volume	1013853
 website	https://www.rapid7.com
 zip	02114
