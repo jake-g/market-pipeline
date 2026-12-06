@@ -562,6 +562,11 @@ def main():
       type=str,
       help="Directly pass a cURL command string to parse and save credentials.",
   )
+  parser.add_argument(
+      "--no-prompt",
+      action="store_true",
+      help="Fail fast instead of blocking on interactive credential prompts.",
+  )
   args = parser.parse_args()
 
   logging.basicConfig(level=logging.INFO, format="%(levelname)s: %(message)s")
@@ -674,11 +679,23 @@ def main():
         needs_update = True
 
       if needs_update:
-        logger.info("Prompting for new credentials...")
-        success = update_yahoo_credentials(env_path)
-        if not success:
-          logger.error("Failed to update credentials. Exiting.")
-          sys.exit(1)
+        if args.no_prompt or not sys.stdin.isatty():
+          updated = False
+          if (os.path.exists(CURL_AUTH_FILE) and
+              os.path.getsize(CURL_AUTH_FILE) > 0):
+            logger.info("Found credentials in %s; attempting auto-update...",
+                        CURL_AUTH_FILE)
+            updated = load_and_save_curl_from_file(env_path)
+          if not updated:
+            logger.error("Yahoo Finance auth expired in non-interactive mode; "
+                         "run 'make yahoo-creds' to refresh.")
+            sys.exit(1)
+        else:
+          logger.info("Prompting for new credentials...")
+          success = update_yahoo_credentials(env_path)
+          if not success:
+            logger.error("Failed to update credentials. Exiting.")
+            sys.exit(1)
         # Reload env vars
         load_env_file(env_path)
         cookie = os.environ.get("YF_COOKIE")

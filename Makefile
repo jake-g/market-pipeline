@@ -1,7 +1,7 @@
 # Makefile for market-pipeline
 # Handles setup, testing, formatting, serving, and other utility tasks.
 
-.PHONY: help setup format test test-unit test-auth server server-bg server-stop server-status fetch fetch-data sync-notebooklm sync sync-vault market-fetch shipping-fetch political-fetch reports-macro portfolio portfolio-offline sync-news reports-periodic sync-reports dashboard-build yahoo-creds deploy-preview reports-historical notebooklm-auth backup-reports clean
+.PHONY: help setup format test test-unit test-auth server server-bg server-stop server-status fetch fetch-data sync-notebooklm sync sync-vault market-fetch shipping-fetch political-fetch reports-macro portfolio portfolio-offline sync-news reports-periodic sync-reports dashboard-build yahoo-creds schwab-auth schwab-check-auth deploy-preview reports-historical notebooklm-auth backup-reports clean
 
 PYTHON_BIN := $(shell which python3.11 2>/dev/null || which python3)
 export PYTHONSAFEPATH := 1
@@ -18,7 +18,7 @@ help:
 	@echo "  make format             - Format code using YAPF and run pre-commit checks"
 	@echo "  make test-unit          - Run fast unit test suites (fail-fast pre-flight)"
 	@echo "  make test               - Run all tests and generate static dashboard index"
-	@echo "  make test-auth          - Verify Yahoo Finance and NotebookLM authentication status"
+	@echo "  make test-auth          - Verify Yahoo Finance, NotebookLM, and Schwab authentication status"
 	@echo "  make fetch              - Run full daily market data pipeline & commit updates"
 	@echo "  make sync               - Alias for make fetch"
 	@echo "  make sync-vault         - Sync generated market reports into local Obsidian vault"
@@ -28,7 +28,7 @@ help:
 	@echo "  make shipping-fetch     - Run shipping & maritime chokepoint fetcher stage"
 	@echo "  make political-fetch    - Run political sentiment fetcher (Polymarket odds, approval)"
 	@echo "  make reports-macro      - Generate macro economic indicator, shipping & political reports"
-	@echo "  make portfolio          - Run portfolio synthesis pipeline (LIVE mode)"
+	@echo "  make portfolio          - Run portfolio synthesis pipeline (live Schwab + Yahoo)"
 	@echo "  make portfolio-offline  - Run portfolio synthesis pipeline (OFFLINE mode)"
 	@echo "  make sync-news          - Upload daily market feed news archive to NotebookLM"
 	@echo "  make reports-periodic   - Generate missing daily/weekly/monthly AI summary reports"
@@ -39,6 +39,8 @@ help:
 	@echo "  make server-stop        - Stop background dashboard server"
 	@echo "  make server-status      - Check background dashboard server status"
 	@echo "  make yahoo-creds        - Interactive flow to update Yahoo Finance credentials"
+	@echo "  make schwab-auth        - Run interactive Charles Schwab OAuth 2.0 login flow"
+	@echo "  make schwab-check-auth  - Verify Charles Schwab OAuth token TTL & connectivity"
 	@echo "  make deploy-preview     - Create and push a temporary preview branch to GitHub"
 	@echo "  make reports-historical - Generate historical weekly, monthly, and yearly reports"
 	@echo "  make notebooklm-auth    - Clean stale profile locks and authenticate with NotebookLM"
@@ -61,7 +63,7 @@ format: setup
 # Run fast unit tests (fail-fast pre-flight)
 test-unit: setup
 	@echo "🧪 Running Fast Unit Tests..."
-	@venv/bin/python3 -m unittest market_fetcher_test.py shipping_fetcher_test.py political_fetcher_test.py portfolios.test_portfolio_pipeline reports.report_utils_test reports.notebooklm_client_test
+	@venv/bin/python3 -m unittest market_fetcher_test.py shipping_fetcher_test.py political_fetcher_test.py schwab_client_test.py portfolios.test_portfolio_pipeline reports.report_utils_test reports.notebooklm_client_test
 
 # Run tests
 test: format
@@ -87,6 +89,12 @@ test-auth: setup
 	@venv/bin/python3 -m portfolios.yahoo_portfolio_fetcher --check-auth
 	@echo "Checking NotebookLM Authentication..."
 	@venv/bin/python3 reports/notebooklm_report.py --mode check_auth
+	@if [ -f "portfolios/.schwab_tokens.json" ]; then \
+		echo "Checking Charles Schwab Authentication..."; \
+		venv/bin/python3 -m portfolios.schwab_portfolio_fetcher --check-auth; \
+	else \
+		echo "⚠️  Charles Schwab not configured (portfolios/.schwab_tokens.json missing); skipping Schwab auth check."; \
+	fi
 
 # Run server (foreground)
 server: setup
@@ -248,7 +256,7 @@ backup-reports: setup
 	venv/bin/python3 reports/backup_reports.py 2>&1 | tee logs/backup_reports.log; \
 	echo "⏱️  [Pipeline] Reports Backup completed in $$(($$(date +%s)-t_start))s."
 
-# Run portfolio pipeline (LIVE mode)
+# Run portfolio pipeline (LIVE: Yahoo external accounts + live Schwab overlay)
 portfolio:
 	@echo "📈 Running Portfolio Pipeline (LIVE mode)..."
 	@./portfolios/run_portfolio_pipeline.sh
@@ -262,6 +270,16 @@ portfolio-offline:
 yahoo-creds:
 	@echo "🔐 Launching Yahoo Finance credentials update..."
 	@./portfolios/update_yahoo_creds.sh $(ARGS)
+
+# Charles Schwab OAuth 2.0 interactive login
+schwab-auth: setup
+	@echo "🔐 Launching Charles Schwab OAuth 2.0 authorization..."
+	@venv/bin/python3 -m portfolios.schwab_portfolio_fetcher --auth
+
+# Check Charles Schwab OAuth token status & API connectivity
+schwab-check-auth: setup
+	@echo "🔍 Checking Charles Schwab API authentication..."
+	@venv/bin/python3 -m portfolios.schwab_portfolio_fetcher --check-auth
 
 # Deploy temporary preview branch
 deploy-preview:
@@ -294,8 +312,12 @@ private-status:
 	@$(PRIVATE_GIT) status
 
 private-add:
-	@$(PRIVATE_GIT) add -A -- . ':(exclude)market_data' 2>/dev/null || true
+	@$(PRIVATE_GIT) add -A -- . ':(exclude)market_data' \
+		':!portfolios/.env' ':!portfolios/.schwab_tokens.json' \
+		':!portfolios/yahoo_auth_curl.txt' 2>/dev/null || true
 	@$(PRIVATE_GIT) add -f -- reports/ portfolios/ \
+		':!portfolios/.env' ':!portfolios/.schwab_tokens.json' \
+		':!portfolios/yahoo_auth_curl.txt' \
 		':!reports/backups/**' ':!reports/rendered/**' \
 		':!**/*.pdf' ':!**/*.zip' ':!**/*.stub' \
 		':!**/__pycache__/**' ':!**/*.pyc' 2>/dev/null || true

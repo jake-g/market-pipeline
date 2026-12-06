@@ -197,5 +197,7 @@ if __name__ == "__main__":
   logger.info("Batch Processing Complete.")
 
   if missing_tickers:
-    print(f"\n⚠️ Tickers in combined portfolio not in config.py: "
-          f"{', '.join(sorted(list(missing_tickers)))}")
+    logger.warning(
+        "Tickers in combined portfolio not in config.py: %s",
+        ", ".join(sorted(list(missing_tickers))),
+    )

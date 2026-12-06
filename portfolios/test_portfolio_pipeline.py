@@ -338,8 +338,8 @@ class TestSchwabPortfolioFetcher(unittest.TestCase):
     with self.assertRaises(ValueError):
       schwab_portfolio_fetcher.extract_auth_code("   ")
 
-  @patch("portfolios.schwab_portfolio_fetcher.logger")
-  @patch("portfolios.schwab_portfolio_fetcher.requests.post")
+  @patch("schwab_client.logger")
+  @patch("schwab_client.requests.post")
   def test_token_refresh_preserves_seven_day_expiry(
       self,
       mock_post,
@@ -489,6 +489,466 @@ class TestSchwabPortfolioFetcher(unittest.TestCase):
     self.assertFalse(enriched.empty)
     self.assertIn("Portfolio_Weight_Pct", enriched.columns)
     self.assertIn("Exit_Strategy", enriched.columns)
+
+  @patch("portfolios.yahoo_portfolio_fetcher.logger")
+  @patch("portfolios.schwab_portfolio_fetcher.logger")
+  def test_merge_summary_overlays_schwab_and_rebuilds_aggregates(
+      self,
+      mock_schwab_logger,
+      mock_yahoo_logger,
+  ):
+    """--merge-summary overlays live Schwab onto Yahoo TSVs without data loss."""
+    tsvs_dir = os.path.join(self.temp_dir, "tsvs")
+
+    # Seed pre-existing Yahoo portfolio_summary.tsv (including stale Schwab,
+    # non-API Schwab Performance Plan, Vanguard active + 401k, duplicate
+    # Wealthfront accounts).
+    existing_summary = pd.DataFrame([
+        {
+            "Portfolio_Name": "Charles Schwab : INDIVIDUAL -0001",
+            "Total_Value": 50000.0,
+            "Position_Count": 2,
+            "Total_Gain_Net": 4000.0,
+            "Total_Gain_Pct": 8.7,
+            "Daily_Gain_Net": 10.0,
+            "Daily_Gain_Pct": 0.02,
+        },
+        {
+            "Portfolio_Name": "Vanguard : INDIVIDUAL -7991",
+            "Total_Value": 19500.0,
+            "Position_Count": 2,
+            "Total_Gain_Net": 4000.0,
+            "Total_Gain_Pct": 25.81,
+            "Daily_Gain_Net": 65.0,
+            "Daily_Gain_Pct": 0.33,
+        },
+        {
+            "Portfolio_Name":
+                "Vanguard : EMPLOYEE_RETIREMENT_ACCOUNT_401K -3926",
+            "Total_Value":
+                40000.0,
+            "Position_Count":
+                1,
+            "Total_Gain_Net":
+                5000.0,
+            "Total_Gain_Pct":
+                14.29,
+            "Daily_Gain_Net":
+                100.0,
+            "Daily_Gain_Pct":
+                0.25,
+        },
+        {
+            "Portfolio_Name": "Charles Schwab : PERFORMANCE_PLAN",
+            "Total_Value": 1800.0,
+            "Position_Count": 1,
+            "Total_Gain_Net": 300.0,
+            "Total_Gain_Pct": 20.0,
+            "Daily_Gain_Net": -10.0,
+            "Daily_Gain_Pct": -0.55,
+        },
+        {
+            "Portfolio_Name": "Wealthfront : BROKERAGE_CASH",
+            "Total_Value": 3000.0,
+            "Position_Count": 1,
+            "Total_Gain_Net": 100.0,
+            "Total_Gain_Pct": 3.45,
+            "Daily_Gain_Net": 5.0,
+            "Daily_Gain_Pct": 0.17,
+        },
+        {
+            "Portfolio_Name": "Wealthfront : BROKERAGE_CASH",
+            "Total_Value": 5000.0,
+            "Position_Count": 1,
+            "Total_Gain_Net": 50.0,
+            "Total_Gain_Pct": 1.01,
+            "Daily_Gain_Net": 2.0,
+            "Daily_Gain_Pct": 0.04,
+        },
+    ])
+    summary_path = os.path.join(self.temp_dir, "portfolio_summary.tsv")
+    existing_summary.to_csv(summary_path, sep="\t", index=False)
+
+    # Seed pre-existing Yahoo per-account TSVs.
+    pd.DataFrame([
+        {
+            "Ticker": "VTI",
+            "Price": 300.0,
+            "Quantity": 50.0,
+            "Current_Value": 15000.0,
+            "Cost_Basis": 12000.0,
+            "Unrealized_PnL_Net": 3000.0,
+            "Unrealized_PnL_Pct": 25.0,
+            "Day_Change_Net": 45.0,
+            "Day_Change_Pct": 0.3,
+        },
+        {
+            "Ticker": "MSFT",
+            "Price": 400.0,
+            "Quantity": 10.0,
+            "Current_Value": 4000.0,
+            "Cost_Basis": 3000.0,
+            "Unrealized_PnL_Net": 1000.0,
+            "Unrealized_PnL_Pct": 33.33,
+            "Day_Change_Net": 20.0,
+            "Day_Change_Pct": 0.5,
+        },
+        {
+            "Ticker": "CASH",
+            "Price": 1.0,
+            "Quantity": 500.0,
+            "Current_Value": 500.0,
+            "Cost_Basis": 500.0,
+            "Unrealized_PnL_Net": 0.0,
+            "Unrealized_PnL_Pct": 0.0,
+            "Day_Change_Net": 0.0,
+            "Day_Change_Pct": 0.0,
+        },
+    ]).to_csv(
+        os.path.join(tsvs_dir, "vanguard__individual_7991.tsv"),
+        sep="\t",
+        index=False,
+    )
+    pd.DataFrame([{
+        "Ticker": "AAPL",
+        "Price": 200.0,
+        "Quantity": 80.0,
+        "Current_Value": 16000.0,
+        "Cost_Basis": 12000.0,
+        "Unrealized_PnL_Net": 4000.0,
+        "Unrealized_PnL_Pct": 33.33,
+        "Day_Change_Net": 10.0,
+        "Day_Change_Pct": 0.06,
+    }]).to_csv(
+        os.path.join(tsvs_dir, "charles_schwab__individual_0001.tsv"),
+        sep="\t",
+        index=False,
+    )
+    pd.DataFrame([{
+        "Ticker": "GOOG",
+        "Price": 180.0,
+        "Quantity": 10.0,
+        "Current_Value": 1800.0,
+        "Cost_Basis": 1500.0,
+        "Unrealized_PnL_Net": 300.0,
+        "Unrealized_PnL_Pct": 20.0,
+        "Day_Change_Net": -10.0,
+        "Day_Change_Pct": -0.55,
+    }]).to_csv(
+        os.path.join(tsvs_dir, "charles_schwab__performance_plan.tsv"),
+        sep="\t",
+        index=False,
+    )
+    pd.DataFrame([{
+        "Ticker": "FLRN",
+        "Price": 30.0,
+        "Quantity": 100.0,
+        "Current_Value": 3000.0,
+        "Cost_Basis": 2900.0,
+        "Unrealized_PnL_Net": 100.0,
+        "Unrealized_PnL_Pct": 3.45,
+        "Day_Change_Net": 5.0,
+        "Day_Change_Pct": 0.17,
+    }]).to_csv(
+        os.path.join(tsvs_dir, "wealthfront__brokerage_cash.tsv"),
+        sep="\t",
+        index=False,
+    )
+    pd.DataFrame([{
+        "Ticker": "GBIL",
+        "Price": 100.0,
+        "Quantity": 50.0,
+        "Current_Value": 5000.0,
+        "Cost_Basis": 4950.0,
+        "Unrealized_PnL_Net": 50.0,
+        "Unrealized_PnL_Pct": 1.01,
+        "Day_Change_Net": 2.0,
+        "Day_Change_Pct": 0.04,
+    }]).to_csv(
+        os.path.join(tsvs_dir, "wealthfront__brokerage_cash_3e2cb5.tsv"),
+        sep="\t",
+        index=False,
+    )
+    pd.DataFrame([{
+        "Ticker": "VIIIX",
+        "Price": 400.0,
+        "Quantity": 100.0,
+        "Current_Value": 40000.0,
+        "Cost_Basis": 35000.0,
+        "Unrealized_PnL_Net": 5000.0,
+        "Unrealized_PnL_Pct": 14.29,
+        "Day_Change_Net": 100.0,
+        "Day_Change_Pct": 0.25,
+    }]).to_csv(
+        os.path.join(
+            tsvs_dir,
+            "vanguard__employee_retirement_account_401k_3926.tsv",
+        ),
+        sep="\t",
+        index=False,
+    )
+    # TSV without a pre-existing portfolio_summary.tsv row -> must synthesize.
+    pd.DataFrame([{
+        "Ticker": "QQQ",
+        "Price": 500.0,
+        "Quantity": 5.0,
+        "Current_Value": 2500.0,
+        "Cost_Basis": 2000.0,
+        "Unrealized_PnL_Net": 500.0,
+        "Unrealized_PnL_Pct": 25.0,
+        "Day_Change_Net": 15.0,
+        "Day_Change_Pct": 0.6,
+    }]).to_csv(
+        os.path.join(tsvs_dir, "orphan_brokerage.tsv"),
+        sep="\t",
+        index=False,
+    )
+    # System and example TSVs must be ignored.
+    pd.DataFrame([{
+        "Ticker": "FAKE",
+        "Current_Value": 9999.0
+    }]).to_csv(
+        os.path.join(tsvs_dir, "example_active_account.tsv"),
+        sep="\t",
+        index=False,
+    )
+    pd.DataFrame([{
+        "Ticker": "SYS",
+        "Current_Value": 8888.0
+    }]).to_csv(
+        os.path.join(tsvs_dir, "_k401_history.tsv"),
+        sep="\t",
+        index=False,
+    )
+
+    acct_map = json.dumps({
+        "0001": "Charles Schwab : INDIVIDUAL -0001",
+        "0002": "Charles Schwab : ROTH_IRA -0002",
+    })
+    env_overrides = {
+        "PORTFOLIOS_DATA_DIR":
+            self.temp_dir,
+        "SCHWAB_ACCOUNT_NAMES":
+            acct_map,
+        "ACTIVE_TRADING_PORTFOLIOS": ("Vanguard : INDIVIDUAL -7991,"
+                                      "Charles Schwab : INDIVIDUAL -0001,"
+                                      "Charles Schwab : ROTH_IRA -0002"),
+    }
+    with patch.dict(os.environ, env_overrides):
+      with patch.object(
+          sys,
+          "argv",
+          [
+              "schwab_portfolio_fetcher.py",
+              "--local-json",
+              self.mock_schwab_json,
+              "--merge-summary",
+          ],
+      ):
+        schwab_portfolio_fetcher.main()
+
+    # 1. Verify unified portfolio_summary.tsv preserves non-Schwab and overlays
+    #    live Schwab without duplicating or dropping accounts.
+    summary_df = pd.read_csv(summary_path, sep="\t")
+    names = list(summary_df["Portfolio_Name"])
+    self.assertEqual(len(summary_df), 8)
+    self.assertEqual(names[0], "Charles Schwab : INDIVIDUAL -0001")
+    self.assertTrue(summary_df["Total_Value"].is_monotonic_decreasing)
+
+    ind_rows = summary_df[summary_df["Portfolio_Name"] ==
+                          "Charles Schwab : INDIVIDUAL -0001"]
+    self.assertEqual(len(ind_rows), 1)
+    self.assertAlmostEqual(float(ind_rows.iloc[0]["Total_Value"]),
+                           65700.5,
+                           places=2)
+
+    roth_rows = summary_df[summary_df["Portfolio_Name"] ==
+                           "Charles Schwab : ROTH_IRA -0002"]
+    self.assertEqual(len(roth_rows), 1)
+    self.assertAlmostEqual(float(roth_rows.iloc[0]["Total_Value"]),
+                           15250.0,
+                           places=2)
+
+    self.assertIn("Vanguard : INDIVIDUAL -7991", names)
+    self.assertIn("Vanguard : EMPLOYEE_RETIREMENT_ACCOUNT_401K -3926", names)
+    self.assertIn("Charles Schwab : PERFORMANCE_PLAN", names)
+    self.assertEqual(names.count("Wealthfront : BROKERAGE_CASH"), 2)
+
+    orphan_rows = summary_df[summary_df["Portfolio_Name"] == "orphan_brokerage"]
+    self.assertEqual(len(orphan_rows), 1)
+    self.assertAlmostEqual(float(orphan_rows.iloc[0]["Total_Value"]),
+                           2500.0,
+                           places=2)
+    self.assertEqual(int(orphan_rows.iloc[0]["Position_Count"]), 1)
+    self.assertAlmostEqual(float(orphan_rows.iloc[0]["Total_Gain_Pct"]),
+                           25.0,
+                           places=2)
+    self.assertNotIn("example_active_account", names)
+    self.assertNotIn("_k401_history", names)
+
+    # 2. Verify _combined_active_portfolio.tsv combines Vanguard + live Schwab.
+    comb_active = pd.read_csv(
+        os.path.join(tsvs_dir, "_combined_active_portfolio.tsv"),
+        sep="\t",
+    )
+    active_by_ticker = comb_active.set_index("Ticker")
+    self.assertEqual(
+        set(active_by_ticker.index),
+        {"AAPL", "NVDA", "VTI", "VUG", "SMH", "MSFT", "CASH"},
+    )
+    self.assertAlmostEqual(float(active_by_ticker.loc["VTI", "Quantity"]),
+                           150.0,
+                           places=2)
+    self.assertAlmostEqual(float(active_by_ticker.loc["VTI", "Current_Value"]),
+                           45000.0,
+                           places=2)
+    self.assertAlmostEqual(
+        float(active_by_ticker.loc["VTI", "Unrealized_PnL_Net"]),
+        8000.0,
+        places=2,
+    )
+    self.assertAlmostEqual(float(active_by_ticker.loc["VTI", "Day_Change_Net"]),
+                           135.0,
+                           places=2)
+    self.assertAlmostEqual(float(active_by_ticker.loc["CASH", "Current_Value"]),
+                           2250.0,
+                           places=2)
+    for excluded in ("GOOG", "QQQ", "FLRN", "GBIL", "VIIIX", "FAKE", "SYS"):
+      self.assertNotIn(excluded, active_by_ticker.index)
+
+    # 3. Verify _combined_portfolio.tsv includes all non-ignored accounts
+    #    (active + Performance Plan + orphan) while excluding Wealthfront/401k.
+    comb_all = pd.read_csv(
+        os.path.join(tsvs_dir, "_combined_portfolio.tsv"),
+        sep="\t",
+    )
+    all_by_ticker = comb_all.set_index("Ticker")
+    self.assertEqual(
+        set(all_by_ticker.index),
+        {"AAPL", "NVDA", "VTI", "VUG", "SMH", "MSFT", "GOOG", "QQQ", "CASH"},
+    )
+    self.assertAlmostEqual(float(all_by_ticker.loc["GOOG", "Current_Value"]),
+                           1800.0,
+                           places=2)
+    self.assertAlmostEqual(float(all_by_ticker.loc["QQQ", "Current_Value"]),
+                           2500.0,
+                           places=2)
+    for ignored in ("FLRN", "GBIL", "VIIIX", "FAKE", "SYS"):
+      self.assertNotIn(ignored, all_by_ticker.index)
+
+  @patch("portfolios.yahoo_portfolio_fetcher.logger")
+  @patch("portfolios.schwab_portfolio_fetcher.logger")
+  def test_rebuild_aggregates_ignores_prefixes_without_existing_summary(
+      self,
+      mock_schwab_logger,
+      mock_yahoo_logger,
+  ):
+    """Ignored prefixes are excluded even when portfolio_summary.tsv is absent."""
+    tsvs_dir = os.path.join(self.temp_dir, "tsvs")
+    pd.DataFrame([{
+        "Ticker": "VTI",
+        "Quantity": 10.0,
+        "Current_Value": 3000.0,
+        "Cost_Basis": 2500.0,
+        "Unrealized_PnL_Net": 500.0,
+        "Day_Change_Net": 10.0,
+    }]).to_csv(
+        os.path.join(tsvs_dir, "vanguard__individual_7991.tsv"),
+        sep="\t",
+        index=False,
+    )
+    pd.DataFrame([{
+        "Ticker": "FLRN",
+        "Quantity": 10.0,
+        "Current_Value": 300.0,
+        "Cost_Basis": 290.0,
+        "Unrealized_PnL_Net": 10.0,
+        "Day_Change_Net": 1.0,
+    }]).to_csv(
+        os.path.join(tsvs_dir, "wealthfront__brokerage_cash.tsv"),
+        sep="\t",
+        index=False,
+    )
+    pd.DataFrame([{
+        "Ticker": "VIIIX",
+        "Quantity": 10.0,
+        "Current_Value": 4000.0,
+        "Cost_Basis": 3500.0,
+        "Unrealized_PnL_Net": 500.0,
+        "Day_Change_Net": 20.0,
+    }]).to_csv(
+        os.path.join(
+            tsvs_dir,
+            "vanguard__employee_retirement_account_401k_3926.tsv",
+        ),
+        sep="\t",
+        index=False,
+    )
+
+    schwab_portfolio_fetcher.rebuild_aggregates_from_tsvs(
+        portfolios_base_dir=self.temp_dir,
+        active_portfolios=["vanguard__individual_7991"],
+    )
+
+    comb_all = pd.read_csv(
+        os.path.join(tsvs_dir, "_combined_portfolio.tsv"),
+        sep="\t",
+    )
+    self.assertEqual(list(comb_all["Ticker"]), ["VTI"])
+    comb_active = pd.read_csv(
+        os.path.join(tsvs_dir, "_combined_active_portfolio.tsv"),
+        sep="\t",
+    )
+    self.assertEqual(list(comb_active["Ticker"]), ["VTI"])
+
+  @patch("portfolios.schwab_portfolio_fetcher.logger")
+  def test_normalize_position_recovers_from_offhours_day_pnl_bug(
+      self,
+      mock_logger,
+  ):
+    """Detects Schwab weekend day_net == -cost_basis reset and uses quotes."""
+    corrupt_pos = {
+        "longQuantity": 100.0,
+        "shortQuantity": 0.0,
+        "previousSessionLongQuantity": 100.0,
+        "averageLongPrice": 100.0,
+        "marketValue": 20000.0,
+        "longOpenProfitLoss": 10000.0,
+        "currentDayCost": 10000.0,
+        "currentDayProfitLoss": -10000.0,
+        "currentDayProfitLossPercentage": -33.33,
+        "instrument": {
+            "symbol": "GOOG",
+            "netChange": -2.5,
+        },
+    }
+    # 1. With Level 1 quote fallback: uses quote netChange & netPercentChange.
+    with_quote = schwab_portfolio_fetcher.normalize_position(
+        corrupt_pos,
+        quotes_map={"GOOG": {
+            "netChange": -3.0,
+            "netPercentChange": -1.48,
+        }},
+    )
+    self.assertIsNotNone(with_quote)
+    assert with_quote is not None
+    self.assertAlmostEqual(with_quote["Day_Change_Net"], -300.0, places=2)
+    self.assertAlmostEqual(with_quote["Day_Change_Pct"], -1.48, places=2)
+
+    # 2. Offline without quotes_map: falls back to instrument.netChange.
+    with_inst = schwab_portfolio_fetcher.normalize_position(corrupt_pos)
+    self.assertIsNotNone(with_inst)
+    assert with_inst is not None
+    self.assertAlmostEqual(with_inst["Day_Change_Net"], -250.0, places=2)
+    self.assertAlmostEqual(with_inst["Day_Change_Pct"], -1.23, places=2)
+
+    # 3. Offline without quote or instrument.netChange: safely zeros out.
+    no_hint = dict(corrupt_pos, instrument={"symbol": "VTI"})
+    zeroed = schwab_portfolio_fetcher.normalize_position(no_hint)
+    self.assertIsNotNone(zeroed)
+    assert zeroed is not None
+    self.assertEqual(zeroed["Day_Change_Net"], 0.0)
+    self.assertEqual(zeroed["Day_Change_Pct"], 0.0)
 
 
 if __name__ == '__main__':
