@@ -14,8 +14,6 @@ import numpy as np
 import pandas as pd
 import seaborn as sns
 from tabulate import tabulate
-from weasyprint import CSS
-from weasyprint import HTML
 
 # Append project root to import config
 REPORTS_DIR = os.path.dirname(os.path.abspath(__file__))
@@ -1701,7 +1699,6 @@ pre, code {
 }
 pre {
     padding: 10px;
-    overflow-x: auto;
 }
 """
 
@@ -1765,6 +1762,9 @@ def render_markdown_to_pdf(md_path: str,
 
   logger.info("Rendering PDF for %s...", md_basename)
   try:
+    from weasyprint import CSS  # pylint: disable=import-outside-toplevel
+    from weasyprint import HTML  # pylint: disable=import-outside-toplevel
+
     # Weasyprint expects a full HTML document structure for reliable rendering
     full_html = f"""
     <!DOCTYPE html>
@@ -2079,6 +2079,58 @@ def build_standard_portfolio_report(script_dir: str,
           f"Failed to generate AI tactical overlay for {script_dir}: {e}")
 
 
+_DEDUP_STOPWORDS = frozenset({
+    "a",
+    "an",
+    "the",
+    "and",
+    "or",
+    "for",
+    "of",
+    "to",
+    "in",
+    "on",
+    "at",
+    "by",
+    "with",
+    "from",
+    "as",
+    "is",
+    "are",
+    "was",
+    "were",
+    "be",
+    "this",
+    "that",
+    "it",
+    "its",
+    "into",
+    "over",
+    "after",
+    "amid",
+    "says",
+    "said",
+})
+
+
+def _headline_signature(headline: str) -> str:
+  """Returns an O(1) normalized token signature for near-duplicate detection."""
+  cleaned = re.split(r"\s+[-|—–]\s+", headline.strip())[0].lower()
+  tokens = [
+      t for t in re.findall(r"[a-z0-9]+", cleaned)
+      if len(t) > 2 and t not in _DEDUP_STOPWORDS
+  ]
+  if not tokens:
+    return re.sub(r"\W+", "", cleaned)[:64]
+  return "|".join(tokens[:6])
+
+
+def _is_google_redirect_url(url: str) -> bool:
+  """True for bloated Google News RSS base64 redirect URLs."""
+  return "news.google.com/rss/articles/" in url or ("news.google.com/" in url
+                                                    and len(url) > 120)
+
+
 def build_daily_news_digest(
     market_data_dir: str,
     start_date: Optional[datetime.datetime] = None,
@@ -2155,12 +2207,8 @@ def build_daily_news_digest(
                                         ascending=False).reset_index(drop=True)
 
   text_blob = "MARKET NEWS DIGEST:\n\n"
-  seen_headlines: List[str] = []
+  seen_signatures = set()
   seen_exact = set()
-
-  # Optimization: if handling massive time chunks (e.g., yearly scans of 5000+ items),
-  # O(N^2) fuzzy checking will freeze the program.
-  use_fuzzy = len(combined_df) < 800
 
   for _, row in combined_df.iterrows():
     if not pd.notna(row['Date']) or not pd.notna(row['Headline']):
@@ -2172,12 +2220,13 @@ def build_daily_news_digest(
     if headline_lower in seen_exact:
       continue
 
-    if use_fuzzy and any(
-        _is_similar(headline, seen) for seen in seen_headlines):
+    sig = _headline_signature(headline)
+    if sig and sig in seen_signatures:
       continue
 
-    seen_headlines.append(headline)
     seen_exact.add(headline_lower)
+    if sig:
+      seen_signatures.add(sig)
 
     summary_raw = ""
     if 'Summary' in row and pd.notna(row['Summary']) and len(
@@ -2197,9 +2246,10 @@ def build_daily_news_digest(
       except (TypeError, ValueError):
         pass
 
-    # Capture the link for deep fetching later
+    # Strip bloated Google News base64 redirect URLs from inline digest text;
+    # combined_df['URL'] remains intact for concurrent deep-fetching.
     link = str(row.get('URL', '')).strip()
-    if link and link.startswith('http'):
+    if link and link.startswith('http') and not _is_google_redirect_url(link):
       text_blob += f"Link: {link}\n"
 
     if summary_raw:

@@ -27,6 +27,75 @@ NEWS_DIR = os.path.join(REPORTS_DIR, "news")
 RENDERED_DIR = os.path.join(REPORTS_DIR, "rendered")
 
 
+def _observed_date(year: int, month: int, day: int) -> datetime.date:
+  """Returns the NYSE observed date for a fixed-date holiday."""
+  d = datetime.date(year, month, day)
+  if d.weekday() == 5:  # Saturday -> Friday
+    return d - datetime.timedelta(days=1)
+  if d.weekday() == 6:  # Sunday -> Monday
+    return d + datetime.timedelta(days=1)
+  return d
+
+
+def _nth_weekday(year: int, month: int, weekday: int, n: int) -> datetime.date:
+  """Returns the n-th (1-indexed) weekday of month/year."""
+  first = datetime.date(year, month, 1)
+  offset = (weekday - first.weekday()) % 7
+  return first + datetime.timedelta(days=offset + 7 * (n - 1))
+
+
+def _last_weekday(year: int, month: int, weekday: int) -> datetime.date:
+  """Returns the last weekday of month/year."""
+  last = (datetime.date(year, month, 1) + relativedelta(months=1) -
+          datetime.timedelta(days=1))
+  offset = (last.weekday() - weekday) % 7
+  return last - datetime.timedelta(days=offset)
+
+
+def _good_friday(year: int) -> datetime.date:
+  """Computes Good Friday using the Gregorian Easter algorithm."""
+  a = year % 19
+  b = year // 100
+  c = year % 100
+  d = b // 4
+  e = b % 4
+  f = (b + 8) // 25
+  g = (b - f + 1) // 3
+  h = (19 * a + b - d - g + 15) % 30
+  i = c // 4
+  k = c % 4
+  l = (32 + 2 * e + 2 * i - h - k) % 7
+  m = (a + 11 * h + 22 * l) // 451
+  month = (h + l - 7 * m + 114) // 31
+  day = ((h + l - 7 * m + 114) % 31) + 1
+  return datetime.date(year, month, day) - datetime.timedelta(days=2)
+
+
+def nyse_holidays(year: int) -> set:
+  """Returns the set of NYSE market holidays for ``year``."""
+  holidays = {
+      _observed_date(year, 1, 1),  # New Year's Day
+      _nth_weekday(year, 1, 0, 3),  # MLK Jr. Day (3rd Mon Jan)
+      _nth_weekday(year, 2, 0, 3),  # Presidents' Day (3rd Mon Feb)
+      _good_friday(year),  # Good Friday
+      _last_weekday(year, 5, 0),  # Memorial Day (last Mon May)
+      _observed_date(year, 7, 4),  # Independence Day
+      _nth_weekday(year, 9, 0, 1),  # Labor Day (1st Mon Sep)
+      _nth_weekday(year, 11, 3, 4),  # Thanksgiving (4th Thu Nov)
+      _observed_date(year, 12, 25),  # Christmas Day
+  }
+  if year >= 2022:
+    holidays.add(_observed_date(year, 6, 19))  # Juneteenth
+  return holidays
+
+
+def is_nyse_holiday(d: datetime.date) -> bool:
+  """True if ``d`` is an NYSE market holiday."""
+  # Also check Jan 1 of next year in case Dec 31 is New Year's observed.
+  return d in nyse_holidays(d.year) or (d.month == 12 and d.day == 31 and
+                                        d in nyse_holidays(d.year + 1))
+
+
 def _quarantine_stub(md_path: str, pdf_path: str) -> None:
   """Renames a stub report (and its PDF) aside so it gets regenerated."""
   for path in (md_path, pdf_path):
@@ -71,7 +140,7 @@ def is_report_missing(filename: str) -> bool:
 
 def _run_report_with_retry(mode: str,
                            start_date_str: str,
-                           end_date_str: Optional[str] = None):
+                           end_date_str: Optional[str] = None) -> None:
   """Executes generate_report with 1 retry on exception/SystemExit."""
   for attempt in range(1, 3):
     try:
@@ -210,8 +279,8 @@ def generate_daily_reports(start_date: str = "2026-03-06",
   today = datetime.date.today()
 
   while current_date <= today:
-    # Skip Weekends (Saturday=5, Sunday=6)
-    if current_date.weekday() < 5:
+    # Skip Weekends (Saturday=5, Sunday=6) and NYSE market holidays.
+    if current_date.weekday() < 5 and not is_nyse_holiday(current_date):
       filename = f"{current_date.strftime('%m-%d')}_DAILY_REPORT.md"
 
       # We consider daily reports generated *for* that day to be represented by the filename

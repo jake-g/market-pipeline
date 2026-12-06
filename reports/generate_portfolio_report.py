@@ -1,9 +1,11 @@
+import argparse
 from datetime import datetime
 import glob
 import logging
 import os
 import sys
 import time
+from typing import Dict, List
 
 import matplotlib.pyplot as plt
 import numpy as np
@@ -294,6 +296,7 @@ def generate_report():
       report_lines.append(
           f"\n![Decision Tree](../portfolios/plots/active_value_decision_tree.png)"
       )
+    report_lines.append(_summarize_decision_tree_buckets(active_agg_df))
 
     # --- ANOMALY & ALERT ENGINE ---
     report_lines.append("\n\n### 🚨 Active Portfolio Alerts & Anomalies\n")
@@ -410,8 +413,17 @@ def generate_report():
     display_all = combined_df[[
         'Ticker', 'Sector', 'Price', 'Quantity', 'Current_Value',
         'Unrealized_PnL_Net', 'Day_Change_Net'
-    ]].round(2)
-    report_lines.append(display_all.to_markdown(index=False))
+    ]].sort_values(by='Current_Value', ascending=False).round(2)
+    if len(display_all) > 60:
+      top_all = display_all.head(40)
+      rest_all = display_all.iloc[40:]
+      report_lines.append(
+          f"*Showing top 40 of {len(display_all)} global holdings; remaining "
+          f"{len(rest_all)} positions total "
+          f"${rest_all['Current_Value'].sum():,.2f}.*\n")
+      report_lines.append(top_all.to_markdown(index=False))
+    else:
+      report_lines.append(display_all.to_markdown(index=False))
     report_lines.append("\n\n")
 
   # List Individual Inactive Portfolios
@@ -419,9 +431,7 @@ def generate_report():
   for f in sorted(inactive_files):
     df = pd.read_csv(f, sep='\t')
     name = os.path.basename(f).replace('.tsv', '').replace('_', ' ').title()
-    report_lines.append(f"#### {name} ({len(df)} positions)\n")
-    report_lines.append(df.to_markdown(index=False))
-    report_lines.append("\n\n")
+    report_lines.append(_format_inactive_account(df, name))
 
   # Write output
   reports_dir = os.path.join(PROJECT_ROOT, "reports")
@@ -434,29 +444,118 @@ def generate_report():
       f"Successfully generated comprehensive Active/Global Markdown report: {report_path}"
   )
 
-  # Render PDF for NotebookLM Sync
-  try:
-    logger.info(f"Rendering PDF for PORTFOLIO_REPORT.md...")
-    render_markdown_to_pdf(report_path)
-  except Exception as e:
-    logger.error(f"Failed to render PDF for PORTFOLIO_REPORT.md: {e}")
 
-  # --- AI PORTFOLIO ENHANCEMENT ---
-  if os.environ.get("DISABLE_NOTEBOOKLM_UPLOAD", "0") != "1":
+def _summarize_decision_tree_buckets(df: pd.DataFrame) -> str:
+  """Returns a compact Markdown table summarizing valuation/momentum buckets."""
+  if df.empty:
+    return ""
+  buckets: Dict[str, List[str]] = {
+      "Deep Value (Discount >= 20%)": [],
+      "Fair / Slight Value (0% to 20%)": [],
+      "Stretched (-40% to 0%)": [],
+      "Overvalued (Discount < -40%)": [],
+      "Unrated / ETF": [],
+  }
+  for _, row in df.iterrows():
+    t = str(row.get("Ticker", ""))
+    disc = row.get("Discount_to_Intrinsic_Value_Pct", np.nan)
+    if pd.isna(disc):
+      buckets["Unrated / ETF"].append(t)
+    elif disc >= 20:
+      buckets["Deep Value (Discount >= 20%)"].append(f"{t} ({disc:+.0f}%)")
+    elif disc >= 0:
+      buckets["Fair / Slight Value (0% to 20%)"].append(f"{t} ({disc:+.0f}%)")
+    elif disc >= -40:
+      buckets["Stretched (-40% to 0%)"].append(f"{t} ({disc:+.0f}%)")
+    else:
+      buckets["Overvalued (Discount < -40%)"].append(f"{t} ({disc:+.0f}%)")
+
+  lines = [
+      "\n#### Valuation Decision Tree Summary\n",
+      "| Bucket | Count | Tickers |", "|---|---:|---|"
+  ]
+  for label, items in buckets.items():
+    if items:
+      preview = ", ".join(items[:15])
+      if len(items) > 15:
+        preview += f", +{len(items) - 15} more"
+      lines.append(f"| {label} | {len(items)} | {preview} |")
+  return "\n".join(lines) + "\n"
+
+
+def _format_inactive_account(df: pd.DataFrame, name: str) -> str:
+  """Formats an inactive portfolio; rolls up >25-row direct-indexing accounts."""
+  if len(df) <= 25:
+    return f"#### {name} ({len(df)} positions)\n\n{df.to_markdown(index=False)}\n\n"
+
+  val_col = "Current_Value" if "Current_Value" in df.columns else None
+  pnl_col = "Unrealized_PnL_Net" if "Unrealized_PnL_Net" in df.columns else None
+  day_col = "Day_Change_Net" if "Day_Change_Net" in df.columns else None
+  total_val = float(df[val_col].sum()) if val_col else 0.0
+  total_pnl = float(df[pnl_col].sum()) if pnl_col else 0.0
+  total_day = float(df[day_col].sum()) if day_col else 0.0
+
+  lines = [
+      f"#### {name} ({len(df)} positions — Compact Summary)\n",
+      f"- **Account Value:** ${total_val:,.2f} | "
+      f"**Unrealized P&L:** ${total_pnl:,.2f} | "
+      f"**Day Change:** ${total_day:,.2f}\n",
+  ]
+  mapped = map_sectors(df.copy())
+  if "Sector" in mapped.columns and val_col:
+    sec_df = mapped.groupby("Sector")[val_col].sum().sort_values(
+        ascending=False).reset_index()
+    sec_df["Weight_%"] = (sec_df[val_col] / total_val *
+                          100).round(2) if total_val > 0 else 0.0
+    sec_df[val_col] = sec_df[val_col].round(2)
+    lines.append("**Sector Rollup:**\n")
+    lines.append(sec_df.head(10).to_markdown(index=False) + "\n")
+
+  top_df = df.sort_values(by=val_col,
+                          ascending=False).head(15) if val_col else df.head(15)
+  lines.append("**Top 15 Holdings:**\n")
+  lines.append(top_df.to_markdown(index=False) + "\n\n")
+  return "\n".join(lines)
+
+
+def run_ai_and_pdf(report_path: str, run_ai: bool = True) -> None:
+  """Runs optional NotebookLM tactical synthesis, then renders PDF once."""
+  reports_dir = os.path.dirname(report_path)
+  if run_ai and os.environ.get("DISABLE_NOTEBOOKLM_UPLOAD", "0") != "1":
     try:
       logger.info(f"Synthesizing AI tactical overlay for: {report_path}...")
       notebooklm_report_script = os.path.join(reports_dir,
                                               "notebooklm_report.py")
-      report_utils_script = os.path.join(reports_dir, "report_utils.py")
-
-      notebooklm_cmd = f"'{sys.executable}' '{notebooklm_report_script}' --mode portfolio --dir '{report_path}'"
+      notebooklm_cmd = (f"'{sys.executable}' '{notebooklm_report_script}' "
+                        f"--mode portfolio --dir '{report_path}'")
       os.system(notebooklm_cmd)
-
-      logger.info(f"Re-rendering Enhanced Markdown to PDF: {report_path}...")
-      render_markdown_to_pdf(report_path)
     except Exception as e:
       logger.error(f"Failed to generate global AI tactical overlay: {e}")
 
+  try:
+    logger.info("Rendering PDF for PORTFOLIO_REPORT.md...")
+    render_markdown_to_pdf(report_path)
+  except Exception as e:
+    logger.error(f"Failed to render PDF for PORTFOLIO_REPORT.md: {e}")
+
+
+def main() -> None:
+  parser = argparse.ArgumentParser(
+      description="Generate PORTFOLIO_REPORT.md and optional AI/PDF output.")
+  parser.add_argument("--no-ai",
+                      action="store_true",
+                      help="Skip NotebookLM AI synthesis; render data + PDF.")
+  parser.add_argument(
+      "--ai-only",
+      action="store_true",
+      help="Run NotebookLM AI synthesis + PDF on existing PORTFOLIO_REPORT.md.")
+  args = parser.parse_args()
+
+  report_path = os.path.join(PROJECT_ROOT, "reports", "PORTFOLIO_REPORT.md")
+  if not args.ai_only or not os.path.exists(report_path):
+    generate_report()
+  run_ai_and_pdf(report_path, run_ai=not args.no_ai)
+
 
 if __name__ == "__main__":
-  generate_report()
+  main()

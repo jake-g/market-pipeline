@@ -1,4 +1,5 @@
 """Market Fetcher Library"""
+import asyncio
 from concurrent.futures import as_completed
 from concurrent.futures import ThreadPoolExecutor
 import datetime
@@ -698,7 +699,8 @@ class MarketFetcher:
     """
     actual_url = await MarketFetcher.unwrap_google_news_url(url)
     try:
-      response = cffi_requests.get(
+      response = await asyncio.to_thread(
+          cffi_requests.get,
           actual_url,
           impersonate="chrome",
           timeout=10,
