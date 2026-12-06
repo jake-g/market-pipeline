@@ -89,7 +89,6 @@ _SCALED_QUOTE_FIELDS = (
     "52WeekLow",
 )
 
-
 # ---------------------------------------------------------------------------
 # OAuth 2.0 Lifecycle Helpers
 # ---------------------------------------------------------------------------
@@ -476,8 +475,8 @@ class SchwabClient:
         refreshed_on_401 = True
         continue
 
-      if resp.status_code in (429,
-                              503) and transient_attempts < MAX_TRANSIENT_RETRIES:
+      if resp.status_code in (
+          429, 503) and transient_attempts < MAX_TRANSIENT_RETRIES:
         wait_secs = INITIAL_BACKOFF_SECS * (2**transient_attempts)
         retry_after = _to_finite_float(resp.headers.get("Retry-After"))
         if retry_after is not None and retry_after > 0:
@@ -496,13 +495,16 @@ class SchwabClient:
 
   def get_account_numbers(self) -> List[Dict[str, str]]:
     """Fetches plain account numbers and encrypted ``hashValue`` IDs."""
-    data = self._request("GET", f"{SCHWAB_TRADER_BASE_URL}/accounts/accountNumbers")
+    data = self._request("GET",
+                         f"{SCHWAB_TRADER_BASE_URL}/accounts/accountNumbers")
     return data if isinstance(data, list) else []
 
-  def get_accounts(self, include_positions: bool = True) -> List[Dict[str, Any]]:
+  def get_accounts(self,
+                   include_positions: bool = True) -> List[Dict[str, Any]]:
     """Fetches authorized Schwab accounts and optionally their positions."""
     params = {"fields": "positions"} if include_positions else None
-    data = self._request("GET", f"{SCHWAB_TRADER_BASE_URL}/accounts",
+    data = self._request("GET",
+                         f"{SCHWAB_TRADER_BASE_URL}/accounts",
                          params=params)
     if isinstance(data, dict):
       return [data]
@@ -631,8 +633,8 @@ class SchwabClient:
       })
     if not rows:
       return pd.DataFrame(columns=columns)
-    return pd.DataFrame(rows, columns=columns).sort_values("Date").reset_index(
-        drop=True)
+    return pd.DataFrame(
+        rows, columns=columns).sort_values("Date").reset_index(drop=True)
 
   def get_option_chain(
       self,

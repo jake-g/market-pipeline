@@ -181,8 +181,8 @@ def normalize_position(
   abs_qty = abs(qty)
   current_price = round(market_value / abs_qty, 2) if abs_qty > 0 else 0.0
 
-  avg_keys = (("taxLotAverageShortPrice", "averageShortPrice", "averagePrice")
-              if qty < 0 else
+  avg_keys = (("taxLotAverageShortPrice", "averageShortPrice",
+               "averagePrice") if qty < 0 else
               ("taxLotAverageLongPrice", "averageLongPrice", "averagePrice"))
   avg_price = _to_float(next((pos.get(k) for k in avg_keys if pos.get(k)), 0.0))
 
@@ -317,13 +317,13 @@ def normalize_account(
           "Total_Gain_Net":
               round(total_gain, 2),
           "Total_Gain_Pct":
-              round((total_gain / total_cost) * 100.0, 2)
-              if total_cost > 0 else 0.0,
+              round((total_gain / total_cost) *
+                    100.0, 2) if total_cost > 0 else 0.0,
           "Daily_Gain_Net":
               round(daily_gain, 2),
           "Daily_Gain_Pct":
-              round((daily_gain / prev_total) * 100.0, 2)
-              if prev_total > 0 else 0.0,
+              round((daily_gain / prev_total) *
+                    100.0, 2) if prev_total > 0 else 0.0,
       },
   }
 
@@ -334,8 +334,9 @@ def _is_ignored_portfolio(display_name: str, safe_name: str) -> bool:
                 safe_name.lower().replace("_", " "))
   for prefix in IGNORED_PORTFOLIO_PREFIXES:
     low = prefix.lower()
-    if any(c.startswith(low) for c in candidates) or safe_name.lower().startswith(
-        safe_portfolio_name(prefix)):
+    if any(
+        c.startswith(low) for c in candidates) or safe_name.lower().startswith(
+            safe_portfolio_name(prefix)):
       return True
   return False
 
@@ -397,21 +398,27 @@ def _synthesize_summary(safe_name: str, df: pd.DataFrame) -> Dict[str, Any]:
                         if "Ticker" in df.columns else [])
   total_val = sum(_to_float(v) for v in df.get("Current_Value", []))
   total_gain = sum(_to_float(v) for v in df.get("Unrealized_PnL_Net", []))
-  total_cost = sum(
-      _to_float(v) for v in df.get("Cost_Basis", [])
-  ) if "Cost_Basis" in df.columns else (total_val - total_gain)
+  total_cost = sum(_to_float(v) for v in df.get("Cost_Basis", [])
+                  ) if "Cost_Basis" in df.columns else (total_val - total_gain)
   daily_gain = sum(_to_float(v) for v in df.get("Day_Change_Net", []))
   prev_total = total_val - daily_gain
   return {
-      "Portfolio_Name": safe_name,
-      "Total_Value": round(total_val, 2),
-      "Position_Count": sum(1 for t in tickers if t and t.upper() != "CASH"),
-      "Total_Gain_Net": round(total_gain, 2),
+      "Portfolio_Name":
+          safe_name,
+      "Total_Value":
+          round(total_val, 2),
+      "Position_Count":
+          sum(1 for t in tickers if t and t.upper() != "CASH"),
+      "Total_Gain_Net":
+          round(total_gain, 2),
       "Total_Gain_Pct":
-          round((total_gain / total_cost) * 100.0, 2) if total_cost > 0 else 0.0,
-      "Daily_Gain_Net": round(daily_gain, 2),
+          round(
+              (total_gain / total_cost) * 100.0, 2) if total_cost > 0 else 0.0,
+      "Daily_Gain_Net":
+          round(daily_gain, 2),
       "Daily_Gain_Pct":
-          round((daily_gain / prev_total) * 100.0, 2) if prev_total > 0 else 0.0,
+          round(
+              (daily_gain / prev_total) * 100.0, 2) if prev_total > 0 else 0.0,
   }
 
 
@@ -455,9 +462,9 @@ def rebuild_aggregates_from_tsvs(
       summary_row = schwab_by_safe.pop(safe_name)
       _pop_existing_summary(existing_buckets, safe_name, tsv_total)
     else:
-      summary_row = (
-          _pop_existing_summary(existing_buckets, safe_name, tsv_total) or
-          _synthesize_summary(safe_name, df))
+      summary_row = (_pop_existing_summary(existing_buckets, safe_name,
+                                           tsv_total) or
+                     _synthesize_summary(safe_name, df))
     meta_rows.append(summary_row)
 
     display_name = str(summary_row["Portfolio_Name"])
@@ -466,8 +473,8 @@ def rebuild_aggregates_from_tsvs(
                   display_name, safe_name)
       continue
 
-    targets = ((combined_all, combined_active)
-               if safe_name in active_set else (combined_all,))
+    targets = ((combined_all, combined_active) if safe_name in active_set else
+               (combined_all,))
     for row in df.to_dict(orient="records"):
       sym = str(row.get("Ticker") or "").strip()
       if not sym:
@@ -631,9 +638,11 @@ def main() -> None:
   parser.add_argument("--dump", action="store_true", help="Cache JSON only.")
   parser.add_argument("--local-json", type=str, help="Parse local JSON file.")
   parser.add_argument("--force", action="store_true", help="Bypass 1h cache.")
-  parser.add_argument("--prune-stale", action="store_true",
+  parser.add_argument("--prune-stale",
+                      action="store_true",
                       help="Remove TSVs not written by this Schwab run.")
-  parser.add_argument("--merge-summary", action="store_true",
+  parser.add_argument("--merge-summary",
+                      action="store_true",
                       help="Overlay Schwab TSVs and rebuild unified summaries.")
   args = parser.parse_args()
 
