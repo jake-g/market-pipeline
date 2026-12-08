@@ -5,8 +5,8 @@ address1	85 New Hampshire Avenue
 address2	Suite 150
 allTimeHigh	134.68
 allTimeLow	2.510212
-ask	107.6
-askSize	100
+ask	104.7
+askSize	200
 auditRisk	1
 averageAnalystRating	1.7 - Buy
 averageDailyVolume10Day	1833840
@@ -14,8 +14,8 @@ averageDailyVolume3Month	1592023
 averageVolume	1592023
 averageVolume10days	1833840
 beta	1.224
-bid	100.0
-bidSize	300
+bid	104.63
+bidSize	400
 boardRisk	3
 bookValue	-4.662
 city	Portsmouth
@@ -26,12 +26,12 @@ corporateActions	[{'header': 'Dividend', 'message': 'IRM announced a cash divide
 country	United States
 cryptoTradeable	False
 currency	USD
-currentPrice	105.56
+currentPrice	105.11
 currentRatio	0.555
 customPriceAlertConfidence	HIGH
 dateShortInterest	1794528000
-dayHigh	106.468
-dayLow	104.545
+dayHigh	105.5
+dayLow	104.145
 discount_to_intrinsic_value	-31.87
 displayName	Iron Mountain
 dividendDate	1799193600
@@ -46,9 +46,9 @@ earningsTimestampEnd	1802352600
 earningsTimestampStart	1802352600
 ebitda	2639223040
 ebitdaMargins	0.33841
-enterpriseToEbitda	19.752
-enterpriseToRevenue	6.684
-enterpriseValue	52129595392
+enterpriseToEbitda	19.701
+enterpriseToRevenue	6.667
+enterpriseValue	51995570176
 epsCurrentYear	2.51699
 epsForward	2.71601
 epsTrailingTwelveMonths	1.56
@@ -61,28 +61,28 @@ exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
 fiftyDayAverage	111.43
-fiftyDayAverageChange	-5.8700027
-fiftyDayAverageChangePercent	-0.052678835
+fiftyDayAverageChange	-6.3199997
+fiftyDayAverageChangePercent	-0.056717217
 fiftyTwoWeekChangePercent	25.026655
 fiftyTwoWeekHigh	134.68
-fiftyTwoWeekHighChange	-29.119995
-fiftyTwoWeekHighChangePercent	-0.21621619
+fiftyTwoWeekHighChange	-29.569992
+fiftyTwoWeekHighChangePercent	-0.21955742
 fiftyTwoWeekLow	77.77
-fiftyTwoWeekLowChange	27.79
-fiftyTwoWeekLowChangePercent	0.35733575
+fiftyTwoWeekLowChange	27.340004
+fiftyTwoWeekLowChangePercent	0.3515495
 fiftyTwoWeekRange	77.77 - 134.68
 financialCurrency	USD
 firstTradeDateMilliseconds	823185000000
 fiveYearAvgDividendYield	3.44
 floatShares	294968625
 forwardEps	2.71601
-forwardPE	38.865833
+forwardPE	38.70015
 freeCashflow	-451656640
 fullExchangeName	NYSE
 fullTimeEmployees	29400
-fulldayChange	-1.25
-fulldayChangePercent	-1.1703024
-fulldayPrice	105.56
+fulldayChange	-0.44999695
+fulldayChangePercent	-0.42629495
+fulldayPrice	105.11
 gmtOffSetMilliseconds	-18000000
 governanceEpochDate	1796083200
 graham_intrinsic_value	79.72
@@ -96,7 +96,7 @@ industry	REIT - Specialty
 industryDisp	REIT - Specialty
 industryKey	reit-specialty
 isCMEFuture	False
-isEarningsDateEstimate	False
+isEarningsDateEstimate	True
 language	en-US
 lastDividendDate	1789430400
 lastDividendValue	0.864
@@ -106,8 +106,8 @@ lastSplitFactor	1082:1000
 longBusinessSummary	Iron Mountain Incorporated partners with more than 240,000 customers across 61 countries, including approximately 95% of the Fortune 1000. They serve as the trusted guardians of what matters most, helping to unlock what's possible. By connecting physical, digital, and intelligent workflows, lifecycle solutions help organizations realize enterprise value on a scale. From complex challenges across information management and digital transformation to data security, data centers, and asset lifecycle management, the firm empower organizations to navigate an ever-changing landscape to prepare for tomorrow's possibilities. Their longstanding commitment to safety, security, sustainability, and continuous innovation defines everything they do. Iron Mountain Incorporated was founded in 1951 and is incorporated in Delaware and is based in Portsmouth, New Hampshire.
 longName	Iron Mountain Incorporated
 market	us_market
-marketCap	31439333376
-marketState	CLOSED
+marketCap	31305310208
+marketState	POST
 maxAge	86400
 messageBoardId	finmb_30292
 mostRecentQuarter	1790726400
@@ -115,7 +115,7 @@ netIncomeToCommon	458504992
 nextFiscalYearEnd	1798675200
 nonDilutedMarketCap	31954586899
 numberOfAnalystOpinions	11
-open	105.83
+open	104.59
 operatingCashflow	1703632000
 operatingMargins	0.20778999
 overallRisk	2
@@ -124,30 +124,30 @@ pegRatio	21.42
 phone	617 535 4766
 postMarketChange	0.0
 postMarketChangePercent	0.0
-postMarketPrice	105.56
-postMarketTime	1796422778
-previousClose	106.81
-priceEpsCurrentYear	41.938984
+postMarketPrice	105.11
+postMarketTime	1796679430
+previousClose	105.56
+priceEpsCurrentYear	41.7602
 priceHint	2
-priceToBook	-22.642641
-priceToSalesTrailing12Months	4.0312033
+priceToBook	-22.546116
+priceToSalesTrailing12Months	4.0140185
 profitMargins	0.058790002
 quickRatio	0.448
 quoteSourceName	Delayed Quote
 quoteType	EQUITY
-recommendationKey	buy
+recommendationKey	none
 recommendationMean	1.66667
 region	US
-regularMarketChange	-1.25
-regularMarketChangePercent	-1.1703
-regularMarketDayHigh	106.468
-regularMarketDayLow	104.545
-regularMarketDayRange	104.545 - 106.468
-regularMarketOpen	105.83
-regularMarketPreviousClose	106.81
-regularMarketPrice	105.56
-regularMarketTime	1796418045
-regularMarketVolume	1585825
+regularMarketChange	-0.449997
+regularMarketChangePercent	-0.426295
+regularMarketDayHigh	105.5
+regularMarketDayLow	104.145
+regularMarketDayRange	104.145 - 105.5
+regularMarketOpen	104.59
+regularMarketPreviousClose	105.56
+regularMarketPrice	105.11
+regularMarketTime	1796677202
+regularMarketVolume	1751705
 returnOnAssets	0.04716
 returnOnEquity	2.251
 revenueGrowth	0.135
@@ -177,15 +177,15 @@ totalDebt	20490969088
 totalRevenue	7798994944
 tradeable	False
 trailingAnnualDividendRate	3.456
-trailingAnnualDividendYield	0.032356523
+trailingAnnualDividendYield	0.032739677
 trailingEps	1.56
-trailingPE	67.666664
+trailingPE	67.378204
 trailingPegRatio	None
 triggerable	True
 twoHundredDayAverage	116.805
-twoHundredDayAverageChange	-11.245003
-twoHundredDayAverageChangePercent	-0.09627159
+twoHundredDayAverageChange	-11.695
+twoHundredDayAverageChangePercent	-0.100124136
 typeDisp	Equity
-volume	1585825
+volume	1751705
 website	https://www.ironmountain.com
 zip	03801

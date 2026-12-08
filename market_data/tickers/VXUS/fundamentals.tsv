@@ -16,8 +16,8 @@ corporateActions	[]
 cryptoTradeable	False
 currency	USD
 customPriceAlertConfidence	HIGH
-dayHigh	81.025
-dayLow	80.33
+dayHigh	80.24
+dayLow	79.885
 displayName	Total Intl Stock Idx Fd ETF
 dividendDate	1482796800
 dividendYield	2.48
@@ -29,24 +29,24 @@ exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
 fiftyDayAverage	82.5162
-fiftyDayAverageChange	-1.9861984
-fiftyDayAverageChangePercent	-0.024070406
+fiftyDayAverageChange	-2.4561996
+fiftyDayAverageChangePercent	-0.029766273
 fiftyTwoWeekChangePercent	7.059288
 fiftyTwoWeekHigh	88.62
-fiftyTwoWeekHighChange	-8.090004
-fiftyTwoWeekHighChangePercent	-0.09128869
+fiftyTwoWeekHighChange	-8.560005
+fiftyTwoWeekHighChangePercent	-0.09659225
 fiftyTwoWeekLow	74.3
-fiftyTwoWeekLowChange	6.2299957
-fiftyTwoWeekLowChangePercent	0.0838492
+fiftyTwoWeekLowChange	5.7599945
+fiftyTwoWeekLowChangePercent	0.07752348
 fiftyTwoWeekRange	74.3 - 88.62
 firstTradeDateMilliseconds	1296225000000
 fiveYearAverageReturn	0.0851087
 fullExchangeName	NasdaqGM
-fulldayChange	-1.0400009
-fulldayChangePercent	-1.2793713
-fulldayPrice	80.53
+fulldayChange	-0.30999756
+fulldayChangePercent	-0.38494667
+fulldayPrice	80.22
 fundFamily	Vanguard
-fundInceptionDate	830736000
+fundInceptionDate	1296000000
 gmtOffSetMilliseconds	-18000000
 hasPrePostMarketData	True
 isCMEFuture	False
@@ -55,48 +55,48 @@ legalType	Exchange Traded Fund
 longBusinessSummary	The manager employs an indexing investment approach designed to track the performance of the FTSE Global All Cap ex US Index, a float-adjusted market-capitalization-weighted index designed to measure equity market performance of companies located in developed and emerging markets, excluding the United States. The fund invests all, or substantially all, of its assets in the common stocks included in its target index.
 longName	Vanguard Total International Stock Index Fund ETF Shares
 market	us_market
-marketState	CLOSED
+marketState	POST
 maxAge	86400
 messageBoardId	finmb_118888015
 navPrice	80.39
-netAssets	628707950000.0
+netAssets	616170000000.0
 netExpenseRatio	0.05
-open	80.85
+open	80.06
 phone	800-523-1036
-postMarketChange	-0.27999878
-postMarketChangePercent	-0.347695
-postMarketPrice	80.25
-postMarketTime	1796432295
-previousClose	81.29
+postMarketChange	0.16000366
+postMarketChangePercent	0.19985469
+postMarketPrice	80.22
+postMarketTime	1796688352
+previousClose	80.53
 priceHint	2
 quoteSourceName	Nasdaq Real Time Price
 quoteType	ETF
 region	US
-regularMarketChange	-0.76000214
-regularMarketChangePercent	-0.934927
-regularMarketDayHigh	81.025
-regularMarketDayLow	80.33
-regularMarketDayRange	80.33 - 81.025
-regularMarketOpen	80.85
-regularMarketPreviousClose	81.29
-regularMarketPrice	80.53
-regularMarketTime	1796418000
-regularMarketVolume	7586237
+regularMarketChange	-0.47000122
+regularMarketChangePercent	-0.583635
+regularMarketDayHigh	80.24
+regularMarketDayLow	79.885
+regularMarketDayRange	79.885 - 80.24
+regularMarketOpen	80.06
+regularMarketPreviousClose	80.53
+regularMarketPrice	80.06
+regularMarketTime	1796677200
+regularMarketVolume	6420319
 shortName	Vanguard Total International St
 sourceInterval	15
 symbol	VXUS
 threeYearAverageReturn	0.1625777
-totalAssets	628707950592
+totalAssets	616169996288
 tradeable	False
-trailingPE	14.813638
+trailingPE	14.7271805
 trailingPegRatio	None
 trailingThreeMonthNavReturns	-8.00676
 trailingThreeMonthReturns	-8.00676
 triggerable	True
 twoHundredDayAverage	83.4273
-twoHundredDayAverageChange	-2.8973007
-twoHundredDayAverageChangePercent	-0.03472845
+twoHundredDayAverageChange	-3.367302
+twoHundredDayAverageChangePercent	-0.040362112
 typeDisp	ETF
-volume	7586237
+volume	6420319
 yield	0.0248
 ytdReturn	7.05693

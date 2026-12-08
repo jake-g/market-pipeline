@@ -4,8 +4,8 @@ SandP52WeekChange	0.065808654
 address1	4505 Campus Drive
 allTimeHigh	84.64
 allTimeLow	3.04
-ask	31.68
-askSize	100
+ask	31.35
+askSize	2400
 auditRisk	1
 averageAnalystRating	1.4 - Strong Buy
 averageDailyVolume10Day	33606880
@@ -13,8 +13,8 @@ averageDailyVolume3Month	25638147
 averageVolume	25638147
 averageVolume10days	33606880
 beta	3.424
-bid	31.64
-bidSize	300
+bid	31.21
+bidSize	500
 boardRisk	8
 bookValue	12.203
 city	College Park
@@ -25,12 +25,12 @@ corporateActions	[]
 country	United States
 cryptoTradeable	False
 currency	USD
-currentPrice	30.99
+currentPrice	31.21
 currentRatio	4.237
 customPriceAlertConfidence	HIGH
 dateShortInterest	1794528000
-dayHigh	36.22
-dayLow	30.615
+dayHigh	33.0399
+dayLow	30.08
 debtToEquity	3.07
 displayName	IonQ
 dividendYield	0.0
@@ -41,9 +41,9 @@ earningsTimestampEnd	1803502800
 earningsTimestampStart	1803502800
 ebitda	-914553024
 ebitdaMargins	-2.40394
-enterpriseToEbitda	-13.691
-enterpriseToRevenue	32.912
-enterpriseValue	12520827904
+enterpriseToEbitda	-13.795
+enterpriseToRevenue	33.162
+enterpriseValue	12615969792
 epsCurrentYear	-1.31337
 epsForward	-1.4208
 epsTrailingTwelveMonths	1.73
@@ -54,27 +54,27 @@ exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
 fiftyDayAverage	32.5426
-fiftyDayAverageChange	-1.552599
-fiftyDayAverageChangePercent	-0.04770974
+fiftyDayAverageChange	-1.3325996
+fiftyDayAverageChangePercent	-0.040949393
 fiftyTwoWeekChangePercent	-42.99117
 fiftyTwoWeekHigh	73.65
-fiftyTwoWeekHighChange	-42.660004
-fiftyTwoWeekHighChangePercent	-0.57922614
+fiftyTwoWeekHighChange	-42.440002
+fiftyTwoWeekHighChangePercent	-0.576239
 fiftyTwoWeekLow	20.28
-fiftyTwoWeekLowChange	10.709999
-fiftyTwoWeekLowChangePercent	0.52810645
+fiftyTwoWeekLowChange	10.929998
+fiftyTwoWeekLowChangePercent	0.53895456
 fiftyTwoWeekRange	20.28 - 73.65
 financialCurrency	USD
 firstTradeDateMilliseconds	1609770600000
 floatShares	429508931
 forwardEps	-1.4208
-forwardPE	-21.811655
+forwardPE	-21.966497
 freeCashflow	-120702872
 fullExchangeName	NYSE
 fullTimeEmployees	1132
-fulldayChange	-3.0191994
-fulldayChangePercent	-8.715933
-fulldayPrice	30.99
+fulldayChange	0.22999954
+fulldayChangePercent	0.74217343
+fulldayPrice	31.22
 gmtOffSetMilliseconds	-18000000
 governanceEpochDate	1796083200
 grossMargins	0.2529
@@ -87,14 +87,14 @@ industry	Computer Hardware
 industryDisp	Computer Hardware
 industryKey	computer-hardware
 isCMEFuture	False
-isEarningsDateEstimate	False
+isEarningsDateEstimate	True
 language	en-US
 lastFiscalYearEnd	1767139200
 longBusinessSummary	IonQ, Inc. develops quantum computing systems in the United States, Switzerland, and Internationally. It sells access to quantum computers of various qubit capacities. The company also makes access to its quantum computers through cloud platforms, such as Amazon Web Services (AWS), Braket, Microsoft's Azure Quantum, and Google's Cloud Marketplace, as well as through its cloud service. The company engages in quantum-safe communications and quantum detection systems. It provides contracts associated with the design, development, construction, and sale of specialized quantum computing hardware systems; maintenance and support services; and consulting services related to co-developing algorithms on quantum computing systems. In addition, it provides semiconductor manufacturing services. The company has a collaboration agreement with University of Chicago; has a partnership with partnership with QuantumCT to accelerate quantum innovation and economic development. The company was founded in 2015 and is headquartered in College Park, Maryland.
 longName	IonQ, Inc.
 market	us_market
-marketCap	14344709120
-marketState	CLOSED
+marketCap	14446542848
+marketState	POST
 maxAge	86400
 messageBoardId	finmb_531207172
 mostRecentQuarter	1790726400
@@ -102,38 +102,38 @@ netIncomeToCommon	255242000
 nextFiscalYearEnd	1798675200
 nonDilutedMarketCap	10803663452
 numberOfAnalystOpinions	14
-open	33.25
+open	31.5
 operatingCashflow	-644828032
 operatingMargins	-3.06345
 overallRisk	10
 payoutRatio	0.0
 phone	301 298 7997
-postMarketChange	0.6399994
-postMarketChangePercent	2.0651803
-postMarketPrice	31.63
-postMarketTime	1796432392
-previousClose	34.64
-priceEpsCurrentYear	-23.595787
+postMarketChange	0.010000229
+postMarketChangePercent	0.032041747
+postMarketPrice	31.22
+postMarketTime	1796690667
+previousClose	30.99
+priceEpsCurrentYear	-23.763296
 priceHint	2
-priceToBook	2.5395393
-priceToSalesTrailing12Months	37.705673
+priceToBook	2.5575678
+priceToSalesTrailing12Months	37.973347
 profitMargins	0.67091006
 quickRatio	3.598
-quoteSourceName	Delayed Quote
+quoteSourceName	Nasdaq Real Time Price
 quoteType	EQUITY
 recommendationKey	strong_buy
 recommendationMean	1.35714
 region	US
-regularMarketChange	-3.65
-regularMarketChangePercent	-10.537
-regularMarketDayHigh	36.22
-regularMarketDayLow	30.615
-regularMarketDayRange	30.615 - 36.22
-regularMarketOpen	33.25
-regularMarketPreviousClose	34.64
-regularMarketPrice	30.99
-regularMarketTime	1796418002
-regularMarketVolume	72794644
+regularMarketChange	0.219999
+regularMarketChangePercent	0.709904
+regularMarketDayHigh	33.0399
+regularMarketDayLow	30.08
+regularMarketDayRange	30.08 - 33.0399
+regularMarketOpen	31.5
+regularMarketPreviousClose	30.99
+regularMarketPrice	31.21
+regularMarketTime	1796677202
+regularMarketVolume	47302799
 returnOnAssets	-0.11968
 returnOnEquity	0.06903
 revenueGrowth	3.36
@@ -153,7 +153,7 @@ shortRatio	2.21
 sourceInterval	15
 state	MD
 symbol	IONQ
-syntheticPEG	-0.06491563988095238
+syntheticPEG	-0.06537647916666667
 targetHighPrice	70.0
 targetLowPrice	40.0
 targetMeanPrice	54.275
@@ -166,13 +166,13 @@ tradeable	False
 trailingAnnualDividendRate	0.0
 trailingAnnualDividendYield	0.0
 trailingEps	1.73
-trailingPE	17.913294
+trailingPE	18.040462
 trailingPegRatio	None
 triggerable	True
 twoHundredDayAverage	40.6027
-twoHundredDayAverageChange	-9.6126995
-twoHundredDayAverageChangePercent	-0.23675026
+twoHundredDayAverageChange	-9.3927
+twoHundredDayAverageChangePercent	-0.23133191
 typeDisp	Equity
-volume	72794644
+volume	47302799
 website	https://www.ionq.com
 zip	20740

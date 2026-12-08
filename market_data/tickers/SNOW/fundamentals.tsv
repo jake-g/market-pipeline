@@ -5,8 +5,8 @@ address1	135 Constitution Drive
 address2	Suite 3A
 allTimeHigh	429.0
 allTimeLow	107.13
-ask	290.0
-askSize	80
+ask	283.0
+askSize	160
 auditRisk	3
 averageAnalystRating	1.4 - Strong Buy
 averageDailyVolume10Day	7471490
@@ -14,8 +14,8 @@ averageDailyVolume3Month	4835623
 averageVolume	4835623
 averageVolume10days	7471490
 beta	1.324
-bid	287.52
-bidSize	40
+bid	282.2
+bidSize	120
 boardRisk	10
 bookValue	3.905
 city	Menlo Park
@@ -26,12 +26,12 @@ corporateActions	[]
 country	United States
 cryptoTradeable	False
 currency	USD
-currentPrice	293.19
+currentPrice	282.53
 currentRatio	1.407
 customPriceAlertConfidence	HIGH
 dateShortInterest	1794528000
-dayHigh	301.1
-dayLow	279.25
+dayHigh	301.46
+dayLow	281.74
 debtToEquity	486.255
 displayName	Snowflake
 dividendYield	0.0
@@ -42,11 +42,11 @@ earningsTimestampEnd	1803502800
 earningsTimestampStart	1803502800
 ebitda	-936667008
 ebitdaMargins	-0.15724
-enterpriseToEbitda	-112.837
-enterpriseToRevenue	17.742
-enterpriseValue	105690341376
-epsCurrentYear	2.23078
-epsForward	3.13821
+enterpriseToEbitda	-108.787
+enterpriseToRevenue	17.105
+enterpriseValue	101897207808
+epsCurrentYear	2.22568
+epsForward	3.138
 epsTrailingTwelveMonths	-2.96
 esgPopulated	False
 exchange	NYQ
@@ -55,27 +55,27 @@ exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
 fiftyDayAverage	309.7358
-fiftyDayAverageChange	-16.545807
-fiftyDayAverageChangePercent	-0.053419095
+fiftyDayAverageChange	-27.20581
+fiftyDayAverageChangePercent	-0.087835535
 fiftyTwoWeekChangePercent	30.127382
 fiftyTwoWeekHigh	384.56
-fiftyTwoWeekHighChange	-91.369995
-fiftyTwoWeekHighChangePercent	-0.2375962
+fiftyTwoWeekHighChange	-102.03
+fiftyTwoWeekHighChangePercent	-0.26531622
 fiftyTwoWeekLow	118.3
-fiftyTwoWeekLowChange	174.89
-fiftyTwoWeekLowChangePercent	1.47836
+fiftyTwoWeekLowChange	164.23
+fiftyTwoWeekLowChangePercent	1.3882501
 fiftyTwoWeekRange	118.3 - 384.56
 financialCurrency	USD
 firstTradeDateMilliseconds	1600263000000
-floatShares	346975974
-forwardEps	3.13821
-forwardPE	93.42587
+floatShares	347061373
+forwardEps	3.138
+forwardPE	90.03506
 freeCashflow	1683063936
 fullExchangeName	NYSE
 fullTimeEmployees	9413
-fulldayChange	4.7280273
-fulldayChangePercent	1.6670877
-fulldayPrice	293.19
+fulldayChange	-11.760101
+fulldayChangePercent	-4.0110855
+fulldayPrice	281.4299
 gmtOffSetMilliseconds	-18000000
 governanceEpochDate	1796083200
 grossMargins	0.66551
@@ -95,8 +95,8 @@ lastFiscalYearEnd	1769817600
 longBusinessSummary	Snowflake Inc. provides a cloud-based data platform for various organizations in the United States and internationally. The company's platform includes artificial intelligence (AI) Data Cloud, which enables customers to consolidate data into a single source of truth to drive meaningful business insights, build data applications, and share data and data products, as well as applies AI for solving business problems. It serves financial services, advertising, media and entertainment, retail and consumer goods, healthcare and life sciences, manufacturing, technology, telecom, travel and hospitality, and government and defense industries, as well as the public sector. the company has a collaboration with OpenAI, L.L.C. for the development of AI solutions for joint enterprise customers that deliver tangible return on investment. The company was formerly known as Snowflake Computing, Inc. and changed its name to Snowflake Inc. in April 2019. Snowflake Inc. was incorporated in 2012 and is based in Menlo Park, California.
 longName	Snowflake Inc.
 market	us_market
-marketCap	104434278400
-marketState	CLOSED
+marketCap	100637188096
+marketState	POST
 maxAge	86400
 messageBoardId	finmb_275004592
 mostRecentQuarter	1793404800
@@ -104,39 +104,39 @@ netIncomeToCommon	-1025630016
 nextFiscalYearEnd	1801353600
 nonDilutedMarketCap	95704056000
 numberOfAnalystOpinions	46
-open	280.97
+open	290.4
 operatingCashflow	1285788032
 operatingMargins	-0.18999
 overallRisk	10
 payoutRatio	0.0
 pegRatio	4.57
 phone	844 766 9355
-postMarketChange	-5.380005
-postMarketChangePercent	-1.8349892
-postMarketPrice	287.81
-postMarketTime	1796432399
-previousClose	283.61
-priceEpsCurrentYear	131.42937
+postMarketChange	-1.1000977
+postMarketChangePercent	-0.38937375
+postMarketPrice	281.4299
+postMarketTime	1796690583
+previousClose	293.19
+priceEpsCurrentYear	126.94097
 priceHint	2
-priceToBook	75.080666
-priceToSalesTrailing12Months	17.531023
+priceToBook	72.35083
+priceToSalesTrailing12Months	16.893618
 profitMargins	-0.17216998
 quickRatio	1.32
-quoteSourceName	Delayed Quote
+quoteSourceName	Nasdaq Real Time Price
 quoteType	EQUITY
 recommendationKey	strong_buy
 recommendationMean	1.39216
 region	US
-regularMarketChange	9.58002
-regularMarketChangePercent	3.37788
-regularMarketDayHigh	301.1
-regularMarketDayLow	279.25
-regularMarketDayRange	279.25 - 301.1
-regularMarketOpen	280.97
-regularMarketPreviousClose	283.61
-regularMarketPrice	293.19
-regularMarketTime	1796418002
-regularMarketVolume	7266374
+regularMarketChange	-10.66
+regularMarketChangePercent	-3.63587
+regularMarketDayHigh	301.46
+regularMarketDayLow	281.74
+regularMarketDayRange	281.74 - 301.46
+regularMarketOpen	290.4
+regularMarketPreviousClose	293.19
+regularMarketPrice	282.53
+regularMarketTime	1796677202
+regularMarketVolume	5005662
 returnOnAssets	-0.06844
 returnOnEquity	-0.58230996
 revenueGrowth	0.431
@@ -158,7 +158,7 @@ state	CA
 symbol	SNOW
 targetHighPrice	540.0
 targetLowPrice	280.0
-targetMeanPrice	429.52197
+targetMeanPrice	429.3915
 targetMedianPrice	437.5
 totalCash	5392512000
 totalCashPerShare	15.155
@@ -171,9 +171,9 @@ trailingEps	-2.96
 trailingPegRatio	None
 triggerable	True
 twoHundredDayAverage	250.36736
-twoHundredDayAverageChange	42.822647
-twoHundredDayAverageChangePercent	0.17103925
+twoHundredDayAverageChange	32.162643
+twoHundredDayAverageChangePercent	0.12846181
 typeDisp	Equity
-volume	7266374
+volume	5005662
 website	https://www.snowflake.com
 zip	94025

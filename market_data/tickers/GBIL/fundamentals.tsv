@@ -1,23 +1,23 @@
 Metric	Value
 allTimeHigh	105.09
 allTimeLow	99.56
-ask	100.25
-askSize	8200
+ask	99.91
+askSize	23000
 averageDailyVolume10Day	1028860
 averageDailyVolume3Month	845423
 averageVolume	845423
 averageVolume10days	1028860
 beta3Year	0.02
-bid	99.89
-bidSize	62500
+bid	99.9
+bidSize	7200
 category	Ultrashort Bond
 companyOfficers	[]
 corporateActions	[]
 cryptoTradeable	False
 currency	USD
 customPriceAlertConfidence	HIGH
-dayHigh	99.9
-dayLow	99.88
+dayHigh	99.91
+dayLow	99.89
 displayName	Access Treasury 0-1 Year ETF
 dividendYield	3.57
 esgPopulated	False
@@ -40,9 +40,9 @@ fiftyTwoWeekRange	99.82 - 100.26
 firstTradeDateMilliseconds	1473859800000
 fiveYearAverageReturn	0.0370915
 fullExchangeName	NYSEArca
-fulldayChange	0.035003662
-fulldayChangePercent	0.03505625
-fulldayPrice	99.9
+fulldayChange	0.0005950928
+fulldayChangePercent	0.00059568847
+fulldayPrice	99.9006
 fundFamily	Goldman Sachs
 fundInceptionDate	1473120000
 gmtOffSetMilliseconds	-18000000
@@ -53,33 +53,33 @@ legalType	Exchange Traded Fund
 longBusinessSummary	The fund seeks to achieve its investment objective by investing at least 80% of its assets (exclusive of collateral held from securities lending) in securities included in its underlying index. The index is designed to measure the performance of U.S. Treasury Securities with a maximum remaining maturity of 12 months. The investment adviser uses a representative sampling strategy to manage the fund.
 longName	Goldman Sachs Access Treasury 0-1 Year ETF
 market	us_market
-marketState	CLOSED
+marketState	POST
 maxAge	86400
 messageBoardId	finmb_379291762
 navPrice	99.89
 netAssets	7661431800.0
 netExpenseRatio	0.12
-open	99.88
+open	99.9
 phone	(212) 902-1000
-postMarketChange	-0.0005950928
-postMarketChangePercent	-0.0005959868
-postMarketPrice	99.8494
-postMarketTime	1796345985
-previousClose	99.85
+postMarketChange	0.0005950928
+postMarketChangePercent	0.00059568847
+postMarketPrice	99.9006
+postMarketTime	1796681636
+previousClose	99.9
 priceHint	2
-quoteSourceName	Nasdaq Real Time Price
+quoteSourceName	Delayed Quote
 quoteType	ETF
 region	US
-regularMarketChange	0.0500031
-regularMarketChangePercent	0.0500782
-regularMarketDayHigh	99.9
-regularMarketDayLow	99.88
-regularMarketDayRange	99.88 - 99.9
-regularMarketOpen	99.88
-regularMarketPreviousClose	99.85
+regularMarketChange	0.0
+regularMarketChangePercent	0.0
+regularMarketDayHigh	99.91
+regularMarketDayLow	99.89
+regularMarketDayRange	99.89 - 99.91
+regularMarketOpen	99.9
+regularMarketPreviousClose	99.9
 regularMarketPrice	99.9
-regularMarketTime	1796418000
-regularMarketVolume	884608
+regularMarketTime	1796677200
+regularMarketVolume	867381
 shortName	Goldman Sachs Access Treasury 0
 sourceInterval	15
 symbol	GBIL
@@ -96,6 +96,6 @@ twoHundredDayAverage	100.0288
 twoHundredDayAverageChange	-0.12879944
 twoHundredDayAverageChangePercent	-0.0012876235
 typeDisp	ETF
-volume	884608
+volume	867381
 yield	0.0357
 ytdReturn	3.2365

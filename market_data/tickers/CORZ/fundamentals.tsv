@@ -5,7 +5,7 @@ address1	838 Walker Road
 address2	Suite 21-2105
 allTimeHigh	30.46
 allTimeLow	2.61
-ask	14.87
+ask	14.16
 askSize	2
 auditRisk	10
 averageAnalystRating	1.3 - Strong Buy
@@ -14,7 +14,7 @@ averageDailyVolume3Month	15063273
 averageVolume	15063273
 averageVolume10days	15694730
 beta	5.449
-bid	8.75
+bid	8.18
 bidSize	2
 boardRisk	10
 bookValue	-3.392
@@ -26,12 +26,12 @@ corporateActions	[]
 country	United States
 cryptoTradeable	False
 currency	USD
-currentPrice	11.71
+currentPrice	11.22
 currentRatio	0.675
 customPriceAlertConfidence	HIGH
 dateShortInterest	1794528000
-dayHigh	12.31
-dayLow	11.485
+dayHigh	11.55
+dayLow	11.015
 displayName	Core Scientific
 dividendYield	0.0
 earningsCallTimestampEnd	1793885400
@@ -41,9 +41,9 @@ earningsTimestampEnd	1803907800
 earningsTimestampStart	1803907800
 ebitda	52064000
 ebitdaMargins	0.08793
-enterpriseToEbitda	141.677
-enterpriseToRevenue	12.458
-enterpriseValue	7376245760
+enterpriseToEbitda	138.644
+enterpriseToRevenue	12.192
+enterpriseValue	7218350080
 epsCurrentYear	-0.92
 epsForward	0.23104
 epsTrailingTwelveMonths	-0.33
@@ -54,27 +54,27 @@ exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
 fiftyDayAverage	13.8977
-fiftyDayAverageChange	-2.1877003
-fiftyDayAverageChangePercent	-0.15741456
+fiftyDayAverageChange	-2.6777
+fiftyDayAverageChangePercent	-0.19267216
 fiftyTwoWeekChangePercent	-33.80441
 fiftyTwoWeekHigh	30.46
-fiftyTwoWeekHighChange	-18.75
-fiftyTwoWeekHighChangePercent	-0.6155614
+fiftyTwoWeekHighChange	-19.239998
+fiftyTwoWeekHighChangePercent	-0.631648
 fiftyTwoWeekLow	9.96
-fiftyTwoWeekLowChange	1.75
-fiftyTwoWeekLowChangePercent	0.17570281
+fiftyTwoWeekLowChange	1.2600002
+fiftyTwoWeekLowChangePercent	0.12650605
 fiftyTwoWeekRange	9.96 - 30.46
 financialCurrency	USD
 firstTradeDateMilliseconds	1706106600000
 floatShares	276875010
 forwardEps	0.23104
-forwardPE	50.683865
+forwardPE	48.56302
 freeCashflow	-959177984
 fullExchangeName	NasdaqGS
 fullTimeEmployees	325
-fulldayChange	-1.2389002
-fulldayChangePercent	-9.801425
-fulldayPrice	11.71
+fulldayChange	-0.35620022
+fulldayChangePercent	-3.0418465
+fulldayPrice	11.3538
 gmtOffSetMilliseconds	-18000000
 governanceEpochDate	1796083200
 grossMargins	0.4406
@@ -94,8 +94,8 @@ lastFiscalYearEnd	1767139200
 longBusinessSummary	Core Scientific, Inc. provides infrastructure for high-density colocation services and digital asset mining in the United States. It operates through three segments: Colocation, Digital Asset Self-Mining, and Digital Asset Hosted Mining. The company offers space, power, cooling, facilities operations, security, and other services to third-party customers to support workloads for machine learning and artificial intelligence; deployment, monitoring, troubleshooting, optimization, and maintenance of its customers' digital asset mining equipment; and electrical power, repair, and other infrastructure services for its customers to operate, maintain, and mine digital assets. It is also involved in the deployment and operation of its fleet of miners within its digital infrastructure as part of a pool of users that process transactions conducted on one or more blockchain networks to receive digital assets in the form of bitcoin. It also deploys and operates its fleet of miners within its digital infrastructure as part of a pool of users that process transactions conducted on one or more blockchain networks; and provides hosting services for digital asset mining customers, which include deployment, monitoring, trouble shooting, optimization, and maintenance of its customers' digital asset mining equipment. Core Scientific, Inc. was founded in 2017 and is headquartered in Dover, Delaware.
 longName	Core Scientific, Inc.
 market	us_market
-marketCap	3773385728
-marketState	CLOSED
+marketCap	3615490048
+marketState	POST
 maxAge	86400
 messageBoardId	finmb_575837243
 mostRecentQuarter	1790726400
@@ -103,21 +103,21 @@ netIncomeToCommon	-111137000
 nextFiscalYearEnd	1798675200
 nonDilutedMarketCap	3650936146
 numberOfAnalystOpinions	21
-open	12.06
+open	11.42
 operatingCashflow	453752992
 operatingMargins	-0.020550001
 overallRisk	10
 payoutRatio	0.0
 phone	512 402 5233
-postMarketChange	-0.30889988
-postMarketChangePercent	-2.6379154
-postMarketPrice	11.4011
-postMarketTime	1796432220
-previousClose	12.64
+postMarketChange	0.13379955
+postMarketChangePercent	1.1925094
+postMarketPrice	11.3538
+postMarketTime	1796684457
+previousClose	11.71
 priceEpsCurrentYear	-15.271739
 priceHint	2
-priceToBook	-3.4522407
-priceToSalesTrailing12Months	6.373166
+priceToBook	-3.3077831
+priceToSalesTrailing12Months	6.1064835
 profitMargins	-0.1831
 quickRatio	0.382
 quoteSourceName	Nasdaq Real Time Price
@@ -125,16 +125,16 @@ quoteType	EQUITY
 recommendationKey	strong_buy
 recommendationMean	1.31818
 region	US
-regularMarketChange	-0.9300003
-regularMarketChangePercent	-7.3575974
-regularMarketDayHigh	12.31
-regularMarketDayLow	11.485
-regularMarketDayRange	11.485 - 12.31
-regularMarketOpen	12.06
-regularMarketPreviousClose	12.64
-regularMarketPrice	11.71
-regularMarketTime	1796418001
-regularMarketVolume	12966568
+regularMarketChange	-0.48999977
+regularMarketChangePercent	-4.184456
+regularMarketDayHigh	11.55
+regularMarketDayLow	11.015
+regularMarketDayRange	11.015 - 11.55
+regularMarketOpen	11.42
+regularMarketPreviousClose	11.71
+regularMarketPrice	11.22
+regularMarketTime	1796677201
+regularMarketVolume	13612501
 returnOnAssets	-0.0018799999
 revenueGrowth	1.871
 revenuePerShare	1.827
@@ -153,7 +153,7 @@ shortRatio	3.83
 sourceInterval	15
 state	DE
 symbol	CORZ
-syntheticPEG	0.2708918492784607
+syntheticPEG	0.2595564938535543
 targetHighPrice	38.0
 targetLowPrice	16.0
 targetMeanPrice	27.2381
@@ -169,9 +169,9 @@ trailingEps	-0.33
 trailingPegRatio	None
 triggerable	True
 twoHundredDayAverage	19.0232
-twoHundredDayAverageChange	-7.313199
-twoHundredDayAverageChangePercent	-0.3844358
+twoHundredDayAverageChange	-7.803199
+twoHundredDayAverageChangePercent	-0.41019383
 typeDisp	Equity
-volume	12966568
+volume	13612501
 website	https://corescientific.com
 zip	19904

@@ -5,8 +5,8 @@ address1	South Tower
 address2	5th Floor 303 2nd Street
 allTimeHigh	282.95
 allTimeLow	37.35
-ask	96.5
-askSize	400
+ask	96.97
+askSize	300
 auditRisk	7
 averageAnalystRating	2.2 - Buy
 averageDailyVolume10Day	3967120
@@ -14,8 +14,8 @@ averageDailyVolume3Month	5521150
 averageVolume	5521150
 averageVolume10days	3967120
 beta	2.165
-bid	95.51
-bidSize	200
+bid	96.01
+bidSize	500
 boardRisk	9
 bookValue	18.547
 city	San Francisco
@@ -26,12 +26,12 @@ corporateActions	[]
 country	United States
 cryptoTradeable	False
 currency	USD
-currentPrice	97.39
+currentPrice	96.57
 currentRatio	10.796
 customPriceAlertConfidence	HIGH
 dateShortInterest	1794528000
-dayHigh	99.34
-dayLow	93.76
+dayHigh	101.73
+dayLow	96.4
 debtToEquity	0.877
 discount_to_intrinsic_value	62.56
 displayName	Reddit
@@ -45,9 +45,9 @@ earningsTimestampEnd	1801774800
 earningsTimestampStart	1801774800
 ebitda	924921024
 ebitdaMargins	0.29944
-enterpriseToEbitda	17.086
-enterpriseToRevenue	5.116
-enterpriseValue	15803375616
+enterpriseToEbitda	16.915
+enterpriseToRevenue	5.065
+enterpriseValue	15645038592
 epsCurrentYear	7.74256
 epsForward	9.10039
 epsTrailingTwelveMonths	4.9
@@ -59,27 +59,27 @@ exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
 fiftyDayAverage	122.0816
-fiftyDayAverageChange	-24.691597
-fiftyDayAverageChangePercent	-0.20225486
+fiftyDayAverageChange	-25.511597
+fiftyDayAverageChangePercent	-0.20897168
 fiftyTwoWeekChangePercent	-58.898502
 fiftyTwoWeekHigh	263.5
-fiftyTwoWeekHighChange	-166.11
-fiftyTwoWeekHighChangePercent	-0.6303985
+fiftyTwoWeekHighChange	-166.93
+fiftyTwoWeekHighChangePercent	-0.6335104
 fiftyTwoWeekLow	84.595
-fiftyTwoWeekLowChange	12.794998
-fiftyTwoWeekLowChangePercent	0.15125005
+fiftyTwoWeekLowChange	11.974998
+fiftyTwoWeekLowChangePercent	0.14155681
 fiftyTwoWeekRange	84.595 - 263.5
 financialCurrency	USD
 firstTradeDateMilliseconds	1711027800000
 floatShares	141441158
 forwardEps	9.10039
-forwardPE	10.701738
+forwardPE	10.611632
 freeCashflow	811615232
 fullExchangeName	NYSE
 fullTimeEmployees	2555
-fulldayChange	-1.7699966
-fulldayChangePercent	-1.8140788
-fulldayPrice	97.39
+fulldayChange	-1.0999985
+fulldayChangePercent	-1.1294779
+fulldayPrice	96.29
 gmtOffSetMilliseconds	-18000000
 governanceEpochDate	1796083200
 graham_intrinsic_value	255.32
@@ -94,14 +94,14 @@ industryDisp	Internet Content & Information
 industryKey	internet-content-information
 ipoExpectedDate	2024-03-21
 isCMEFuture	False
-isEarningsDateEstimate	False
+isEarningsDateEstimate	True
 language	en-US
 lastFiscalYearEnd	1767139200
 longBusinessSummary	Reddit, Inc. operates a digital community in the United States and internationally. The company's platform enables user to engage in conversations, explore passions, research new hobbies, exchange goods and services, create new communities and experiences, share laughs, and find belonging. It also organizes communities based on specific interests that enable users to engage in conversations by sharing experiences, submitting links, uploading images and videos, and replying to one another. Reddit, Inc. was founded in 2005 and is headquartered in San Francisco, California.
 longName	Reddit, Inc.
 market	us_market
-marketCap	18805397504
-marketState	CLOSED
+marketCap	18647060480
+marketState	POST
 maxAge	86400
 messageBoardId	finmb_29927936
 mostRecentQuarter	1790726400
@@ -109,22 +109,22 @@ netIncomeToCommon	991696000
 nextFiscalYearEnd	1798675200
 nonDilutedMarketCap	16476688065
 numberOfAnalystOpinions	29
-open	96.18
+open	97.9
 operatingCashflow	1204733056
 operatingMargins	0.29397
 overallRisk	10
 payoutRatio	0.0
 pegRatio	0.16
 phone	415 494 8016
-postMarketChange	-1.5899963
-postMarketChangePercent	-1.6326075
-postMarketPrice	95.8
-postMarketTime	1796430054
-previousClose	97.57
-priceEpsCurrentYear	12.578527
+postMarketChange	-0.27999878
+postMarketChangePercent	-0.28994384
+postMarketPrice	96.29
+postMarketTime	1796689078
+previousClose	97.39
+priceEpsCurrentYear	12.472619
 priceHint	2
-priceToBook	5.2509837
-priceToSalesTrailing12Months	6.0880957
+priceToBook	5.206772
+priceToSalesTrailing12Months	6.036835
 profitMargins	0.32105
 quickRatio	10.536
 quoteSourceName	Delayed Quote
@@ -132,16 +132,16 @@ quoteType	EQUITY
 recommendationKey	buy
 recommendationMean	2.21875
 region	US
-regularMarketChange	-0.18
-regularMarketChangePercent	-0.184483
-regularMarketDayHigh	99.34
-regularMarketDayLow	93.76
-regularMarketDayRange	93.76 - 99.34
-regularMarketOpen	96.18
-regularMarketPreviousClose	97.57
-regularMarketPrice	97.39
-regularMarketTime	1796418094
-regularMarketVolume	4095327
+regularMarketChange	-0.82
+regularMarketChangePercent	-0.841975
+regularMarketDayHigh	101.73
+regularMarketDayLow	96.4
+regularMarketDayRange	96.4 - 101.73
+regularMarketOpen	97.9
+regularMarketPreviousClose	97.39
+regularMarketPrice	96.57
+regularMarketTime	1796677274
+regularMarketVolume	4855639
 returnOnAssets	0.16598
 returnOnEquity	0.32029998
 revenueGrowth	0.53
@@ -163,7 +163,7 @@ state	CA
 symbol	RDDT
 targetHighPrice	272.0
 targetLowPrice	85.0
-targetMeanPrice	146.73793
+targetMeanPrice	144.9538
 targetMedianPrice	140.0
 totalCash	3033432064
 totalCashPerShare	15.71
@@ -173,13 +173,13 @@ tradeable	False
 trailingAnnualDividendRate	0.0
 trailingAnnualDividendYield	0.0
 trailingEps	4.9
-trailingPE	19.87551
+trailingPE	19.708162
 trailingPegRatio	None
 triggerable	True
 twoHundredDayAverage	149.6998
-twoHundredDayAverageChange	-52.3098
-twoHundredDayAverageChangePercent	-0.34943134
+twoHundredDayAverageChange	-53.1298
+twoHundredDayAverageChangePercent	-0.35490894
 typeDisp	Equity
-volume	4095327
+volume	4855639
 website	https://redditinc.com
 zip	94107

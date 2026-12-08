@@ -5,16 +5,16 @@ address1	Hsinchu Science Park
 address2	No. 8, Li-Hsin Road 6
 allTimeHigh	487.47
 allTimeLow	2.842947
-ask	352.42
-askSize	160
+ask	341.09
+askSize	360
 averageAnalystRating	1.4 - Strong Buy
 averageDailyVolume10Day	18210840
 averageDailyVolume3Month	13627053
 averageVolume	13627053
 averageVolume10days	18210840
 beta	1.236
-bid	351.66
-bidSize	280
+bid	342.0
+bidSize	120
 bookValue	5.2061195
 city	Hsinchu City
 companyOfficers	[{'maxAge': 1, 'name': 'Dr. C. C.  Wei Ph.D.', 'title': 'Chairman & CEO', 'fiscalYear': 2025, 'totalPay': 63452261, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Jen-Chau  Huang', 'title': 'Senior VP, CFO & Spokesperson', 'fiscalYear': 2025, 'totalPay': 9192490, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Y. P.  Chyn', 'title': 'Executive VP & Co-COO', 'fiscalYear': 2025, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Dr. Y. J.  Mii', 'title': 'Executive VP & Co-COO', 'fiscalYear': 2025, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Dr. Min  Cao', 'title': 'VP of Research, Development, Pathfinding & Corporate Research and CTO', 'fiscalYear': 2025, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Dr. Horng-Dar  Lin', 'title': 'Vice President of Corporate Information Technology & Chief Information Officer', 'fiscalYear': 2025, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Jeff  Su', 'title': 'Director of Investor Relations', 'fiscalYear': 2025, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Ms. Sylvia  Fang', 'title': 'Senior VP, General Counsel & Corporate Governance Officer', 'fiscalYear': 2025, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Pei-Hong  Chen', 'title': 'Vice President of the Human Resources', 'fiscalYear': 2025, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Dr. Wei-Jen  Lo', 'title': 'Senior Vice President of Corporate Strategy Development', 'fiscalYear': 2025, 'exercisedValue': 0, 'unexercisedValue': 0}]
@@ -23,12 +23,12 @@ corporateActions	[{'header': 'Dividend', 'message': 'TSM announced a cash divide
 country	Taiwan
 cryptoTradeable	False
 currency	USD
-currentPrice	358.41
+currentPrice	340.8
 currentRatio	2.584
 customPriceAlertConfidence	HIGH
 dateShortInterest	1794528000
-dayHigh	363.9325
-dayLow	356.34
+dayHigh	346.22
+dayLow	337.6702
 debtToEquity	15.188
 discount_to_intrinsic_value	27.58
 displayName	Taiwan Semiconductor Mfg
@@ -44,9 +44,9 @@ earningsTimestampEnd	1799933400
 earningsTimestampStart	1799933400
 ebitda	3600238510080
 ebitdaMargins	0.72808
-enterpriseToEbitda	3.325
-enterpriseToRevenue	2.421
-enterpriseValue	11969169981440
+enterpriseToEbitda	3.122
+enterpriseToRevenue	2.273
+enterpriseValue	11238499155968
 epsCurrentYear	17.50426
 epsForward	23.41529
 epsTrailingTwelveMonths	15.43
@@ -60,28 +60,28 @@ exchangeTimezoneShortName	EST
 executiveTeam	[]
 fax	886 3 563 7000
 fiftyDayAverage	409.1092
-fiftyDayAverageChange	-50.69919
-fiftyDayAverageChangePercent	-0.12392581
+fiftyDayAverageChange	-68.309204
+fiftyDayAverageChangePercent	-0.1669706
 fiftyTwoWeekChangePercent	18.729914
 fiftyTwoWeekHigh	487.47
-fiftyTwoWeekHighChange	-129.06
-fiftyTwoWeekHighChangePercent	-0.26475474
+fiftyTwoWeekHighChange	-146.67001
+fiftyTwoWeekHighChangePercent	-0.30088007
 fiftyTwoWeekLow	275.08
-fiftyTwoWeekLowChange	83.33002
-fiftyTwoWeekLowChangePercent	0.30293015
+fiftyTwoWeekLowChange	65.72
+fiftyTwoWeekLowChangePercent	0.23891233
 fiftyTwoWeekRange	275.08 - 487.47
 financialCurrency	TWD
 firstTradeDateMilliseconds	876403800000
 fiveYearAvgDividendYield	1.33
 floatShares	37842996515
 forwardEps	23.41529
-forwardPE	15.306664
+forwardPE	14.554591
 freeCashflow	1042594725888
 fullExchangeName	NYSE
 fullTimeEmployees	76907
-fulldayChange	-23.964996
-fulldayChangePercent	-6.372822
-fulldayPrice	358.41
+fulldayChange	-15.209991
+fulldayChangePercent	-4.2437406
+fulldayPrice	343.2
 gmtOffSetMilliseconds	-18000000
 graham_intrinsic_value	670.8
 grossMargins	0.65846
@@ -95,7 +95,7 @@ industryDisp	Semiconductors
 industryKey	semiconductors
 irWebsite	http://www.tsmc.com/english/investorRelations/index.htm
 isCMEFuture	False
-isEarningsDateEstimate	False
+isEarningsDateEstimate	True
 language	en-US
 lastDividendDate	1789516800
 lastDividendValue	1.107
@@ -105,8 +105,8 @@ lastSplitFactor	1005:1000
 longBusinessSummary	Taiwan Semiconductor Manufacturing Company Limited, together with its subsidiaries, manufactures, packages, tests, and sells integrated circuits and other semiconductor devices in Taiwan, China, Europe, the Middle East, Africa, Japan, the United States, and internationally. It provides various wafer fabrication processes, such as processes to manufacture complementary metal- oxide-semiconductor (CMOS) logic, mixed-signal, radio frequency, embedded memory, bipolar CMOS mixed-signal, and others. The company also involved in providing customer and engineering support services; manufacturing of masks; investment in technology start-up companies; research, designing, developing, manufacturing, packaging, testing, and sale of color filters; and investment activities. Its products are used in high performance computing, smartphones, Internet of things, automotive, and digital consumer electronics. Taiwan Semiconductor Manufacturing Company Limited was incorporated in 1987 and is headquartered in Hsinchu City, Taiwan.
 longName	Taiwan Semiconductor Manufacturing Company Limited
 market	us_market
-marketCap	1858883813376
-marketState	CLOSED
+marketCap	1767549960192
+marketState	POST
 maxAge	86400
 messageBoardId	finmb_380075
 mostRecentQuarter	1790726400
@@ -114,21 +114,21 @@ netIncomeToCommon	2527571476480
 nextFiscalYearEnd	1798675200
 nonDilutedMarketCap	1595770119315
 numberOfAnalystOpinions	20
-open	360.415
+open	342.97
 operatingCashflow	3127625383936
 operatingMargins	0.57961
 payoutRatio	0.2446
 pegRatio	0.7
 phone	886 3 563 6688
-postMarketChange	-6.325012
-postMarketChangePercent	-1.7647421
-postMarketPrice	352.085
-postMarketTime	1796432398
-previousClose	376.05
-priceEpsCurrentYear	20.475588
+postMarketChange	2.4000244
+postMarketChangePercent	0.7042325
+postMarketPrice	343.2
+postMarketTime	1796690746
+previousClose	358.41
+priceEpsCurrentYear	19.469547
 priceHint	2
-priceToBook	68.84399
-priceToSalesTrailing12Months	0.37592566
+priceToBook	65.46142
+priceToSalesTrailing12Months	0.35745504
 profitMargins	0.51116
 quickRatio	2.287
 quoteSourceName	Nasdaq Real Time Price
@@ -136,16 +136,16 @@ quoteType	EQUITY
 recommendationKey	none
 recommendationMean	1.38095
 region	US
-regularMarketChange	-17.64
-regularMarketChangePercent	-4.69086
-regularMarketDayHigh	363.9325
-regularMarketDayLow	356.34
-regularMarketDayRange	356.34 - 363.9325
-regularMarketOpen	360.415
-regularMarketPreviousClose	376.05
-regularMarketPrice	358.41
-regularMarketTime	1796418002
-regularMarketVolume	13765822
+regularMarketChange	-17.61
+regularMarketChangePercent	-4.91337
+regularMarketDayHigh	346.22
+regularMarketDayLow	337.6702
+regularMarketDayRange	337.6702 - 346.22
+regularMarketOpen	342.97
+regularMarketPreviousClose	358.41
+regularMarketPrice	340.8
+regularMarketTime	1796677202
+regularMarketVolume	20327377
 returnOnAssets	0.20581
 returnOnEquity	0.4186
 revenueGrowth	0.509
@@ -173,15 +173,15 @@ totalDebt	1069741834240
 totalRevenue	4944817553408
 tradeable	False
 trailingAnnualDividendRate	28.0
-trailingAnnualDividendYield	0.07445819
+trailingAnnualDividendYield	0.07812282
 trailingEps	15.43
-trailingPE	23.228127
+trailingPE	22.086843
 trailingPegRatio	None
 triggerable	True
 twoHundredDayAverage	403.5425
-twoHundredDayAverageChange	-45.132507
-twoHundredDayAverageChangePercent	-0.11184078
+twoHundredDayAverageChange	-62.742523
+twoHundredDayAverageChangePercent	-0.15547934
 typeDisp	Equity
-volume	13765822
+volume	20327377
 website	https://www.tsmc.com
 zip	300096

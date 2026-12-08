@@ -4,8 +4,8 @@ SandP52WeekChange	0.065808654
 address1	2375 Waterview Drive
 allTimeHigh	141.96
 allTimeLow	2.238
-ask	121.49
-askSize	200
+ask	117.69
+askSize	300
 auditRisk	7
 averageAnalystRating	2.8 - Hold
 averageDailyVolume10Day	1625680
@@ -13,7 +13,7 @@ averageDailyVolume3Month	2254023
 averageVolume	2254023
 averageVolume10days	1625680
 beta	0.553
-bid	117.84
+bid	117.55
 bidSize	300
 boardRisk	3
 bookValue	38.543
@@ -25,12 +25,12 @@ corporateActions	[]
 country	United States
 cryptoTradeable	False
 currency	USD
-currentPrice	120.31
+currentPrice	117.76
 currentRatio	2.984
 customPriceAlertConfidence	HIGH
 dateShortInterest	1794528000
-dayHigh	121.198
-dayLow	118.46
+dayHigh	122.85
+dayLow	116.909195
 debtToEquity	41.083
 discount_to_intrinsic_value	83.94
 displayName	CF Industries
@@ -46,9 +46,9 @@ earningsTimestampEnd	1802898000
 earningsTimestampStart	1802898000
 ebitda	3960000000
 ebitdaMargins	0.49874002
-enterpriseToEbitda	5.455
-enterpriseToRevenue	2.721
-enterpriseValue	21603536896
+enterpriseToEbitda	5.361
+enterpriseToRevenue	2.674
+enterpriseValue	21230512128
 epsCurrentYear	14.95887
 epsForward	11.89371
 epsTrailingTwelveMonths	14.18
@@ -61,28 +61,28 @@ exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
 fiftyDayAverage	118.108
-fiftyDayAverageChange	2.2019958
-fiftyDayAverageChangePercent	0.018643918
+fiftyDayAverageChange	-0.34799957
+fiftyDayAverageChangePercent	-0.0029464522
 fiftyTwoWeekChangePercent	55.720936
 fiftyTwoWeekHigh	141.96
-fiftyTwoWeekHighChange	-21.65001
-fiftyTwoWeekHighChangePercent	-0.15250781
+fiftyTwoWeekHighChange	-24.200005
+fiftyTwoWeekHighChangePercent	-0.17047058
 fiftyTwoWeekLow	75.42
-fiftyTwoWeekLowChange	44.89
-fiftyTwoWeekLowChangePercent	0.59520024
+fiftyTwoWeekLowChange	42.340004
+fiftyTwoWeekLowChangePercent	0.5613896
 fiftyTwoWeekRange	75.42 - 141.96
 financialCurrency	USD
 firstTradeDateMilliseconds	1123767000000
 fiveYearAvgDividendYield	1.89
 floatShares	145056118
 forwardEps	11.89371
-forwardPE	10.115431
+forwardPE	9.9010315
 freeCashflow	1589750016
 fullExchangeName	NYSE
 fullTimeEmployees	2900
-fulldayChange	0.069999695
-fulldayChangePercent	0.058216646
-fulldayPrice	120.31
+fulldayChange	-2.5499954
+fulldayChangePercent	-2.119521
+fulldayPrice	117.76
 gmtOffSetMilliseconds	-18000000
 governanceEpochDate	1796083200
 graham_intrinsic_value	738.85
@@ -107,8 +107,8 @@ lastSplitFactor	5:1
 longBusinessSummary	CF Industries Holdings, Inc., together with its subsidiaries, engages in the production of ammonia in North America, Europe, and internationally. It operates through Ammonia, Granular Urea, UAN, AN, and Other segments. The company offers ammonia products; nitrogen products, such as granular urea, urea ammonium nitrate solution, and ammonium nitrate; diesel exhaust fluid, urea liquor, and nitric acid products. It serves cooperatives, retailers, independent fertilizer distributors, traders, wholesalers, and industrial users. The company was founded in 1946 and is headquartered in Northbrook, Illinois.
 longName	CF Industries Holdings, Inc.
 market	us_market
-marketCap	17599537152
-marketState	CLOSED
+marketCap	17226512384
+marketState	POST
 maxAge	86400
 messageBoardId	finmb_22357184
 mostRecentQuarter	1790726400
@@ -116,7 +116,7 @@ netIncomeToCommon	2182000128
 nextFiscalYearEnd	1798675200
 nonDilutedMarketCap	16900295767
 numberOfAnalystOpinions	20
-open	120.58
+open	121.22
 operatingCashflow	3083000064
 operatingMargins	0.38489
 overallRisk	4
@@ -125,30 +125,30 @@ pegRatio	0.14
 phone	847 405 2400
 postMarketChange	0.0
 postMarketChangePercent	0.0
-postMarketPrice	120.31
-postMarketTime	1796418453
-previousClose	120.24
-priceEpsCurrentYear	8.04272
+postMarketPrice	117.76
+postMarketTime	1796678948
+previousClose	120.31
+priceEpsCurrentYear	7.8722525
 priceHint	2
-priceToBook	3.1214488
-priceToSalesTrailing12Months	2.2165666
+priceToBook	3.055289
+priceToSalesTrailing12Months	2.169586
 profitMargins	0.27481002
 quickRatio	2.527
-quoteSourceName	Delayed Quote
+quoteSourceName	Nasdaq Real Time Price
 quoteType	EQUITY
 recommendationKey	hold
 recommendationMean	2.81818
 region	US
-regularMarketChange	0.0699997
-regularMarketChangePercent	0.0582166
-regularMarketDayHigh	121.198
-regularMarketDayLow	118.46
-regularMarketDayRange	118.46 - 121.198
-regularMarketOpen	120.58
-regularMarketPreviousClose	120.24
-regularMarketPrice	120.31
-regularMarketTime	1796418002
-regularMarketVolume	1504897
+regularMarketChange	-2.55
+regularMarketChangePercent	-2.11952
+regularMarketDayHigh	122.85
+regularMarketDayLow	116.909195
+regularMarketDayRange	116.909195 - 122.85
+regularMarketOpen	121.22
+regularMarketPreviousClose	120.31
+regularMarketPrice	117.76
+regularMarketTime	1796677202
+regularMarketVolume	1552598
 returnOnAssets	0.12614
 returnOnEquity	0.30855
 revenueGrowth	0.121
@@ -178,15 +178,15 @@ totalDebt	3656000000
 totalRevenue	7939999744
 tradeable	False
 trailingAnnualDividendRate	2.1
-trailingAnnualDividendYield	0.01746507
+trailingAnnualDividendYield	0.017454907
 trailingEps	14.18
-trailingPE	8.484485
+trailingPE	8.304654
 trailingPegRatio	None
 triggerable	True
 twoHundredDayAverage	119.5045
-twoHundredDayAverageChange	0.8054962
-twoHundredDayAverageChangePercent	0.0067403
+twoHundredDayAverageChange	-1.7444992
+twoHundredDayAverageChangePercent	-0.01459777
 typeDisp	Equity
-volume	1504897
+volume	1552598
 website	https://www.cfindustries.com
 zip	60062

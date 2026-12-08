@@ -4,15 +4,15 @@ SandP52WeekChange	0.065808654
 address1	4 Rue De La Verrerie
 allTimeHigh	123.0
 allTimeLow	4.1
-ask	56.34
-askSize	700
+ask	56.57
+askSize	300
 averageDailyVolume10Day	62610
 averageDailyVolume3Month	110793
 averageVolume	110793
 averageVolume10days	62610
 beta	0.103
-bid	56.26
-bidSize	347
+bid	56.52
+bidSize	200
 bookValue	8.755936
 city	Meudon
 companyOfficers	[{'maxAge': 1, 'name': 'Mr. Patrice  Caine', 'age': 55, 'title': 'Chairman & CEO', 'yearBorn': 1970, 'fiscalYear': 2025, 'totalPay': 2733730, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Jeremie  Papin', 'age': 52, 'title': 'Senior Executive Vice President of Finance & Information Systems', 'yearBorn': 1973, 'fiscalYear': 2025, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Philippe  Knoche', 'age': 56, 'title': 'Senior Executive Vice President of Operations & Performance', 'yearBorn': 1969, 'fiscalYear': 2025, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Jean-Claude  Climeau', 'title': 'Head of Group Treasury & Corporate Finance and Vice President', 'fiscalYear': 2025, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Philippe  Keryer', 'title': 'Senior Executive Vice-President of Strategy, Research & Technology', 'fiscalYear': 2025, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Marko  Erman', 'title': 'Senior VP & Chief Scientific Officer', 'fiscalYear': 2025, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Louis Thibaut Nicolas Igonet', 'age': 43, 'title': 'Vice President & Head of Investor Relations', 'yearBorn': 1982, 'fiscalYear': 2025, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Ms. Isabelle  Simon', 'age': 55, 'title': 'Senior Executive VP, Group Secretary & General Counsel', 'yearBorn': 1970, 'fiscalYear': 2025, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Ms. Peggy  Nahmany', 'age': 56, 'title': 'Executive Vice President of Communications', 'yearBorn': 1969, 'fiscalYear': 2025, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Pierre  Schaeffer', 'age': 62, 'title': 'Chief Marketing Officer & Senior VP', 'yearBorn': 1963, 'fiscalYear': 2025, 'exercisedValue': 0, 'unexercisedValue': 0}]
@@ -21,11 +21,11 @@ corporateActions	[]
 country	France
 cryptoTradeable	False
 currency	USD
-currentPrice	56.35
+currentPrice	56.57
 currentRatio	0.829
 customPriceAlertConfidence	LOW
-dayHigh	56.88
-dayLow	56.25
+dayHigh	57.09
+dayLow	56.51
 debtToEquity	69.537
 displayName	Thales
 dividendDate	1798502400
@@ -39,9 +39,9 @@ earningsTimestampEnd	1753246800
 earningsTimestampStart	1753246800
 ebitda	3067800064
 ebitdaMargins	0.13442999
-enterpriseToEbitda	19.043
-enterpriseToRevenue	2.56
-enterpriseValue	58418647040
+enterpriseToEbitda	19.117
+enterpriseToRevenue	2.57
+enterpriseValue	58648248320
 epsTrailingTwelveMonths	1.69
 esgPopulated	False
 exDividendDate	1796083200
@@ -51,15 +51,15 @@ exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
 fiftyDayAverage	51.0728
-fiftyDayAverageChange	5.277199
-fiftyDayAverageChangePercent	0.10332699
+fiftyDayAverageChange	5.4972
+fiftyDayAverageChangePercent	0.1076346
 fiftyTwoWeekChangePercent	5.228758
 fiftyTwoWeekHigh	64.138
-fiftyTwoWeekHighChange	-7.788002
-fiftyTwoWeekHighChangePercent	-0.1214257
+fiftyTwoWeekHighChange	-7.568001
+fiftyTwoWeekHighChangePercent	-0.11799558
 fiftyTwoWeekLow	48.125
-fiftyTwoWeekLowChange	8.224998
-fiftyTwoWeekLowChangePercent	0.17090906
+fiftyTwoWeekLowChange	8.445
+fiftyTwoWeekLowChangePercent	0.17548051
 fiftyTwoWeekRange	48.125 - 64.138
 financialCurrency	EUR
 firstTradeDateMilliseconds	1010154600000
@@ -68,9 +68,9 @@ floatShares	448634436
 freeCashflow	4252849920
 fullExchangeName	OTC Markets OTCPK
 fullTimeEmployees	79263
-fulldayChange	0.41999817
-fulldayChangePercent	0.7509354
-fulldayPrice	56.35
+fulldayChange	0.16999817
+fulldayChangePercent	0.30141518
+fulldayPrice	56.57
 gmtOffSetMilliseconds	-18000000
 grossMargins	0.26861
 grossProfits	6129800192
@@ -92,40 +92,40 @@ lastSplitFactor	5:1
 longBusinessSummary	Thales S.A. provides various solutions in the defence and security, aerospace and space, and digital identity and security markets worldwide. The company offers advance air defence systems, combat systems, defence onboard electronics c4isr solutions, command and control solutions, mission and surveillance systems, airborne optronics, and airspace protection solutions; collaborative combat, intelligence, connectivity and cloud, country and force protection, military vehicle, collaborative artillery, and augmented soldier solutions; robotics and drones; above-water combat, unmanned maritime, and underwater warfare systems; naval support and services; and joint systems. It also provides mission-critical and radio communications; cyber defence and electronic warfare solutions; protection systems; unmanned aerial vehicle systems; digital transformation services; and Geonav IoT for real-time indoor/outdoor precise navigations. In addition, it offers digital identity and security solutions comprising banking and payment, data protection, digital identity, identity and access management, biometric, mobile, software monetization, secure IoT solutions, and IoT connecting and security solutions. Further, it provides air traffic management solutions; flight decks and avionics equipment and functions; in-flight entertainment, connectivity, and services; drone and navigation solutions; support and services for civil aviation; connectivity solutions; antennas; and solutions for internal and external aircraft lighting. It offers lasers; microwave and imaging sub-systems; microelectronic solutions; mobile satellite, environmental testing and evaluation laboratory, and training and simulation services; cryogenic technology and coolers; silicon security solutions; and designs, operates, and delivers satellite-based technologies. The company was formerly known as Thomson-CSF and changed its name to Thales S.A. in 2000. Thales S.A. was founded in 1893 and is based in Meudon, France.
 longName	Thales S.A.
 market	us_market
-marketCap	57912647680
-marketState	CLOSED
+marketCap	58138750976
+marketState	POST
 maxAge	86400
 messageBoardId	finmb_23479
 mostRecentQuarter	1782777600
 netIncomeToCommon	1495800064
 nextFiscalYearEnd	1798675200
 nonDilutedMarketCap	51144478892
-open	56.84
+open	56.87
 operatingCashflow	4685300224
 operatingMargins	0.10396
 payoutRatio	0.5325
 pegRatio	2.21
 phone	33 1 87 72 36 30
-previousClose	55.93
+previousClose	56.4
 priceHint	2
-priceToBook	6.435634
-priceToSalesTrailing12Months	2.5377467
+priceToBook	6.46076
+priceToSalesTrailing12Months	2.5476546
 profitMargins	0.06555
 quickRatio	0.572
 quoteSourceName	Delayed Quote
 quoteType	EQUITY
 recommendationKey	none
 region	US
-regularMarketChange	0.41999817
-regularMarketChangePercent	0.7509354
-regularMarketDayHigh	56.88
-regularMarketDayLow	56.25
-regularMarketDayRange	56.25 - 56.88
-regularMarketOpen	56.84
-regularMarketPreviousClose	55.93
-regularMarketPrice	56.35
-regularMarketTime	1796418000
-regularMarketVolume	7411
+regularMarketChange	0.16999817
+regularMarketChangePercent	0.30141518
+regularMarketDayHigh	57.09
+regularMarketDayLow	56.51
+regularMarketDayRange	56.51 - 57.09
+regularMarketOpen	56.87
+regularMarketPreviousClose	56.4
+regularMarketPrice	56.57
+regularMarketTime	1796675846
+regularMarketVolume	7279
 returnOnAssets	0.03759
 returnOnEquity	0.19353001
 revenueGrowth	0.067
@@ -143,15 +143,15 @@ totalDebt	5575300096
 totalRevenue	22820499456
 tradeable	False
 trailingAnnualDividendRate	2.95
-trailingAnnualDividendYield	0.052744504
+trailingAnnualDividendYield	0.052304965
 trailingEps	1.69
-trailingPE	33.343193
+trailingPE	33.47337
 trailingPegRatio	None
 triggerable	False
 twoHundredDayAverage	54.72853
-twoHundredDayAverageChange	1.6214676
-twoHundredDayAverageChangePercent	0.029627465
+twoHundredDayAverageChange	1.8414688
+twoHundredDayAverageChangePercent	0.03364733
 typeDisp	Equity
-volume	7411
+volume	7279
 website	https://www.thalesgroup.com
 zip	92190

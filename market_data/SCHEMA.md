@@ -22,12 +22,12 @@ This report documents the file structures and column data types used in `market_
 ### `news.tsv` - News Data (RSS + AlphaVantage Sentiment)
 | Column | Type | Example |
 |---|---|---|
-| Date | str | 2026-12-06 |
-| Source | str | Google |
-| Sentiment | float64 | 0.0 |
-| Headline | str | FXI Dec 2026 32.000 call (FXI261211C00032000) i... |
-| Summary | str | Trump says the Fed chair rang him with a glowin... |
-| URL | str | https://news.google.com/rss/articles/CBMibEFVX3... |
+| Date | str | 2026-12-07 |
+| Source | str | Yahoo |
+| Sentiment | float64 | 0.143 |
+| Headline | str | Apollo’s Slok Says Inflation Has Peaked and a F... |
+| Summary | str | Traders put the odds of a Fed hike at 92.6%, ye... |
+| URL | str | https://247wallst.com/investing/2026/12/07/apol... |
 
 ## 2. Topic Files (Example: `Data Center Power`)
 ### `news.tsv` - Topic News

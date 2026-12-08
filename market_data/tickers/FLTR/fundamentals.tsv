@@ -2,14 +2,14 @@ Metric	Value
 allTimeHigh	26.2
 allTimeLow	19.42
 ask	25.46
-askSize	23600
+askSize	37100
 averageDailyVolume10Day	1442030
 averageDailyVolume3Month	1640003
 averageVolume	1640003
 averageVolume10days	1442030
 beta3Year	0.0
 bid	25.45
-bidSize	19600
+bidSize	31500
 category	Ultrashort Bond
 companyOfficers	[]
 corporateActions	[]
@@ -17,7 +17,7 @@ cryptoTradeable	False
 currency	USD
 customPriceAlertConfidence	HIGH
 dayHigh	25.46
-dayLow	25.45
+dayLow	25.44
 dividendYield	3.98
 esgPopulated	False
 exchange	PCX
@@ -26,22 +26,22 @@ exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
 fiftyDayAverage	25.5274
-fiftyDayAverageChange	-0.0773983
-fiftyDayAverageChangePercent	-0.0030319698
+fiftyDayAverageChange	-0.06739998
+fiftyDayAverageChangePercent	-0.0026402995
 fiftyTwoWeekChangePercent	-0.07852316
 fiftyTwoWeekHigh	25.61
-fiftyTwoWeekHighChange	-0.15999985
-fiftyTwoWeekHighChangePercent	-0.0062475535
+fiftyTwoWeekHighChange	-0.15000153
+fiftyTwoWeekHighChangePercent	-0.0058571463
 fiftyTwoWeekLow	25.35
-fiftyTwoWeekLowChange	0.10000038
-fiftyTwoWeekLowChangePercent	0.003944788
+fiftyTwoWeekLowChange	0.1099987
+fiftyTwoWeekLowChangePercent	0.004339199
 fiftyTwoWeekRange	25.35 - 25.61
 firstTradeDateMilliseconds	1303824600000
 fiveYearAverageReturn	0.0488559
 fullExchangeName	NYSEArca
-fulldayChange	0.00029945374
-fulldayChangePercent	0.0011766355
-fulldayPrice	25.45
+fulldayChange	0.00049972534
+fulldayChangePercent	0.0019635572
+fulldayPrice	25.4505
 fundFamily	VanEck
 fundInceptionDate	1303689600
 gmtOffSetMilliseconds	-18000000
@@ -52,33 +52,33 @@ legalType	Exchange Traded Fund
 longBusinessSummary	The fund normally invests at least 80% of its total assets in securities that comprise the fund's benchmark index. The index is comprised of U.S. dollar-denominated floating rate notes issued by corporate entities or similar commercial entities that are public reporting companies in the United States and rated investment grade. The fund is non-diversified.
 longName	VanEck IG Floating Rate ETF
 market	us_market
-marketState	CLOSED
+marketState	POST
 maxAge	86400
 messageBoardId	finmb_130729142
 navPrice	25.46
 netAssets	3851568130.0
 netExpenseRatio	0.14
-open	25.452
+open	25.45
 phone	888-658-8287
-postMarketChange	0.00029945374
-postMarketChangePercent	0.0011766355
-postMarketPrice	25.4503
-postMarketTime	1796423474
+postMarketChange	-0.009498596
+postMarketChangePercent	-0.03730792
+postMarketPrice	25.4505
+postMarketTime	1796688819
 previousClose	25.45
 priceHint	2
-quoteSourceName	Nasdaq Real Time Price
+quoteSourceName	Delayed Quote
 quoteType	ETF
 region	US
-regularMarketChange	0.0
-regularMarketChangePercent	0.0
+regularMarketChange	0.00999832
+regularMarketChangePercent	0.0392861
 regularMarketDayHigh	25.46
-regularMarketDayLow	25.45
-regularMarketDayRange	25.45 - 25.46
-regularMarketOpen	25.452
+regularMarketDayLow	25.44
+regularMarketDayRange	25.44 - 25.46
+regularMarketOpen	25.45
 regularMarketPreviousClose	25.45
-regularMarketPrice	25.45
-regularMarketTime	1796418000
-regularMarketVolume	1567490
+regularMarketPrice	25.46
+regularMarketTime	1796677200
+regularMarketVolume	1322836
 shortName	VanEck IG Floating Rate ETF
 sourceInterval	15
 symbol	FLTR
@@ -90,9 +90,9 @@ trailingThreeMonthNavReturns	0.9251
 trailingThreeMonthReturns	0.9251
 triggerable	True
 twoHundredDayAverage	25.5285
-twoHundredDayAverageChange	-0.07849884
-twoHundredDayAverageChangePercent	-0.0030749491
+twoHundredDayAverageChange	-0.06850052
+twoHundredDayAverageChangePercent	-0.0026832959
 typeDisp	ETF
-volume	1567490
+volume	1322836
 yield	0.0398
 ytdReturn	4.0164

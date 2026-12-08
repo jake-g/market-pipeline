@@ -4,8 +4,8 @@ SandP52WeekChange	0.065808654
 address1	1585 Broadway
 allTimeHigh	232.25
 allTimeLow	6.71
-ask	169.2
-askSize	200
+ask	168.0
+askSize	100
 auditRisk	6
 averageAnalystRating	2.3 - Buy
 averageDailyVolume10Day	7096930
@@ -13,8 +13,8 @@ averageDailyVolume3Month	6214163
 averageVolume	6214163
 averageVolume10days	7096930
 beta	1.231
-bid	168.16
-bidSize	500
+bid	166.0
+bidSize	100
 boardRisk	5
 bookValue	68.591
 city	New York
@@ -25,12 +25,12 @@ corporateActions	[]
 country	United States
 cryptoTradeable	False
 currency	USD
-currentPrice	169.9
+currentPrice	167.29
 currentRatio	2.124
 customPriceAlertConfidence	HIGH
 dateShortInterest	1794528000
-dayHigh	173.25
-dayLow	168.86
+dayHigh	169.23
+dayLow	166.57
 debtToEquity	489.762
 discount_to_intrinsic_value	65.64
 dividendDate	1794528000
@@ -44,8 +44,8 @@ earningsTimestamp	1791981000
 earningsTimestampEnd	1799933400
 earningsTimestampStart	1799933400
 ebitdaMargins	0.0
-enterpriseToRevenue	1.11
-enterpriseValue	88596152320
+enterpriseToRevenue	1.059
+enterpriseValue	84516610048
 epsCurrentYear	12.89076
 epsForward	13.63812
 epsTrailingTwelveMonths	12.61
@@ -58,27 +58,27 @@ exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
 fiftyDayAverage	183.4674
-fiftyDayAverageChange	-13.567413
-fiftyDayAverageChangePercent	-0.07394999
+fiftyDayAverageChange	-16.177414
+fiftyDayAverageChangePercent	-0.08817595
 fiftyTwoWeekChangePercent	-3.9190173
 fiftyTwoWeekHigh	232.25
-fiftyTwoWeekHighChange	-62.350006
-fiftyTwoWeekHighChangePercent	-0.26846075
+fiftyTwoWeekHighChange	-64.96001
+fiftyTwoWeekHighChangePercent	-0.27969864
 fiftyTwoWeekLow	152.8
-fiftyTwoWeekLowChange	17.09999
-fiftyTwoWeekLowChangePercent	0.11191093
+fiftyTwoWeekLowChange	14.48999
+fiftyTwoWeekLowChangePercent	0.094829775
 fiftyTwoWeekRange	152.8 - 232.25
 financialCurrency	USD
 firstTradeDateMilliseconds	730477800000
 fiveYearAvgDividendYield	2.84
-floatShares	1184755989
+floatShares	1184771619
 forwardEps	13.63812
-forwardPE	12.457728
+forwardPE	12.266354
 fullExchangeName	NYSE
 fullTimeEmployees	84000
-fulldayChange	-4.2299957
-fulldayChangePercent	-2.4348102
-fulldayPrice	169.9
+fulldayChange	-2.5999908
+fulldayChangePercent	-1.5303066
+fulldayPrice	167.3
 gmtOffSetMilliseconds	-18000000
 governanceEpochDate	1796083200
 graham_intrinsic_value	501.02
@@ -93,7 +93,7 @@ industryDisp	Capital Markets
 industryKey	capital-markets
 irWebsite	http://www.morganstanley.com/about/ir/index.html
 isCMEFuture	False
-isEarningsDateEstimate	False
+isEarningsDateEstimate	True
 language	en-US
 lastDividendDate	1793318400
 lastDividendValue	1.15
@@ -103,8 +103,8 @@ lastSplitFactor	2:1
 longBusinessSummary	Morgan Stanley, a financial holding company, provides various financial products and services to corporations, governments, financial institutions, and individuals in the Americas, Asia, Europe, the Middle East, and Africa. It operates through Institutional Securities, Wealth Management, and Investment Management segments. The company offers capital raising and financial advisory services, including services related to the underwriting of debt, equity securities, and other products, as well as advice on mergers and acquisitions, restructurings, and project finance. It also provides equity and fixed income products comprising sales, financing, prime brokerage, and market-making services; Asia wealth management; business-related investments services; originating corporate and commercial real estate loans, secured lending facilities, and extending securities-based and other financing; and research activities. In addition, the company offers financial advisor-led brokerage, investment advisory, custody, cash management, and administrative services; self-directed brokerage services; financial and wealth planning services; stock plan administration; securities-based lending, residential real estate loans, and other lending products; banking; and retirement plan services. Further, it provides equity, fixed income, alternatives and solutions, and liquidity and overlay services to benefit/defined contribution plans, foundations, endowments, government entities, sovereign wealth funds, insurance companies, third-party fund sponsors, corporations, and individuals. Morgan Stanley was founded in 1924 and is headquartered in New York, New York.
 longName	Morgan Stanley
 market	us_market
-marketCap	265561145344
-marketState	CLOSED
+marketCap	261481594880
+marketState	POST
 maxAge	86400
 messageBoardId	finmb_472898
 mostRecentQuarter	1790726400
@@ -112,39 +112,39 @@ netIncomeToCommon	19847999488
 nextFiscalYearEnd	1798675200
 nonDilutedMarketCap	269781371099
 numberOfAnalystOpinions	22
-open	172.84
+open	168.37
 operatingCashflow	-58278998016
 operatingMargins	0.40196
 overallRisk	6
 payoutRatio	0.3291
 pegRatio	1.39
 phone	212 761 4000
-postMarketChange	-0.3999939
-postMarketChangePercent	-0.23542902
-postMarketPrice	169.5
-postMarketTime	1796429883
-previousClose	173.73
-priceEpsCurrentYear	13.179982
+postMarketChange	0.010009766
+postMarketChangePercent	0.005983481
+postMarketPrice	167.3
+postMarketTime	1796685122
+previousClose	169.9
+priceEpsCurrentYear	12.977511
 priceHint	2
-priceToBook	2.4770012
-priceToSalesTrailing12Months	3.328084
+priceToBook	2.4389496
+priceToSalesTrailing12Months	3.276958
 profitMargins	0.25634
 quickRatio	1.726
-quoteSourceName	Delayed Quote
+quoteSourceName	Nasdaq Real Time Price
 quoteType	EQUITY
 recommendationKey	buy
 recommendationMean	2.30769
 region	US
-regularMarketChange	-3.83
-regularMarketChangePercent	-2.20457
-regularMarketDayHigh	173.25
-regularMarketDayLow	168.86
-regularMarketDayRange	168.86 - 173.25
-regularMarketOpen	172.84
-regularMarketPreviousClose	173.73
-regularMarketPrice	169.9
-regularMarketTime	1796418126
-regularMarketVolume	6448320
+regularMarketChange	-2.61
+regularMarketChangePercent	-1.5362
+regularMarketDayHigh	169.23
+regularMarketDayLow	166.57
+regularMarketDayRange	166.57 - 169.23
+regularMarketOpen	168.37
+regularMarketPreviousClose	169.9
+regularMarketPrice	167.29
+regularMarketTime	1796677324
+regularMarketVolume	7465043
 returnOnAssets	0.01353
 returnOnEquity	0.18035
 revenueGrowth	0.108
@@ -174,15 +174,15 @@ totalDebt	579486023680
 totalRevenue	79794003968
 tradeable	False
 trailingAnnualDividendRate	4.375
-trailingAnnualDividendYield	0.025182756
+trailingAnnualDividendYield	0.025750441
 trailingEps	12.61
-trailingPE	13.4734335
+trailingPE	13.266455
 trailingPegRatio	None
 triggerable	True
 twoHundredDayAverage	194.2737
-twoHundredDayAverageChange	-24.373703
-twoHundredDayAverageChangePercent	-0.12546064
+twoHundredDayAverageChange	-26.983704
+twoHundredDayAverageChangePercent	-0.1388953
 typeDisp	Equity
-volume	6448320
+volume	7465043
 website	https://www.morganstanley.com
 zip	10036

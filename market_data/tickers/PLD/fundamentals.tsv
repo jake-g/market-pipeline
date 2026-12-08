@@ -4,8 +4,8 @@ SandP52WeekChange	0.065808654
 address1	Pier 1, Bay 1
 allTimeHigh	174.54
 allTimeLow	8.73
-ask	130.45
-askSize	700
+ask	131.28
+askSize	200
 auditRisk	2
 averageAnalystRating	1.7 - Buy
 averageDailyVolume10Day	3668900
@@ -14,7 +14,7 @@ averageVolume	3805117
 averageVolume10days	3668900
 beta	1.282
 bid	126.0
-bidSize	100
+bidSize	300
 boardRisk	4
 bookValue	58.76
 city	San Francisco
@@ -25,11 +25,11 @@ corporateActions	[{'header': 'Dividend', 'message': 'PLD announced a cash divide
 country	United States
 cryptoTradeable	False
 currency	USD
-currentPrice	128.37
+currentPrice	127.59
 currentRatio	0.727
 customPriceAlertConfidence	HIGH
 dateShortInterest	1794528000
-dayHigh	129.1293
+dayHigh	129.68
 dayLow	127.27
 debtToEquity	62.131
 discount_to_intrinsic_value	46.45
@@ -46,9 +46,9 @@ earningsTimestampEnd	1800451800
 earningsTimestampStart	1800451800
 ebitda	6906196992
 ebitdaMargins	0.69804
-enterpriseToEbitda	23.416
-enterpriseToRevenue	16.345
-enterpriseValue	161714503680
+enterpriseToEbitda	23.309
+enterpriseToRevenue	16.27
+enterpriseValue	160973094912
 epsCurrentYear	3.965
 epsForward	3.6025
 epsTrailingTwelveMonths	4.54
@@ -62,28 +62,28 @@ exchangeTimezoneShortName	EST
 executiveTeam	[]
 fax	415 394 9001
 fiftyDayAverage	128.1314
-fiftyDayAverageChange	0.23860168
-fiftyDayAverageChangePercent	0.0018621641
+fiftyDayAverageChange	-0.5413971
+fiftyDayAverageChangePercent	-0.0042253276
 fiftyTwoWeekChangePercent	1.3420701
 fiftyTwoWeekHigh	153.35
-fiftyTwoWeekHighChange	-24.980011
-fiftyTwoWeekHighChangePercent	-0.1628954
+fiftyTwoWeekHighChange	-25.76001
+fiftyTwoWeekHighChangePercent	-0.1679818
 fiftyTwoWeekLow	122.18
-fiftyTwoWeekLowChange	6.189995
-fiftyTwoWeekLowChangePercent	0.050662912
+fiftyTwoWeekLowChange	5.409996
+fiftyTwoWeekLowChangePercent	0.0442789
 fiftyTwoWeekRange	122.18 - 153.35
 financialCurrency	USD
 firstTradeDateMilliseconds	880122600000
 fiveYearAvgDividendYield	2.75
 floatShares	945922022
 forwardEps	3.6025
-forwardPE	35.633587
+forwardPE	35.417072
 freeCashflow	5681334784
 fullExchangeName	NYSE
 fullTimeEmployees	2802
-fulldayChange	0.95999146
-fulldayChangePercent	0.75034505
-fulldayPrice	128.37
+fulldayChange	-0.7799988
+fulldayChangePercent	-0.6076177
+fulldayPrice	127.59
 gmtOffSetMilliseconds	-18000000
 governanceEpochDate	1796083200
 graham_intrinsic_value	236.56
@@ -98,7 +98,7 @@ industryDisp	REIT - Industrial
 industryKey	reit-industrial
 irWebsite	http://ir.prologis.com/index.cfm?discAccept=true
 isCMEFuture	False
-isEarningsDateEstimate	False
+isEarningsDateEstimate	True
 language	en-US
 lastDividendDate	1789516800
 lastDividendValue	1.07
@@ -106,8 +106,8 @@ lastFiscalYearEnd	1767139200
 longBusinessSummary	Prologis, Inc. don't just lead the industry, they define it. The firm creates the intelligent infrastructure that powers global commerce, seamlessly connecting the digital and physical worlds. From agile supply chains to clean energy solutions, their ecosystems help your business move faster, operate smarter and grow sustainably. With unmatched scale, innovation and expertise, Prologis is a category of onenot just shaping the future of logistics but building what comes next. Prologis, Inc. was established in 1983 and is incorporated in Maryland.
 longName	Prologis, Inc.
 market	us_market
-marketCap	124810420224
-marketState	CLOSED
+marketCap	124052054016
+marketState	POST
 maxAge	86400
 messageBoardId	finmb_330123
 mostRecentQuarter	1790726400
@@ -115,22 +115,22 @@ netIncomeToCommon	4255280896
 nextFiscalYearEnd	1798675200
 nonDilutedMarketCap	118947196820
 numberOfAnalystOpinions	14
-open	128.75
+open	128.91
 operatingCashflow	5551144960
 operatingMargins	0.41502
 overallRisk	7
 payoutRatio	0.9295
 pegRatio	2.48
 phone	415 394 9000
-postMarketChange	0.5299988
-postMarketChangePercent	0.4128681
-postMarketPrice	128.9
-postMarketTime	1796422131
-previousClose	127.94
-priceEpsCurrentYear	32.375786
+postMarketChange	0.0
+postMarketChangePercent	0.0
+postMarketPrice	127.59
+postMarketTime	1796678949
+previousClose	128.37
+priceEpsCurrentYear	32.179066
 priceHint	2
-priceToBook	2.1846495
-priceToSalesTrailing12Months	12.61514
+priceToBook	2.171375
+priceToSalesTrailing12Months	12.538488
 profitMargins	0.43068
 quickRatio	0.572
 quoteSourceName	Nasdaq Real Time Price
@@ -138,16 +138,16 @@ quoteType	EQUITY
 recommendationKey	buy
 recommendationMean	1.70588
 region	US
-regularMarketChange	0.429993
-regularMarketChangePercent	0.336089
-regularMarketDayHigh	129.1293
+regularMarketChange	-0.779999
+regularMarketChangePercent	-0.607618
+regularMarketDayHigh	129.68
 regularMarketDayLow	127.27
-regularMarketDayRange	127.27 - 129.1293
-regularMarketOpen	128.75
-regularMarketPreviousClose	127.94
-regularMarketPrice	128.37
-regularMarketTime	1796418113
-regularMarketVolume	2742049
+regularMarketDayRange	127.27 - 129.68
+regularMarketOpen	128.91
+regularMarketPreviousClose	128.37
+regularMarketPrice	127.59
+regularMarketTime	1796677420
+regularMarketVolume	2957247
 returnOnAssets	0.02538
 returnOnEquity	0.07709
 revenueGrowth	0.102
@@ -177,15 +177,15 @@ totalDebt	37490782208
 totalRevenue	9893700608
 tradeable	False
 trailingAnnualDividendRate	4.22
-trailingAnnualDividendYield	0.03298421
+trailingAnnualDividendYield	0.032873724
 trailingEps	4.54
-trailingPE	28.27533
+trailingPE	28.103523
 trailingPegRatio	None
 triggerable	True
 twoHundredDayAverage	137.13084
-twoHundredDayAverageChange	-8.760849
-twoHundredDayAverageChangePercent	-0.063886784
+twoHundredDayAverageChange	-9.540848
+twoHundredDayAverageChangePercent	-0.06957477
 typeDisp	Equity
-volume	2742049
+volume	2957247
 website	https://www.prologis.com
 zip	94111

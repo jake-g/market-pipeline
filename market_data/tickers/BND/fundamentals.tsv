@@ -16,8 +16,8 @@ corporateActions	[]
 cryptoTradeable	False
 currency	USD
 customPriceAlertConfidence	HIGH
-dayHigh	71.005
-dayLow	70.82
+dayHigh	70.9585
+dayLow	70.8401
 displayName	Total Bond Mkt Idx Fd ETF
 dividendDate	1530835200
 dividendYield	4.14
@@ -28,24 +28,24 @@ exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
 fiftyDayAverage	70.8468
-fiftyDayAverageChange	0.063201904
-fiftyDayAverageChangePercent	0.00089209253
+fiftyDayAverageChange	0.08319855
+fiftyDayAverageChangePercent	0.0011743444
 fiftyTwoWeekChangePercent	-4.292077
 fiftyTwoWeekHigh	75.23
-fiftyTwoWeekHighChange	-4.3199997
-fiftyTwoWeekHighChangePercent	-0.057423893
+fiftyTwoWeekHighChange	-4.300003
+fiftyTwoWeekHighChangePercent	-0.057158086
 fiftyTwoWeekLow	69.65
-fiftyTwoWeekLowChange	1.2600021
-fiftyTwoWeekLowChangePercent	0.018090483
+fiftyTwoWeekLowChange	1.2799988
+fiftyTwoWeekLowChangePercent	0.018377583
 fiftyTwoWeekRange	69.65 - 75.23
 firstTradeDateMilliseconds	1176211800000
 fiveYearAverageReturn	-0.0034574
 fullExchangeName	NasdaqGM
-fulldayChange	0.30999756
-fulldayChangePercent	0.4388414
-fulldayPrice	70.91
+fulldayChange	0.068595886
+fulldayChangePercent	0.09673654
+fulldayPrice	70.9786
 fundFamily	Vanguard
-fundInceptionDate	1005523200
+fundInceptionDate	1175558400
 gmtOffSetMilliseconds	-18000000
 hasPrePostMarketData	True
 isCMEFuture	False
@@ -54,47 +54,47 @@ legalType	Exchange Traded Fund
 longBusinessSummary	This index measures the performance of a wide spectrum of public, investment-grade, taxable, fixed income securities in the United States-including government, corporate, and international dollar-denominated bonds, as well as mortgage-backed and asset-backed securities-all with maturities of more than 1 year. All of the fund's investments will be selected through the sampling process, and at least 80% of its assets will be invested in bonds held in the index.
 longName	Vanguard Total Bond Market Index Fund ETF Shares
 market	us_market
-marketState	CLOSED
+marketState	POST
 maxAge	86400
 messageBoardId	finmb_33837570
 navPrice	70.89
-netAssets	400477356000.0
+netAssets	400235594000.0
 netExpenseRatio	0.03
-open	70.84
+open	70.89
 phone	800-523-1036
-postMarketChange	0.039993286
-postMarketChangePercent	0.05640006
-postMarketPrice	70.95
-postMarketTime	1796431434
-previousClose	70.64
+postMarketChange	0.048599243
+postMarketChangePercent	0.06851719
+postMarketPrice	70.9786
+postMarketTime	1796688657
+previousClose	70.91
 priceHint	2
 quoteSourceName	Nasdaq Real Time Price
 quoteType	ETF
 region	US
-regularMarketChange	0.27000427
-regularMarketChangePercent	0.38222575
-regularMarketDayHigh	71.005
-regularMarketDayLow	70.82
-regularMarketDayRange	70.82 - 71.005
-regularMarketOpen	70.84
-regularMarketPreviousClose	70.64
-regularMarketPrice	70.91
-regularMarketTime	1796418001
-regularMarketVolume	11219351
+regularMarketChange	0.019996643
+regularMarketChangePercent	0.028200032
+regularMarketDayHigh	70.9585
+regularMarketDayLow	70.8401
+regularMarketDayRange	70.8401 - 70.9585
+regularMarketOpen	70.89
+regularMarketPreviousClose	70.91
+regularMarketPrice	70.93
+regularMarketTime	1796677201
+regularMarketVolume	10175625
 shortName	Vanguard Total Bond Market ETF
 sourceInterval	15
 symbol	BND
 threeYearAverageReturn	0.0362509
-totalAssets	400477356032
+totalAssets	400235593728
 tradeable	False
 trailingPegRatio	None
 trailingThreeMonthNavReturns	-0.16048
 trailingThreeMonthReturns	-0.16048
 triggerable	True
 twoHundredDayAverage	72.48615
-twoHundredDayAverageChange	-1.576149
-twoHundredDayAverageChangePercent	-0.02174414
+twoHundredDayAverageChange	-1.5561523
+twoHundredDayAverageChangePercent	-0.02146827
 typeDisp	ETF
-volume	11219351
+volume	10175625
 yield	0.0414
 ytdReturn	-0.34926

@@ -5,16 +5,16 @@ address1	Nihonbashi Takashimaya Mitsui Building
 address2	2-5-1, Nihonbashi Chuo-ku
 allTimeHigh	26.73
 allTimeLow	0.816667
-ask	15.51
-askSize	2200
+ask	14.93
+askSize	800
 averageAnalystRating	1.0 - Strong Buy
 averageDailyVolume10Day	481810
 averageDailyVolume3Month	279511
 averageVolume	279511
 averageVolume10days	481810
 beta	0.804
-bid	15.49
-bidSize	213
+bid	14.9
+bidSize	350
 bookValue	7.756026
 city	Tokyo
 companyOfficers	[{'maxAge': 1, 'name': 'Mr. Noboru  Saito', 'age': 59, 'title': 'President, CEO, GM of Humidifier Countermeasures HQ & Representative Director', 'yearBorn': 1966, 'fiscalYear': 2026, 'totalPay': 1340476, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Tetsuji  Yamanishi', 'title': 'CFO, Senior Executive VP & Representative Director', 'fiscalYear': 2026, 'totalPay': 752437, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Shuichi  Hashiyama', 'age': 59, 'title': 'CTO, GM of Technology & Intellectual Property HQ, Corporate Officer & Director', 'yearBorn': 1966, 'fiscalYear': 2026, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Masao  Omagari', 'title': 'General Manager of IR/SR Group', 'fiscalYear': 2026, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Ikuo  Fukuchi', 'title': 'Corporate Officer, Global Chief Compliance Officer and GM of Legal & Compliance HQ', 'fiscalYear': 2026, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Andreas  Keller', 'title': 'Executive VP, CHRO & General Manager of Human Resources HQ', 'fiscalYear': 2026, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Kim Guan  Ong', 'title': 'Corporate Officer', 'fiscalYear': 2026, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Takao  Tsutsui', 'title': 'Corporate Officer', 'fiscalYear': 2026, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Takeshi  Takahashi', 'title': 'Corporate Officer, GM of Quality Assurance HQ and Chief Officer of Quality, Safety & Environment', 'fiscalYear': 2026, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Fumio  Sashida', 'title': 'Corporate Officer', 'fiscalYear': 2026, 'exercisedValue': 0, 'unexercisedValue': 0}]
@@ -23,12 +23,12 @@ corporateActions	[]
 country	Japan
 cryptoTradeable	False
 currency	USD
-currentPrice	15.53
+currentPrice	14.94
 currentRatio	1.538
 customPriceAlertConfidence	LOW
 dateShortInterest	1239753600
-dayHigh	15.59
-dayLow	15.45
+dayHigh	15.215
+dayLow	14.9
 debtToEquity	30.532
 discount_to_intrinsic_value	76.04
 displayName	TDK
@@ -44,9 +44,9 @@ earningsTimestampEnd	1801488600
 earningsTimestampStart	1801488600
 ebitda	553774022656
 ebitdaMargins	0.19215
-enterpriseToEbitda	-0.155
+enterpriseToEbitda	-0.157
 enterpriseToRevenue	-0.03
-enterpriseValue	-85841879040
+enterpriseValue	-87037829120
 epsForward	0.77
 epsTrailingTwelveMonths	1.17
 eps_normalized_growth	1.068121384840588
@@ -58,28 +58,28 @@ exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
 fiftyDayAverage	16.9514
-fiftyDayAverageChange	-1.421401
-fiftyDayAverageChangePercent	-0.08385154
+fiftyDayAverageChange	-2.0114012
+fiftyDayAverageChangePercent	-0.11865693
 fiftyTwoWeekChangePercent	-0.38486123
 fiftyTwoWeekHigh	26.73
-fiftyTwoWeekHighChange	-11.2
-fiftyTwoWeekHighChangePercent	-0.41900486
+fiftyTwoWeekHighChange	-11.79
+fiftyTwoWeekHighChangePercent	-0.44107744
 fiftyTwoWeekLow	11.92
-fiftyTwoWeekLowChange	3.6099997
-fiftyTwoWeekLowChangePercent	0.30285233
+fiftyTwoWeekLowChange	3.0199995
+fiftyTwoWeekLowChangePercent	0.25335565
 fiftyTwoWeekRange	11.92 - 26.73
 financialCurrency	JPY
 firstTradeDateMilliseconds	386519400000
 fiveYearAvgDividendYield	1.55
 floatShares	1897972801
 forwardEps	0.77
-forwardPE	20.16883
+forwardPE	19.402597
 freeCashflow	-46747873280
 fullExchangeName	OTC Markets OTCPK
 fullTimeEmployees	107167
-fulldayChange	-0.9900007
-fulldayChangePercent	-5.9927406
-fulldayPrice	15.53
+fulldayChange	-0.57000065
+fulldayChangePercent	-3.6750526
+fulldayPrice	14.94
 gmtOffSetMilliseconds	-18000000
 graham_intrinsic_value	64.61
 grossMargins	0.30824
@@ -103,8 +103,8 @@ lastSplitFactor	5:1
 longBusinessSummary	TDK Corporation, together with its subsidiaries, engages in the manufacture and sale of electronic components in Japan, Europe, China, Asia, the Americas, and internationally. The company operates through Passive Components, Sensor Application Products, Magnetic Application Products, Energy Application Products, and Others segments. The Passive Components segment offers ceramic capacitors, aluminum electrolytic capacitors, film capacitors, high-frequency components, piezoelectric material products, and circuit protection components, as well as inductive devices, including ferrite cores, coils, and transformers. The Sensor Application Products segment provides temperature and pressure, magnetic, and MEMS sensors. The Magnetic Application Products segment offers hard disk drives(HDD) heads, HDD suspension assemblies, and magnets. The Energy Application Products segment provides energy devices comprising rechargeable batteries and power supplies. The Other segment offers mechatronics production equipment and camera module micro actuators for smartphones and other products. It also engages in the provision of insurance and real estate agency services; research and development of semiconductor products; and development, manufacture, and sale of rechargeable battery cells. Its products are used in information and communication technology, automotive, micromobility, industrial and energy, consumer electronics/home appliances, AI eco system, and medical and healthcare applications. The company was formerly known as Tokyo Denki Kagaku Kogyo K.K. and changed its name to TDK Corporation in 1983. TDK Corporation was founded in 1935 and is headquartered in Tokyo, Japan.
 longName	TDK Corporation
 market	us_market
-marketCap	29481117696
-marketState	CLOSED
+marketCap	28361101312
+marketState	POST
 maxAge	86400
 messageBoardId	finmb_315963
 mostRecentQuarter	1790726400
@@ -112,16 +112,16 @@ netIncomeToCommon	260677992448
 nextFiscalYearEnd	1806451200
 nonDilutedMarketCap	25279024146
 numberOfAnalystOpinions	1
-open	15.5
+open	15.215
 operatingCashflow	396873990144
 operatingMargins	0.1129
 payoutRatio	0.097399995
 pegRatio	0.45
 phone	81 3 6778 1000
-previousClose	16.52
+previousClose	15.51
 priceHint	2
-priceToBook	2.002314
-priceToSalesTrailing12Months	0.010229267
+priceToBook	1.9262441
+priceToSalesTrailing12Months	0.009840648
 profitMargins	0.090450004
 quickRatio	1.072
 quoteSourceName	Delayed Quote
@@ -129,16 +129,16 @@ quoteType	EQUITY
 recommendationKey	none
 recommendationMean	1.0
 region	US
-regularMarketChange	-0.9900007
-regularMarketChangePercent	-5.9927406
-regularMarketDayHigh	15.59
-regularMarketDayLow	15.45
-regularMarketDayRange	15.45 - 15.59
-regularMarketOpen	15.5
-regularMarketPreviousClose	16.52
-regularMarketPrice	15.53
-regularMarketTime	1796418000
-regularMarketVolume	36036
+regularMarketChange	-0.57000065
+regularMarketChangePercent	-3.6750526
+regularMarketDayHigh	15.215
+regularMarketDayLow	14.9
+regularMarketDayRange	14.9 - 15.215
+regularMarketOpen	15.215
+regularMarketPreviousClose	15.51
+regularMarketPrice	14.94
+regularMarketTime	1796677112
+regularMarketVolume	7931
 returnOnAssets	0.04705
 returnOnEquity	0.12409
 revenueGrowth	0.266
@@ -165,15 +165,15 @@ totalDebt	716739969024
 totalRevenue	2882036039680
 tradeable	False
 trailingAnnualDividendRate	45.0
-trailingAnnualDividendYield	2.723971
+trailingAnnualDividendYield	2.9013538
 trailingEps	1.17
-trailingPE	13.273504
+trailingPE	12.769231
 trailingPegRatio	None
 triggerable	False
 twoHundredDayAverage	18.03705
-twoHundredDayAverageChange	-2.5070505
-twoHundredDayAverageChangePercent	-0.13899449
+twoHundredDayAverageChange	-3.0970507
+twoHundredDayAverageChangePercent	-0.17170495
 typeDisp	Equity
-volume	36036
+volume	7931
 website	https://www.tdk.com/en/index.html
 zip	103-6128

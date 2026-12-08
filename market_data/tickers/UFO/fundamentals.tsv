@@ -16,8 +16,8 @@ corporateActions	[]
 cryptoTradeable	False
 currency	USD
 customPriceAlertConfidence	HIGH
-dayHigh	40.66
-dayLow	39.49
+dayHigh	39.75
+dayLow	38.825
 dividendYield	0.39
 epsTrailingTwelveMonths	2.4283698
 esgPopulated	False
@@ -27,22 +27,22 @@ exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
 fiftyDayAverage	40.4355
-fiftyDayAverageChange	-0.7854996
-fiftyDayAverageChangePercent	-0.019425988
+fiftyDayAverageChange	-1.3955002
+fiftyDayAverageChangePercent	-0.034511756
 fiftyTwoWeekChangePercent	10.025811
 fiftyTwoWeekHigh	68.212
-fiftyTwoWeekHighChange	-28.561996
-fiftyTwoWeekHighChangePercent	-0.41872394
+fiftyTwoWeekHighChange	-29.171997
+fiftyTwoWeekHighChangePercent	-0.42766666
 fiftyTwoWeekLow	35.04
-fiftyTwoWeekLowChange	4.6100006
-fiftyTwoWeekLowChangePercent	0.13156395
+fiftyTwoWeekLowChange	4.0
+fiftyTwoWeekLowChangePercent	0.11415525
 fiftyTwoWeekRange	35.04 - 68.212
 firstTradeDateMilliseconds	1554989400000
 fiveYearAverageReturn	0.0997562
 fullExchangeName	NasdaqGM
-fulldayChange	-1.4673004
-fulldayChangePercent	-3.598971
-fulldayPrice	39.65
+fulldayChange	-0.94200134
+fulldayChangePercent	-2.3757915
+fulldayPrice	38.708
 fundFamily	Procure ETF Trust II
 fundInceptionDate	1554854400
 gmtOffSetMilliseconds	-18000000
@@ -53,32 +53,32 @@ legalType	Exchange Traded Fund
 longBusinessSummary	The fund invests, under normal circumstances, at least 80% of its net assets in companies of the underlying index that receive at least 50% of their revenues or profits from space-related businesses. The underlying index is designed to serve as an equity benchmark for a globally traded portfolio of companies that are engaged in space-related business, such as those utilizing satellite technology. The fund is non-diversified.
 longName	Procure Space ETF
 market	us_market
-marketState	CLOSED
+marketState	POST
 maxAge	86400
 messageBoardId	finmb_556901552
 navPrice	39.6375
 netAssets	414111360.0
 netExpenseRatio	0.75
-open	40.4752
-postMarketChange	-0.34730148
-postMarketChangePercent	-0.875918
-postMarketPrice	39.3027
-postMarketTime	1796431572
-previousClose	40.77
+open	39.38
+postMarketChange	-0.33200073
+postMarketChangePercent	-0.8504117
+postMarketPrice	38.708
+postMarketTime	1796680491
+previousClose	39.65
 priceHint	2
 quoteSourceName	Nasdaq Real Time Price
 quoteType	ETF
 region	US
-regularMarketChange	-1.1199989
-regularMarketChangePercent	-2.7471154
-regularMarketDayHigh	40.66
-regularMarketDayLow	39.49
-regularMarketDayRange	39.49 - 40.66
-regularMarketOpen	40.4752
-regularMarketPreviousClose	40.77
-regularMarketPrice	39.65
-regularMarketTime	1796418001
-regularMarketVolume	258316
+regularMarketChange	-0.6100006
+regularMarketChangePercent	-1.538463
+regularMarketDayHigh	39.75
+regularMarketDayLow	38.825
+regularMarketDayRange	38.825 - 39.75
+regularMarketOpen	39.38
+regularMarketPreviousClose	39.65
+regularMarketPrice	39.04
+regularMarketTime	1796677200
+regularMarketVolume	81201
 shortName	Procure Space ETF
 sourceInterval	15
 symbol	UFO
@@ -87,15 +87,15 @@ totalAssets	414111360
 tradeable	False
 trailingAnnualDividendRate	0.0
 trailingAnnualDividendYield	0.0
-trailingPE	16.327827
+trailingPE	16.07663
 trailingPegRatio	None
 trailingThreeMonthNavReturns	-9.34478
 trailingThreeMonthReturns	-9.34478
 triggerable	True
 twoHundredDayAverage	46.704426
-twoHundredDayAverageChange	-7.0544243
-twoHundredDayAverageChangePercent	-0.15104403
+twoHundredDayAverageChange	-7.664425
+twoHundredDayAverageChangePercent	-0.1641049
 typeDisp	ETF
-volume	258316
+volume	81201
 yield	0.0039
 ytdReturn	2.58345

@@ -1,6 +1,6 @@
 # Macroeconomic Regime Report
 
-*Generated 2026-12-06. All statistics are computed on
+*Generated 2026-12-07. All statistics are computed on
 native FRED observations (not the forward-filled daily grid); Δ columns are
 percentage changes for levels and percentage-point (pp) changes for rates,
 spreads and ratios.*
@@ -11,7 +11,7 @@ spreads and ratios.*
 ## Alerts
 - ⚠️ **FREIGHT_PPI** at 572.97 is +3.2σ from its 5-year mean (97th percentile).
 - ⚠️ **TRUCK_PPI** at 230.99 is +2.9σ from its 5-year mean (98th percentile).
-- ⏳ **CHINA_IMPORTS** stale: last observation 2026-09-01 (96d; typical cadence 31d).
+- ⏳ **CHINA_IMPORTS** stale: last observation 2026-09-01 (97d; typical cadence 31d).
 - 🚨 **RD_INVESTMENT**: latest move +26.34 is 3.0σ of its 5Y move distribution (now 976.86, 2026-07-01).
 - ⚠️ **RD_INVESTMENT** at 976.86 is +2.0σ from its 5-year mean (95th percentile).
 - 🚨 **HOUSEHOLD_NET_WORTH**: latest move +12803400.00 is 3.0σ of its 5Y move distribution (now 195,870,496.00, 2026-04-01).
@@ -70,7 +70,7 @@ right rebases commodities and the dollar to 100 at the window start.
 | US02Y         |     4.86 | +0.27pp | +0.47pp | +1.35pp |    1   |       90 | →    | 2026-12-02 |
 | US10Y         |     5.08 | +0.13pp | +0.31pp | +1.02pp |    1.5 |       98 | →    | 2026-12-03 |
 | US30Y         |     5.42 | +0.14pp | +0.15pp | +0.68pp |    1.4 |       98 | →    | 2026-12-02 |
-| YC_10Y_2Y     |     0.22 | -0.12pp | -0.21pp | -0.35pp |    0.4 |       53 | ↓    | 2026-12-03 |
+| YC_10Y_2Y     |     0.22 | -0.12pp | -0.21pp | -0.35pp |    0.4 |       54 | ↓    | 2026-12-03 |
 | YC_30Y_10Y    |     0.34 | -0.03pp | -0.14pp | -0.33pp |    0.2 |       63 | →    | 2026-12-03 |
 | REAL_FEDFUNDS |    -0.2  | -0.23pp | -0.53pp | -1.27pp |    0   |       28 | ↓    | 2026-10-01 |
 
@@ -101,7 +101,7 @@ right rebases commodities and the dollar to 100 at the window start.
 | Indicator              |       Latest | Δ1M     | Δ3M     | Δ1Y     |   5Y Z |   5Y pct | 3M   | As of      |
 |------------------------|--------------|---------|---------|---------|--------|----------|------|------------|
 | HY_SPREAD              |  3.48        | +0.05pp | +0.82pp | +0.56pp |    1.2 |       90 | ↑    | 2026-12-02 |
-| BAA_SPREAD             |  1.52        | -0.02pp | -0.05pp | -0.25pp |   -1.1 |       13 | →    | 2026-12-03 |
+| BAA_SPREAD             |  1.52        | -0.02pp | -0.05pp | -0.25pp |   -1.1 |       14 | →    | 2026-12-03 |
 | AAA_SPREAD             |  1.04        | -0.04pp | -0.11pp | -0.13pp |    0.2 |       49 | →    | 2026-12-03 |
 | CORP_SPREAD            |  0.93        | +0.00pp | +0.12pp | +0.12pp |    0.5 |       70 | ↑    | 2026-12-03 |
 | ST_LOUIS_FIN_STRESS    | -0.14        | +0.44pp | +0.67pp | -0.02pp |    1   |       87 | ↑    | 2026-11-27 |

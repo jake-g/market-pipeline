@@ -5,8 +5,8 @@ address1	1100 NE Circle Blvd
 address2	Suite 350
 allTimeHigh	57.42
 allTimeLow	1.81
-ask	3.5
-askSize	39200
+ask	3.26
+askSize	32000
 auditRisk	7
 averageAnalystRating	2.8 - Hold
 averageDailyVolume10Day	29659010
@@ -14,8 +14,8 @@ averageDailyVolume3Month	33641107
 averageVolume	33641107
 averageVolume10days	29659010
 beta	2.521
-bid	3.47
-bidSize	11700
+bid	3.24
+bidSize	9000
 boardRisk	6
 bookValue	4.93
 city	Corvallis
@@ -26,12 +26,12 @@ corporateActions	[]
 country	United States
 cryptoTradeable	False
 currency	USD
-currentPrice	3.56
+currentPrice	3.24
 currentRatio	24.402
 customPriceAlertConfidence	HIGH
 dateShortInterest	1794528000
-dayHigh	3.87
-dayLow	3.515
+dayHigh	3.51
+dayLow	3.185
 debtToEquity	0.336
 displayName	NuScale Power
 dividendYield	0.0
@@ -42,9 +42,9 @@ earningsTimestampEnd	1803589200
 earningsTimestampStart	1803589200
 ebitda	249578000
 ebitdaMargins	91.45401
-enterpriseToEbitda	1.944
-enterpriseToRevenue	177.787
-enterpriseValue	485181888
+enterpriseToEbitda	1.418
+enterpriseToRevenue	129.645
+enterpriseValue	353800064
 epsCurrentYear	-0.5402
 epsForward	-0.58948
 epsTrailingTwelveMonths	-1.17
@@ -55,27 +55,27 @@ exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
 fiftyDayAverage	5.4936
-fiftyDayAverageChange	-1.9336
-fiftyDayAverageChangePercent	-0.3519732
+fiftyDayAverageChange	-2.2536
+fiftyDayAverageChangePercent	-0.4102228
 fiftyTwoWeekChangePercent	-83.48794
 fiftyTwoWeekHigh	22.96
-fiftyTwoWeekHighChange	-19.4
-fiftyTwoWeekHighChangePercent	-0.84494776
+fiftyTwoWeekHighChange	-19.72
+fiftyTwoWeekHighChangePercent	-0.85888505
 fiftyTwoWeekLow	2.97
-fiftyTwoWeekLowChange	0.5899999
-fiftyTwoWeekLowChangePercent	0.19865316
+fiftyTwoWeekLowChange	0.26999998
+fiftyTwoWeekLowChangePercent	0.090909086
 fiftyTwoWeekRange	2.97 - 22.96
 financialCurrency	USD
 firstTradeDateMilliseconds	1646145000000
 floatShares	403732268
 forwardEps	-0.58948
-forwardPE	-6.0392213
+forwardPE	-5.49637
 freeCashflow	-231772496
 fullExchangeName	NYSE
 fullTimeEmployees	428
-fulldayChange	-0.43000007
-fulldayChangePercent	-10.997444
-fulldayPrice	3.56
+fulldayChange	-0.29239988
+fulldayChangePercent	-8.21348
+fulldayPrice	3.2676
 gmtOffSetMilliseconds	-18000000
 governanceEpochDate	1796083200
 grossMargins	-0.02162
@@ -88,14 +88,14 @@ industry	Specialty Industrial Machinery
 industryDisp	Specialty Industrial Machinery
 industryKey	specialty-industrial-machinery
 isCMEFuture	False
-isEarningsDateEstimate	False
+isEarningsDateEstimate	True
 language	en-US
 lastFiscalYearEnd	1767139200
 longBusinessSummary	NuScale Power Corporation provides small modular reactor technology solutions. It offers NuScale Power Module (NPM), a light water nuclear reactor that can generate 77 megawatts of electricity (MWe). The company also provides design and nuclear regulatory licensing basis information to construct and operate the power plant; and licensing, design, development, construction, operation, and maintenance of the power plant. In addition, it offers regulatory licensing support services; start-up testing and commissioning support; accredited training programs to support initial and ongoing power plant operations; management of all aspects of the U.S. Nuclear Regulatory Commission required inspections, tests, analysis, and acceptance criteria process; NuScale Power Module mechanical handling; initial and ongoing fuel bundle loading and movement; design engineering management during commercial operation; operations and maintenance program management; procurement and spare parts management; nuclear fuel management, including reload analysis; and outage planning and execution support services. The company has a strategic partnership with Ebara Elliott Energy for the development, demonstration, and testing of industrial scale compressors using power modules. NuScale Power Corporation was founded in 2007 and is headquartered in Corvallis, Oregon.
 longName	NuScale Power Corporation
 market	us_market
-marketCap	1461622912
-marketState	CLOSED
+marketCap	1330241024
+marketState	POST
 maxAge	86400
 messageBoardId	finmb_49439457
 mostRecentQuarter	1790726400
@@ -103,21 +103,21 @@ netIncomeToCommon	-186036000
 nextFiscalYearEnd	1798675200
 nonDilutedMarketCap	1449211113
 numberOfAnalystOpinions	16
-open	3.76
+open	3.47
 operatingCashflow	-605121984
 operatingMargins	90.9945
 overallRisk	4
 payoutRatio	0.0
 phone	971 371 1592
-postMarketChange	-0.07999992
-postMarketChangePercent	-2.2471888
-postMarketPrice	3.48
-postMarketTime	1796432394
-previousClose	3.91
-priceEpsCurrentYear	-6.590152
+postMarketChange	0.02760005
+postMarketChangePercent	0.8518534
+postMarketPrice	3.2676
+postMarketTime	1796690690
+previousClose	3.56
+priceEpsCurrentYear	-5.997779
 priceHint	4
-priceToBook	0.72210956
-priceToSalesTrailing12Months	535.5892
+priceToBook	0.6572008
+priceToSalesTrailing12Months	487.44632
 profitMargins	0.0
 quickRatio	24.052
 quoteSourceName	Nasdaq Real Time Price
@@ -125,16 +125,16 @@ quoteType	EQUITY
 recommendationKey	hold
 recommendationMean	2.83333
 region	US
-regularMarketChange	-0.35
-regularMarketChangePercent	-8.95141
-regularMarketDayHigh	3.87
-regularMarketDayLow	3.515
-regularMarketDayRange	3.515 - 3.87
-regularMarketOpen	3.76
-regularMarketPreviousClose	3.91
-regularMarketPrice	3.56
-regularMarketTime	1796418002
-regularMarketVolume	39944259
+regularMarketChange	-0.32
+regularMarketChangePercent	-8.98876
+regularMarketDayHigh	3.51
+regularMarketDayLow	3.185
+regularMarketDayRange	3.185 - 3.51
+regularMarketOpen	3.47
+regularMarketPreviousClose	3.56
+regularMarketPrice	3.24
+regularMarketTime	1796677202
+regularMarketVolume	27775256
 returnOnAssets	0.106920004
 returnOnEquity	-0.17122999
 revenueGrowth	-0.966
@@ -154,7 +154,7 @@ shortRatio	3.1
 sourceInterval	15
 state	OR
 symbol	SMR
-syntheticPEG	0.06251781884057972
+syntheticPEG	0.05689824016563147
 targetHighPrice	19.0
 targetLowPrice	3.5
 targetMeanPrice	8.09375
@@ -170,9 +170,9 @@ trailingEps	-1.17
 trailingPegRatio	None
 triggerable	True
 twoHundredDayAverage	9.2757
-twoHundredDayAverageChange	-5.7156997
-twoHundredDayAverageChangePercent	-0.61620146
+twoHundredDayAverageChange	-6.0357
+twoHundredDayAverageChangePercent	-0.6507002
 typeDisp	Equity
-volume	39944259
+volume	27775256
 website	https://www.nuscalepower.com
 zip	97330

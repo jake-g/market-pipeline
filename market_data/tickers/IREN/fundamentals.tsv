@@ -5,8 +5,8 @@ address1	55 Market Street
 address2	Level 5
 allTimeHigh	76.87
 allTimeLow	1.02
-ask	14.46
-askSize	3
+ask	13.77
+askSize	1
 auditRisk	10
 averageAnalystRating	1.5 - Buy
 averageDailyVolume10Day	90375840
@@ -14,8 +14,8 @@ averageDailyVolume3Month	61799379
 averageVolume	61799379
 averageVolume10days	90375840
 beta	4.426
-bid	13.5
-bidSize	5
+bid	11.45
+bidSize	1
 boardRisk	8
 bookValue	12.574
 city	Sydney
@@ -26,12 +26,12 @@ corporateActions	[]
 country	Australia
 cryptoTradeable	False
 currency	USD
-currentPrice	14.48
+currentPrice	13.27
 currentRatio	1.596
 customPriceAlertConfidence	HIGH
 dateShortInterest	1794528000
-dayHigh	15.55
-dayLow	14.04
+dayHigh	14.002
+dayLow	12.96
 debtToEquity	199.668
 displayName	IREN
 dividendYield	0.0
@@ -42,9 +42,9 @@ earningsTimestampEnd	1801774800
 earningsTimestampStart	1801774800
 ebitda	-30653000
 ebitdaMargins	-0.044099998
-enterpriseToEbitda	-418.807
-enterpriseToRevenue	18.471
-enterpriseValue	12837694464
+enterpriseToEbitda	-402.056
+enterpriseToRevenue	17.733
+enterpriseValue	12324221952
 epsCurrentYear	-1.66
 epsForward	0.27
 epsTrailingTwelveMonths	-4.08
@@ -55,27 +55,27 @@ exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
 fiftyDayAverage	25.5367
-fiftyDayAverageChange	-11.0567
-fiftyDayAverageChangePercent	-0.43297294
+fiftyDayAverageChange	-12.266699
+fiftyDayAverageChangePercent	-0.48035568
 fiftyTwoWeekChangePercent	-68.75269
 fiftyTwoWeekHigh	70.707
-fiftyTwoWeekHighChange	-56.227
-fiftyTwoWeekHighChangePercent	-0.79521126
+fiftyTwoWeekHighChange	-57.437
+fiftyTwoWeekHighChangePercent	-0.8123241
 fiftyTwoWeekLow	11.343
-fiftyTwoWeekLowChange	3.1369991
-fiftyTwoWeekLowChangePercent	0.27655813
+fiftyTwoWeekLowChange	1.927
+fiftyTwoWeekLowChangePercent	0.1698845
 fiftyTwoWeekRange	11.343 - 70.707
 financialCurrency	USD
 firstTradeDateMilliseconds	1637159400000
 floatShares	408134198
 forwardEps	0.27
-forwardPE	53.629627
+forwardPE	49.148148
 freeCashflow	-8780918784
 fullExchangeName	NasdaqGS
 fullTimeEmployees	685
-fulldayChange	-2.2396994
-fulldayChangePercent	-13.740488
-fulldayPrice	14.48
+fulldayChange	-1.1501999
+fulldayChangePercent	-7.94337
+fulldayPrice	13.3298
 gmtOffSetMilliseconds	-18000000
 governanceEpochDate	1796083200
 grossMargins	0.73424006
@@ -89,39 +89,39 @@ industryDisp	Capital Markets
 industryKey	capital-markets
 ipoExpectedDate	2021-11-17
 isCMEFuture	False
-isEarningsDateEstimate	False
+isEarningsDateEstimate	True
 language	en-US
 lastFiscalYearEnd	1782777600
 longBusinessSummary	IREN Limited operates as a vertically integrated AI cloud services platform in Australia and Canada. It develops, owns, and operates data centers, including the associated land, grid connections, and substations, as well as buildings and cooling. The company also owns and operates compute layers, such as GPUs, CPUs, storage, servers, and networking deployed within that data center infrastructure; and software layers comprising managed services and enterprise support that enables customers to deploy, operate, and manage AI workloads. In addition, it is involved in Bitcoin mining. Further, its division IREN Europe operates a planned AI data center in Badajoz, Spain that deliver approximately 300MW of capacity, including managed services to customers seeking greater choice over where their AI workloads run and how their data and infrastructure are managed in Europe. The company was formerly known as Iris Energy Limited and changed its name to IREN Limited in November 2024. IREN Limited was incorporated in 2018 and is based in Sydney, Australia.
 longName	IREN Limited
 market	us_market
-marketCap	6144694784
-marketState	CLOSED
+marketCap	5631222784
+marketState	POST
 maxAge	86400
 messageBoardId	finmb_706254871
 mostRecentQuarter	1790726400
-nameChangeDate	2026-12-05
+nameChangeDate	2026-12-07
 netIncomeToCommon	-1350621056
 nextFiscalYearEnd	1814313600
 nonDilutedMarketCap	5015904243
 numberOfAnalystOpinions	21
-open	15.46
+open	14.002
 operatingCashflow	2487418112
 operatingMargins	-0.72913
 overallRisk	10
 payoutRatio	0.0
 pegRatio	3.11
 phone	61 2 7906 8301
-postMarketChange	-0.41969967
-postMarketChangePercent	-2.8984785
-postMarketPrice	14.0603
-postMarketTime	1796432370
+postMarketChange	0.059799194
+postMarketChangePercent	0.45063445
+postMarketPrice	13.3298
+postMarketTime	1796690659
 prevName	Iris Energy Limited
-previousClose	16.3
-priceEpsCurrentYear	-8.722892
+previousClose	14.48
+priceEpsCurrentYear	-7.993976
 priceHint	2
-priceToBook	1.1515826
-priceToSalesTrailing12Months	8.841199
+priceToBook	1.0553523
+priceToSalesTrailing12Months	8.102398
 profitMargins	-1.94332
 quickRatio	0.981
 quoteSourceName	Nasdaq Real Time Price
@@ -129,16 +129,16 @@ quoteType	EQUITY
 recommendationKey	buy
 recommendationMean	1.54545
 region	US
-regularMarketChange	-1.8199997
-regularMarketChangePercent	-11.165643
-regularMarketDayHigh	15.55
-regularMarketDayLow	14.04
-regularMarketDayRange	14.04 - 15.55
-regularMarketOpen	15.46
-regularMarketPreviousClose	16.3
-regularMarketPrice	14.48
-regularMarketTime	1796418001
-regularMarketVolume	77519945
+regularMarketChange	-1.2099991
+regularMarketChangePercent	-8.356348
+regularMarketDayHigh	14.002
+regularMarketDayLow	12.96
+regularMarketDayRange	12.96 - 14.002
+regularMarketOpen	14.002
+regularMarketPreviousClose	14.48
+regularMarketPrice	13.27
+regularMarketTime	1796677201
+regularMarketVolume	57407727
 returnOnAssets	-0.02546
 returnOnEquity	-0.33799
 revenueGrowth	-0.05
@@ -174,9 +174,9 @@ trailingPE	54.81818
 trailingPegRatio	None
 triggerable	True
 twoHundredDayAverage	40.475723
-twoHundredDayAverageChange	-25.995724
-twoHundredDayAverageChangePercent	-0.6422547
+twoHundredDayAverageChange	-27.205723
+twoHundredDayAverageChangePercent	-0.6721491
 typeDisp	Equity
-volume	77519945
+volume	57407727
 website	https://iren.com
 zip	2000

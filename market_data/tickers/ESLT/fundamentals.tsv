@@ -19,16 +19,16 @@ bookValue	97.539
 city	Haifa
 companyOfficers	[{'maxAge': 1, 'name': 'Mr. Bezhalel  Machlis', 'age': 62, 'title': 'President & CEO', 'yearBorn': 1963, 'fiscalYear': 2022, 'totalPay': 3052000, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Yoram  Shmuely', 'age': 64, 'title': 'Executive VP & GM of Aerospace Division', 'yearBorn': 1961, 'fiscalYear': 2022, 'totalPay': 1095000, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Yehuda  Vered', 'age': 67, 'title': 'Executive Vice President of Strategy & Special Projects', 'yearBorn': 1958, 'fiscalYear': 2022, 'totalPay': 943000, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Oren  Sabag', 'age': 51, 'title': 'Executive VP and GM of ISTAR & EW', 'yearBorn': 1974, 'fiscalYear': 2022, 'totalPay': 1371000, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Dr. Yaacov  Kagan Ph.D.', 'age': 60, 'title': 'Executive VP & CFO', 'yearBorn': 1965, 'fiscalYear': 2022, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Yuval  Ramon', 'age': 59, 'title': 'Executive VP & COO', 'yearBorn': 1966, 'fiscalYear': 2022, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Dr. Yehoshua  Yehuda Ph.D.', 'age': 57, 'title': 'Executive Vice President & Chief Technology Officer', 'yearBorn': 1968, 'fiscalYear': 2022, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Ms. Daniella L. Finn', 'title': 'Vice President of Investor Relations', 'fiscalYear': 2022, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. David  Block Temin', 'age': 69, 'title': 'Executive VP, Chief Compliance Officer & Senior Counsel', 'yearBorn': 1956, 'fiscalYear': 2022, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Jonathan  Ariel', 'age': 68, 'title': 'Executive VP & Chief Legal Officer', 'yearBorn': 1957, 'fiscalYear': 2022, 'exercisedValue': 0, 'unexercisedValue': 0}]
 compensationAsOfEpochDate	1672444800
-corporateActions	[]
+corporateActions	[{'header': 'Dividend', 'message': 'ESLT announced a cash dividend of $1.00 with an ex-date of Dec. 21, 2026', 'meta': {'eventType': 'DIVIDEND', 'dateEpochMs': 1797829200000, 'amount': '1.00'}}]
 country	Israel
 cryptoTradeable	False
 currency	USD
-currentPrice	733.77
+currentPrice	720.23
 currentRatio	1.356
 customPriceAlertConfidence	HIGH
 dateShortInterest	1794528000
-dayHigh	740.05
-dayLow	728.09
+dayHigh	726.65
+dayLow	715.77
 debtToEquity	22.636
 discount_to_intrinsic_value	8.53
 displayName	Elbit Systems
@@ -44,9 +44,9 @@ earningsTimestampEnd	1805805000
 earningsTimestampStart	1805805000
 ebitda	1049502976
 ebitdaMargins	0.11823
-enterpriseToEbitda	32.576
-enterpriseToRevenue	3.852
-enterpriseValue	34188591104
+enterpriseToEbitda	31.971
+enterpriseToRevenue	3.78
+enterpriseValue	33554132992
 epsCurrentYear	17.0732
 epsForward	20.37053
 epsTrailingTwelveMonths	14.19
@@ -60,28 +60,28 @@ exchangeTimezoneShortName	EST
 executiveTeam	[]
 fax	972 4 831 6659
 fiftyDayAverage	713.0506
-fiftyDayAverageChange	20.719421
-fiftyDayAverageChangePercent	0.029057436
+fiftyDayAverageChange	7.1793823
+fiftyDayAverageChangePercent	0.010068545
 fiftyTwoWeekChangePercent	51.21795
 fiftyTwoWeekHigh	1016.06
-fiftyTwoWeekHighChange	-282.28998
-fiftyTwoWeekHighChangePercent	-0.27782807
+fiftyTwoWeekHighChange	-295.83002
+fiftyTwoWeekHighChangePercent	-0.2911541
 fiftyTwoWeekLow	481.3
-fiftyTwoWeekLowChange	252.47003
-fiftyTwoWeekLowChangePercent	0.52455854
+fiftyTwoWeekLowChange	238.93
+fiftyTwoWeekLowChangePercent	0.49642634
 fiftyTwoWeekRange	481.3 - 1016.06
 financialCurrency	USD
 firstTradeDateMilliseconds	849105000000
 fiveYearAvgDividendYield	0.68
 floatShares	27532824
 forwardEps	20.37053
-forwardPE	36.021156
+forwardPE	35.35647
 freeCashflow	362771264
 fullExchangeName	NasdaqGS
 fullTimeEmployees	21000
-fulldayChange	-1.6100464
-fulldayChangePercent	-0.21919708
-fulldayPrice	733.77
+fulldayChange	-13.540039
+fulldayChangePercent	-1.8452702
+fulldayPrice	720.23
 gmtOffSetMilliseconds	-18000000
 graham_intrinsic_value	765.43
 grossMargins	0.25139
@@ -102,8 +102,8 @@ lastFiscalYearEnd	1767139200
 longBusinessSummary	Elbit Systems Ltd., together with its subsidiaries, develops and supplies defense and homeland security arenas products and services in Israel, North America, Europe, the Asia-Pacific, Latin America, and internationally. The company operates through five segments: Aerospace; C4I and Cyber; Intelligence, Surveillance, Target Acquisition and Reconnaissance and Electronic Warfare; Land; and Elbit Systems of America. It offers airborne platforms, unmanned aerial solutions, precision guided munition sensors, aerostructures, training and simulator systems, flight academy solutions, and commercial aviation systems; and command, control, communications, computer, intelligence, surveillance and reconnaissance systems, as well as data links and radio communication systems and equipment, cyber intelligence solutions, and autonomous and homeland security solutions. The company also provides various electro-optic laser solutions and countermeasure systems and products, naval combat management and sonar systems, and electronic warfare, signal Intelligence, and radar systems; indirect fire, turrets and weapons, ammunition and munition, and active protection systems; and products, system solutions, and support services to defense, homeland security, law enforcement, commercial aviation, and medical instrumentation markets. It serves various governments and companies. The company was incorporated in 1966 and is based in Haifa, Israel.
 longName	Elbit Systems Ltd.
 market	us_market
-marketCap	34400731136
-marketState	CLOSED
+marketCap	33765943296
+marketState	POST
 maxAge	86400
 messageBoardId	finmb_645738
 mostRecentQuarter	1790726400
@@ -111,7 +111,7 @@ netIncomeToCommon	680515968
 nextFiscalYearEnd	1798675200
 nonDilutedMarketCap	30959189402
 numberOfAnalystOpinions	6
-open	739.23
+open	721.11
 operatingCashflow	1179794048
 operatingMargins	0.09741
 payoutRatio	0.2467
@@ -119,30 +119,30 @@ pegRatio	3.85
 phone	972 77 294 0000
 postMarketChange	0.0
 postMarketChangePercent	0.0
-postMarketPrice	717.03
-postMarketTime	1796245213
-previousClose	734.52
-priceEpsCurrentYear	42.977882
+postMarketPrice	720.23
+postMarketTime	1796677211
+previousClose	733.77
+priceEpsCurrentYear	42.184826
 priceHint	2
-priceToBook	7.522837
-priceToSalesTrailing12Months	3.8754742
+priceToBook	7.3840203
+priceToSalesTrailing12Months	3.8039613
 profitMargins	0.07666
 quickRatio	0.874
-quoteSourceName	Delayed Quote
+quoteSourceName	Nasdaq Real Time Price
 quoteType	EQUITY
 recommendationKey	none
 recommendationMean	2.66667
 region	US
-regularMarketChange	-0.75
-regularMarketChangePercent	-0.102107495
-regularMarketDayHigh	740.05
-regularMarketDayLow	728.09
-regularMarketDayRange	728.09 - 740.05
-regularMarketOpen	739.23
-regularMarketPreviousClose	734.52
-regularMarketPrice	733.77
-regularMarketTime	1796418001
-regularMarketVolume	47540
+regularMarketChange	-13.540039
+regularMarketChangePercent	-1.8452702
+regularMarketDayHigh	726.65
+regularMarketDayLow	715.77
+regularMarketDayRange	715.77 - 726.65
+regularMarketOpen	721.11
+regularMarketPreviousClose	733.77
+regularMarketPrice	720.23
+regularMarketTime	1796677201
+regularMarketVolume	56966
 returnOnAssets	0.040009998
 returnOnEquity	0.1585
 revenueGrowth	0.172
@@ -170,15 +170,15 @@ totalDebt	1034649984
 totalRevenue	8876521472
 tradeable	False
 trailingAnnualDividendRate	4.0
-trailingAnnualDividendYield	0.005445733
+trailingAnnualDividendYield	0.0054512993
 trailingEps	14.19
-trailingPE	51.71036
+trailingPE	50.756165
 trailingPegRatio	None
 triggerable	True
 twoHundredDayAverage	785.67377
-twoHundredDayAverageChange	-51.903748
-twoHundredDayAverageChangePercent	-0.06606272
+twoHundredDayAverageChange	-65.44379
+twoHundredDayAverageChangePercent	-0.08329639
 typeDisp	Equity
-volume	47540
+volume	56966
 website	https://www.elbitsystems.com
 zip	3100401

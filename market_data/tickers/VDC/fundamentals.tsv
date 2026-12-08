@@ -1,15 +1,15 @@
 Metric	Value
 allTimeHigh	255.26
 allTimeLow	30.0
-ask	254.48
-askSize	100
+ask	251.99
+askSize	200
 averageDailyVolume10Day	219240
 averageDailyVolume3Month	190125
 averageVolume	190125
 averageVolume10days	219240
 beta3Year	0.36
-bid	250.34
-bidSize	200
+bid	249.72
+bidSize	500
 category	Consumer Defensive
 companyOfficers	[]
 corporateActions	[]
@@ -17,7 +17,7 @@ cryptoTradeable	False
 currency	USD
 customPriceAlertConfidence	HIGH
 dayHigh	255.26
-dayLow	251.57
+dayLow	251.5688
 displayName	Consumer Staples Idx Fd ETF
 dividendYield	1.96
 epsTrailingTwelveMonths	9.138961
@@ -28,24 +28,24 @@ exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
 fiftyDayAverage	239.2082
-fiftyDayAverageChange	13.2017975
-fiftyDayAverageChangePercent	0.05518957
+fiftyDayAverageChange	12.63179
+fiftyDayAverageChangePercent	0.052806675
 fiftyTwoWeekChangePercent	19.089413
 fiftyTwoWeekHigh	255.26
-fiftyTwoWeekHighChange	-2.8499908
-fiftyTwoWeekHighChangePercent	-0.011165051
+fiftyTwoWeekHighChange	-3.4199982
+fiftyTwoWeekHighChangePercent	-0.013398097
 fiftyTwoWeekLow	208.66
-fiftyTwoWeekLowChange	43.75
-fiftyTwoWeekLowChangePercent	0.20967123
+fiftyTwoWeekLowChange	43.179993
+fiftyTwoWeekLowChangePercent	0.20693947
 fiftyTwoWeekRange	208.66 - 255.26
 firstTradeDateMilliseconds	1075473000000
 fiveYearAverageReturn	0.0888005
 fullExchangeName	NYSEArca
-fulldayChange	2.300003
-fulldayChangePercent	0.9191556
-fulldayPrice	252.41
+fulldayChange	-0.63500977
+fulldayChangePercent	-0.2515787
+fulldayPrice	251.84
 fundFamily	Vanguard
-fundInceptionDate	1075420800
+fundInceptionDate	1075075200
 gmtOffSetMilliseconds	-18000000
 hasPrePostMarketData	True
 isCMEFuture	False
@@ -54,49 +54,49 @@ legalType	Exchange Traded Fund
 longBusinessSummary	The fund employs an indexing investment approach designed to track the performance of the index, an index made up of stocks of large, mid-size, and small U.S. companies within the consumer staples sector, as classified under the GICS. The Advisor attempts to replicate the target index by seeking to invest all, or substantially all, of its assets in the stocks that make up the index, in order to hold each stock in approximately the same proportion as its weighting in the index. The fund is non-diversified.
 longName	Vanguard Consumer Staples Index Fund ETF Shares
 market	us_market
-marketState	CLOSED
+marketState	POST
 maxAge	86400
 messageBoardId	finmb_22939079
 navPrice	252.39
-netAssets	9908714500.0
+netAssets	9966519300.0
 netExpenseRatio	0.09
-open	252.79
+open	255.0
 postMarketChange	0.0
 postMarketChangePercent	0.0
 postMarketPrice	249.7
 postMarketTime	1796252620
-previousClose	250.23
+previousClose	252.41
 priceHint	2
 quoteSourceName	Delayed Quote
 quoteType	ETF
 region	US
-regularMarketChange	2.18001
-regularMarketChangePercent	0.871202
+regularMarketChange	-0.570007
+regularMarketChangePercent	-0.225826
 regularMarketDayHigh	255.26
-regularMarketDayLow	251.57
-regularMarketDayRange	251.57 - 255.26
-regularMarketOpen	252.79
-regularMarketPreviousClose	250.23
-regularMarketPrice	252.41
-regularMarketTime	1796418000
-regularMarketVolume	134711
+regularMarketDayLow	251.5688
+regularMarketDayRange	251.5688 - 255.26
+regularMarketOpen	255.0
+regularMarketPreviousClose	252.41
+regularMarketPrice	251.84
+regularMarketTime	1796677200
+regularMarketVolume	151729
 shortName	Vanguard Consumer Staples ETF
 sourceInterval	15
 symbol	VDC
 threeYearAverageReturn	0.1293731
-totalAssets	9908714496
+totalAssets	9966519296
 tradeable	False
 trailingAnnualDividendRate	0.0
 trailingAnnualDividendYield	0.0
-trailingPE	27.619114
+trailingPE	27.556744
 trailingPegRatio	None
 trailingThreeMonthNavReturns	9.20429
 trailingThreeMonthReturns	9.20429
 triggerable	True
 twoHundredDayAverage	231.5831
-twoHundredDayAverageChange	20.826904
-twoHundredDayAverageChangePercent	0.08993275
+twoHundredDayAverageChange	20.256897
+twoHundredDayAverageChangePercent	0.087471396
 typeDisp	ETF
-volume	134711
+volume	151729
 yield	0.0196
 ytdReturn	19.99056

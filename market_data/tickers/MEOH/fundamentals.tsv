@@ -5,7 +5,7 @@ address1	1800 Waterfront Centre
 address2	200 Burrard Street
 allTimeHigh	83.23
 allTimeLow	1.625
-ask	75.24
+ask	71.02
 askSize	1
 auditRisk	2
 averageAnalystRating	1.8 - Buy
@@ -14,7 +14,7 @@ averageDailyVolume3Month	772493
 averageVolume	772493
 averageVolume10days	507100
 beta	1.034
-bid	56.5
+bid	53.79
 bidSize	1
 boardRisk	3
 bookValue	36.296
@@ -26,12 +26,12 @@ corporateActions	[{'header': 'Dividend', 'message': 'MEOH announced a cash divid
 country	Canada
 cryptoTradeable	False
 currency	USD
-currentPrice	66.63
+currentPrice	61.93
 currentRatio	1.689
 customPriceAlertConfidence	HIGH
 dateShortInterest	1794528000
-dayHigh	66.88
-dayLow	65.265
+dayHigh	64.65
+dayLow	61.47
 debtToEquity	100.084
 displayName	Methanex
 dividendDate	1798675200
@@ -46,11 +46,11 @@ earningsTimestampEnd	1801083600
 earningsTimestampStart	1801083600
 ebitda	1440260992
 ebitdaMargins	0.3048
-enterpriseToEbitda	5.31
-enterpriseToRevenue	1.619
-enterpriseValue	7647902720
+enterpriseToEbitda	5.058
+enterpriseToRevenue	1.542
+enterpriseValue	7284290560
 epsCurrentYear	11.82753
-epsForward	7.56577
+epsForward	7.53977
 epsTrailingTwelveMonths	4.53
 esgPopulated	False
 exDividendDate	1797465600
@@ -61,28 +61,28 @@ exchangeTimezoneShortName	EST
 executiveTeam	[]
 fax	604 661 2676
 fiftyDayAverage	63.8336
-fiftyDayAverageChange	2.7963982
-fiftyDayAverageChangePercent	0.043807622
+fiftyDayAverageChange	-1.9035988
+fiftyDayAverageChangePercent	-0.029821267
 fiftyTwoWeekChangePercent	75.38827
 fiftyTwoWeekHigh	72.32
-fiftyTwoWeekHighChange	-5.6900024
-fiftyTwoWeekHighChangePercent	-0.07867813
+fiftyTwoWeekHighChange	-10.389999
+fiftyTwoWeekHighChangePercent	-0.14366703
 fiftyTwoWeekLow	37.37
-fiftyTwoWeekLowChange	29.259998
-fiftyTwoWeekLowChangePercent	0.782981
+fiftyTwoWeekLowChange	24.560001
+fiftyTwoWeekLowChangePercent	0.6572117
 fiftyTwoWeekRange	37.37 - 72.32
 financialCurrency	USD
 firstTradeDateMilliseconds	706282200000
 fiveYearAvgDividendYield	1.4
 floatShares	68619007
-forwardEps	7.56577
-forwardPE	8.80677
+forwardEps	7.53977
+forwardPE	8.2137785
 freeCashflow	1183143680
 fullExchangeName	NasdaqGS
 fullTimeEmployees	1649
-fulldayChange	0.48999786
-fulldayChangePercent	0.7408495
-fulldayPrice	66.63
+fulldayChange	-4.699997
+fulldayChangePercent	-7.0538754
+fulldayPrice	61.93
 gmtOffSetMilliseconds	-18000000
 governanceEpochDate	1796083200
 grossMargins	0.35214
@@ -96,7 +96,7 @@ industryDisp	Chemicals
 industryKey	chemicals
 irWebsite	http://www.methanex.com/investor/index.php
 isCMEFuture	False
-isEarningsDateEstimate	False
+isEarningsDateEstimate	True
 language	en-US
 lastDividendDate	1789516800
 lastDividendValue	0.185
@@ -104,8 +104,8 @@ lastFiscalYearEnd	1767139200
 longBusinessSummary	Methanex Corporation engages in the production and sale of methanol and ammonia in Asia Pacific, North America, Europe, and South America. It also owns and leases in-region storage and terminal facilities. The company serves chemical and petrochemical producers. Methanex Corporation was incorporated in 1968 and is headquartered in Vancouver, Canada.
 longName	Methanex Corporation
 market	us_market
-marketCap	5154780672
-marketState	CLOSED
+marketCap	4791169024
+marketState	POST
 maxAge	86400
 messageBoardId	finmb_331298
 mostRecentQuarter	1790726400
@@ -113,7 +113,7 @@ netIncomeToCommon	360438016
 nextFiscalYearEnd	1798675200
 nonDilutedMarketCap	4637539781
 numberOfAnalystOpinions	10
-open	65.56
+open	64.61
 operatingCashflow	1456936960
 operatingMargins	0.23141001
 overallRisk	5
@@ -122,13 +122,13 @@ pegRatio	2.19
 phone	604 661 2600
 postMarketChange	0.0
 postMarketChangePercent	0.0
-postMarketPrice	66.63
-postMarketTime	1796418013
-previousClose	66.14
-priceEpsCurrentYear	5.6334667
+postMarketPrice	61.93
+postMarketTime	1796678775
+previousClose	66.63
+priceEpsCurrentYear	5.236089
 priceHint	2
-priceToBook	1.8357394
-priceToSalesTrailing12Months	1.0908917
+priceToBook	1.7062485
+priceToSalesTrailing12Months	1.0139415
 profitMargins	0.07628
 quickRatio	1.205
 quoteSourceName	Nasdaq Real Time Price
@@ -136,16 +136,16 @@ quoteType	EQUITY
 recommendationKey	buy
 recommendationMean	1.8
 region	US
-regularMarketChange	0.48999786
-regularMarketChangePercent	0.7408495
-regularMarketDayHigh	66.88
-regularMarketDayLow	65.265
-regularMarketDayRange	65.265 - 66.88
-regularMarketOpen	65.56
-regularMarketPreviousClose	66.14
-regularMarketPrice	66.63
-regularMarketTime	1796418000
-regularMarketVolume	275802
+regularMarketChange	-4.699997
+regularMarketChangePercent	-7.053875
+regularMarketDayHigh	64.65
+regularMarketDayLow	61.47
+regularMarketDayRange	61.47 - 64.65
+regularMarketOpen	64.61
+regularMarketPreviousClose	66.63
+regularMarketPrice	61.93
+regularMarketTime	1796677201
+regularMarketVolume	761000
 returnOnAssets	0.09053001
 returnOnEquity	0.15323
 revenueGrowth	0.496
@@ -174,15 +174,15 @@ totalDebt	3107715072
 totalRevenue	4725291008
 tradeable	False
 trailingAnnualDividendRate	0.74
-trailingAnnualDividendYield	0.011188389
+trailingAnnualDividendYield	0.011106109
 trailingEps	4.53
-trailingPE	14.708608
+trailingPE	13.671082
 trailingPegRatio	None
 triggerable	True
 twoHundredDayAverage	58.5669
-twoHundredDayAverageChange	8.063099
-twoHundredDayAverageChangePercent	0.13767332
+twoHundredDayAverageChange	3.363102
+twoHundredDayAverageChangePercent	0.057423256
 typeDisp	Equity
-volume	275802
+volume	761000
 website	https://www.methanex.com
 zip	V6C 3M1

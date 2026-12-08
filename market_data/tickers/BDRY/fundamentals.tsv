@@ -2,7 +2,7 @@ Metric	Value
 allTimeHigh	42.22
 allTimeLow	3.75
 ask	14.55
-askSize	100
+askSize	200
 averageDailyVolume10Day	21060
 averageDailyVolume3Month	68315
 averageVolume	68315
@@ -16,8 +16,8 @@ corporateActions	[]
 cryptoTradeable	False
 currency	USD
 customPriceAlertConfidence	HIGH
-dayHigh	14.43
-dayLow	13.93
+dayHigh	14.32
+dayLow	13.9001
 dividendYield	0.0
 epsTrailingTwelveMonths	1.4991424
 esgPopulated	False
@@ -27,22 +27,22 @@ exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
 fiftyDayAverage	13.1976
-fiftyDayAverageChange	0.73239994
-fiftyDayAverageChangePercent	0.05549493
+fiftyDayAverageChange	0.7823992
+fiftyDayAverageChangePercent	0.059283443
 fiftyTwoWeekChangePercent	50.594593
 fiftyTwoWeekHigh	16.71
-fiftyTwoWeekHighChange	-2.7799988
-fiftyTwoWeekHighChangePercent	-0.16636738
+fiftyTwoWeekHighChange	-2.7299995
+fiftyTwoWeekHighChangePercent	-0.1633752
 fiftyTwoWeekLow	8.27
-fiftyTwoWeekLowChange	5.66
-fiftyTwoWeekLowChangePercent	0.6844014
+fiftyTwoWeekLowChange	5.709999
+fiftyTwoWeekLowChangePercent	0.6904473
 fiftyTwoWeekRange	8.27 - 16.71
 firstTradeDateMilliseconds	1521725400000
 fiveYearAverageReturn	-0.1398757
 fullExchangeName	NYSEArca
-fulldayChange	-0.125
-fulldayChangePercent	-0.86896676
-fulldayPrice	13.93
+fulldayChange	0.33369923
+fulldayChangePercent	2.3955436
+fulldayPrice	13.98
 fundFamily	Amplify ETFs
 fundInceptionDate	1521590400
 gmtOffSetMilliseconds	-18000000
@@ -53,33 +53,33 @@ legalType	Exchange Traded Fund
 longBusinessSummary	The fund seeks to achieve its investment objective by investing substantially all of its assets in the Freight Futures currently constituting the Benchmark Portfolio. The Benchmark Portfolio includes a combination of Capesize, Panamax and Supramax Freight Futures.
 longName	Breakwave Dry Bulk Shipping ETF
 market	us_market
-marketState	CLOSED
+marketState	POST
 maxAge	86400
 messageBoardId	finmb_539579359
 navPrice	14.1386
 netAssets	27065106.0
 netExpenseRatio	3.5
-open	14.53
+open	14.37
 phone	(908) 897-0510
 postMarketChange	-0.22000027
 postMarketChangePercent	-1.5427788
 postMarketPrice	14.04
 postMarketTime	1796337906
-previousClose	14.26
+previousClose	13.93
 priceHint	2
 quoteSourceName	Delayed Quote
 quoteType	ETF
 region	US
-regularMarketChange	-0.33
-regularMarketChangePercent	-2.31416
-regularMarketDayHigh	14.43
-regularMarketDayLow	13.93
-regularMarketDayRange	13.93 - 14.43
-regularMarketOpen	14.53
-regularMarketPreviousClose	14.26
-regularMarketPrice	13.93
-regularMarketTime	1796418000
-regularMarketVolume	34050
+regularMarketChange	0.0499992
+regularMarketChangePercent	0.358932
+regularMarketDayHigh	14.32
+regularMarketDayLow	13.9001
+regularMarketDayRange	13.9001 - 14.32
+regularMarketOpen	14.37
+regularMarketPreviousClose	13.93
+regularMarketPrice	13.98
+regularMarketTime	1796677200
+regularMarketVolume	10409
 shortName	Breakwave Dry Bulk Shipping ETF
 sourceInterval	15
 symbol	BDRY
@@ -88,15 +88,15 @@ totalAssets	27065106
 tradeable	False
 trailingAnnualDividendRate	0.0
 trailingAnnualDividendYield	0.0
-trailingPE	9.29198
+trailingPE	9.325332
 trailingPegRatio	None
 trailingThreeMonthNavReturns	-14.33151
 trailingThreeMonthReturns	-14.33151
 triggerable	True
 twoHundredDayAverage	12.763595
-twoHundredDayAverageChange	1.1664057
-twoHundredDayAverageChangePercent	0.09138536
+twoHundredDayAverageChange	1.2164049
+twoHundredDayAverageChangePercent	0.09530269
 typeDisp	ETF
-volume	34050
+volume	10409
 yield	0.0
 ytdReturn	51.00309

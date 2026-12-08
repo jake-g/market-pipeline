@@ -1,15 +1,15 @@
 Metric	Value
 allTimeHigh	139.38
 allTimeLow	76.05
-ask	103.58
-askSize	38500
+ask	103.47
+askSize	13700
 averageDailyVolume10Day	28559690
 averageDailyVolume3Month	32104469
 averageVolume	32104469
 averageVolume10days	28559690
 beta3Year	1.23
-bid	103.13
-bidSize	9600
+bid	103.21
+bidSize	28100
 bookValue	135.263
 category	Corporate Bond
 companyOfficers	[]
@@ -17,8 +17,8 @@ corporateActions	[]
 cryptoTradeable	False
 currency	USD
 customPriceAlertConfidence	HIGH
-dayHigh	103.56
-dayLow	103.19
+dayHigh	103.3
+dayLow	103.005
 displayName	iBoxx $ Inv Grade Corp Bond ETF
 dividendYield	4.85
 epsTrailingTwelveMonths	3.307
@@ -29,23 +29,23 @@ exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
 fiftyDayAverage	103.2998
-fiftyDayAverageChange	-0.059799194
-fiftyDayAverageChangePercent	-0.00057888974
+fiftyDayAverageChange	-0.08979797
+fiftyDayAverageChangePercent	-0.00086929474
 fiftyTwoWeekChangePercent	-6.679922
 fiftyTwoWeekHigh	111.93
-fiftyTwoWeekHighChange	-8.690002
-fiftyTwoWeekHighChangePercent	-0.07763783
+fiftyTwoWeekHighChange	-8.720001
+fiftyTwoWeekHighChangePercent	-0.07790584
 fiftyTwoWeekLow	101.2
-fiftyTwoWeekLowChange	2.040001
-fiftyTwoWeekLowChangePercent	0.020158112
+fiftyTwoWeekLowChange	2.0100021
+fiftyTwoWeekLowChangePercent	0.019861681
 fiftyTwoWeekRange	101.2 - 111.93
 financialCurrency	USD
 firstTradeDateMilliseconds	1028035800000
 fiveYearAverageReturn	-0.011165299
 fullExchangeName	NYSEArca
-fulldayChange	0.26999664
-fulldayChangePercent	0.26220903
-fulldayPrice	103.24
+fulldayChange	-0.026695251
+fulldayChangePercent	-0.025857469
+fulldayPrice	103.2133
 fundFamily	iShares
 fundInceptionDate	1027296000
 gmtOffSetMilliseconds	-18000000
@@ -56,34 +56,34 @@ legalType	Exchange Traded Fund
 longBusinessSummary	The fund will invest at least 80% of its assets in the component securities of the underlying index, and it will invest at least 90% of its assets in fixed income securities of the types included in the underlying index that the advisor believes will help the fund track the underlying index. The underlying index is designed to provide a broad representation of the U.S. dollar-denominated liquid investment-grade corporate bond market.
 longName	iShares iBoxx $ Investment Grade Corporate Bond ETF
 market	us_market
-marketState	CLOSED
+marketState	POST
 maxAge	86400
 messageBoardId	finmb_8797348
 navPrice	103.23807
 netAssets	33528129500.0
 netExpenseRatio	0.14
-open	103.29
+open	103.2
 phone	415-670-2000
-postMarketChange	0.0
-postMarketChangePercent	0.0
-postMarketPrice	103.24
-postMarketTime	1796422779
-previousClose	102.97
+postMarketChange	0.0033035278
+postMarketChangePercent	0.0032007827
+postMarketPrice	103.2133
+postMarketTime	1796685982
+previousClose	103.24
 priceHint	2
-priceToBook	0.7632538
+priceToBook	0.763032
 quoteSourceName	Delayed Quote
 quoteType	ETF
 region	US
-regularMarketChange	0.269997
-regularMarketChangePercent	0.262209
-regularMarketDayHigh	103.56
-regularMarketDayLow	103.19
-regularMarketDayRange	103.19 - 103.56
-regularMarketOpen	103.29
-regularMarketPreviousClose	102.97
-regularMarketPrice	103.24
-regularMarketTime	1796418000
-regularMarketVolume	28899663
+regularMarketChange	-0.0299988
+regularMarketChangePercent	-0.0290573
+regularMarketDayHigh	103.3
+regularMarketDayLow	103.005
+regularMarketDayRange	103.005 - 103.3
+regularMarketOpen	103.2
+regularMarketPreviousClose	103.24
+regularMarketPrice	103.21
+regularMarketTime	1796677200
+regularMarketVolume	24443487
 sharesOutstanding	293500000
 shortName	iShares iBoxx $ Investment Grad
 sourceInterval	15
@@ -92,16 +92,16 @@ threeYearAverageReturn	0.0349009
 totalAssets	33528129536
 tradeable	False
 trailingAnnualDividendRate	3.191
-trailingAnnualDividendYield	0.030989608
-trailingPE	31.218628
+trailingAnnualDividendYield	0.030908562
+trailingPE	31.209557
 trailingPegRatio	None
 trailingThreeMonthNavReturns	-0.8012
 trailingThreeMonthReturns	-0.8012
 triggerable	True
 twoHundredDayAverage	106.82625
-twoHundredDayAverageChange	-3.5862503
-twoHundredDayAverageChangePercent	-0.03357087
+twoHundredDayAverageChange	-3.616249
+twoHundredDayAverageChangePercent	-0.03385169
 typeDisp	ETF
-volume	28899663
+volume	24443487
 yield	0.048499998
 ytdReturn	-1.95042

@@ -4,8 +4,8 @@ SandP52WeekChange	0.065808654
 address1	30 Ivan Allen Jr. Boulevard, NW
 allTimeHigh	100.84
 allTimeLow	3.35995
-ask	96.41
-askSize	1000
+ask	97.9
+askSize	300
 auditRisk	5
 averageAnalystRating	2.6 - Hold
 averageDailyVolume10Day	5897860
@@ -13,7 +13,7 @@ averageDailyVolume3Month	6969715
 averageVolume	6969715
 averageVolume10days	5897860
 beta	0.283
-bid	95.82
+bid	95.47
 bidSize	200
 boardRisk	4
 bookValue	36.122
@@ -25,12 +25,12 @@ corporateActions	[]
 country	United States
 cryptoTradeable	False
 currency	USD
-currentPrice	95.82
+currentPrice	95.52
 currentRatio	0.839
 customPriceAlertConfidence	HIGH
 dateShortInterest	1794528000
-dayHigh	97.01
-dayLow	95.59
+dayHigh	96.595
+dayLow	95.14
 debtToEquity	168.493
 discount_to_intrinsic_value	58.64
 displayName	Southern Company
@@ -46,9 +46,9 @@ earningsTimestampEnd	1803562200
 earningsTimestampStart	1803562200
 ebitda	14727000064
 ebitdaMargins	0.47202998
-enterpriseToEbitda	12.77
-enterpriseToRevenue	6.028
-enterpriseValue	188064497664
+enterpriseToEbitda	12.746
+enterpriseToRevenue	6.017
+enterpriseValue	187715207168
 epsCurrentYear	4.6708
 epsForward	4.93875
 epsTrailingTwelveMonths	4.38
@@ -61,28 +61,28 @@ exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
 fiftyDayAverage	90.9622
-fiftyDayAverageChange	4.8578033
-fiftyDayAverageChangePercent	0.05340464
+fiftyDayAverageChange	4.5578003
+fiftyDayAverageChangePercent	0.050106533
 fiftyTwoWeekChangePercent	11.991585
 fiftyTwoWeekHigh	99.58
-fiftyTwoWeekHighChange	-3.7600021
-fiftyTwoWeekHighChangePercent	-0.037758607
+fiftyTwoWeekHighChange	-4.060005
+fiftyTwoWeekHighChangePercent	-0.04077129
 fiftyTwoWeekLow	81.69
-fiftyTwoWeekLowChange	14.129997
-fiftyTwoWeekLowChangePercent	0.17297095
+fiftyTwoWeekLowChange	13.829994
+fiftyTwoWeekLowChangePercent	0.16929848
 fiftyTwoWeekRange	81.69 - 99.58
 financialCurrency	USD
 firstTradeDateMilliseconds	378657000000
 fiveYearAvgDividendYield	3.52
 floatShares	1161781153
 forwardEps	4.93875
-forwardPE	19.40167
+forwardPE	19.340927
 freeCashflow	-5089625088
 fullExchangeName	NYSE
 fullTimeEmployees	29502
-fulldayChange	-0.27000427
-fulldayChangePercent	-0.28081566
-fulldayPrice	95.82
+fulldayChange	2.0800018
+fulldayChangePercent	2.1707387
+fulldayPrice	97.9
 gmtOffSetMilliseconds	-18000000
 governanceEpochDate	1796083200
 graham_intrinsic_value	228.22
@@ -97,7 +97,7 @@ industryDisp	Utilities - Regulated Electric
 industryKey	utilities-regulated-electric
 irWebsite	http://investor.southerncompany.com/
 isCMEFuture	False
-isEarningsDateEstimate	False
+isEarningsDateEstimate	True
 language	en-US
 lastDividendDate	1794787200
 lastDividendValue	0.76
@@ -107,8 +107,8 @@ lastSplitFactor	10000:6109
 longBusinessSummary	The Southern Company, through its subsidiaries, engages in the sale of electricity. The company offers electric service to retail customers and wholesale customers; and energy-related products and services to natural gas choice markets. It also develops, constructs, acquires, owns, operates, and manages power generation assets, as well as battery energy storage projects; sells electricity at market-based rates in the wholesale market; and deploys microgrids for commercial, industrial, governmental, and utility customers. In addition, the company is involved in the distribution of natural gas in Illinois, Georgia, Virginia, and Tennessee; distributes energy and resilience solutions; and invests in telecommunications. The Southern Company was incorporated in 1945 and is headquartered in Atlanta, Georgia.
 longName	The Southern Company
 market	us_market
-marketCap	111559491584
-marketState	CLOSED
+marketCap	111210209280
+marketState	POST
 maxAge	86400
 messageBoardId	finmb_120623
 mostRecentQuarter	1790726400
@@ -116,39 +116,39 @@ netIncomeToCommon	4992999936
 nextFiscalYearEnd	1798675200
 nonDilutedMarketCap	108427629630
 numberOfAnalystOpinions	20
-open	96.78
+open	96.5
 operatingCashflow	10476999680
 operatingMargins	0.27376
 overallRisk	1
 payoutRatio	0.6849
 pegRatio	2.35
 phone	404 506 5000
-postMarketChange	0.05999756
-postMarketChangePercent	0.06261486
-postMarketPrice	95.88
-postMarketTime	1796420440
-previousClose	96.15
-priceEpsCurrentYear	20.514687
+postMarketChange	2.380005
+postMarketChangePercent	2.49163
+postMarketPrice	97.9
+postMarketTime	1796683802
+previousClose	95.82
+priceEpsCurrentYear	20.450457
 priceHint	2
-priceToBook	2.6526768
-priceToSalesTrailing12Months	3.5757394
+priceToBook	2.6443717
+priceToSalesTrailing12Months	3.564544
 profitMargins	0.16003999
 quickRatio	0.431
-quoteSourceName	Delayed Quote
+quoteSourceName	Nasdaq Real Time Price
 quoteType	EQUITY
 recommendationKey	hold
 recommendationMean	2.56522
 region	US
-regularMarketChange	-0.330002
-regularMarketChangePercent	-0.343216
-regularMarketDayHigh	97.01
-regularMarketDayLow	95.59
-regularMarketDayRange	95.59 - 97.01
-regularMarketOpen	96.78
-regularMarketPreviousClose	96.15
-regularMarketPrice	95.82
-regularMarketTime	1796418085
-regularMarketVolume	6024155
+regularMarketChange	-0.300003
+regularMarketChangePercent	-0.31309
+regularMarketDayHigh	96.595
+regularMarketDayLow	95.14
+regularMarketDayRange	95.14 - 96.595
+regularMarketOpen	96.5
+regularMarketPreviousClose	95.82
+regularMarketPrice	95.52
+regularMarketTime	1796677271
+regularMarketVolume	5828007
 returnOnAssets	0.03363
 returnOnEquity	0.11897001
 revenueGrowth	0.13
@@ -178,15 +178,15 @@ totalDebt	75494998016
 totalRevenue	31199000576
 tradeable	False
 trailingAnnualDividendRate	3.0
-trailingAnnualDividendYield	0.031201247
+trailingAnnualDividendYield	0.031308703
 trailingEps	4.38
-trailingPE	21.87671
+trailingPE	21.808218
 trailingPegRatio	None
 triggerable	True
 twoHundredDayAverage	92.9144
-twoHundredDayAverageChange	2.9056015
-twoHundredDayAverageChangePercent	0.03127181
+twoHundredDayAverageChange	2.6055984
+twoHundredDayAverageChangePercent	0.028043
 typeDisp	Equity
-volume	6024155
+volume	5828007
 website	https://www.southerncompany.com
 zip	30308

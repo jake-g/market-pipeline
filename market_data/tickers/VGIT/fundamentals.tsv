@@ -16,8 +16,8 @@ corporateActions	[]
 cryptoTradeable	False
 currency	USD
 customPriceAlertConfidence	HIGH
-dayHigh	57.305
-dayLow	57.16
+dayHigh	57.32
+dayLow	57.2224
 displayName	Intm-Term Trsy Idx Fd ETF
 dividendDate	1496793600
 dividendYield	3.99
@@ -28,24 +28,24 @@ exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
 fiftyDayAverage	57.1676
-fiftyDayAverageChange	0.082401276
-fiftyDayAverageChangePercent	0.0014413983
+fiftyDayAverageChange	0.12240219
+fiftyDayAverageChangePercent	0.0021411113
 fiftyTwoWeekChangePercent	-4.439992
 fiftyTwoWeekHigh	60.76
-fiftyTwoWeekHighChange	-3.5099983
-fiftyTwoWeekHighChangePercent	-0.057768244
+fiftyTwoWeekHighChange	-3.4699974
+fiftyTwoWeekHighChangePercent	-0.0571099
 fiftyTwoWeekLow	56.35
-fiftyTwoWeekLowChange	0.9000015
-fiftyTwoWeekLowChangePercent	0.015971633
+fiftyTwoWeekLowChange	0.94000244
+fiftyTwoWeekLowChangePercent	0.0166815
 fiftyTwoWeekRange	56.35 - 60.76
 firstTradeDateMilliseconds	1258986600000
 fiveYearAverageReturn	-0.00019379999
 fullExchangeName	NasdaqGM
-fulldayChange	0.22090149
-fulldayChangePercent	0.3874785
-fulldayPrice	57.25
+fulldayChange	0.72999954
+fulldayChangePercent	1.2751083
+fulldayPrice	57.98
 fundFamily	Vanguard
-fundInceptionDate	1280880000
+fundInceptionDate	1258588800
 gmtOffSetMilliseconds	-18000000
 hasPrePostMarketData	True
 isCMEFuture	False
@@ -54,37 +54,37 @@ legalType	Exchange Traded Fund
 longBusinessSummary	Under normal circumstances, the fund invests at least 80% of its net assets, plus the amount of any borrowings for investment purposes, in the bonds that make up the Bloomberg U.S. Treasury 3-10 Year Index. The fund invests by sampling the Target Index, meaning that it holds a range of securities that, in the aggregate, approximates the full Target Index in terms of key risk factors and other characteristics.
 longName	Vanguard Intermediate-Term Treasury Index Fund ETF Shares
 market	us_market
-marketState	CLOSED
+marketState	POST
 maxAge	86400
 messageBoardId	finmb_81834765
 navPrice	57.22
-netAssets	50774716000.0
+netAssets	50877567000.0
 netExpenseRatio	0.03
-open	57.17
-postMarketChange	-0.01910019
-postMarketChangePercent	-0.033362776
-postMarketPrice	57.2309
-postMarketTime	1796430632
-previousClose	57.01
+open	57.25
+postMarketChange	0.6899986
+postMarketChangePercent	1.2043962
+postMarketPrice	57.98
+postMarketTime	1796687967
+previousClose	57.25
 priceHint	2
 quoteSourceName	Nasdaq Real Time Price
 quoteType	ETF
 region	US
-regularMarketChange	0.24000168
-regularMarketChangePercent	0.42098173
-regularMarketDayHigh	57.305
-regularMarketDayLow	57.16
-regularMarketDayRange	57.16 - 57.305
-regularMarketOpen	57.17
-regularMarketPreviousClose	57.01
-regularMarketPrice	57.25
-regularMarketTime	1796418000
-regularMarketVolume	5326597
+regularMarketChange	0.040000916
+regularMarketChangePercent	0.0698706
+regularMarketDayHigh	57.32
+regularMarketDayLow	57.2224
+regularMarketDayRange	57.2224 - 57.32
+regularMarketOpen	57.25
+regularMarketPreviousClose	57.25
+regularMarketPrice	57.29
+regularMarketTime	1796677200
+regularMarketVolume	8711910
 shortName	Vanguard Intermediate-Term Trea
 sourceInterval	15
 symbol	VGIT
 threeYearAverageReturn	0.033020303
-totalAssets	50774716416
+totalAssets	50877566976
 tradeable	False
 trailingAnnualDividendRate	0.0
 trailingAnnualDividendYield	0.0
@@ -93,9 +93,9 @@ trailingThreeMonthNavReturns	-0.0015
 trailingThreeMonthReturns	-0.0015
 triggerable	True
 twoHundredDayAverage	58.44165
-twoHundredDayAverageChange	-1.1916504
-twoHundredDayAverageChangePercent	-0.02039043
+twoHundredDayAverageChange	-1.1516495
+twoHundredDayAverageChangePercent	-0.019705972
 typeDisp	ETF
-volume	5326597
+volume	8711910
 yield	0.0399
 ytdReturn	-0.6739

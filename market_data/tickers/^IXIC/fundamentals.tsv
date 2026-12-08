@@ -14,54 +14,54 @@ corporateActions	[]
 cryptoTradeable	False
 currency	USD
 customPriceAlertConfidence	HIGH
-dayHigh	24531.217
-dayLow	24063.133
+dayHigh	23971.643
+dayLow	23720.295
 esgPopulated	False
 exchange	NIM
 exchangeDataDelayedBy	0
 exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 fiftyDayAverage	25696.19
-fiftyDayAverageChange	-1509.4102
-fiftyDayAverageChangePercent	-0.058740623
+fiftyDayAverageChange	-1870.1543
+fiftyDayAverageChangePercent	-0.07277944
 fiftyTwoWeekChangePercent	2.7218342
 fiftyTwoWeekHigh	27722.75
-fiftyTwoWeekHighChange	-3535.9707
-fiftyTwoWeekHighChangePercent	-0.12754762
+fiftyTwoWeekHighChange	-3896.7148
+fiftyTwoWeekHighChangePercent	-0.14056018
 fiftyTwoWeekLow	20690.25
-fiftyTwoWeekLowChange	3496.5293
-fiftyTwoWeekLowChangePercent	0.16899405
+fiftyTwoWeekLowChange	3135.7852
+fiftyTwoWeekLowChangePercent	0.1515586
 fiftyTwoWeekRange	20690.25 - 27722.75
 firstTradeDateMilliseconds	34612200000
 fullExchangeName	Nasdaq GIDS
-fulldayChange	-586.2207
-fulldayChangePercent	-2.3663695
-fulldayPrice	24186.78
+fulldayChange	-360.74414
+fulldayChangePercent	-1.4914931
+fulldayPrice	23826.035
 gmtOffSetMilliseconds	-18000000
 hasPrePostMarketData	False
 isCMEFuture	False
 language	en-US
 longName	NASDAQ Composite
 market	us_market
-marketState	CLOSED
+marketState	POST
 maxAge	86400
 messageBoardId	finmb_INDEXIXIC
-open	24379.662
-previousClose	24773.0
+open	23920.156
+previousClose	24186.78
 priceHint	2
 quoteSourceName	Delayed Quote
 quoteType	INDEX
 region	US
-regularMarketChange	-586.2207
-regularMarketChangePercent	-2.3663695
-regularMarketDayHigh	24531.217
-regularMarketDayLow	24063.133
-regularMarketDayRange	24063.133 - 24531.217
-regularMarketOpen	24379.662
-regularMarketPreviousClose	24773.0
-regularMarketPrice	24186.78
-regularMarketTime	1796422559
-regularMarketVolume	7696230000
+regularMarketChange	-360.74414
+regularMarketChangePercent	-1.4914931
+regularMarketDayHigh	23971.643
+regularMarketDayLow	23720.295
+regularMarketDayRange	23720.295 - 23971.643
+regularMarketOpen	23920.156
+regularMarketPreviousClose	24186.78
+regularMarketPrice	23826.035
+regularMarketTime	1796681759
+regularMarketVolume	8221011000
 shortName	NASDAQ Composite
 sourceInterval	15
 symbol	^IXIC
@@ -69,7 +69,7 @@ tradeable	False
 trailingPegRatio	None
 triggerable	True
 twoHundredDayAverage	25221.81
-twoHundredDayAverageChange	-1035.0312
-twoHundredDayAverageChangePercent	-0.04103715
+twoHundredDayAverageChange	-1395.7754
+twoHundredDayAverageChangePercent	-0.055340014
 typeDisp	Index
-volume	7696230000
+volume	8221011000

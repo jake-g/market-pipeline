@@ -5,7 +5,7 @@ address1	620 8th Avenue
 address2	45th Floor
 allTimeHigh	300.68
 allTimeLow	27.55
-ask	190.28
+ask	190.68
 askSize	1
 auditRisk	7
 averageAnalystRating	1.4 - Strong Buy
@@ -14,7 +14,7 @@ averageDailyVolume3Month	4022752
 averageVolume	4022752
 averageVolume10days	5343180
 beta	1.587
-bid	172.65
+bid	171.24
 bidSize	1
 boardRisk	10
 bookValue	13.062
@@ -26,12 +26,12 @@ corporateActions	[]
 country	United States
 cryptoTradeable	False
 currency	USD
-currentPrice	186.54
+currentPrice	174.64
 currentRatio	3.508
 customPriceAlertConfidence	HIGH
 dateShortInterest	1794528000
-dayHigh	190.18
-dayLow	178.0
+dayHigh	185.0
+dayLow	173.99
 debtToEquity	27.72
 discount_to_intrinsic_value	-337.22
 displayName	Datadog
@@ -45,9 +45,9 @@ earningsTimestampEnd	1802352600
 earningsTimestampStart	1802352600
 ebitda	170272992
 ebitdaMargins	0.0398
-enterpriseToEbitda	372.476
-enterpriseToRevenue	14.825
-enterpriseValue	63422521344
+enterpriseToEbitda	347.243
+enterpriseToRevenue	13.82
+enterpriseValue	59126116352
 epsCurrentYear	2.74324
 epsForward	3.18868
 epsTrailingTwelveMonths	0.72
@@ -59,27 +59,27 @@ exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
 fiftyDayAverage	226.7067
-fiftyDayAverageChange	-40.166702
-fiftyDayAverageChangePercent	-0.17717475
+fiftyDayAverageChange	-52.066696
+fiftyDayAverageChangePercent	-0.22966546
 fiftyTwoWeekChangePercent	20.910036
 fiftyTwoWeekHigh	300.68
-fiftyTwoWeekHighChange	-114.14
-fiftyTwoWeekHighChangePercent	-0.37960625
+fiftyTwoWeekHighChange	-126.03999
+fiftyTwoWeekHighChangePercent	-0.41918316
 fiftyTwoWeekLow	98.01
-fiftyTwoWeekLowChange	88.52999
-fiftyTwoWeekLowChangePercent	0.9032751
+fiftyTwoWeekLowChange	76.63
+fiftyTwoWeekLowChangePercent	0.7818589
 fiftyTwoWeekRange	98.01 - 300.68
 financialCurrency	USD
 firstTradeDateMilliseconds	1568899800000
 floatShares	335444629
 forwardEps	3.18868
-forwardPE	58.500694
+forwardPE	54.768745
 freeCashflow	1066487872
 fullExchangeName	NasdaqGS
 fullTimeEmployees	8100
-fulldayChange	-6.1600037
-fulldayChangePercent	-3.2330885
-fulldayPrice	186.54
+fulldayChange	-11.539993
+fulldayChangePercent	-6.186337
+fulldayPrice	175.0
 gmtOffSetMilliseconds	-18000000
 governanceEpochDate	1796083200
 graham_intrinsic_value	39.08
@@ -99,8 +99,8 @@ lastFiscalYearEnd	1767139200
 longBusinessSummary	Datadog, Inc. operates an observability and security platform for cloud applications in the United States and internationally. The company's products comprise infrastructure and application performance monitoring, log management, observability pipelines, synthetics, real user monitoring, product analytics, continuous profiler, database monitoring, data observability, LLM observability, error tracking, network monitoring, incident response, workflow automation and App builder, event management, bits AI SRE, cloud cost management, cloud security, code security, cloud SIEM, threat management, sensitive data scanner, and CI visibility. Datadog, Inc. was incorporated in 2010 and is headquartered in New York, New York.
 longName	Datadog, Inc.
 market	us_market
-marketCap	67348877312
-marketState	CLOSED
+marketCap	63052472320
+marketState	POST
 maxAge	86400
 messageBoardId	finmb_134521275
 mostRecentQuarter	1790726400
@@ -108,22 +108,22 @@ netIncomeToCommon	262015008
 nextFiscalYearEnd	1798675200
 nonDilutedMarketCap	56817265306
 numberOfAnalystOpinions	48
-open	186.37
+open	184.0
 operatingCashflow	1267515008
 operatingMargins	0.02358
 overallRisk	10
 payoutRatio	0.0
 pegRatio	6.01
 phone	866 329 4466
-postMarketChange	-2.1699982
-postMarketChangePercent	-1.1632885
-postMarketPrice	184.37
-postMarketTime	1796432312
-previousClose	190.53
-priceEpsCurrentYear	67.99988
+postMarketChange	0.3600006
+postMarketChangePercent	0.20613869
+postMarketPrice	175.0
+postMarketTime	1796686496
+previousClose	186.54
+priceEpsCurrentYear	63.661945
 priceHint	2
-priceToBook	14.28112
-priceToSalesTrailing12Months	15.742473
+priceToBook	13.370081
+priceToSalesTrailing12Months	14.738209
 profitMargins	0.061240003
 quickRatio	3.393
 quoteSourceName	Nasdaq Real Time Price
@@ -131,16 +131,16 @@ quoteType	EQUITY
 recommendationKey	strong_buy
 recommendationMean	1.40816
 region	US
-regularMarketChange	-3.9900055
-regularMarketChangePercent	-2.0941613
-regularMarketDayHigh	190.18
-regularMarketDayLow	178.0
-regularMarketDayRange	178.0 - 190.18
-regularMarketOpen	186.37
-regularMarketPreviousClose	190.53
-regularMarketPrice	186.54
-regularMarketTime	1796418000
-regularMarketVolume	6065140
+regularMarketChange	-11.899994
+regularMarketChangePercent	-6.379326
+regularMarketDayHigh	185.0
+regularMarketDayLow	173.99
+regularMarketDayRange	173.99 - 185.0
+regularMarketOpen	184.0
+regularMarketPreviousClose	186.54
+regularMarketPrice	174.64
+regularMarketTime	1796677201
+regularMarketVolume	5266063
 returnOnAssets	0.00908
 returnOnEquity	0.06426
 revenueGrowth	0.352
@@ -172,13 +172,13 @@ tradeable	False
 trailingAnnualDividendRate	0.0
 trailingAnnualDividendYield	0.0
 trailingEps	0.72
-trailingPE	259.0833
+trailingPE	242.55554
 trailingPegRatio	None
 triggerable	True
 twoHundredDayAverage	204.90732
-twoHundredDayAverageChange	-18.367325
-twoHundredDayAverageChangePercent	-0.089637235
+twoHundredDayAverageChange	-30.267319
+twoHundredDayAverageChangePercent	-0.14771225
 typeDisp	Equity
-volume	6065140
+volume	5266063
 website	https://www.datadoghq.com
 zip	10018

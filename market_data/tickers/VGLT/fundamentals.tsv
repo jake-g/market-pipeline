@@ -16,8 +16,8 @@ corporateActions	[]
 cryptoTradeable	False
 currency	USD
 customPriceAlertConfidence	HIGH
-dayHigh	51.845
-dayLow	51.55
+dayHigh	51.815
+dayLow	51.585
 displayName	Long-Term Trsy Idx Fd ETF
 dividendDate	1496793600
 dividendYield	4.83
@@ -28,24 +28,24 @@ exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
 fiftyDayAverage	51.4346
-fiftyDayAverageChange	0.27539825
-fiftyDayAverageChangePercent	0.0053543383
+fiftyDayAverageChange	0.34539795
+fiftyDayAverageChangePercent	0.0067152837
 fiftyTwoWeekChangePercent	-7.7101526
 fiftyTwoWeekHigh	57.9
-fiftyTwoWeekHighChange	-6.1900024
-fiftyTwoWeekHighChangePercent	-0.1069085
+fiftyTwoWeekHighChange	-6.1200027
+fiftyTwoWeekHighChangePercent	-0.105699524
 fiftyTwoWeekLow	49.3
-fiftyTwoWeekLowChange	2.4099998
-fiftyTwoWeekLowChangePercent	0.04888438
+fiftyTwoWeekLowChange	2.4799995
+fiftyTwoWeekLowChangePercent	0.050304253
 fiftyTwoWeekRange	49.3 - 57.9
 firstTradeDateMilliseconds	1262615400000
 fiveYearAverageReturn	-0.0761837
 fullExchangeName	NasdaqGM
-fulldayChange	0.34009933
-fulldayChangePercent	0.66270334
-fulldayPrice	51.71
+fulldayChange	0.040000916
+fulldayChangePercent	0.07735625
+fulldayPrice	51.75
 fundFamily	Vanguard
-fundInceptionDate	1280448000
+fundInceptionDate	1258588800
 gmtOffSetMilliseconds	-18000000
 hasPrePostMarketData	True
 isCMEFuture	False
@@ -54,46 +54,46 @@ legalType	Exchange Traded Fund
 longBusinessSummary	The fund employs an indexing investment approach designed to track the performance of the Bloomberg U.S. Long Treasury Index. This index includes fixed income securities issued by the U.S. Treasury (not including inflation-protected bonds, floating rate securities and certain other security types), with maturities greater than 10 years. Under normal circumstances, at least 80% of the fund's assets will be invested in bonds included in the index.
 longName	Vanguard Long-Term Treasury Index Fund ETF Shares
 market	us_market
-marketState	CLOSED
+marketState	POST
 maxAge	86400
 messageBoardId	finmb_81834816
 navPrice	51.67
-netAssets	16539923500.0
+netAssets	16499388400.0
 netExpenseRatio	0.03
-open	51.55
-postMarketChange	-0.049900055
-postMarketChangePercent	-0.096499816
-postMarketPrice	51.6601
-postMarketTime	1796426392
-previousClose	51.32
+open	51.6307
+postMarketChange	-0.02999878
+postMarketChangePercent	-0.05793507
+postMarketPrice	51.75
+postMarketTime	1796682848
+previousClose	51.71
 priceHint	2
 quoteSourceName	Nasdaq Real Time Price
 quoteType	ETF
 region	US
-regularMarketChange	0.3899994
-regularMarketChangePercent	0.75993645
-regularMarketDayHigh	51.845
-regularMarketDayLow	51.55
-regularMarketDayRange	51.55 - 51.845
-regularMarketOpen	51.55
-regularMarketPreviousClose	51.32
-regularMarketPrice	51.71
-regularMarketTime	1796418000
-regularMarketVolume	3845393
+regularMarketChange	0.069999695
+regularMarketChangePercent	0.13536975
+regularMarketDayHigh	51.815
+regularMarketDayLow	51.585
+regularMarketDayRange	51.585 - 51.815
+regularMarketOpen	51.6307
+regularMarketPreviousClose	51.71
+regularMarketPrice	51.78
+regularMarketTime	1796677200
+regularMarketVolume	2912068
 shortName	Vanguard Long-Term Treasury ETF
 sourceInterval	15
 symbol	VGLT
 threeYearAverageReturn	0.0068526
-totalAssets	16539923456
+totalAssets	16499388416
 tradeable	False
 trailingPegRatio	None
-trailingThreeMonthNavReturns	-0.07104
-trailingThreeMonthReturns	-0.07104
+trailingThreeMonthNavReturns	-0.05193
+trailingThreeMonthReturns	-0.05193
 triggerable	True
 twoHundredDayAverage	53.6463
-twoHundredDayAverageChange	-1.9363022
-twoHundredDayAverageChangePercent	-0.03609386
+twoHundredDayAverageChange	-1.8663025
+twoHundredDayAverageChangePercent	-0.034789026
 typeDisp	ETF
-volume	3845393
+volume	2912068
 yield	0.048299998
-ytdReturn	-2.68174
+ytdReturn	-2.66313

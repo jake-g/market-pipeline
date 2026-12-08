@@ -26,12 +26,12 @@ corporateActions	[]
 country	United States
 cryptoTradeable	False
 currency	USD
-currentPrice	380.78
+currentPrice	368.77
 currentRatio	0.893
 customPriceAlertConfidence	HIGH
 dateShortInterest	1794528000
-dayHigh	390.9
-dayLow	379.35
+dayHigh	375.0
+dayLow	362.94
 debtToEquity	596.943
 displayName	Talen Energy
 dividendYield	0.0
@@ -44,9 +44,9 @@ earningsTimestampEnd	1803562200
 earningsTimestampStart	1803562200
 ebitda	674000000
 ebitdaMargins	0.15041
-enterpriseToEbitda	38.307
-enterpriseToRevenue	5.762
-enterpriseValue	25818951680
+enterpriseToEbitda	37.532
+enterpriseToRevenue	5.645
+enterpriseValue	25296453632
 epsCurrentYear	22.86
 epsForward	32.18
 epsTrailingTwelveMonths	-5.59
@@ -58,27 +58,27 @@ exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
 fiftyDayAverage	352.3053
-fiftyDayAverageChange	28.4747
-fiftyDayAverageChangePercent	0.080823936
+fiftyDayAverageChange	16.464691
+fiftyDayAverageChangePercent	0.046734158
 fiftyTwoWeekChangePercent	7.753694
 fiftyTwoWeekHigh	449.841
-fiftyTwoWeekHighChange	-69.061005
-fiftyTwoWeekHighChangePercent	-0.15352315
+fiftyTwoWeekHighChange	-81.071014
+fiftyTwoWeekHighChangePercent	-0.18022148
 fiftyTwoWeekLow	279.77
-fiftyTwoWeekLowChange	101.01001
-fiftyTwoWeekLowChangePercent	0.3610466
+fiftyTwoWeekLowChange	89.0
+fiftyTwoWeekLowChangePercent	0.31811845
 fiftyTwoWeekRange	279.77 - 449.841
 financialCurrency	USD
 firstTradeDateMilliseconds	1685712600000
 floatShares	33561738
 forwardEps	32.18
-forwardPE	11.832815
+forwardPE	11.459601
 freeCashflow	941625024
 fullExchangeName	NasdaqGS
 fullTimeEmployees	1880
-fulldayChange	-27.039978
-fulldayChangePercent	-6.7893586
-fulldayPrice	380.78
+fulldayChange	-12.01001
+fulldayChangePercent	-3.1540549
+fulldayPrice	368.77
 gmtOffSetMilliseconds	-18000000
 governanceEpochDate	1796083200
 grossMargins	0.42668998
@@ -92,14 +92,14 @@ industryDisp	Utilities - Independent Power Producers
 industryKey	utilities-independent-power-producers
 ipoExpectedDate	2024-07-10
 isCMEFuture	False
-isEarningsDateEstimate	False
+isEarningsDateEstimate	True
 language	en-US
 lastFiscalYearEnd	1767139200
 longBusinessSummary	Talen Energy Corporation, an independent power producer and infrastructure company, produces and sells electricity, capacity, and ancillary services into wholesale power markets in the United States. The company's plants generate power using a variety of fuels, such as nuclear, fossil, oil, natural gas, and coal power plants. It owns and operates approximately 13.1 GW of power infrastructure. Talen Energy Corporation was incorporated in 2014 and is headquartered in Houston, Texas.
 longName	Talen Energy Corporation
 market	us_market
-marketCap	16565952512
-marketState	CLOSED
+marketCap	16043453440
+marketState	POST
 maxAge	86400
 messageBoardId	finmb_276190901
 mostRecentQuarter	1790726400
@@ -107,21 +107,21 @@ netIncomeToCommon	-254000000
 nextFiscalYearEnd	1798675200
 nonDilutedMarketCap	15872042976
 numberOfAnalystOpinions	20
-open	388.43
+open	372.79
 operatingCashflow	770000000
 operatingMargins	0.03325
 overallRisk	2
 payoutRatio	0.0
 phone	888-211-6011
-postMarketChange	-9.549988
-postMarketChangePercent	-2.5080066
-postMarketPrice	371.23
-postMarketTime	1796429574
-previousClose	398.27
-priceEpsCurrentYear	16.657042
+postMarketChange	0.0
+postMarketChangePercent	0.0
+postMarketPrice	368.77
+postMarketTime	1796679428
+previousClose	380.78
+priceEpsCurrentYear	16.13167
 priceHint	2
-priceToBook	11.403331
-priceToSalesTrailing12Months	3.696932
+priceToBook	11.043663
+priceToSalesTrailing12Months	3.580329
 profitMargins	-0.05668
 quickRatio	0.498
 quoteSourceName	Nasdaq Real Time Price
@@ -129,16 +129,16 @@ quoteType	EQUITY
 recommendationKey	strong_buy
 recommendationMean	1.5
 region	US
-regularMarketChange	-17.48999
-regularMarketChangePercent	-4.391491
-regularMarketDayHigh	390.9
-regularMarketDayLow	379.35
-regularMarketDayRange	379.35 - 390.9
-regularMarketOpen	388.43
-regularMarketPreviousClose	398.27
-regularMarketPrice	380.78
-regularMarketTime	1796418001
-regularMarketVolume	858671
+regularMarketChange	-12.01001
+regularMarketChangePercent	-3.1540546
+regularMarketDayHigh	375.0
+regularMarketDayLow	362.94
+regularMarketDayRange	362.94 - 375.0
+regularMarketOpen	372.79
+regularMarketPreviousClose	380.78
+regularMarketPrice	368.77
+regularMarketTime	1796677200
+regularMarketVolume	1259824
 returnOnAssets	0.00879
 returnOnEquity	-0.16535999
 revenueGrowth	0.961
@@ -158,7 +158,7 @@ shortRatio	4.3
 sourceInterval	15
 state	TX
 symbol	TLN
-syntheticPEG	-0.3674787267080745
+syntheticPEG	-0.3558882298136645
 targetHighPrice	560.0
 targetLowPrice	307.0
 targetMeanPrice	452.65
@@ -174,9 +174,9 @@ trailingEps	-5.59
 trailingPegRatio	None
 triggerable	True
 twoHundredDayAverage	349.41348
-twoHundredDayAverageChange	31.366516
-twoHundredDayAverageChangePercent	0.08976905
+twoHundredDayAverageChange	19.356506
+twoHundredDayAverageChangePercent	0.055397138
 typeDisp	Equity
-volume	858671
+volume	1259824
 website	https://www.talenenergy.com
 zip	77019

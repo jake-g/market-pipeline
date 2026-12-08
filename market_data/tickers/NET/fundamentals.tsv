@@ -4,8 +4,8 @@ SandP52WeekChange	0.065808654
 address1	101 Townsend Street
 allTimeHigh	389.0
 allTimeLow	14.5
-ask	381.0
-askSize	80
+ask	362.8
+askSize	120
 auditRisk	1
 averageAnalystRating	1.9 - Buy
 averageDailyVolume10Day	4318510
@@ -13,8 +13,8 @@ averageDailyVolume3Month	3712344
 averageVolume	3712344
 averageVolume10days	4318510
 beta	1.295
-bid	378.08
-bidSize	160
+bid	358.0
+bidSize	40
 boardRisk	8
 bookValue	4.089
 city	San Francisco
@@ -25,12 +25,12 @@ corporateActions	[]
 country	United States
 cryptoTradeable	False
 currency	USD
-currentPrice	384.01
+currentPrice	362.3
 currentRatio	3.797
 customPriceAlertConfidence	HIGH
 dateShortInterest	1794528000
-dayHigh	385.08
-dayLow	362.8701
+dayHigh	378.325
+dayLow	360.415
 debtToEquity	321.372
 displayName	Cloudflare
 dividendYield	0.0
@@ -41,9 +41,9 @@ earningsTimestampEnd	1802206800
 earningsTimestampStart	1802206800
 ebitda	-6445000
 ebitdaMargins	-0.00236
-enterpriseToEbitda	-21288.592
-enterpriseToRevenue	50.206
-enterpriseValue	137204973568
+enterpriseToEbitda	-20081.348
+enterpriseToRevenue	47.359
+enterpriseValue	129424277504
 epsCurrentYear	1.35223
 epsForward	1.86906
 epsTrailingTwelveMonths	-0.67
@@ -54,27 +54,27 @@ exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
 fiftyDayAverage	316.3894
-fiftyDayAverageChange	67.620605
-fiftyDayAverageChangePercent	0.21372588
+fiftyDayAverageChange	45.910583
+fiftyDayAverageChangePercent	0.14510784
 fiftyTwoWeekChangePercent	86.5394
 fiftyTwoWeekHigh	389.0
-fiftyTwoWeekHighChange	-4.98999
-fiftyTwoWeekHighChangePercent	-0.012827738
+fiftyTwoWeekHighChange	-26.700012
+fiftyTwoWeekHighChangePercent	-0.068637565
 fiftyTwoWeekLow	158.83
-fiftyTwoWeekLowChange	225.18001
-fiftyTwoWeekLowChangePercent	1.4177423
+fiftyTwoWeekLowChange	203.46999
+fiftyTwoWeekLowChangePercent	1.2810551
 fiftyTwoWeekRange	158.83 - 389.0
 financialCurrency	USD
 firstTradeDateMilliseconds	1568381400000
 floatShares	322868415
 forwardEps	1.86906
-forwardPE	205.45622
+forwardPE	193.84074
 freeCashflow	801445504
 fullExchangeName	NYSE
 fullTimeEmployees	5156
-fulldayChange	4.428009
-fulldayChangePercent	1.1850687
-fulldayPrice	384.01
+fulldayChange	-25.374023
+fulldayChangePercent	-6.6076465
+fulldayPrice	358.636
 gmtOffSetMilliseconds	-18000000
 governanceEpochDate	1796083200
 grossMargins	0.71900004
@@ -93,8 +93,8 @@ lastFiscalYearEnd	1767139200
 longBusinessSummary	Cloudflare, Inc. operates as a cloud services provider that delivers a range of services to businesses worldwide. The company provides a cloud-based security solution to secure a range of combination of platforms, including public and private cloud, on-premises, software-as-a-service applications, and Internet of things (IoT) devices; and application security products comprising web application firewall, bot management, distributed denial of service mitigation, API security, SSL/TLS encryption, client-side security, and security center products. It also offers application performance solutions, such as content delivery, load balancing, DNS, smart shield, video stream delivery, web optimization, cloudfare waiting room, and cloudfare data localization suite; SASE platform that combines network services and Zero Trust and workplace security products that provides a cloud-based network and security-as-a-service; network services, including magic WAN, magic transit, magic firewall, cloudflare network interconnect, and spectrum. In addition, the company provides zero trust security services which include cloudflare zero trust network access, secure web gateway, and one client; and remote browser isolation, cloud access security broker, cloud email security, digital experience monitoring, and data loss prevention products. Further, it provides developer-based solutions comprising workers AI, vectorize, AI gateway, cloudflare workers, cloudflare pages, R2 object storage, workers KV, durable objects, D1, hyperdrive, queues, cloudfare stream, cloudfare images, and cloudflare realtime; and consumer offerings, such as 1.1.1.1 DNS and with WARPm and cloudfare registrar that offers secure registration and management of domain names. The company serves customers in technology, healthcare, financial services, consumer and retail, industrial, and non-profit industries, as well as government. The company was incorporated in 2009 and is headquartered in San Francisco, California.
 longName	Cloudflare, Inc.
 market	us_market
-marketCap	137626206208
-marketState	CLOSED
+marketCap	129845510144
+marketState	POST
 maxAge	86400
 messageBoardId	finmb_81851700
 mostRecentQuarter	1790726400
@@ -102,22 +102,22 @@ netIncomeToCommon	-239050000
 nextFiscalYearEnd	1798675200
 nonDilutedMarketCap	98543534433
 numberOfAnalystOpinions	32
-open	368.75
+open	376.0
 operatingCashflow	681670016
 operatingMargins	-0.07888
 overallRisk	10
 payoutRatio	0.0
 pegRatio	2.38
 phone	888 993 5273
-postMarketChange	-5.932007
-postMarketChangePercent	-1.5447532
-postMarketPrice	378.078
-postMarketTime	1796432213
-previousClose	373.65
-priceEpsCurrentYear	283.98276
+postMarketChange	-3.6640015
+postMarketChangePercent	-1.011317
+postMarketPrice	358.636
+postMarketTime	1796690572
+previousClose	384.01
+priceEpsCurrentYear	267.9278
 priceHint	2
-priceToBook	93.91293
-priceToSalesTrailing12Months	50.360214
+priceToBook	88.60356
+priceToSalesTrailing12Months	47.5131
 profitMargins	-0.087469995
 quickRatio	3.663
 quoteSourceName	Nasdaq Real Time Price
@@ -125,16 +125,16 @@ quoteType	EQUITY
 recommendationKey	buy
 recommendationMean	1.91429
 region	US
-regularMarketChange	10.36
-regularMarketChangePercent	2.77265
-regularMarketDayHigh	385.08
-regularMarketDayLow	362.8701
-regularMarketDayRange	362.8701 - 385.08
-regularMarketOpen	368.75
-regularMarketPreviousClose	373.65
-regularMarketPrice	384.01
-regularMarketTime	1796418088
-regularMarketVolume	6228956
+regularMarketChange	-21.71
+regularMarketChangePercent	-5.6535
+regularMarketDayHigh	378.325
+regularMarketDayLow	360.415
+regularMarketDayRange	360.415 - 378.325
+regularMarketOpen	376.0
+regularMarketPreviousClose	384.01
+regularMarketPrice	362.3
+regularMarketTime	1796677349
+regularMarketVolume	4311368
 returnOnAssets	-0.019989999
 returnOnEquity	-0.17003
 revenueGrowth	0.392
@@ -169,9 +169,9 @@ trailingEps	-0.67
 trailingPegRatio	None
 triggerable	True
 twoHundredDayAverage	262.43515
-twoHundredDayAverageChange	121.57486
-twoHundredDayAverageChangePercent	0.46325678
+twoHundredDayAverageChange	99.86484
+twoHundredDayAverageChangePercent	0.3805315
 typeDisp	Equity
-volume	6228956
+volume	4311368
 website	https://www.cloudflare.com
 zip	94107

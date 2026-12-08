@@ -5,8 +5,8 @@ address1	222 Berkeley Street
 address2	11th Floor
 allTimeHigh	303.72
 allTimeLow	0.6
-ask	189.83
-askSize	400
+ask	188.28
+askSize	100
 auditRisk	1
 averageAnalystRating	1.5 - Strong Buy
 averageDailyVolume10Day	2403680
@@ -14,8 +14,8 @@ averageDailyVolume3Month	2956249
 averageVolume	2956249
 averageVolume10days	2403680
 beta	0.835
-bid	186.0
-bidSize	100
+bid	188.13
+bidSize	200
 boardRisk	3
 bookValue	7.576
 city	Boston
@@ -26,12 +26,12 @@ corporateActions	[{'header': 'Dividend', 'message': 'AMT announced a cash divide
 country	United States
 cryptoTradeable	False
 currency	USD
-currentPrice	187.78
+currentPrice	188.84
 currentRatio	0.353
 customPriceAlertConfidence	HIGH
 dateShortInterest	1794528000
-dayHigh	187.97
-dayLow	184.86
+dayHigh	192.32
+dayLow	187.9059
 debtToEquity	463.814
 discount_to_intrinsic_value	-242.88
 displayName	American Tower
@@ -47,9 +47,9 @@ earningsTimestampEnd	1803389400
 earningsTimestampStart	1803389400
 ebitda	7076599808
 ebitdaMargins	0.64277
-enterpriseToEbitda	19.325
-enterpriseToRevenue	12.422
-enterpriseValue	136756822016
+enterpriseToEbitda	19.395
+enterpriseToRevenue	12.466
+enterpriseValue	137248407552
 epsCurrentYear	6.96018
 epsForward	6.97997
 epsTrailingTwelveMonths	7.1
@@ -63,28 +63,28 @@ exchangeTimezoneShortName	EST
 executiveTeam	[]
 fax	617 375 7575
 fiftyDayAverage	181.301
-fiftyDayAverageChange	6.479004
-fiftyDayAverageChangePercent	0.035736173
+fiftyDayAverageChange	7.5390015
+fiftyDayAverageChangePercent	0.041582793
 fiftyTwoWeekChangePercent	2.4999976
 fiftyTwoWeekHigh	202.5
-fiftyTwoWeekHighChange	-14.720001
-fiftyTwoWeekHighChangePercent	-0.072691366
+fiftyTwoWeekHighChange	-13.660004
+fiftyTwoWeekHighChangePercent	-0.06745681
 fiftyTwoWeekLow	160.06
-fiftyTwoWeekLowChange	27.720001
-fiftyTwoWeekLowChangePercent	0.17318507
+fiftyTwoWeekLowChange	28.779999
+fiftyTwoWeekLowChangePercent	0.17980757
 fiftyTwoWeekRange	160.06 - 202.5
 financialCurrency	USD
 firstTradeDateMilliseconds	888589800000
 fiveYearAvgDividendYield	3.02
 floatShares	462311975
 forwardEps	6.97997
-forwardPE	26.902695
+forwardPE	27.054558
 freeCashflow	3017250048
 fullExchangeName	NYSE
 fullTimeEmployees	4866
-fulldayChange	4.220001
-fulldayChangePercent	2.3214881
-fulldayPrice	187.78
+fulldayChange	1.0599976
+fulldayChangePercent	0.56448907
+fulldayPrice	188.84
 gmtOffSetMilliseconds	-18000000
 governanceEpochDate	1796083200
 graham_intrinsic_value	53.83
@@ -107,33 +107,33 @@ lastFiscalYearEnd	1767139200
 longBusinessSummary	American Tower Corporation one of the largest global REITs, is a leading independent owner, operator and developer of multitenant communications real estate with a portfolio of over 147,000 communications sites and a highly interconnected footprint of U.S. data center facilities. American Tower Corporation was incorporated in 1995 in Delaware and is based in Massachusetts, Boston.
 longName	American Tower Corporation
 market	us_market
-marketCap	87085522944
-marketState	CLOSED
+marketCap	87577108480
+marketState	POST
 maxAge	86400
 messageBoardId	finmb_24766
 mostRecentQuarter	1790726400
-nameChangeDate	2026-12-05
+nameChangeDate	2026-12-07
 netIncomeToCommon	3313499904
 nextFiscalYearEnd	1798675200
 nonDilutedMarketCap	85429884466
 numberOfAnalystOpinions	24
-open	184.86
+open	191.19
 operatingCashflow	5707700224
 operatingMargins	0.45494
 overallRisk	1
 payoutRatio	0.9958
 pegRatio	4.89
 phone	617 375 7500
-postMarketChange	-1.7799988
-postMarketChangePercent	-0.9479171
-postMarketPrice	186.0
-postMarketTime	1796424411
+postMarketChange	0.0
+postMarketChangePercent	0.0
+postMarketPrice	188.84
+postMarketTime	1796682320
 prevName	American Tower Corporation (REIT)
-previousClose	181.78
-priceEpsCurrentYear	26.979187
+previousClose	187.78
+priceEpsCurrentYear	27.131483
 priceHint	2
-priceToBook	24.786165
-priceToSalesTrailing12Months	7.910034
+priceToBook	24.92608
+priceToSalesTrailing12Months	7.954685
 profitMargins	0.30097
 quickRatio	0.306
 quoteSourceName	Delayed Quote
@@ -141,16 +141,16 @@ quoteType	EQUITY
 recommendationKey	strong_buy
 recommendationMean	1.5
 region	US
-regularMarketChange	6.0
-regularMarketChangePercent	3.30069
-regularMarketDayHigh	187.97
-regularMarketDayLow	184.86
-regularMarketDayRange	184.86 - 187.97
-regularMarketOpen	184.86
-regularMarketPreviousClose	181.78
-regularMarketPrice	187.78
-regularMarketTime	1796418002
-regularMarketVolume	2362701
+regularMarketChange	1.06
+regularMarketChangePercent	0.564489
+regularMarketDayHigh	192.32
+regularMarketDayLow	187.9059
+regularMarketDayRange	187.9059 - 192.32
+regularMarketOpen	191.19
+regularMarketPreviousClose	187.78
+regularMarketPrice	188.84
+regularMarketTime	1796677203
+regularMarketVolume	2104963
 returnOnAssets	0.04935
 returnOnEquity	0.32959998
 revenueGrowth	0.025
@@ -180,15 +180,15 @@ totalDebt	45294198784
 totalRevenue	11009500160
 tradeable	False
 trailingAnnualDividendRate	7.07
-trailingAnnualDividendYield	0.038893167
+trailingAnnualDividendYield	0.037650444
 trailingEps	7.1
-trailingPE	26.447887
+trailingPE	26.597183
 trailingPegRatio	None
 triggerable	True
 twoHundredDayAverage	178.2192
-twoHundredDayAverageChange	9.560806
-twoHundredDayAverageChangePercent	0.053646334
+twoHundredDayAverageChange	10.620804
+twoHundredDayAverageChangePercent	0.059594054
 typeDisp	Equity
-volume	2362701
+volume	2104963
 website	https://www.americantower.com
 zip	02116

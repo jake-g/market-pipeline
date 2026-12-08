@@ -5,7 +5,7 @@ address1	1 North Waukegan Road
 allTimeHigh	302.98
 allTimeLow	33.33
 ask	289.8
-askSize	280
+askSize	520
 auditRisk	6
 averageAnalystRating	1.7 - Buy
 averageDailyVolume10Day	6480930
@@ -13,8 +13,8 @@ averageDailyVolume3Month	5189149
 averageVolume	5189149
 averageVolume10days	6480930
 beta	0.199
-bid	288.0
-bidSize	80
+bid	289.37
+bidSize	160
 boardRisk	5
 bookValue	-2.593
 city	North Chicago
@@ -25,12 +25,12 @@ corporateActions	[]
 country	United States
 cryptoTradeable	False
 currency	USD
-currentPrice	289.55
+currentPrice	289.37
 currentRatio	0.87
 customPriceAlertConfidence	HIGH
 dateShortInterest	1794528000
-dayHigh	290.29
-dayLow	285.415
+dayHigh	291.93
+dayLow	288.57
 discount_to_intrinsic_value	4.01
 displayName	AbbVie
 dividendDate	1802736000
@@ -45,9 +45,9 @@ earningsTimestampEnd	1801661400
 earningsTimestampStart	1801661400
 ebitda	31850999808
 ebitdaMargins	0.48249
-enterpriseToEbitda	18.285
-enterpriseToRevenue	8.822
-enterpriseValue	582401327104
+enterpriseToEbitda	18.275
+enterpriseToRevenue	8.818
+enterpriseValue	582083149824
 epsCurrentYear	13.98424
 epsForward	16.22362
 epsTrailingTwelveMonths	5.82
@@ -60,28 +60,28 @@ exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
 fiftyDayAverage	283.7456
-fiftyDayAverageChange	5.8043823
-fiftyDayAverageChangePercent	0.02045629
+fiftyDayAverageChange	5.6243896
+fiftyDayAverageChangePercent	0.019821944
 fiftyTwoWeekChangePercent	29.773212
 fiftyTwoWeekHigh	302.98
-fiftyTwoWeekHighChange	-13.430023
-fiftyTwoWeekHighChangePercent	-0.044326432
+fiftyTwoWeekHighChange	-13.610016
+fiftyTwoWeekHighChangePercent	-0.044920508
 fiftyTwoWeekLow	190.75
-fiftyTwoWeekLowChange	98.79999
-fiftyTwoWeekLowChangePercent	0.51795536
+fiftyTwoWeekLowChange	98.619995
+fiftyTwoWeekLowChangePercent	0.51701176
 fiftyTwoWeekRange	190.75 - 302.98
 financialCurrency	USD
 firstTradeDateMilliseconds	1357137000000
 fiveYearAvgDividendYield	3.37
 floatShares	1764522977
 forwardEps	16.22362
-forwardPE	17.847435
+forwardPE	17.83634
 freeCashflow	17693124608
 fullExchangeName	NYSE
 fullTimeEmployees	57000
-fulldayChange	2.399994
-fulldayChangePercent	0.840334
-fulldayPrice	289.55
+fulldayChange	0.15002441
+fulldayChangePercent	0.051812958
+fulldayPrice	289.7
 gmtOffSetMilliseconds	-18000000
 governanceEpochDate	1796083200
 graham_intrinsic_value	303.25
@@ -95,7 +95,7 @@ industry	Drug Manufacturers - General
 industryDisp	Drug Manufacturers - General
 industryKey	drug-manufacturers-general
 isCMEFuture	False
-isEarningsDateEstimate	False
+isEarningsDateEstimate	True
 language	en-US
 lastDividendDate	1792022400
 lastDividendValue	1.73
@@ -103,8 +103,8 @@ lastFiscalYearEnd	1767139200
 longBusinessSummary	AbbVie Inc., a research-based biopharmaceutical company, engages in the research and development, manufacturing, commercializing, and sale of medicines and therapies worldwide. The company offers Skyrizi to treat autoimmune diseases; Rinvoq to treat inflammatory diseases; Imbruvica for the treatment of adult patients with blood cancers; Venclexta to treat blood cancers; Elahere to treat various cancer; and Epkinly to treat lymphoma; and Emrelis for the treatment of lung cancer. It also provides facial injectables, plastics and regenerative medicine, body contouring, and skincare products; botox Cosmetic for the treatment of glabellar lines, crow's feet, forehead lines, and platysma bands; Juvederm Collection to treat volume loss in the temples, undereye, cheeks, chin, lips and lower face; Vraylar to treat schizophrenia, bipolar disorder, and depressive disorder; Duodopa to treat Parkinson's disease; Ubrelvy to treat migraine; Qulipta for episodic and chronic migraine; and Vyalev for the treatment of motor fluctuations, as well as Botox Therapeutic to treat chronic migraine, overactive bladder, spasticity, cervical dystonia, and other conditions. In addition, the company offers Ozurdex for visual impairment; Lumigan/Ganfort and Alphagan/Combigan for the reduction of elevated intraocular pressure in patients with open angle glaucoma or ocular hypertension; and other eye care products, including Refresh/Optive, Xen, Durysta, and Restasis. Further, it provides Mavyret to treat chronic hepatitis C virus genotype 1-6 infection; Creon, a pancreatic enzyme therapy; and Linzess/Constella to treat irritable bowel syndrome with constipation and chronic idiopathic constipation. The company was incorporated in 2012 and is headquartered in North Chicago, Illinois.
 longName	AbbVie Inc.
 market	us_market
-marketCap	511813255168
-marketState	CLOSED
+marketCap	511495110656
+marketState	POST
 maxAge	86400
 messageBoardId	finmb_141885706
 mostRecentQuarter	1790726400
@@ -112,39 +112,39 @@ netIncomeToCommon	10302999552
 nextFiscalYearEnd	1798675200
 nonDilutedMarketCap	505891786777
 numberOfAnalystOpinions	27
-open	289.06
+open	291.01
 operatingCashflow	20088999936
 operatingMargins	0.36635
 overallRisk	7
 payoutRatio	1.1735
 pegRatio	6.96
 phone	847 932 7900
-postMarketChange	-1.5499878
-postMarketChangePercent	-0.5353092
-postMarketPrice	288.0
-postMarketTime	1796431974
-previousClose	285.6
-priceEpsCurrentYear	20.705452
+postMarketChange	0.3300171
+postMarketChangePercent	0.11404675
+postMarketPrice	289.7
+postMarketTime	1796687726
+previousClose	289.55
+priceEpsCurrentYear	20.69258
 priceHint	2
-priceToBook	-111.66602
-priceToSalesTrailing12Months	7.753102
+priceToBook	-111.5966
+priceToSalesTrailing12Months	7.7482824
 profitMargins	0.15666
 quickRatio	0.563
-quoteSourceName	Nasdaq Real Time Price
+quoteSourceName	Delayed Quote
 quoteType	EQUITY
 recommendationKey	buy
 recommendationMean	1.7
 region	US
-regularMarketChange	3.94998
-regularMarketChangePercent	1.38305
-regularMarketDayHigh	290.29
-regularMarketDayLow	285.415
-regularMarketDayRange	285.415 - 290.29
-regularMarketOpen	289.06
-regularMarketPreviousClose	285.6
-regularMarketPrice	289.55
-regularMarketTime	1796418165
-regularMarketVolume	5814764
+regularMarketChange	-0.179993
+regularMarketChangePercent	-0.0621629
+regularMarketDayHigh	291.93
+regularMarketDayLow	288.57
+regularMarketDayRange	288.57 - 291.93
+regularMarketOpen	291.01
+regularMarketPreviousClose	289.55
+regularMarketPrice	289.37
+regularMarketTime	1796677356
+regularMarketVolume	4768352
 returnOnAssets	0.10736
 returnOnEquity	62.25
 revenueGrowth	0.103
@@ -174,15 +174,15 @@ totalDebt	81317003264
 totalRevenue	66013999104
 tradeable	False
 trailingAnnualDividendRate	6.92
-trailingAnnualDividendYield	0.024229692
+trailingAnnualDividendYield	0.023899155
 trailingEps	5.82
-trailingPE	49.750854
+trailingPE	49.71993
 trailingPegRatio	None
 triggerable	True
 twoHundredDayAverage	245.3381
-twoHundredDayAverageChange	44.211884
-twoHundredDayAverageChangePercent	0.18020798
+twoHundredDayAverageChange	44.03189
+twoHundredDayAverageChangePercent	0.17947432
 typeDisp	Equity
-volume	5814764
+volume	4768352
 website	https://www.abbvie.com
 zip	60064-6400

@@ -1,14 +1,14 @@
 Metric	Value
 allTimeHigh	174.79
 allTimeLow	13.923333
-ask	164.41
-askSize	100
+ask	161.64
+askSize	200
 averageDailyVolume10Day	8729500
 averageDailyVolume3Month	9247068
 averageVolume	9247068
 averageVolume10days	8729500
 beta3Year	0.87
-bid	163.5
+bid	161.0
 bidSize	100
 category	Health
 companyOfficers	[]
@@ -16,8 +16,8 @@ corporateActions	[]
 cryptoTradeable	False
 currency	USD
 customPriceAlertConfidence	HIGH
-dayHigh	166.62
-dayLow	164.01
+dayHigh	163.03
+dayLow	159.9
 displayName	S&P Biotech ETF
 dividendYield	0.34
 esgPopulated	False
@@ -27,22 +27,22 @@ exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
 fiftyDayAverage	153.1304
-fiftyDayAverageChange	11.359604
-fiftyDayAverageChangePercent	0.074182555
+fiftyDayAverageChange	8.4696045
+fiftyDayAverageChangePercent	0.05530975
 fiftyTwoWeekChangePercent	33.017956
 fiftyTwoWeekHigh	169.89
-fiftyTwoWeekHighChange	-5.399994
-fiftyTwoWeekHighChangePercent	-0.03178524
+fiftyTwoWeekHighChange	-8.289993
+fiftyTwoWeekHighChangePercent	-0.04879624
 fiftyTwoWeekLow	118.19
-fiftyTwoWeekLowChange	46.300003
-fiftyTwoWeekLowChangePercent	0.39174214
+fiftyTwoWeekLowChange	43.410004
+fiftyTwoWeekLowChangePercent	0.36729
 fiftyTwoWeekRange	118.19 - 169.89
 firstTradeDateMilliseconds	1139236200000
 fiveYearAverageReturn	0.0860734
 fullExchangeName	NYSEArca
-fulldayChange	-0.8699951
-fulldayChangePercent	-0.5284869
-fulldayPrice	164.49
+fulldayChange	-3.5400085
+fulldayChangePercent	-2.1521115
+fulldayPrice	160.95
 fundFamily	State Street Investment Management
 fundInceptionDate	1138665600
 gmtOffSetMilliseconds	-18000000
@@ -53,32 +53,32 @@ legalType	Exchange Traded Fund
 longBusinessSummary	In seeking to track the performance of the S&P Biotechnology Select Industry Index (the "index"), the fund employs a sampling strategy. Under normal market conditions, it will invest at least 80% of its net assets (plus the amount of borrowings for investment purposes) in the securities comprising the index it seeks to track.
 longName	State Street SPDR S&P Biotech ETF
 market	us_market
-marketState	CLOSED
+marketState	POST
 maxAge	86400
 messageBoardId	finmb_26755274
 navPrice	164.48763
 netAssets	10864179200.0
 netExpenseRatio	0.35
-open	164.85
-postMarketChange	-0.7400055
-postMarketChangePercent	-0.4498787
-postMarketPrice	163.75
-postMarketTime	1796429984
-previousClose	164.62
+open	162.735
+postMarketChange	-0.65000916
+postMarketChangePercent	-0.40223336
+postMarketPrice	160.95
+postMarketTime	1796689050
+previousClose	164.49
 priceHint	2
 quoteSourceName	Delayed Quote
 quoteType	ETF
 region	US
-regularMarketChange	-0.12999
-regularMarketChangePercent	-0.0789635
-regularMarketDayHigh	166.62
-regularMarketDayLow	164.01
-regularMarketDayRange	164.01 - 166.62
-regularMarketOpen	164.85
-regularMarketPreviousClose	164.62
-regularMarketPrice	164.49
-regularMarketTime	1796418000
-regularMarketVolume	7861106
+regularMarketChange	-2.89
+regularMarketChangePercent	-1.75695
+regularMarketDayHigh	163.03
+regularMarketDayLow	159.9
+regularMarketDayRange	159.9 - 163.03
+regularMarketOpen	162.735
+regularMarketPreviousClose	164.49
+regularMarketPrice	161.6
+regularMarketTime	1796677200
+regularMarketVolume	6986098
 shortName	State Street SPDR S&P Biotech E
 sourceInterval	15
 symbol	XBI
@@ -90,9 +90,9 @@ trailingThreeMonthNavReturns	-1.40023
 trailingThreeMonthReturns	-1.40023
 triggerable	True
 twoHundredDayAverage	144.9878
-twoHundredDayAverageChange	19.502213
-twoHundredDayAverageChangePercent	0.13450934
+twoHundredDayAverageChange	16.612213
+twoHundredDayAverageChangePercent	0.11457663
 typeDisp	ETF
-volume	7861106
+volume	6986098
 yield	0.0034
 ytdReturn	31.5442

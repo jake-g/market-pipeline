@@ -5,7 +5,7 @@ address1	40 Agiou Konstantinou Street
 address2	Athens
 allTimeHigh	1133.0409
 allTimeLow	1.55
-ask	35.64
+ask	35.96
 askSize	2
 averageAnalystRating	1.2 - Strong Buy
 averageDailyVolume10Day	1704610
@@ -13,7 +13,7 @@ averageDailyVolume3Month	1641660
 averageVolume	1641660
 averageVolume10days	1704610
 beta	0.864
-bid	20.32
+bid	20.29
 bidSize	2
 bookValue	23.075
 city	Marousi
@@ -23,12 +23,12 @@ corporateActions	[]
 country	Greece
 cryptoTradeable	False
 currency	USD
-currentPrice	28.21
+currentPrice	28.24
 currentRatio	2.306
 customPriceAlertConfidence	HIGH
 dateShortInterest	1794528000
-dayHigh	28.24
-dayLow	27.699
+dayHigh	28.49
+dayLow	27.99
 debtToEquity	39.917
 discount_to_intrinsic_value	85.81
 displayName	Star Bulk Carriers
@@ -44,9 +44,9 @@ earningsTimestampEnd	1803502800
 earningsTimestampStart	1803502800
 ebitda	609774016
 ebitdaMargins	0.46688
-enterpriseToEbitda	6.115
-enterpriseToRevenue	2.855
-enterpriseValue	3728650752
+enterpriseToEbitda	6.121
+enterpriseToRevenue	2.858
+enterpriseValue	3732132864
 epsCurrentYear	4.46417
 epsForward	3.85708
 epsTrailingTwelveMonths	3.66
@@ -59,28 +59,28 @@ exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
 fiftyDayAverage	28.2766
-fiftyDayAverageChange	-0.0666008
-fiftyDayAverageChangePercent	-0.0023553327
+fiftyDayAverageChange	-0.036600113
+fiftyDayAverageChangePercent	-0.0012943605
 fiftyTwoWeekChangePercent	40.768467
 fiftyTwoWeekHigh	32.88
-fiftyTwoWeekHighChange	-4.670002
-fiftyTwoWeekHighChangePercent	-0.14203168
+fiftyTwoWeekHighChange	-4.6400013
+fiftyTwoWeekHighChangePercent	-0.14111926
 fiftyTwoWeekLow	17.86
-fiftyTwoWeekLowChange	10.349998
-fiftyTwoWeekLowChangePercent	0.5795072
+fiftyTwoWeekLowChange	10.379999
+fiftyTwoWeekLowChangePercent	0.58118695
 fiftyTwoWeekRange	17.86 - 32.88
 financialCurrency	USD
 firstTradeDateMilliseconds	1196692200000
 fiveYearAvgDividendYield	6.55
 floatShares	83829076
 forwardEps	3.85708
-forwardPE	7.3138227
+forwardPE	7.321601
 freeCashflow	172989120
 fullExchangeName	NasdaqGS
 fullTimeEmployees	294
-fulldayChange	0.5400009
-fulldayChangePercent	1.9529871
-fulldayPrice	28.21
+fulldayChange	0.0938015
+fulldayChangePercent	0.3325115
+fulldayPrice	28.3038
 gmtOffSetMilliseconds	-18000000
 graham_intrinsic_value	195.92
 grossMargins	0.51749
@@ -104,8 +104,8 @@ lastSplitFactor	1:5
 longBusinessSummary	Star Bulk Carriers Corp. provides international seaborne transportation services for dry bulk commodities. The company transports major bulk cargoes, including iron ore, minerals, and grain, as well as minor bulks such as bauxite, fertilizers, and steel products. The company owns a fleet of dry bulk vessels consisting of Newcastlemax, Capesize, Post Panamax, Kamsarmax, Ultramax, and Supramax vessels. Star Bulk Carriers Corp. was incorporated in 2006 and is based in Marousi, Greece.
 longName	Star Bulk Carriers Corp.
 market	us_market
-marketCap	3274373632
-marketState	CLOSED
+marketCap	3277855744
+marketState	POST
 maxAge	86400
 messageBoardId	finmb_266636382
 mostRecentQuarter	1790726400
@@ -113,21 +113,21 @@ netIncomeToCommon	410515008
 nextFiscalYearEnd	1798675200
 nonDilutedMarketCap	3132766708
 numberOfAnalystOpinions	5
-open	27.73
+open	28.21
 operatingCashflow	524348992
 operatingMargins	0.34372002
 payoutRatio	0.5137
 pegRatio	2.01
 phone	30 210 61 78 400
-postMarketChange	-0.01999855
-postMarketChangePercent	-0.07089171
-postMarketPrice	28.19
-postMarketTime	1796424045
-previousClose	27.65
-priceEpsCurrentYear	6.319204
+postMarketChange	0.06380081
+postMarketChangePercent	0.22592355
+postMarketPrice	28.3038
+postMarketTime	1796683409
+previousClose	28.21
+priceEpsCurrentYear	6.325924
 priceHint	2
-priceToBook	1.2225351
-priceToSalesTrailing12Months	2.5070505
+priceToBook	1.2238352
+priceToSalesTrailing12Months	2.5097167
 profitMargins	0.31430998
 quickRatio	1.957
 quoteSourceName	Nasdaq Real Time Price
@@ -135,16 +135,16 @@ quoteType	EQUITY
 recommendationKey	strong_buy
 recommendationMean	1.2
 region	US
-regularMarketChange	0.55999947
-regularMarketChangePercent	2.0253146
-regularMarketDayHigh	28.24
-regularMarketDayLow	27.699
-regularMarketDayRange	27.699 - 28.24
-regularMarketOpen	27.73
-regularMarketPreviousClose	27.65
-regularMarketPrice	28.21
-regularMarketTime	1796418001
-regularMarketVolume	1258390
+regularMarketChange	0.030000687
+regularMarketChangePercent	0.1063477
+regularMarketDayHigh	28.49
+regularMarketDayLow	27.99
+regularMarketDayRange	27.99 - 28.49
+regularMarketOpen	28.21
+regularMarketPreviousClose	28.21
+regularMarketPrice	28.24
+regularMarketTime	1796677200
+regularMarketVolume	1258589
 returnOnAssets	0.073
 returnOnEquity	0.16118
 revenueGrowth	0.391
@@ -172,15 +172,15 @@ totalDebt	1069115008
 totalRevenue	1306066048
 tradeable	False
 trailingAnnualDividendRate	2.77
-trailingAnnualDividendYield	0.100180835
+trailingAnnualDividendYield	0.09819213
 trailingEps	3.66
-trailingPE	7.7076497
+trailingPE	7.7158465
 trailingPegRatio	None
 triggerable	True
 twoHundredDayAverage	27.0913
-twoHundredDayAverageChange	1.1187
-twoHundredDayAverageChangePercent	0.041293703
+twoHundredDayAverageChange	1.1487007
+twoHundredDayAverageChangePercent	0.042401094
 typeDisp	Equity
-volume	1258390
+volume	1258589
 website	https://www.starbulk.com
 zip	15124

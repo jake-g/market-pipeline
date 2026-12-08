@@ -25,12 +25,12 @@ corporateActions	[]
 country	United States
 cryptoTradeable	False
 currency	USD
-currentPrice	201.43
+currentPrice	186.61
 currentRatio	8.027
 customPriceAlertConfidence	HIGH
 dateShortInterest	1794528000
-dayHigh	207.48
-dayLow	194.0
+dayHigh	191.7
+dayLow	178.7
 debtToEquity	2.25
 discount_to_intrinsic_value	-66.32
 displayName	Astera Labs
@@ -44,9 +44,9 @@ earningsTimestampEnd	1802206800
 earningsTimestampStart	1802206800
 ebitda	412622016
 ebitdaMargins	0.26514
-enterpriseToEbitda	82.092
-enterpriseToRevenue	21.766
-enterpriseValue	33873102848
+enterpriseToEbitda	75.815
+enterpriseToRevenue	20.102
+enterpriseValue	31282833408
 epsCurrentYear	4.381
 epsForward	7.23736
 epsTrailingTwelveMonths	2.53
@@ -58,27 +58,27 @@ exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
 fiftyDayAverage	266.846
-fiftyDayAverageChange	-65.416016
-fiftyDayAverageChangePercent	-0.24514519
+fiftyDayAverageChange	-80.23601
+fiftyDayAverageChangePercent	-0.3006828
 fiftyTwoWeekChangePercent	14.618182
 fiftyTwoWeekHigh	499.476
-fiftyTwoWeekHighChange	-298.04602
-fiftyTwoWeekHighChangePercent	-0.59671736
+fiftyTwoWeekHighChange	-312.86603
+fiftyTwoWeekHighChangePercent	-0.6263885
 fiftyTwoWeekLow	97.89
-fiftyTwoWeekLowChange	103.53999
-fiftyTwoWeekLowChangePercent	1.0577178
+fiftyTwoWeekLowChange	88.72
+fiftyTwoWeekLowChangePercent	0.90632343
 fiftyTwoWeekRange	97.89 - 499.476
 financialCurrency	USD
 firstTradeDateMilliseconds	1710941400000
 floatShares	157531084
 forwardEps	7.23736
-forwardPE	27.83197
+forwardPE	25.784264
 freeCashflow	131361376
 fullExchangeName	NasdaqGS
 fullTimeEmployees	756
-fulldayChange	-21.990005
-fulldayChangePercent	-10.110347
-fulldayPrice	201.43
+fulldayChange	-13.929993
+fulldayChangePercent	-6.91555
+fulldayPrice	187.5
 gmtOffSetMilliseconds	-18000000
 governanceEpochDate	1796083200
 graham_intrinsic_value	131.83
@@ -93,14 +93,14 @@ industryDisp	Semiconductors
 industryKey	semiconductors
 ipoExpectedDate	2024-03-20
 isCMEFuture	False
-isEarningsDateEstimate	False
+isEarningsDateEstimate	True
 language	en-US
 lastFiscalYearEnd	1767139200
 longBusinessSummary	Astera Labs, Inc. designs, manufactures, and sells semiconductor-based connectivity solutions for cloud and AI infrastructure in Taiwan and the United States. It offers an intelligent connectivity platform, comprised of semiconductor-based, high-speed, mixed-signal connectivity products that integrate a matrix of microcontrollers and sensors, and COSMOS. The company provides COSMOS software suite, a connectivity system management and optimization software that enables management and optimization of resources for large fleets at cloud-scale via link, fleet, and RAS management capabilities. In addition, it offers PCIe/CXL smart DSP retimers and cable modules; ethernet smart cable modules for cloud and AI infrastructure; CXL memory connectivity controllers; and smart fabric switches. The company serves hyperscalers and system original equipment manufacturers. Astera Labs, Inc. was incorporated in 2017 and is based in San Jose, California.
 longName	Astera Labs, Inc.
 market	us_market
-marketCap	35206352896
-marketState	CLOSED
+marketCap	32616083456
+marketState	POST
 maxAge	86400
 messageBoardId	finmb_558258765
 mostRecentQuarter	1790726400
@@ -108,22 +108,22 @@ netIncomeToCommon	461324000
 nextFiscalYearEnd	1798675200
 nonDilutedMarketCap	31521947226
 numberOfAnalystOpinions	21
-open	201.3
+open	190.64
 operatingCashflow	436742016
 operatingMargins	0.25516
 overallRisk	7
 payoutRatio	0.0
 pegRatio	0.8
 phone	408 766 3806
-postMarketChange	-5.919998
-postMarketChangePercent	-2.9389853
-postMarketPrice	195.51
-postMarketTime	1796432350
-previousClose	217.5
-priceEpsCurrentYear	45.978085
+postMarketChange	0.8899994
+postMarketChangePercent	0.47693017
+postMarketPrice	187.5
+postMarketTime	1796690482
+previousClose	201.43
+priceEpsCurrentYear	42.5953
 priceHint	2
-priceToBook	17.604439
-priceToSalesTrailing12Months	22.622658
+priceToBook	16.309212
+priceToSalesTrailing12Months	20.958221
 profitMargins	0.29643
 quickRatio	7.037
 quoteSourceName	Nasdaq Real Time Price
@@ -131,16 +131,16 @@ quoteType	EQUITY
 recommendationKey	buy
 recommendationMean	1.8
 region	US
-regularMarketChange	-16.070007
-regularMarketChangePercent	-7.3885093
-regularMarketDayHigh	207.48
-regularMarketDayLow	194.0
-regularMarketDayRange	194.0 - 207.48
-regularMarketOpen	201.3
-regularMarketPreviousClose	217.5
-regularMarketPrice	201.43
-regularMarketTime	1796418001
-regularMarketVolume	5820522
+regularMarketChange	-14.819992
+regularMarketChangePercent	-7.357391
+regularMarketDayHigh	191.7
+regularMarketDayLow	178.7
+regularMarketDayRange	178.7 - 191.7
+regularMarketOpen	190.64
+regularMarketPreviousClose	201.43
+regularMarketPrice	186.61
+regularMarketTime	1796677201
+regularMarketVolume	4180393
 returnOnAssets	0.1341
 returnOnEquity	0.28205
 revenueGrowth	1.537
@@ -172,13 +172,13 @@ tradeable	False
 trailingAnnualDividendRate	0.0
 trailingAnnualDividendYield	0.0
 trailingEps	2.53
-trailingPE	79.6166
+trailingPE	73.758896
 trailingPegRatio	None
 triggerable	True
 twoHundredDayAverage	261.61554
-twoHundredDayAverageChange	-60.185547
-twoHundredDayAverageChangePercent	-0.23005341
+twoHundredDayAverageChange	-75.00554
+twoHundredDayAverageChangePercent	-0.28670138
 typeDisp	Equity
-volume	5820522
+volume	4180393
 website	https://www.asteralabs.com
 zip	95131

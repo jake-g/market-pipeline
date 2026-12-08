@@ -5,7 +5,7 @@ address1	One Madison Avenue
 address2	Suite 2400
 allTimeHigh	444.65
 allTimeLow	31.55
-ask	99.79
+ask	104.54
 askSize	2
 auditRisk	10
 averageAnalystRating	1.9 - Buy
@@ -14,8 +14,8 @@ averageDailyVolume3Month	9291734
 averageVolume	9291734
 averageVolume10days	11370450
 beta	3.407
-bid	92.99
-bidSize	1
+bid	89.9
+bidSize	2
 boardRisk	10
 bookValue	52.653
 city	New York
@@ -26,12 +26,12 @@ corporateActions	[]
 country	United States
 cryptoTradeable	False
 currency	USD
-currentPrice	91.32
+currentPrice	98.55
 currentRatio	2.425
 customPriceAlertConfidence	HIGH
 dateShortInterest	1794528000
-dayHigh	98.08
-dayLow	90.675
+dayHigh	99.35
+dayLow	90.32
 debtToEquity	49.395
 discount_to_intrinsic_value	-413.62
 displayName	Coinbase Global
@@ -45,9 +45,9 @@ earningsTimestampEnd	1802379600
 earningsTimestampStart	1802379600
 ebitda	271502016
 ebitdaMargins	0.0499
-enterpriseToEbitda	81.926
-enterpriseToRevenue	4.088
-enterpriseValue	22242998272
+enterpriseToEbitda	88.976
+enterpriseToRevenue	4.44
+enterpriseValue	24157237248
 epsCurrentYear	-0.25774
 epsForward	2.48275
 epsTrailingTwelveMonths	-2.77
@@ -59,27 +59,27 @@ exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
 fiftyDayAverage	148.522
-fiftyDayAverageChange	-57.202003
-fiftyDayAverageChangePercent	-0.3851416
+fiftyDayAverageChange	-49.972
+fiftyDayAverageChangePercent	-0.33646193
 fiftyTwoWeekChangePercent	-66.69585
 fiftyTwoWeekHigh	284.74
-fiftyTwoWeekHighChange	-193.41998
-fiftyTwoWeekHighChangePercent	-0.6792863
-fiftyTwoWeekLow	90.67
-fiftyTwoWeekLowChange	0.6500015
-fiftyTwoWeekLowChangePercent	0.007168871
-fiftyTwoWeekRange	90.67 - 284.74
+fiftyTwoWeekHighChange	-186.18999
+fiftyTwoWeekHighChangePercent	-0.6538948
+fiftyTwoWeekLow	90.32
+fiftyTwoWeekLowChange	8.230003
+fiftyTwoWeekLowChangePercent	0.0911205
+fiftyTwoWeekRange	90.32 - 284.74
 financialCurrency	USD
 firstTradeDateMilliseconds	1618407000000
 floatShares	220751795
 forwardEps	2.48275
-forwardPE	36.781796
+forwardPE	39.69389
 freeCashflow	3681990144
 fullExchangeName	NasdaqGS
 fullTimeEmployees	4951
-fulldayChange	-8.869995
-fulldayChangePercent	-9.108642
-fulldayPrice	91.32
+fulldayChange	6.470001
+fulldayChangePercent	7.084977
+fulldayPrice	97.79
 gmtOffSetMilliseconds	-18000000
 governanceEpochDate	1796083200
 graham_intrinsic_value	37.57
@@ -100,8 +100,8 @@ lastFiscalYearEnd	1767139200
 longBusinessSummary	Coinbase Global, Inc. operates platform for crypto assets in the United States and internationally. It provides the primary financial account in the crypto economy for consumers; a brokerage platform with a pool of liquidity across the crypto marketplace for institutions; and a suite of products granting access to build onchain for developers. The company was founded in 2012 and is based in New York, New York.
 longName	Coinbase Global, Inc.
 market	us_market
-marketCap	24178196480
-marketState	CLOSED
+marketCap	26092435456
+marketState	POST
 maxAge	86400
 messageBoardId	finmb_377154867
 mostRecentQuarter	1790726400
@@ -109,22 +109,22 @@ netIncomeToCommon	-701620992
 nextFiscalYearEnd	1798675200
 nonDilutedMarketCap	28800964609
 numberOfAnalystOpinions	36
-open	95.33
+open	90.48
 operatingCashflow	1409211008
 operatingMargins	0.00124
 overallRisk	10
 payoutRatio	0.0
 pegRatio	0.55
 phone	888 908 7930
-postMarketChange	-2.8099976
-postMarketChangePercent	-3.0770888
-postMarketPrice	88.51
-postMarketTime	1796432398
-previousClose	97.38
-priceEpsCurrentYear	-354.31055
+postMarketChange	-0.76000214
+postMarketChangePercent	-0.77118427
+postMarketPrice	97.79
+postMarketTime	1796690564
+previousClose	91.32
+priceEpsCurrentYear	-382.3621
 priceHint	2
-priceToBook	1.7343742
-priceToSalesTrailing12Months	4.4434123
+priceToBook	1.8716882
+priceToSalesTrailing12Months	4.7952065
 profitMargins	-0.12894
 quickRatio	1.262
 quoteSourceName	Nasdaq Real Time Price
@@ -132,16 +132,16 @@ quoteType	EQUITY
 recommendationKey	buy
 recommendationMean	1.87179
 region	US
-regularMarketChange	-6.0599976
-regularMarketChangePercent	-6.2230415
-regularMarketDayHigh	98.08
-regularMarketDayLow	90.675
-regularMarketDayRange	90.675 - 98.08
-regularMarketOpen	95.33
-regularMarketPreviousClose	97.38
-regularMarketPrice	91.32
-regularMarketTime	1796418001
-regularMarketVolume	16198344
+regularMarketChange	7.2300034
+regularMarketChangePercent	7.9172177
+regularMarketDayHigh	99.35
+regularMarketDayLow	90.32
+regularMarketDayRange	90.32 - 99.35
+regularMarketOpen	90.48
+regularMarketPreviousClose	91.32
+regularMarketPrice	98.55
+regularMarketTime	1796677201
+regularMarketVolume	15261205
 returnOnAssets	0.00014
 returnOnEquity	-0.046830002
 revenueGrowth	-0.342
@@ -162,9 +162,9 @@ sourceInterval	15
 state	NY
 symbol	COIN
 targetHighPrice	280.0
-targetLowPrice	110.0
-targetMeanPrice	185.54611
-targetMedianPrice	186.0
+targetLowPrice	85.0
+targetMeanPrice	182.21278
+targetMedianPrice	181.0
 totalCash	8820883456
 totalCashPerShare	33.316
 totalDebt	6885685760
@@ -177,9 +177,9 @@ trailingPE	59.25
 trailingPegRatio	None
 triggerable	True
 twoHundredDayAverage	169.86185
-twoHundredDayAverageChange	-78.54185
-twoHundredDayAverageChangePercent	-0.46238664
+twoHundredDayAverageChange	-71.311844
+twoHundredDayAverageChangePercent	-0.4198226
 typeDisp	Equity
-volume	16198344
+volume	15261205
 website	https://www.coinbase.com
 zip	10010
