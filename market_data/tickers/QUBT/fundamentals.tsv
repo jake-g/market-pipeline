@@ -1,20 +1,21 @@
 Metric	Value
-52WeekChange	-0.567256
-SandP52WeekChange	0.065808654
+52WeekChange	-0.5628981
+SandP52WeekChange	0.053784966
 address1	5 Marine View Plaza
 address2	Suite 214
 allTimeHigh	5000.0
 allTimeLow	0.015
-ask	5.49
-askSize	3
+ask	7.0
+askSize	2
 auditRisk	10
-averageDailyVolume10Day	10282210
-averageDailyVolume3Month	7844168
-averageVolume	7844168
-averageVolume10days	10282210
+averageAnalystRating	1.7 - Buy
+averageDailyVolume10Day	10327510
+averageDailyVolume3Month	7863522
+averageVolume	7863522
+averageVolume10days	10327510
 beta	3.979
-bid	5.0
-bidSize	10
+bid	5.4
+bidSize	1
 boardRisk	8
 bookValue	6.962
 city	Hoboken
@@ -25,12 +26,12 @@ corporateActions	[]
 country	United States
 cryptoTradeable	False
 currency	USD
-currentPrice	5.485
+currentPrice	5.87
 currentRatio	53.365
 customPriceAlertConfidence	HIGH
 dateShortInterest	1794528000
-dayHigh	5.8
-dayLow	5.38
+dayHigh	5.88
+dayLow	5.49
 debtToEquity	1.729
 displayName	Quantum Computing
 dividendDate	1530576000
@@ -42,10 +43,10 @@ earningsTimestampEnd	1803934800
 earningsTimestampStart	1803934800
 ebitda	-75043000
 ebitdaMargins	0.0
-enterpriseToEbitda	-4.936
-enterpriseToRevenue	19.557
-enterpriseValue	370416704
-epsCurrentYear	-0.26
+enterpriseToEbitda	-6.1
+enterpriseToRevenue	24.17
+enterpriseValue	457785408
+epsCurrentYear	-0.26667
 epsForward	-0.30667
 epsTrailingTwelveMonths	-0.13
 esgPopulated	False
@@ -54,28 +55,28 @@ exchangeDataDelayedBy	15
 exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
-fiftyDayAverage	6.4411
-fiftyDayAverageChange	-0.9561
-fiftyDayAverageChangePercent	-0.14843738
-fiftyTwoWeekChangePercent	-56.725597
+fiftyDayAverage	6.31
+fiftyDayAverageChange	-0.44000006
+fiftyDayAverageChangePercent	-0.069730595
+fiftyTwoWeekChangePercent	-56.28981
 fiftyTwoWeekHigh	14.45
-fiftyTwoWeekHighChange	-8.965
-fiftyTwoWeekHighChangePercent	-0.6204153
+fiftyTwoWeekHighChange	-8.58
+fiftyTwoWeekHighChangePercent	-0.59377164
 fiftyTwoWeekLow	3.98
-fiftyTwoWeekLowChange	1.5050001
-fiftyTwoWeekLowChangePercent	0.37814072
+fiftyTwoWeekLowChange	1.8899999
+fiftyTwoWeekLowChangePercent	0.47487435
 fiftyTwoWeekRange	3.98 - 14.45
 financialCurrency	USD
 firstTradeDateMilliseconds	1170340200000
 floatShares	201197697
 forwardEps	-0.30667
-forwardPE	-17.885675
+forwardPE	-19.141096
 freeCashflow	-62389624
 fullExchangeName	NasdaqCM
 fullTimeEmployees	72
-fulldayChange	-0.16160011
-fulldayChangePercent	-2.8703394
-fulldayPrice	5.4684
+fulldayChange	0.43490028
+fulldayChangePercent	7.9216814
+fulldayPrice	5.9249
 gmtOffSetMilliseconds	-18000000
 governanceEpochDate	1796083200
 grossMargins	-0.08221
@@ -97,7 +98,7 @@ lastSplitFactor	1:200
 longBusinessSummary	Quantum Computing Inc., an integrated photonics company, provides quantum machines to commercial and government markets in the United States. The company develops thin-film lithium niobate chips for optical devices, such as electro-optical modulators, periodically poled devices for frequency conversion, and micro-ring resonator cavities markets. It is also developing the entropy quantum computer (EQC), a quantum application of Core Photonics Technology, designed to solve complex optimization problems. In addition, the company offers Emucore, a reservoir computing machine that can be reprogrammed after manufacturing and optimized for recurrent neural network applications; Neurawave, a photonics based reservoir computer; LiDAR, which allows machines to see through dense fog and provide image fidelity at great distances in environments, such as snow, ice, and water; the quantum photonic vibrometer, an instrument for remote vibration detection, sensing, and inspection; and quantum networks and quantum authentication products. The company was formerly known as Innovative Beverage Group Holdings, Inc. Quantum Computing, Inc. was founded in 2001 and is based in Hoboken, New Jersey.
 longName	Quantum Computing Inc.
 market	us_market
-marketCap	1244720768
+marketCap	1332089344
 marketState	POST
 maxAge	86400
 messageBoardId	finmb_13451170
@@ -106,37 +107,38 @@ netIncomeToCommon	-32504000
 nextFiscalYearEnd	1798675200
 nonDilutedMarketCap	1072252556
 numberOfAnalystOpinions	6
-open	5.58
+open	5.49
 operatingCashflow	-46030000
 operatingMargins	-4.54403
 overallRisk	9
 payoutRatio	0.0
 phone	703 436 2121
-postMarketChange	-0.016600132
-postMarketChangePercent	-0.30264598
-postMarketPrice	5.4684
-postMarketTime	1796690518
-previousClose	5.63
-priceEpsCurrentYear	-21.096155
+postMarketChange	0.05490017
+postMarketChangePercent	0.935267
+postMarketPrice	5.9249
+postMarketTime	1796862345
+previousClose	5.49
+priceEpsCurrentYear	-22.012226
 priceHint	2
-priceToBook	0.78784835
-priceToSalesTrailing12Months	65.719154
+priceToBook	0.8431485
+priceToSalesTrailing12Months	70.33207
 profitMargins	-1.7161599
 quickRatio	52.355
 quoteSourceName	Nasdaq Real Time Price
 quoteType	EQUITY
-recommendationKey	none
+recommendationKey	buy
+recommendationMean	1.66667
 region	US
-regularMarketChange	-0.14499998
-regularMarketChangePercent	-2.575488
-regularMarketDayHigh	5.8
-regularMarketDayLow	5.38
-regularMarketDayRange	5.38 - 5.8
-regularMarketOpen	5.58
-regularMarketPreviousClose	5.63
-regularMarketPrice	5.485
-regularMarketTime	1796677200
-regularMarketVolume	8345682
+regularMarketChange	0.3800001
+regularMarketChangePercent	6.921678
+regularMarketDayHigh	5.88
+regularMarketDayLow	5.49
+regularMarketDayRange	5.49 - 5.88
+regularMarketOpen	5.49
+regularMarketPreviousClose	5.49
+regularMarketPrice	5.87
+regularMarketTime	1796850000
+regularMarketVolume	9387238
 returnOnAssets	-0.04259
 returnOnEquity	-0.02645
 revenueGrowth	23.74
@@ -156,10 +158,10 @@ shortRatio	9.17
 sourceInterval	15
 state	NJ
 symbol	QUBT
-syntheticPEG	-0.007533982729570345
-targetHighPrice	32.0
+syntheticPEG	-0.008062803706823926
+targetHighPrice	24.0
 targetLowPrice	10.0
-targetMeanPrice	18.0
+targetMeanPrice	16.66667
 targetMedianPrice	16.0
 totalCash	901614016
 totalCashPerShare	3.973
@@ -171,10 +173,10 @@ trailingAnnualDividendYield	0.0
 trailingEps	-0.13
 trailingPegRatio	None
 triggerable	True
-twoHundredDayAverage	8.215025
-twoHundredDayAverageChange	-2.7300248
-twoHundredDayAverageChangePercent	-0.33232093
+twoHundredDayAverage	8.191
+twoHundredDayAverageChange	-2.321
+twoHundredDayAverageChangePercent	-0.2833598
 typeDisp	Equity
-volume	8345682
+volume	9387238
 website	https://www.quantumcomputinginc.com
 zip	07030

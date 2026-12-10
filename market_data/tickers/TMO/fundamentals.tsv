@@ -1,20 +1,20 @@
 Metric	Value
-52WeekChange	0.24235761
-SandP52WeekChange	0.065808654
+52WeekChange	0.24457574
+SandP52WeekChange	0.053784966
 address1	168 Third Avenue
 allTimeHigh	727.56
 allTimeLow	0.998628
-ask	718.74
-askSize	80
+ask	700.0
+askSize	40
 auditRisk	2
 averageAnalystRating	1.5 - Strong Buy
-averageDailyVolume10Day	1867910
-averageDailyVolume3Month	2205617
-averageVolume	2205617
-averageVolume10days	1867910
+averageDailyVolume10Day	1798330
+averageDailyVolume3Month	2185000
+averageVolume	2185000
+averageVolume10days	1798330
 beta	0.841
-bid	694.51
-bidSize	120
+bid	685.0
+bidSize	200
 boardRisk	7
 bookValue	147.797
 city	Waltham
@@ -25,12 +25,12 @@ corporateActions	[{'header': 'Dividend', 'message': 'TMO announced a cash divide
 country	United States
 cryptoTradeable	False
 currency	USD
-currentPrice	709.34
+currentPrice	696.4
 currentRatio	1.808
 customPriceAlertConfidence	HIGH
 dateShortInterest	1794528000
-dayHigh	711.889
-dayLow	697.02
+dayHigh	709.425
+dayLow	688.765
 debtToEquity	75.362
 discount_to_intrinsic_value	-211.38
 displayName	Thermo Fisher Scientific
@@ -46,10 +46,10 @@ earningsTimestampEnd	1801143000
 earningsTimestampStart	1801143000
 ebitda	12131999744
 ebitdaMargins	0.25621
-enterpriseToEbitda	24.585
-enterpriseToRevenue	6.299
-enterpriseValue	298264723456
-epsCurrentYear	25.27654
+enterpriseToEbitda	24.19
+enterpriseToRevenue	6.198
+enterpriseValue	293470240768
+epsCurrentYear	25.27563
 epsForward	27.78315
 epsTrailingTwelveMonths	18.96
 eps_normalized_growth	0.022910147972854178
@@ -60,29 +60,29 @@ exchangeDataDelayedBy	20
 exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
-fiftyDayAverage	685.4112
-fiftyDayAverageChange	23.928833
-fiftyDayAverageChangePercent	0.034911647
-fiftyTwoWeekChangePercent	24.235762
+fiftyDayAverage	686.809
+fiftyDayAverageChange	9.591003
+fiftyDayAverageChangePercent	0.013964586
+fiftyTwoWeekChangePercent	24.457573
 fiftyTwoWeekHigh	727.56
-fiftyTwoWeekHighChange	-18.21997
-fiftyTwoWeekHighChangePercent	-0.025042567
+fiftyTwoWeekHighChange	-31.159973
+fiftyTwoWeekHighChangePercent	-0.042828046
 fiftyTwoWeekLow	435.27
-fiftyTwoWeekLowChange	274.07004
-fiftyTwoWeekLowChangePercent	0.62965524
+fiftyTwoWeekLowChange	261.13004
+fiftyTwoWeekLowChangePercent	0.5999266
 fiftyTwoWeekRange	435.27 - 727.56
 financialCurrency	USD
 firstTradeDateMilliseconds	322151400000
 fiveYearAvgDividendYield	0.26
 floatShares	369630335
 forwardEps	27.78315
-forwardPE	25.531303
+forwardPE	25.065554
 freeCashflow	6441625088
 fullExchangeName	NYSE
 fullTimeEmployees	125000
-fulldayChange	5.080017
-fulldayChangePercent	0.7196307
-fulldayPrice	711.0
+fulldayChange	-17.75
+fulldayChangePercent	-2.4854722
+fulldayPrice	696.4
 gmtOffSetMilliseconds	-18000000
 governanceEpochDate	1796083200
 graham_intrinsic_value	220.92
@@ -90,7 +90,7 @@ grossMargins	0.41259998
 grossProfits	19537000448
 hasPrePostMarketData	True
 heldPercentInsiders	0.0021600001
-heldPercentInstitutions	0.96088
+heldPercentInstitutions	0.96105003
 impliedSharesOutstanding	370515868
 industry	Diagnostics & Research
 industryDisp	Diagnostics & Research
@@ -107,7 +107,7 @@ lastSplitFactor	3:2
 longBusinessSummary	Thermo Fisher Scientific Inc. provides life sciences solutions, analytical instruments, specialty diagnostics, and laboratory products and biopharma services internationally. It operates through four segments: Life Sciences Solutions, Analytical Instruments, Specialty Diagnostics, and Laboratory Products and Biopharma Services. The Life Sciences Solutions segment includes reagents, instruments, and consumables for biological and medical research; discovery and production of drugs and vaccines; and diagnosis of infections and diseases. Its Analytical Instruments segment provides instruments, consumables, software, and services for pharmaceutical, biotechnology, academic, government, environmental, and other research and industrial markets, as well as clinical laboratories. The Specialty Diagnostics segment offers clinical diagnostics products, such as liquid ready-to-use and lyophilized immunodiagnostic reagent kits, calibrators, controls, protein detection assays, and instruments; immunodiagnostic offerings comprising developing, manufacturing, and marketing of complete blood-test systems for the clinical diagnosis and monitoring of allergy, asthma and autoimmune diseases; microbiology offerings, such as dehydrated and prepared culture media, collection and transport systems, instrumentation and consumables to detect pathogens in blood, diagnostic and rapid direct specimen tests, quality-control products, and associated products; transplant diagnostics products, including human leukocyte antigen typing and testing for the organ transplant market; and healthcare market channel offerings. Its Laboratory Products and Biopharma Services segment provides laboratory products, research and safety market channel, and pharma services and clinical research. Thermo Fisher Scientific Inc. was founded in 1956 and is headquartered in Waltham, Massachusetts.
 longName	Thermo Fisher Scientific Inc.
 market	us_market
-marketCap	262821740544
+marketCap	258027257856
 marketState	POST
 maxAge	86400
 messageBoardId	finmb_97023
@@ -115,40 +115,40 @@ mostRecentQuarter	1790380800
 netIncomeToCommon	7072000000
 nextFiscalYearEnd	1798675200
 nonDilutedMarketCap	254944558453
-numberOfAnalystOpinions	26
-open	702.02
+numberOfAnalystOpinions	27
+open	709.33
 operatingCashflow	9324000256
 operatingMargins	0.19062
 overallRisk	9
 payoutRatio	0.096999995
-pegRatio	17.14
+pegRatio	17.42
 phone	781 622 1000
-postMarketChange	1.6599731
-postMarketChangePercent	0.23401657
-postMarketPrice	711.0
-postMarketTime	1796688647
-previousClose	705.92
-priceEpsCurrentYear	28.063177
+postMarketChange	0.0
+postMarketChangePercent	0.0
+postMarketPrice	696.4
+postMarketTime	1796854927
+previousClose	714.15
+priceEpsCurrentYear	27.55223
 priceHint	2
-priceToBook	4.7994213
-priceToSalesTrailing12Months	5.5505004
+priceToBook	4.711869
+priceToSalesTrailing12Months	5.449246
 profitMargins	0.14935
 quickRatio	1.226
-quoteSourceName	Nasdaq Real Time Price
+quoteSourceName	Delayed Quote
 quoteType	EQUITY
 recommendationKey	strong_buy
-recommendationMean	1.5
+recommendationMean	1.48276
 region	US
-regularMarketChange	3.42004
-regularMarketChangePercent	0.48448
-regularMarketDayHigh	711.889
-regularMarketDayLow	697.02
-regularMarketDayRange	697.02 - 711.889
-regularMarketOpen	702.02
-regularMarketPreviousClose	705.92
-regularMarketPrice	709.34
-regularMarketTime	1796677202
-regularMarketVolume	1592505
+regularMarketChange	-17.75
+regularMarketChangePercent	-2.48547
+regularMarketDayHigh	709.425
+regularMarketDayLow	688.765
+regularMarketDayRange	688.765 - 709.425
+regularMarketOpen	709.33
+regularMarketPreviousClose	714.15
+regularMarketPrice	696.4
+regularMarketTime	1796850002
+regularMarketVolume	1715840
 returnOnAssets	0.05193
 returnOnEquity	0.13379
 revenueGrowth	0.091
@@ -170,7 +170,7 @@ state	MA
 symbol	TMO
 targetHighPrice	850.0
 targetLowPrice	590.0
-targetMeanPrice	757.0454
+targetMeanPrice	760.48816
 targetMedianPrice	750.0
 totalCash	6061000192
 totalCashPerShare	16.358
@@ -178,15 +178,15 @@ totalDebt	41370001408
 totalRevenue	47351001088
 tradeable	False
 trailingAnnualDividendRate	1.84
-trailingAnnualDividendYield	0.0026065276
+trailingAnnualDividendYield	0.0025764895
 trailingEps	18.96
-trailingPE	37.41245
+trailingPE	36.72996
 trailingPegRatio	None
 triggerable	True
-twoHundredDayAverage	565.9226
-twoHundredDayAverageChange	143.41742
-twoHundredDayAverageChangePercent	0.25342232
+twoHundredDayAverage	567.9032
+twoHundredDayAverageChange	128.49683
+twoHundredDayAverageChangePercent	0.22626537
 typeDisp	Equity
-volume	1592505
+volume	1715840
 website	https://www.thermofisher.com
 zip	02451

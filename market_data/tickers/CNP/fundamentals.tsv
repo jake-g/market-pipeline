@@ -1,20 +1,20 @@
 Metric	Value
-52WeekChange	0.09892416
-SandP52WeekChange	0.065808654
+52WeekChange	0.104589105
+SandP52WeekChange	0.053784966
 address1	1111 Louisiana Street
 allTimeHigh	45.26
 allTimeLow	3.57432
-ask	41.84
-askSize	600
+ask	42.91
+askSize	300
 auditRisk	8
 averageAnalystRating	2.1 - Buy
-averageDailyVolume10Day	5702060
-averageDailyVolume3Month	7386603
-averageVolume	7386603
-averageVolume10days	5702060
+averageDailyVolume10Day	6277840
+averageDailyVolume3Month	7522092
+averageVolume	7522092
+averageVolume10days	6277840
 beta	0.436
-bid	41.83
-bidSize	1800
+bid	41.23
+bidSize	1000
 boardRisk	5
 bookValue	17.714
 city	Houston
@@ -25,18 +25,18 @@ corporateActions	[]
 country	United States
 cryptoTradeable	False
 currency	USD
-currentPrice	41.83
+currentPrice	41.73
 currentRatio	1.149
 customPriceAlertConfidence	HIGH
 dateShortInterest	1794528000
-dayHigh	42.435
-dayLow	41.715
+dayHigh	42.105
+dayLow	40.975
 debtToEquity	212.085
 discount_to_intrinsic_value	55.33
 displayName	CenterPoint Energy
 dividendDate	1796860800
-dividendRate	0.96
-dividendYield	2.29
+dividendRate	1.0
+dividendYield	2.39
 earningsCallTimestampEnd	1793102400
 earningsCallTimestampStart	1793102400
 earningsGrowth	0.114
@@ -46,43 +46,43 @@ earningsTimestampEnd	1802957400
 earningsTimestampStart	1802957400
 ebitda	4072999936
 ebitdaMargins	0.41464
-enterpriseToEbitda	12.785
-enterpriseToRevenue	5.301
-enterpriseValue	52074254336
+enterpriseToEbitda	12.769
+enterpriseToRevenue	5.295
+enterpriseValue	52007964672
 epsCurrentYear	1.91313
 epsForward	2.09005
-epsTrailingTwelveMonths	1.74
+epsTrailingTwelveMonths	1.72
 eps_normalized_growth	0.3914726798056485
 esgPopulated	False
-exDividendDate	1795046400
+exDividendDate	1802908800
 exchange	NYQ
 exchangeDataDelayedBy	20
 exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
-fiftyDayAverage	40.0348
-fiftyDayAverageChange	1.7952003
-fiftyDayAverageChangePercent	0.044840995
-fiftyTwoWeekChangePercent	9.892416
+fiftyDayAverage	40.2302
+fiftyDayAverageChange	1.4997978
+fiftyDayAverageChangePercent	0.037280396
+fiftyTwoWeekChangePercent	10.45891
 fiftyTwoWeekHigh	45.26
-fiftyTwoWeekHighChange	-3.4299965
-fiftyTwoWeekHighChangePercent	-0.07578428
+fiftyTwoWeekHighChange	-3.5299988
+fiftyTwoWeekHighChangePercent	-0.07799379
 fiftyTwoWeekLow	36.37
-fiftyTwoWeekLowChange	5.460003
-fiftyTwoWeekLowChangePercent	0.15012382
+fiftyTwoWeekLowChange	5.3600006
+fiftyTwoWeekLowChangePercent	0.14737423
 fiftyTwoWeekRange	36.37 - 45.26
 financialCurrency	USD
 firstTradeDateMilliseconds	-252322200000
 fiveYearAvgDividendYield	2.39
 floatShares	660619187
 forwardEps	2.09005
-forwardPE	20.013876
+forwardPE	19.96603
 freeCashflow	-4986250240
 fullExchangeName	NYSE
 fullTimeEmployees	8794
-fulldayChange	0.020000458
-fulldayChangePercent	0.047756582
-fulldayPrice	41.9
+fulldayChange	0.32999802
+fulldayChangePercent	0.7970966
+fulldayPrice	41.73
 gmtOffSetMilliseconds	-18000000
 governanceEpochDate	1796083200
 graham_intrinsic_value	90.14
@@ -90,7 +90,7 @@ grossMargins	0.48386002
 grossProfits	4752999936
 hasPrePostMarketData	True
 heldPercentInsiders	0.00241
-heldPercentInstitutions	1.05348
+heldPercentInstitutions	1.05404
 impliedSharesOutstanding	662879606
 industry	Utilities - Regulated Electric
 industryDisp	Utilities - Regulated Electric
@@ -107,7 +107,7 @@ lastSplitFactor	1000:843
 longBusinessSummary	CenterPoint Energy, Inc. operates as a public utility holding company in the United States. The company operates through Electric; Natural Gas; and Corporate and Other segments. The Electric segment provides electric transmission and distribution services to electric customers and electric generation assets, as well as optimizes assets in the wholesale power market in Indiana Electric's service territory. The Natural Gas segment engages in the intrastate natural gas sales, and natural gas transportation and distribution for residential, commercial, and industrial customers in Indiana, Minnesota, Ohio, and Texas; permanent pipeline connections through interconnects with various interstate and intrastate pipeline companies; and provides home appliance maintenance and repair services to customers in Minnesota and home repair protection plans to natural gas customers in Indiana, Mississippi, Ohio, and Texas through a third party. As of December 31, 2025, it served approximately 2,859,313 metered customers; owned 355 substations with transformer capacity of 81,692 megavolt amperes; and owned and operated approximately 208 miles of intrastate pipeline in Louisiana and Texas. The company was founded in 1866 and is headquartered in Houston, Texas.
 longName	CenterPoint Energy, Inc.
 market	us_market
-marketCap	27728254976
+marketCap	27661965312
 marketState	POST
 maxAge	86400
 messageBoardId	finmb_279513
@@ -116,22 +116,22 @@ netIncomeToCommon	1155000064
 nextFiscalYearEnd	1798675200
 nonDilutedMarketCap	26342835542
 numberOfAnalystOpinions	19
-open	42.08
+open	41.33
 operatingCashflow	2824999936
 operatingMargins	0.24249001
 overallRisk	7
 payoutRatio	0.5287
-pegRatio	2.97
+pegRatio	2.98
 phone	713 207 1111
-postMarketChange	0.069999695
-postMarketChangePercent	0.16734327
-postMarketPrice	41.9
-postMarketTime	1796688603
-previousClose	41.88
-priceEpsCurrentYear	21.864693
+postMarketChange	0.0
+postMarketChangePercent	0.0
+postMarketPrice	41.73
+postMarketTime	1796852094
+previousClose	41.4
+priceEpsCurrentYear	21.812422
 priceHint	2
-priceToBook	2.361409
-priceToSalesTrailing12Months	2.822789
+priceToBook	2.3557637
+priceToSalesTrailing12Months	2.8160405
 profitMargins	0.117580004
 quickRatio	0.367
 quoteSourceName	Delayed Quote
@@ -139,16 +139,16 @@ quoteType	EQUITY
 recommendationKey	buy
 recommendationMean	2.09524
 region	US
-regularMarketChange	-0.0499992
-regularMarketChangePercent	-0.119387
-regularMarketDayHigh	42.435
-regularMarketDayLow	41.715
-regularMarketDayRange	41.715 - 42.435
-regularMarketOpen	42.08
-regularMarketPreviousClose	41.88
-regularMarketPrice	41.83
-regularMarketTime	1796677202
-regularMarketVolume	10307686
+regularMarketChange	0.329998
+regularMarketChangePercent	0.797097
+regularMarketDayHigh	42.105
+regularMarketDayLow	40.975
+regularMarketDayRange	40.975 - 42.105
+regularMarketOpen	41.33
+regularMarketPreviousClose	41.4
+regularMarketPrice	41.73
+regularMarketTime	1796850002
+regularMarketVolume	9061340
 returnOnAssets	0.0315
 returnOnEquity	0.10142
 revenueGrowth	0.102
@@ -170,7 +170,7 @@ state	TX
 symbol	CNP
 targetHighPrice	50.0
 targetLowPrice	39.0
-targetMeanPrice	44.13158
+targetMeanPrice	44.34211
 targetMedianPrice	44.0
 totalCash	557000000
 totalCashPerShare	0.84
@@ -178,15 +178,15 @@ totalDebt	24903000064
 totalRevenue	9822999552
 tradeable	False
 trailingAnnualDividendRate	0.92
-trailingAnnualDividendYield	0.021967527
-trailingEps	1.74
-trailingPE	24.040232
+trailingAnnualDividendYield	0.02222222
+trailingEps	1.72
+trailingPE	24.261627
 trailingPegRatio	None
 triggerable	True
-twoHundredDayAverage	41.6217
-twoHundredDayAverageChange	0.20830154
-twoHundredDayAverageChangePercent	0.005004638
+twoHundredDayAverage	41.6084
+twoHundredDayAverageChange	0.121601105
+twoHundredDayAverageChangePercent	0.0029225135
 typeDisp	Equity
-volume	10307686
+volume	9061340
 website	https://www.centerpointenergy.com
 zip	77002

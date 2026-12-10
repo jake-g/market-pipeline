@@ -1,19 +1,19 @@
 Metric	Value
-52WeekChange	0.29669654
-SandP52WeekChange	0.065808654
+52WeekChange	0.20201707
+SandP52WeekChange	0.053784966
 address1	548 Market St
 address2	PMB 90375
 allTimeHigh	128.27
 allTimeLow	73.85
-ask	116.4
+ask	119.54
 askSize	5
 averageAnalystRating	1.7 - Buy
-averageDailyVolume10Day	246299590
-averageDailyVolume3Month	301846200
-averageVolume	301846200
-averageVolume10days	246299590
-bid	114.1
-bidSize	5
+averageDailyVolume10Day	201919720
+averageDailyVolume3Month	271620884
+averageVolume	271620884
+averageVolume10days	201919720
+bid	118.53
+bidSize	1
 bookValue	-68.142
 city	San Francisco
 companyOfficers	[{'maxAge': 1, 'name': 'Ms. Daniela  Amodei', 'age': 38, 'title': 'Co-Founder, President & Chairperson of the board', 'yearBorn': 1987, 'fiscalYear': 2025, 'totalPay': 3115508, 'exercisedValue': 0, 'unexercisedValue': 13901591}, {'maxAge': 1, 'name': 'Dr. Dario  Amodei', 'age': 42, 'title': 'Co-Founder, CEO & Director', 'yearBorn': 1983, 'fiscalYear': 2025, 'totalPay': 4664808, 'exercisedValue': 0, 'unexercisedValue': 13901591}, {'maxAge': 1, 'name': 'Mr. Krishna  Rao', 'age': 42, 'title': 'Chief Financial Officer', 'yearBorn': 1983, 'fiscalYear': 2025, 'totalPay': 720250, 'exercisedValue': 385285, 'unexercisedValue': 94173888}, {'maxAge': 1, 'name': 'Mr. Tom  Brown', 'title': 'Co-Founder & Chief Compute Officer', 'fiscalYear': 2025, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Dr. Jared  Kaplan', 'title': 'Co-Founder & Chief Science Officer', 'fiscalYear': 2025, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Dr. Sam  McCandlish', 'title': 'Co-Founder & Chief Architect', 'fiscalYear': 2025, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Christopher  Olah', 'title': 'Co-Founder & Interpretability Research Lead', 'fiscalYear': 2025, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Jack  Clark', 'title': 'Co-Founder & Head of Public Benefit', 'fiscalYear': 2025, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Effendi  Ng', 'title': 'Chief Accounting Officer', 'fiscalYear': 2025, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Rahul  Patil', 'title': 'Chief Technology Officer', 'fiscalYear': 2025, 'exercisedValue': 0, 'unexercisedValue': 0}]
@@ -22,48 +22,48 @@ corporateActions	[]
 country	United States
 cryptoTradeable	False
 currency	USD
-currentPrice	115.68
+currentPrice	118.47
 currentRatio	12.083
 customPriceAlertConfidence	HIGH
-dayHigh	120.15
-dayLow	113.73
+dayHigh	121.55
+dayLow	114.36
 debtToEquity	1767.527
 dividendYield	0.0
 ebitda	-3848000000
 ebitdaMargins	-0.109060004
-enterpriseToEbitda	-107.869
-enterpriseToRevenue	11.765
-enterpriseValue	415081168896
+enterpriseToEbitda	-109.464
+enterpriseToRevenue	11.939
+enterpriseValue	421217599488
 epsCurrentYear	0.61579
 epsForward	0.49884
-epsTrailingTwelveMonths	-9.49
+epsTrailingTwelveMonths	-9.59
 esgPopulated	False
 exchange	NMS
 exchangeDataDelayedBy	15
 exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
-fiftyDayAverage	100.575455
-fiftyDayAverageChange	15.104546
-fiftyDayAverageChangePercent	0.15018123
-fiftyTwoWeekChangePercent	29.669655
+fiftyDayAverage	102.98538
+fiftyDayAverageChange	15.484619
+fiftyDayAverageChangePercent	0.15035744
+fiftyTwoWeekChangePercent	20.201706
 fiftyTwoWeekHigh	128.27
-fiftyTwoWeekHighChange	-12.590004
-fiftyTwoWeekHighChangePercent	-0.09815236
+fiftyTwoWeekHighChange	-9.800003
+fiftyTwoWeekHighChangePercent	-0.07640136
 fiftyTwoWeekLow	73.85
-fiftyTwoWeekLowChange	41.83
-fiftyTwoWeekLowChangePercent	0.56641847
+fiftyTwoWeekLowChange	44.620003
+fiftyTwoWeekLowChangePercent	0.60419774
 fiftyTwoWeekRange	73.85 - 128.27
 financialCurrency	USD
 firstTradeDateMilliseconds	1795098600000
 floatShares	196057279
 forwardEps	0.49884
-forwardPE	231.898
+forwardPE	237.49098
 fullExchangeName	NasdaqGS
 fullTimeEmployees	5300
-fulldayChange	-12.550003
-fulldayChangePercent	-9.9603195
-fulldayPrice	113.4008
+fulldayChange	3.0564957
+fulldayChangePercent	2.6168628
+fulldayPrice	119.8565
 gmtOffSetMilliseconds	-18000000
 grossMargins	0.22261
 grossProfits	7854000128
@@ -81,7 +81,7 @@ lastFiscalYearEnd	1767139200
 longBusinessSummary	Anthropic, PBC develops and maintains advanced artificial intelligence (AI) models in the United States and internationally. The company's Claude Platform lets developers and businesses build, manage, and deploy agentic AI applications on infrastructure. Its direct applications and integrations include Claude Code, a coding agent that handles multi-step software development tasks; Claude Cowork, a work agent that has computer-use capability and enables it to work with professionals on end-to-end business tasks; Claude.ai, a conversational product for enterprises, teams, and individuals; Claude Security, a defensive cybersecurity product; Claude Duet, a proactive agent that monitors connected applications, provide daily briefings, perform tasks, and builds web applications while operating on a cloud-based virtual machine; Claude Tag, a collaborative agent that works alongside teams in productivity tools; Claude Design, which enables users to create polished designs, prototypes, presentations, and other visual work through natural language conversation and direct editing; and Claude Science, an AI workbench for scientific research that brings literature analysis, data processing, and manuscript preparation into a single desktop environment. The company serves financial services, healthcare, life sciences, law, and education industries. Anthropic, PBC was incorporated in 2021 and is based in San Francisco, California.
 longName	Anthropic, PBC Class A Common Stock
 market	us_market
-marketCap	1546253238272
+marketCap	1583546236928
 marketState	POST
 maxAge	86400
 messageBoardId	finmb_716923717
@@ -91,36 +91,36 @@ newListingDate	2026-11-19
 nextFiscalYearEnd	1798675200
 nonDilutedMarketCap	1171452528892
 numberOfAnalystOpinions	17
-open	118.79
+open	115.855
 operatingCashflow	5955999744
 operatingMargins	-0.11609
 phone	415 326 6303
-postMarketChange	-2.2791977
-postMarketChangePercent	-1.9702607
-postMarketPrice	113.4008
-postMarketTime	1796690626
-previousClose	126.0
-priceEpsCurrentYear	187.85625
+postMarketChange	1.3864975
+postMarketChangePercent	1.1703364
+postMarketPrice	119.8565
+postMarketTime	1796862363
+previousClose	116.8
+priceEpsCurrentYear	192.38701
 priceHint	2
-priceToBook	-1.6976315
-priceToSalesTrailing12Months	43.825554
+priceToBook	-1.7385753
+priceToSalesTrailing12Months	44.88255
 profitMargins	0.0
 quickRatio	11.973
-quoteSourceName	Delayed Quote
+quoteSourceName	Nasdaq Real Time Price
 quoteType	EQUITY
 recommendationKey	buy
 recommendationMean	1.66667
 region	US
-regularMarketChange	-10.32
-regularMarketChangePercent	-8.190476
-regularMarketDayHigh	120.15
-regularMarketDayLow	113.73
-regularMarketDayRange	113.73 - 120.15
-regularMarketOpen	118.79
-regularMarketPreviousClose	126.0
-regularMarketPrice	115.68
-regularMarketTime	1796677201
-regularMarketVolume	109552281
+regularMarketChange	1.6699982
+regularMarketChangePercent	1.429793
+regularMarketDayHigh	121.55
+regularMarketDayLow	114.36
+regularMarketDayRange	114.36 - 121.55
+regularMarketOpen	115.855
+regularMarketPreviousClose	116.8
+regularMarketPrice	118.47
+regularMarketTime	1796850001
+regularMarketVolume	73879320
 revenueGrowth	11.269
 revenuePerShare	17.435
 sector	Technology
@@ -131,7 +131,7 @@ shortName	Anthropic, PBC
 sourceInterval	15
 state	CA
 symbol	ANT
-syntheticPEG	0.20578400922885792
+syntheticPEG	0.21074716478835742
 targetHighPrice	300.0
 targetLowPrice	90.0
 targetMeanPrice	131.09177
@@ -143,13 +143,13 @@ totalRevenue	35282001920
 tradeable	False
 trailingAnnualDividendRate	0.0
 trailingAnnualDividendYield	0.0
-trailingEps	-9.49
+trailingEps	-9.59
 trailingPegRatio	None
 triggerable	True
-twoHundredDayAverage	100.575455
-twoHundredDayAverageChange	15.104546
-twoHundredDayAverageChangePercent	0.15018123
+twoHundredDayAverage	102.98538
+twoHundredDayAverageChange	15.484619
+twoHundredDayAverageChangePercent	0.15035744
 typeDisp	Equity
-volume	109552281
+volume	73879320
 website	https://www.anthropic.com
 zip	94104

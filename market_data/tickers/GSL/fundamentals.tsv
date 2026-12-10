@@ -1,20 +1,20 @@
 Metric	Value
-52WeekChange	0.13181698
-SandP52WeekChange	0.065808654
+52WeekChange	0.18652129
+SandP52WeekChange	0.053784966
 address1	9 Irodou Attikou Street
 address2	Kifisia
 allTimeHigh	64.4
 allTimeLow	2.61
-ask	42.2
-askSize	300
+ask	42.31
+askSize	200
 averageAnalystRating	1.0 - Strong Buy
-averageDailyVolume10Day	268790
-averageDailyVolume3Month	290090
-averageVolume	290090
-averageVolume10days	268790
+averageDailyVolume10Day	236420
+averageDailyVolume3Month	285390
+averageVolume	285390
+averageVolume10days	236420
 beta	1.007
-bid	40.94
-bidSize	300
+bid	42.04
+bidSize	100
 bookValue	56.254
 city	Athens
 companyOfficers	[{'maxAge': 1, 'name': 'Mr. Georgios Giouroukos Youroukos', 'age': 60, 'title': 'Executive Chairman', 'yearBorn': 1965, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Thomas A. Lister', 'age': 55, 'title': 'Chief Executive Officer', 'yearBorn': 1970, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Anastasios  Psaropoulos', 'age': 55, 'title': 'CFO & Treasurer', 'yearBorn': 1970, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. George  Giannopoulos', 'age': 42, 'title': 'Chief Compliance Officer', 'yearBorn': 1983, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Ms. Maria  Danezi', 'title': 'Company Secretary', 'exercisedValue': 0, 'unexercisedValue': 0}]
@@ -22,18 +22,18 @@ corporateActions	[]
 country	Greece
 cryptoTradeable	False
 currency	USD
-currentPrice	41.89
+currentPrice	42.25
 currentRatio	1.607
 customPriceAlertConfidence	HIGH
 dateShortInterest	1794528000
-dayHigh	41.9
-dayLow	41.24
+dayHigh	42.63
+dayLow	41.815
 debtToEquity	31.258
 discount_to_intrinsic_value	50.2
 displayName	Global Ship Lease
 dividendDate	1796256000
 dividendRate	2.75
-dividendYield	6.66
+dividendYield	6.56
 earningsCallTimestampEnd	1794238200
 earningsCallTimestampStart	1794238200
 earningsGrowth	0.06
@@ -43,12 +43,12 @@ earningsTimestampEnd	1804167000
 earningsTimestampStart	1804167000
 ebitda	461966016
 ebitdaMargins	0.60284
-enterpriseToEbitda	3.542
-enterpriseToRevenue	2.135
-enterpriseValue	1636306688
+enterpriseToEbitda	3.57
+enterpriseToRevenue	2.152
+enterpriseValue	1649281152
 epsCurrentYear	10.42
 epsForward	9.56
-epsTrailingTwelveMonths	10.36
+epsTrailingTwelveMonths	10.49
 eps_normalized_growth	0.0012585184286584283
 esgPopulated	False
 exDividendDate	1795132800
@@ -57,36 +57,36 @@ exchangeDataDelayedBy	20
 exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
-fiftyDayAverage	42.1444
-fiftyDayAverageChange	-0.25440216
-fiftyDayAverageChangePercent	-0.0060364404
-fiftyTwoWeekChangePercent	13.181698
+fiftyDayAverage	42.0696
+fiftyDayAverageChange	0.18040085
+fiftyDayAverageChangePercent	0.0042881523
+fiftyTwoWeekChangePercent	18.65213
 fiftyTwoWeekHigh	46.57
-fiftyTwoWeekHighChange	-4.6800003
-fiftyTwoWeekHighChangePercent	-0.100493886
+fiftyTwoWeekHighChange	-4.3199997
+fiftyTwoWeekHighChangePercent	-0.09276357
 fiftyTwoWeekLow	32.74
-fiftyTwoWeekLowChange	9.149998
-fiftyTwoWeekLowChangePercent	0.27947456
+fiftyTwoWeekLowChange	9.509998
+fiftyTwoWeekLowChangePercent	0.2904703
 fiftyTwoWeekRange	32.74 - 46.57
 financialCurrency	USD
 firstTradeDateMilliseconds	1218807000000
-fiveYearAvgDividendYield	6.2
+fiveYearAvgDividendYield	6.21
 floatShares	31903373
 forwardEps	9.56
-forwardPE	4.3817987
+forwardPE	4.419456
 freeCashflow	56770500
 fullExchangeName	NYSE
 fullTimeEmployees	7
-fulldayChange	0.59000015
-fulldayChangePercent	1.4285718
-fulldayPrice	41.89
+fulldayChange	-0.1800003
+fulldayChangePercent	-0.42422885
+fulldayPrice	42.25
 gmtOffSetMilliseconds	-18000000
 graham_intrinsic_value	80.68
 grossMargins	0.68369
 grossProfits	523923008
 hasPrePostMarketData	True
 heldPercentInsiders	0.1101
-heldPercentInstitutions	0.48645002
+heldPercentInstitutions	0.48606
 impliedSharesOutstanding	36040050
 industry	Marine Shipping
 industryDisp	Marine Shipping
@@ -102,7 +102,7 @@ lastSplitFactor	1:8
 longBusinessSummary	Global Ship Lease, Inc., together with its subsidiaries, engages in owning and chartering out containerships under fixed-rate charters to container liner companies worldwide. As of March 12, 2026, it owned 71 mid-sized and smaller containerships, ranging from 2,207 to 11,040 (TEU), with an aggregate capacity of 423,003 TEU. Global Ship Lease, Inc. was founded in 2007 and is based in Athens, Greece.
 longName	Global Ship Lease, Inc.
 market	us_market
-marketCap	1509717632
+marketCap	1522691968
 marketState	POST
 maxAge	86400
 messageBoardId	finmb_27194602
@@ -111,7 +111,7 @@ netIncomeToCommon	380108000
 nextFiscalYearEnd	1798675200
 nonDilutedMarketCap	1456018020
 numberOfAnalystOpinions	3
-open	41.3
+open	42.34
 operatingCashflow	520609984
 operatingMargins	0.49892
 payoutRatio	0.24129999
@@ -119,30 +119,30 @@ pegRatio	0.12
 phone	30 210 62 33 670
 postMarketChange	0.0
 postMarketChangePercent	0.0
-postMarketPrice	41.89
-postMarketTime	1796679428
-previousClose	41.3
-priceEpsCurrentYear	4.0201535
+postMarketPrice	42.25
+postMarketTime	1796856123
+previousClose	42.43
+priceEpsCurrentYear	4.0547023
 priceHint	2
-priceToBook	0.7446581
-priceToSalesTrailing12Months	1.9701031
+priceToBook	0.7510577
+priceToSalesTrailing12Months	1.9870341
 profitMargins	0.50847
 quickRatio	1.38
-quoteSourceName	Nasdaq Real Time Price
+quoteSourceName	Delayed Quote
 quoteType	EQUITY
 recommendationKey	none
 recommendationMean	1.0
 region	US
-regularMarketChange	0.59
-regularMarketChangePercent	1.42857
-regularMarketDayHigh	41.9
-regularMarketDayLow	41.24
-regularMarketDayRange	41.24 - 41.9
-regularMarketOpen	41.3
-regularMarketPreviousClose	41.3
-regularMarketPrice	41.89
-regularMarketTime	1796677202
-regularMarketVolume	208390
+regularMarketChange	-0.18
+regularMarketChangePercent	-0.424229
+regularMarketDayHigh	42.63
+regularMarketDayLow	41.815
+regularMarketDayRange	41.815 - 42.63
+regularMarketOpen	42.34
+regularMarketPreviousClose	42.43
+regularMarketPrice	42.25
+regularMarketTime	1796850002
+regularMarketVolume	161489
 returnOnAssets	0.08443
 returnOnEquity	0.20812
 revenueGrowth	0.029
@@ -170,15 +170,15 @@ totalDebt	633731008
 totalRevenue	766313984
 tradeable	False
 trailingAnnualDividendRate	2.563
-trailingAnnualDividendYield	0.06205811
-trailingEps	10.36
-trailingPE	4.0434365
+trailingAnnualDividendYield	0.060405374
+trailingEps	10.49
+trailingPE	4.0276456
 trailingPegRatio	None
 triggerable	True
-twoHundredDayAverage	41.00285
-twoHundredDayAverageChange	0.8871498
-twoHundredDayAverageChangePercent	0.021636296
+twoHundredDayAverage	41.02575
+twoHundredDayAverageChange	1.2242508
+twoHundredDayAverageChangePercent	0.029841034
 typeDisp	Equity
-volume	208390
+volume	161489
 website	https://www.globalshiplease.com
 zip	14561

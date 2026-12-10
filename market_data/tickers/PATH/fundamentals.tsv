@@ -1,21 +1,21 @@
 Metric	Value
-52WeekChange	-0.45878696
-SandP52WeekChange	0.065808654
+52WeekChange	-0.4462279
+SandP52WeekChange	0.053784966
 address1	One Vanderbilt Avenue
 address2	60th Floor
 allTimeHigh	90.0
 allTimeLow	9.2
-ask	10.32
-askSize	9400
+ask	9.79
+askSize	9500
 auditRisk	2
 averageAnalystRating	2.8 - Hold
-averageDailyVolume10Day	38542380
-averageDailyVolume3Month	34310660
-averageVolume	34310660
-averageVolume10days	38542380
+averageDailyVolume10Day	42066160
+averageDailyVolume3Month	33849887
+averageVolume	33849887
+averageVolume10days	42066160
 beta	1.064
-bid	10.22
-bidSize	8500
+bid	9.77
+bidSize	5600
 boardRisk	8
 bookValue	3.965
 city	New York
@@ -26,12 +26,12 @@ corporateActions	[]
 country	United States
 cryptoTradeable	False
 currency	USD
-currentPrice	10.32
+currentPrice	9.79
 currentRatio	2.452
 customPriceAlertConfidence	HIGH
 dateShortInterest	1794528000
-dayHigh	10.65
-dayLow	10.01
+dayHigh	10.36
+dayLow	9.715
 debtToEquity	3.649
 discount_to_intrinsic_value	-134.84
 displayName	UiPath
@@ -45,11 +45,11 @@ earningsTimestampEnd	1804712400
 earningsTimestampStart	1804712400
 ebitda	249854000
 ebitdaMargins	0.14107001
-enterpriseToEbitda	17.045
-enterpriseToRevenue	2.404
-enterpriseValue	4258650112
+enterpriseToEbitda	15.937
+enterpriseToRevenue	2.248
+enterpriseValue	3981946880
 epsCurrentYear	0.78513
-epsForward	0.9069
+epsForward	0.90452
 epsTrailingTwelveMonths	0.49
 eps_normalized_growth	-0.9272893318796562
 esgPopulated	False
@@ -58,28 +58,28 @@ exchangeDataDelayedBy	20
 exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
-fiftyDayAverage	12.893
-fiftyDayAverageChange	-2.573
-fiftyDayAverageChangePercent	-0.19956566
-fiftyTwoWeekChangePercent	-45.878696
-fiftyTwoWeekHigh	19.84
-fiftyTwoWeekHighChange	-9.52
-fiftyTwoWeekHighChangePercent	-0.47983873
+fiftyDayAverage	12.8134
+fiftyDayAverageChange	-3.0234003
+fiftyDayAverageChangePercent	-0.23595613
+fiftyTwoWeekChangePercent	-44.62279
+fiftyTwoWeekHigh	18.95
+fiftyTwoWeekHighChange	-9.160001
+fiftyTwoWeekHighChangePercent	-0.48337734
 fiftyTwoWeekLow	9.2
-fiftyTwoWeekLowChange	1.1199999
-fiftyTwoWeekLowChangePercent	0.12173912
-fiftyTwoWeekRange	9.2 - 19.84
+fiftyTwoWeekLowChange	0.59000015
+fiftyTwoWeekLowChangePercent	0.064130455
+fiftyTwoWeekRange	9.2 - 18.95
 financialCurrency	USD
 firstTradeDateMilliseconds	1619011800000
 floatShares	389629797
-forwardEps	0.9069
-forwardPE	11.379424
+forwardEps	0.90452
+forwardPE	10.823421
 freeCashflow	451397376
 fullExchangeName	NYSE
 fullTimeEmployees	3981
-fulldayChange	-0.09999943
-fulldayChangePercent	-0.95784897
-fulldayPrice	10.34
+fulldayChange	-0.49000072
+fulldayChangePercent	-4.7343063
+fulldayPrice	9.86
 gmtOffSetMilliseconds	-18000000
 governanceEpochDate	1796083200
 graham_intrinsic_value	5.15
@@ -87,7 +87,7 @@ grossMargins	0.82464
 grossProfits	1460595968
 hasPrePostMarketData	True
 heldPercentInsiders	0.10165
-heldPercentInstitutions	0.95882004
+heldPercentInstitutions	0.95884
 impliedSharesOutstanding	521155409
 industry	Software - Infrastructure
 industryDisp	Software - Infrastructure
@@ -97,36 +97,36 @@ isCMEFuture	False
 isEarningsDateEstimate	True
 language	en-US
 lastFiscalYearEnd	1769817600
-longBusinessSummary	UiPath, Inc. provides an automation platform that offers a range of robotic process automation (RPA) solutions primarily in the United States, Romania, the United Kingdom, the Netherlands, and internationally. It offers the UiPath platform, an integrated enterprise software platform that enables AI agents, robots, people, and models to work together in coordinated workflows. The company's UiPath platform includes the UiPath Maestro process orchestration and process intelligence; UiPath agent builder; RPA and API automation; UiPath intelligent xtraction and processing; UiPath test cloud for testing and quality assurance; UiPath packaged and prebuilt agentic solutions; and centralized governance capabilities that apply across automations, AI agents, and manual tasks. It serves the financial services, healthcare, manufacturing, retail, and public sectors. The company was founded in 2005 and is headquartered in New York, New York.
+longBusinessSummary	UiPath, Inc. provides an automation platform that offers a range of robotic process automation (RPA) solutions primarily in the United States, Romania, the United Kingdom, the Netherlands, and internationally. It offers the UiPath platform, an integrated enterprise software platform that enables AI agents, robots, people, and models to work together in coordinated workflows. The company's UiPath platform includes the UiPath Maestro process orchestration and process intelligence; UiPath agent builder; RPA and API automation; UiPath intelligent xtraction and processing; UiPath test cloud for testing and quality assurance; UiPath packaged and prebuilt agentic solutions; and centralized governance capabilities that apply across automations, AI agents, and manual tasks. The company has a collaboration with S3NS to drive enterprise business orchestration and agentic AI in a cloud. It serves the financial services, healthcare, manufacturing, retail, and public sectors. The company was founded in 2005 and is headquartered in New York, New York.
 longName	UiPath, Inc.
 market	us_market
-marketCap	5378323968
+marketCap	5102111744
 marketState	POST
 maxAge	86400
 messageBoardId	finmb_343303132
 mostRecentQuarter	1793404800
-nameChangeDate	2026-12-07
+nameChangeDate	2026-12-09
 netIncomeToCommon	260964000
 nextFiscalYearEnd	1801353600
 nonDilutedMarketCap	5711863281
 numberOfAnalystOpinions	16
-open	10.54
+open	10.34
 operatingCashflow	390911008
 operatingMargins	0.12537
 overallRisk	8
 payoutRatio	0.0
-pegRatio	1.4
+pegRatio	1.28
 phone	844 432 0455
-postMarketChange	0.020000458
-postMarketChangePercent	0.1938029
-postMarketPrice	10.34
-postMarketTime	1796690710
+postMarketChange	0.069999695
+postMarketChangePercent	0.7150122
+postMarketPrice	9.86
+postMarketTime	1796862330
 prevName	UiPath Inc.
-previousClose	10.44
-priceEpsCurrentYear	13.14432
+previousClose	10.35
+priceEpsCurrentYear	12.469273
 priceHint	2
-priceToBook	2.6027741
-priceToSalesTrailing12Months	3.036558
+priceToBook	2.4691048
+priceToSalesTrailing12Months	2.8806107
 profitMargins	0.14734
 quickRatio	2.184
 quoteSourceName	Nasdaq Real Time Price
@@ -134,16 +134,16 @@ quoteType	EQUITY
 recommendationKey	hold
 recommendationMean	2.85
 region	US
-regularMarketChange	-0.12
-regularMarketChangePercent	-1.14942
-regularMarketDayHigh	10.65
-regularMarketDayLow	10.01
-regularMarketDayRange	10.01 - 10.65
-regularMarketOpen	10.54
-regularMarketPreviousClose	10.44
-regularMarketPrice	10.32
-regularMarketTime	1796677202
-regularMarketVolume	49057595
+regularMarketChange	-0.56
+regularMarketChangePercent	-5.41063
+regularMarketDayHigh	10.36
+regularMarketDayLow	9.715
+regularMarketDayRange	9.715 - 10.36
+regularMarketOpen	10.34
+regularMarketPreviousClose	10.35
+regularMarketPrice	9.79
+regularMarketTime	1796850002
+regularMarketVolume	29589933
 returnOnAssets	0.04644
 returnOnEquity	0.13065
 revenueGrowth	0.122
@@ -175,13 +175,13 @@ tradeable	False
 trailingAnnualDividendRate	0.0
 trailingAnnualDividendYield	0.0
 trailingEps	0.49
-trailingPE	21.061224
+trailingPE	19.979591
 trailingPegRatio	None
 triggerable	True
-twoHundredDayAverage	12.3113
-twoHundredDayAverageChange	-1.9913006
-twoHundredDayAverageChangePercent	-0.16174576
+twoHundredDayAverage	12.3098
+twoHundredDayAverageChange	-2.5198002
+twoHundredDayAverageChangePercent	-0.20469871
 typeDisp	Equity
-volume	49057595
+volume	29589933
 website	https://www.uipath.com
 zip	10017
