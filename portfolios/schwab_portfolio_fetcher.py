@@ -147,17 +147,30 @@ def _is_corrupt_day_pnl(
     pos: Dict[str, Any],
     day_net: float,
     cost_basis: float,
+    market_value: float = 0.0,
+    qty: float = 0.0,
+    quote_entry: Optional[Dict[str, float]] = None,
 ) -> bool:
-  """Detects Schwab off-hours reset where currentDayProfitLoss == -costBasis."""
+  """Detects Schwab off-hours day-P&L resets and ACATS transfer artifacts."""
   day_cost = _to_float(pos.get("currentDayCost"))
-  if day_cost <= 0.0 or day_net >= 0.0:
-    return False
-  if abs(day_net + day_cost) > max(1.0, 0.005 * day_cost):
-    return False
-  if cost_basis > 0.0 and abs(day_cost - cost_basis) <= max(
-      1.0, 0.02 * cost_basis):
+  # 1. In-kind ACATS/transfer share arrival (qty jumped with zero purchase cost).
+  if (pos.get("previousSessionLongQuantity") is not None and day_cost == 0.0):
     prev_qty = _to_float(pos.get("previousSessionLongQuantity"))
-    if pos.get("previousSessionLongQuantity") is None or prev_qty > 0.0:
+    long_qty = _to_float(pos.get("longQuantity"))
+    if abs(long_qty - prev_qty) > 1e-4:
+      return True
+  # 2. Classic off-hours reset where currentDayProfitLoss == -costBasis.
+  if day_net < 0.0 < day_cost:
+    if abs(day_net + day_cost) <= max(1.0, 0.005 * day_cost):
+      if cost_basis > 0.0 and abs(day_cost - cost_basis) <= max(
+          1.0, 0.02 * cost_basis):
+        prev_qty = _to_float(pos.get("previousSessionLongQuantity"))
+        if pos.get("previousSessionLongQuantity") is None or prev_qty > 0.0:
+          return True
+  # 3. Gross divergence (>5% of market value) from live Level-1 quote day move.
+  if quote_entry is not None and market_value > 0.0 and qty != 0.0:
+    expected_day = qty * quote_entry["netChange"]
+    if abs(day_net - expected_day) > max(50.0, 0.05 * market_value):
       return True
   return False
 
@@ -202,8 +215,15 @@ def normalize_position(
       (unrealized_net / cost_basis) * 100.0, 2) if cost_basis > 0 else 0.0)
 
   day_net = _to_float(pos.get("currentDayProfitLoss"))
-  corrupt_day = _is_corrupt_day_pnl(pos, day_net, cost_basis)
   quote_entry = (quotes_map or {}).get(symbol.upper())
+  corrupt_day = _is_corrupt_day_pnl(
+      pos,
+      day_net,
+      cost_basis,
+      market_value=market_value,
+      qty=qty,
+      quote_entry=quote_entry,
+  )
 
   if corrupt_day or (day_net == 0.0 and quote_entry is not None):
     if corrupt_day and corrupt_counter is not None:

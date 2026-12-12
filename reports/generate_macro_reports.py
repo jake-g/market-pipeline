@@ -26,6 +26,7 @@ if PROJECT_ROOT not in sys.path:
 import config
 from reports.report_utils import clean_md
 from reports.report_utils import render_markdown_to_pdf
+from reports.report_utils import save_optimized_png
 from reports.report_utils import setup_plot_aesthetics
 
 logging.basicConfig(level=logging.INFO, format="%(message)s")
@@ -60,40 +61,42 @@ POLITICAL_STALE_DAYS = 2
 POLITICAL_MOVER_MIN_VOLUME = 10_000
 # (label, key, outcome); outcome None = top outcome on the latest date.
 POLITICAL_DASHBOARD: List[Tuple[str, str, Optional[str]]] = [
-    ("House → Democrats", "house_2026", "Democratic Party"),
-    ("Senate → Democrats", "senate_2026", "Democratic Party"),
-    ("Dec FOMC (top)", "fed_decision_dec_2026", None),
-    ("Fed cuts in 2026 (top)", "fed_cuts_2026", None),
-    ("Fed funds end-2026 (top)", "fed_rate_end_2026", None),
-    ("10Y high 2026 (top bucket)", "us10y_high_2026", None),
+    ("Jan 2027 FOMC (top)", "fed_decision_jan_2027", None),
+    ("Mar 2027 FOMC (top)", "fed_decision_mar_2027", None),
+    ("Fed hikes in 2027 (top)", "fed_hikes_2027", None),
+    ("Fed funds end-2027 (top)", "fed_rate_end_2027", None),
+    ("US recession 2027", "us_recession_2027", "Yes"),
     ("Shutdown by Dec 31", "gov_shutdown", "December 31"),
-    ("US recession 2026", "us_recession_2026", "Yes"),
-    ("Taiwan invasion 2026", "china_taiwan_invasion", "Yes"),
     ("Taiwan invasion by 2027", "china_taiwan_invasion_2027", "Yes"),
-    ("Hormuz normal by Dec 31", "hormuz_traffic_normal", "Yes"),
-    ("Anthropic IPO by Dec 15", "anthropic_ipo", "December 15, 2026"),
+    ("Iran blockade end (top)", "iran_blockade_end", None),
+    ("AI bubble burst (top)", "ai_bubble_burst", None),
+    ("AI default <2028 (top)", "ai_companies_default_2028", None),
+    ("Best AI model end-2026", "best_ai_model_2026", None),
+    ("House → Democrats (resolved)", "house_2026", "Democratic Party"),
+    ("Senate → Democrats (resolved)", "senate_2026", "Democratic Party"),
     ("Trump approve (14d)", "approval_trump", "Approve"),
     ("Trump disapprove (14d)", "approval_trump", "Disapprove"),
 ]
 # (label, key, outcome) for the geopolitics tail-risk dashboard.
 POLITICAL_TAIL_RISKS: List[Tuple[str, str, Optional[str]]] = [
-    ("China invades Taiwan 2026", "china_taiwan_invasion", "Yes"),
     ("China invades Taiwan by 2027", "china_taiwan_invasion_2027", "Yes"),
     ("China–Taiwan clash", "china_taiwan_clash", "Yes"),
     ("China–Taiwan blockade", "china_taiwan_blockade", "Yes"),
     ("US–China military clash", "us_china_military_clash", "Yes"),
+    ("Iran blockade ends (top)", "iran_blockade_end", None),
+    ("Hormuz traffic normal", "hormuz_traffic_normal", "Yes"),
     ("US invades Iran", "us_invade_iran", "Yes"),
     ("Iran regime falls 2026", "iran_regime_fall_2026", "Yes"),
-    ("Hormuz traffic normal", "hormuz_traffic_normal", "Yes"),
-    ("US acquires Greenland", "greenland_acquire", "Yes"),
     ("US strikes Cuba", "us_strike_cuba", "Yes"),
     ("NK invades SK", "nk_invade_sk", "Yes"),
     ("India–Pakistan strike", "india_pakistan_strike", "Yes"),
     ("Ukraine joins NATO", "ukraine_nato", "Yes"),
     ("US default 2027", "us_default_2027", "Yes"),
-    ("Fed emergency cut", "fed_emergency_cut", "Yes"),
+    ("US recession 2027", "us_recession_2027", "Yes"),
+    ("S&P 500 bear market (top)", "sp500_bear_market", None),
     ("AI bubble burst (top)", "ai_bubble_burst", None),
-    ("US recession 2026", "us_recession_2026", "Yes"),
+    ("AI company default <2028", "ai_companies_default_2028", None),
+    ("DeepSeek Blackwell confirmed", "deepseek_blackwell_chips", None),
 ]
 # Section title -> (categories, plots embedded under the section).
 POLITICAL_SECTIONS: Dict[str, Tuple[List[str], List[str]]] = {
@@ -198,12 +201,19 @@ def load_macro_observations(path: str) -> Tuple[pd.DataFrame, pd.DataFrame]:
   df = df.sort_values("DATE").set_index("DATE")
   df = df[df.index <= pd.Timestamp.today().normalize()]
 
+  daily = df.ffill()
   obs = pd.DataFrame(index=df.index)
   for col in df.columns:
     s = df[col]
-    changed = s.ne(s.shift()) & s.notna()
-    obs[col] = s.where(changed)
-  return df, obs
+    first_valid = s.first_valid_index()
+    # Native sparse TSVs contain NaNs after first_valid; legacy ffilled TSVs
+    # do not. Support both transparently.
+    if first_valid is not None and s[s.index >= first_valid].isna().any():
+      obs[col] = s
+    else:
+      changed = s.ne(s.shift()) & s.notna()
+      obs[col] = s.where(changed)
+  return daily, obs
 
 
 def add_derived_series(daily: pd.DataFrame,
@@ -483,7 +493,7 @@ def plot_regime_panels(daily: pd.DataFrame, obs: pd.DataFrame, years: int,
                fontweight="bold",
                fontsize=14)
   plt.tight_layout()
-  plt.savefig(output_path, dpi=200)
+  save_optimized_png(output_path, dpi=150)
   plt.close()
 
 
@@ -511,7 +521,7 @@ def plot_macro_timeline(df: pd.DataFrame, duration_label: str,
   ax.legend(loc="upper left", fontsize=9)
   ax.grid(True, alpha=0.3)
   plt.tight_layout()
-  plt.savefig(output_path, dpi=200)
+  save_optimized_png(output_path, dpi=150)
   plt.close()
 
 
@@ -583,7 +593,8 @@ def generate_macro_report() -> None:
               fontsize=13,
               pad=15)
     plt.tight_layout()
-    plt.savefig(os.path.join(RENDERED_DIR, "macro_correlation.png"), dpi=200)
+    save_optimized_png(os.path.join(RENDERED_DIR, "macro_correlation.png"),
+                       dpi=150)
     plt.close()
     corr_vals: Dict[Tuple[str, str], float] = {
         (a, b): float(str(corr_df.loc[a, b])) for i, a in enumerate(corr_cols)
@@ -859,7 +870,7 @@ def generate_shipping_report() -> None:
 
   plt.tight_layout()
   timeline_img_path = os.path.join(RENDERED_DIR, "shipping_timeline.png")
-  plt.savefig(timeline_img_path, dpi=300)
+  save_optimized_png(timeline_img_path, dpi=150)
   plt.close()
 
   # Staleness of chokepoint data (PortWatch outage detection).
@@ -1088,7 +1099,7 @@ def _plot_political_elections(df: pd.DataFrame, snap: pd.DataFrame,
   ax_bar.set_title("2028: nominee & winner odds (top 5)", fontweight="bold")
   ax_bar.grid(True, axis="x", alpha=0.3)
   plt.tight_layout()
-  plt.savefig(path, dpi=300)
+  save_optimized_png(path, dpi=150)
   plt.close()
 
 
@@ -1098,15 +1109,16 @@ def _plot_political_fed_rates(df: pd.DataFrame, snap: pd.DataFrame,
   setup_plot_aesthetics()
   fig = plt.figure(figsize=(16, 11))
   gs = fig.add_gridspec(4, 2, width_ratios=[1, 1.15], hspace=0.6)
-  dists = (("fed_decision_dec_2026", "Dec 2026 FOMC decision"),
-           ("fed_cuts_2026", "Number of Fed cuts in 2026"),
-           ("fed_rate_end_2026", "Fed funds upper bound, end-2026"),
+  dists = (("fed_decision_jan_2027", "Jan 2027 FOMC decision"),
+           ("fed_decision_mar_2027", "Mar 2027 FOMC decision"),
+           ("fed_hikes_2027", "Number of Fed hikes in 2027"),
            ("fed_rate_end_2027", "Fed funds upper bound, end-2027"))
   for i, (key, title) in enumerate(dists):
     _bar_distribution(fig.add_subplot(gs[i, 0]), snap, key, title)
 
   ax_tl = fig.add_subplot(gs[:, 1])
-  for key, c in (("fed_decision_dec_2026", "#1D3557"), ("us10y_high_2026",
+  for key, c in (("fed_decision_jan_2027", "#1D3557"),
+                 ("fed_decision_mar_2027", "#2A9D8F"), ("us_recession_2027",
                                                         "#E63946")):
     top = _latest_and_deltas(df, key)
     if top is None:
@@ -1123,7 +1135,7 @@ def _plot_political_fed_rates(df: pd.DataFrame, snap: pd.DataFrame,
   ax_tl.legend(loc="upper left", fontsize=9)
   ax_tl.grid(True, alpha=0.3)
   ax_tl.tick_params(axis="x", rotation=30)
-  plt.savefig(path, dpi=300, bbox_inches="tight")
+  save_optimized_png(path, dpi=150, bbox_inches="tight")
   plt.close()
 
 
@@ -1164,7 +1176,7 @@ def _plot_political_geopolitics(df: pd.DataFrame, path: str) -> None:
                fontweight="bold")
   ax.grid(True, axis="x", alpha=0.3)
   plt.tight_layout()
-  plt.savefig(path, dpi=300)
+  save_optimized_png(path, dpi=150)
   plt.close()
 
 
@@ -1188,24 +1200,25 @@ def _plot_political_approval(df: pd.DataFrame, snap: pd.DataFrame,
   _bar_distribution(ax_bar, snap, "approval_low_2026",
                     "Lowest approval in 2026 (Polymarket)")
   plt.tight_layout()
-  plt.savefig(path, dpi=300)
+  save_optimized_png(path, dpi=150)
   plt.close()
 
 
 def _political_read_through(get: Any) -> List[str]:
   """Threshold rules over dashboard probabilities -> 4-6 bullets."""
   bullets: List[str] = []
-  fomc = get("fed_decision_dec_2026", None)
+  fomc = get("fed_decision_jan_2027", None) or get("fed_decision_dec_2026",
+                                                   None)
   if fomc:
     p = fomc["prob"] * 100
     if "increase" in fomc["outcome"] and p > 60:
-      bullets.append(f"**Rates gate unlikely to release**: Dec FOMC "
+      bullets.append(f"**Rates gate unlikely to release**: Jan 2027 FOMC "
                      f"`{fomc['outcome']}` at {p:.0f}% — hike priced.")
     elif "decrease" in fomc["outcome"] and p > 60:
-      bullets.append(f"**Easing priced**: Dec FOMC `{fomc['outcome']}` "
+      bullets.append(f"**Easing priced**: Jan 2027 FOMC `{fomc['outcome']}` "
                      f"at {p:.0f}%.")
     else:
-      bullets.append(f"**Dec FOMC contested**: top outcome "
+      bullets.append(f"**Jan 2027 FOMC contested**: top outcome "
                      f"`{fomc['outcome']}` only {p:.0f}%.")
   hormuz = get("hormuz_traffic_normal", "Yes")
   if hormuz:
@@ -1232,12 +1245,14 @@ def _political_read_through(get: Any) -> List[str]:
   if tw and tw["prob"] * 100 > 8:
     bullets.append(f"**Semis supply-chain tail**: Taiwan invasion by 2027 "
                    f"at {tw['prob']*100:.0f}%.")
-  rec = get("us_recession_2026", "Yes")
+  rec = get("us_recession_2027", "Yes") or get("us_recession_2026", "Yes")
   if rec:
     p = rec["prob"] * 100
-    bullets.append(f"**Recession risk elevated**: 2026 recession {p:.0f}%."
-                   if p > 30 else f"**Growth scare not priced**: 2026 "
-                   f"recession only {p:.0f}%.")
+    yr_label = "2027" if get("us_recession_2027", "Yes") else "2026"
+    bullets.append(
+        f"**Recession risk elevated**: {yr_label} recession {p:.0f}%." if p >
+        30 else
+        f"**Growth scare contained**: {yr_label} recession priced at {p:.0f}%.")
   sd = get("gov_shutdown", "December 31")
   if sd and sd["prob"] * 100 > 50:
     bullets.append(f"**Fiscal noise ahead**: shutdown by Dec 31 at "

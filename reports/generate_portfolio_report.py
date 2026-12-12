@@ -30,6 +30,18 @@ from reports.report_utils import clean_md
 from reports.report_utils import generate_screening_scatter
 from reports.report_utils import get_intrinsic_value_metrics
 from reports.report_utils import render_markdown_to_pdf
+from reports.report_utils import save_optimized_png
+
+EMPLOYEE_STOCK_TICKERS = tuple(
+    t.strip().upper()
+    for t in os.environ.get("EMPLOYEE_STOCK_TICKERS", "GOOG").split(",")
+    if t.strip())
+DEPRECATED_PORTFOLIO_PREFIXES = (
+    "vanguard : individual",
+    "vanguard : roth_ira",
+    "vanguard__individual",
+    "vanguard__roth_ira",
+)
 
 logging.basicConfig(level=logging.INFO, format="%(levelname)s: %(message)s")
 logger = logging.getLogger(__name__)
@@ -138,7 +150,103 @@ def create_pie_chart(df: pd.DataFrame,
   ax.axis('equal')
   plt.title(title, pad=20)
   plt.tight_layout()
-  plt.savefig(os.path.join(PLOTS_DIR, filename), bbox_inches='tight')
+  save_optimized_png(os.path.join(PLOTS_DIR, filename),
+                     dpi=150,
+                     bbox_inches='tight')
+  plt.close()
+  return f"../portfolios/plots/{filename}"
+
+
+def _is_deprecated_account(name_or_base: str) -> bool:
+  """Returns True if an account matches a transferred/deprecated prefix."""
+  low = name_or_base.strip().lower()
+  return any(low.startswith(p) for p in DEPRECATED_PORTFOLIO_PREFIXES)
+
+
+def create_account_stack_chart(account_rows: List[Dict[str, object]],
+                               filename: str) -> str:
+  """Generates a horizontal stacked bar chart of the active account stack."""
+  if not account_rows:
+    return ""
+  df = pd.DataFrame(account_rows)
+  df = df.sort_values(by="Total_Value", ascending=True)
+
+  fig, ax = plt.subplots(figsize=(11, max(3.5, 1.3 * len(df))))
+  y = np.arange(len(df))
+  emp_vals = np.asarray(df["Employee_Stock_Value"], dtype=float)
+  disc_vals = np.asarray(df["Discretionary_Value"], dtype=float)
+  totals = np.asarray(df["Total_Value"], dtype=float)
+
+  ax.barh(y,
+          disc_vals / 1000.0,
+          label="Discretionary Holdings",
+          color="#2A9D8F",
+          alpha=0.9)
+  ax.barh(y,
+          emp_vals / 1000.0,
+          left=disc_vals / 1000.0,
+          label=f"Employee Stock ({', '.join(EMPLOYEE_STOCK_TICKERS)})",
+          color="#1D3557",
+          alpha=0.9)
+  max_k = max(totals) / 1000.0 if len(totals) > 0 else 1.0
+  for idx, tot in enumerate(totals):
+    ax.text(tot / 1000.0 + max_k * 0.015,
+            idx,
+            f"${tot:,.0f}",
+            va="center",
+            fontsize=9,
+            fontweight="bold")
+  ax.set_yticks(y)
+  ax.set_yticklabels(df["Account"].tolist(), fontsize=9)
+  ax.set_xlabel("Market Value ($K)")
+  ax.set_xlim(0, max_k * 1.18)
+  ax.set_title("Active Account Stack (Discretionary vs. Employee Stock)",
+               fontweight="bold")
+  ax.legend(loc="lower right", fontsize=9)
+  ax.grid(True, axis="x", alpha=0.3)
+  plt.tight_layout()
+  save_optimized_png(os.path.join(PLOTS_DIR, filename),
+                     dpi=150,
+                     bbox_inches="tight")
+  plt.close()
+  return f"../portfolios/plots/{filename}"
+
+
+def create_pnl_bar_chart(df: pd.DataFrame, filename: str) -> str:
+  """Plots top unrealized P&L gainers and losers (ex-employee stock)."""
+  if df.empty or "Unrealized_PnL_Net" not in df.columns:
+    return ""
+  ex = df[~df["Ticker"].isin(EMPLOYEE_STOCK_TICKERS)].copy()
+  ex = ex[ex["Ticker"].str.upper() != "CASH"]
+  if ex.empty:
+    return ""
+  top_pos = ex[ex["Unrealized_PnL_Net"] > 0].nlargest(8, "Unrealized_PnL_Net")
+  top_neg = ex[ex["Unrealized_PnL_Net"] < 0].nsmallest(8, "Unrealized_PnL_Net")
+  combined = pd.concat([
+      top_neg, top_pos
+  ]).drop_duplicates(subset=["Ticker"]).sort_values(by="Unrealized_PnL_Net",
+                                                    ascending=True)
+  if combined.empty:
+    return ""
+
+  fig, ax = plt.subplots(figsize=(10, max(4.0, 0.42 * len(combined))))
+  colors = [
+      "#2A9D8F" if v >= 0 else "#E63946" for v in combined["Unrealized_PnL_Net"]
+  ]
+  ax.barh(combined["Ticker"],
+          combined["Unrealized_PnL_Net"],
+          color=colors,
+          alpha=0.9)
+  ax.axvline(0, color="black", linewidth=0.8)
+  ax.set_xlabel("Unrealized P&L ($)")
+  ax.set_title(
+      f"Unrealized P&L Contributors & Drawdowns (Ex-{', '.join(EMPLOYEE_STOCK_TICKERS)})",
+      fontweight="bold")
+  ax.grid(True, axis="x", alpha=0.3)
+  plt.tight_layout()
+  save_optimized_png(os.path.join(PLOTS_DIR, filename),
+                     dpi=150,
+                     bbox_inches="tight")
   plt.close()
   return f"../portfolios/plots/{filename}"
 
@@ -194,10 +302,36 @@ def generate_report():
     logger.error("None of ACTIVE_TRADING_PORTFOLIOS matched a TSV: %s",
                  ACTIVE_TRADING_PORTFOLIOS)
 
-  # Compile Combined Active DataFrame
+  # Compile Combined Active DataFrame & Per-Account Stack Summary
   combined_active_rows = []
-  for f in active_files:
+  active_account_rows: List[Dict[str, object]] = []
+  for f in sorted(active_files):
     df = pd.read_csv(f, sep='\t')
+    acct_name = os.path.basename(f).replace('.tsv', '').replace('_',
+                                                                ' ').title()
+    acct_total = float(
+        df['Current_Value'].sum()) if 'Current_Value' in df.columns else 0.0
+    emp_mask = df['Ticker'].astype(str).str.upper().isin(
+        EMPLOYEE_STOCK_TICKERS) if 'Ticker' in df.columns else pd.Series(
+            False, index=df.index)
+    acct_emp = float(
+        df.loc[emp_mask,
+               'Current_Value'].sum()) if 'Current_Value' in df.columns else 0.0
+    acct_pnl = float(df['Unrealized_PnL_Net'].sum()
+                    ) if 'Unrealized_PnL_Net' in df.columns else 0.0
+    acct_day = float(
+        df['Day_Change_Net'].sum()) if 'Day_Change_Net' in df.columns else 0.0
+    pos_cnt = int((df['Ticker'].astype(str).str.upper()
+                   != 'CASH').sum()) if 'Ticker' in df.columns else len(df)
+    active_account_rows.append({
+        "Account": acct_name,
+        "Total_Value": round(acct_total, 2),
+        "Employee_Stock_Value": round(acct_emp, 2),
+        "Discretionary_Value": round(acct_total - acct_emp, 2),
+        "Positions": pos_cnt,
+        "Unrealized_PnL_Net": round(acct_pnl, 2),
+        "Day_Change_Net": round(acct_day, 2),
+    })
     for _, row in df.iterrows():
       combined_active_rows.append(row.to_dict())
 
@@ -248,27 +382,90 @@ def generate_report():
   # 1. Active Portfolio Section
   report_lines.append("## 📈 Active Trading Portfolios\n")
   if not active_agg_df.empty:
-    total_active_val = active_agg_df['Current_Value'].sum()
-    total_active_day = active_agg_df['Day_Change_Net'].sum()
+    total_active_val = float(active_agg_df['Current_Value'].sum())
+    total_active_day = float(active_agg_df['Day_Change_Net'].sum())
+    total_active_pnl = float(active_agg_df['Unrealized_PnL_Net'].sum())
+    total_active_cost = total_active_val - total_active_pnl
+    total_active_pnl_pct = (total_active_pnl / total_active_cost *
+                            100.0) if total_active_cost > 0 else 0.0
+    emp_df = active_agg_df[active_agg_df['Ticker'].isin(EMPLOYEE_STOCK_TICKERS)]
+    ex_emp_df = active_agg_df[~active_agg_df['Ticker'].
+                              isin(EMPLOYEE_STOCK_TICKERS)]
+    emp_val = float(emp_df['Current_Value'].sum())
+    ex_emp_val = float(ex_emp_df['Current_Value'].sum())
+    emp_pct = (emp_val / total_active_val *
+               100.0) if total_active_val > 0 else 0.0
+    emp_label = ", ".join(EMPLOYEE_STOCK_TICKERS)
+
     report_lines.append(f"- **Active Tracked Value:** ${total_active_val:,.2f}")
     report_lines.append(
-        f"- **Active Daily Change:** ${total_active_day:,.2f}\n")
+        f"- **Active Daily Change:** ${total_active_day:+,.2f} | "
+        f"**Unrealized P&L:** ${total_active_pnl:+,.2f} "
+        f"({total_active_pnl_pct:+.2f}%)")
+    if emp_val > 0:
+      report_lines.append(
+          f"- **Employer Equity ({emp_label} — Employee Stock):** "
+          f"${emp_val:,.2f} ({emp_pct:.1f}% of active) | "
+          f"**Ex-{emp_label} Discretionary Portfolio:** ${ex_emp_val:,.2f} "
+          f"({100.0 - emp_pct:.1f}%)\n")
+      report_lines.append(
+          f"> [!NOTE]\n> `{emp_label}` is held as employer equity (Employee "
+          f"Stock), which drives the headline single-name and Tech ratio. "
+          f"Dedicated Ex-{emp_label} charts below isolate discretionary "
+          f"allocation, sector exposure, and P&L.\n")
+
+    if active_account_rows:
+      acct_df = pd.DataFrame(active_account_rows).sort_values(by="Total_Value",
+                                                              ascending=False)
+      acct_df["Weight_%"] = (acct_df["Total_Value"] / total_active_val *
+                             100.0).round(1) if total_active_val > 0 else 0.0
+      report_lines.append("### Active Account Stack\n")
+      report_lines.append(acct_df[[
+          "Account", "Total_Value", "Weight_%", "Discretionary_Value",
+          "Positions", "Unrealized_PnL_Net", "Day_Change_Net"
+      ]].to_markdown(index=False, floatfmt=",.2f"))
+      report_lines.append("\n")
 
     # Plots
-    alloc_plot = create_pie_chart(active_agg_df, 'Ticker', 'Current_Value',
-                                  "Active Portfolio Holdings",
-                                  "active_allocation_pie.png")
+    stack_plot = create_account_stack_chart(active_account_rows,
+                                            "active_account_breakdown.png")
+    alloc_plot = create_pie_chart(
+        active_agg_df, 'Ticker', 'Current_Value',
+        "Active Portfolio Holdings (Incl. Employee Stock)",
+        "active_allocation_pie.png")
+    ex_alloc_plot = create_pie_chart(
+        ex_emp_df, 'Ticker', 'Current_Value',
+        f"Discretionary Holdings (Ex-{emp_label} Employee Stock)",
+        "active_ex_goog_allocation_pie.png")
     sector_agg = active_agg_df.groupby(
         'Sector')['Current_Value'].sum().reset_index()
-    sec_plot = create_pie_chart(sector_agg, 'Sector', 'Current_Value',
-                                "Active Sector Weighting",
-                                "active_sector_pie.png")
+    sec_plot = create_pie_chart(
+        sector_agg, 'Sector', 'Current_Value',
+        "Active Sector Weighting (Incl. Employee Stock)",
+        "active_sector_pie.png")
+    ex_sector_agg = ex_emp_df.groupby(
+        'Sector')['Current_Value'].sum().reset_index()
+    ex_sec_plot = create_pie_chart(
+        ex_sector_agg, 'Sector', 'Current_Value',
+        f"Discretionary Sector Weighting (Ex-{emp_label})",
+        "active_ex_goog_sector_pie.png")
+    pnl_plot = create_pnl_bar_chart(active_agg_df, "active_pnl_bar.png")
 
     report_lines.append("### Active Visualizations\n")
+    if stack_plot:
+      report_lines.append(f"![Active Account Stack]({stack_plot})")
     if alloc_plot:
       report_lines.append(f"![Active Holdings]({alloc_plot})")
+    if ex_alloc_plot:
+      report_lines.append(
+          f"![Discretionary Holdings Ex-{emp_label}]({ex_alloc_plot})")
     if sec_plot:
       report_lines.append(f"![Active Sectors]({sec_plot})")
+    if ex_sec_plot:
+      report_lines.append(
+          f"![Discretionary Sectors Ex-{emp_label}]({ex_sec_plot})")
+    if pnl_plot:
+      report_lines.append(f"![Unrealized PnL Ex-{emp_label}]({pnl_plot})")
 
     # Intrinsic Value Visualizations
     scatter_path = os.path.join(PLOTS_DIR, "active_intrinsic_scatter.png")
@@ -344,8 +541,8 @@ def generate_report():
 
     if not top_gainers.empty:
       report_lines.append("#### Top 3 Unrealized Gainers\n")
-      report_lines.append(
-          top_gainers[gainer_cols].round(2).to_markdown(index=False))
+      report_lines.append(top_gainers[gainer_cols].round(2).to_markdown(
+          index=False, floatfmt=",.2f"))
       report_lines.append("\n")
 
     # Extract Top 3 Losers
@@ -356,8 +553,8 @@ def generate_report():
 
     if not top_losers.empty:
       report_lines.append("#### Top 3 Deepest Drawdowns\n")
-      report_lines.append(
-          top_losers[gainer_cols].round(2).to_markdown(index=False))
+      report_lines.append(top_losers[gainer_cols].round(2).to_markdown(
+          index=False, floatfmt=",.2f"))
       report_lines.append("\n")
 
     report_lines.append("\n\n### Active Aggregate Holdings\n")
@@ -368,7 +565,7 @@ def generate_report():
         'Unrealized_PnL_Net', 'Unrealized_PnL_Pct', 'Day_Change_Net',
         'Day_Change_Pct'
     ]].round(2)
-    report_lines.append(display_df.to_markdown(index=False))
+    report_lines.append(display_df.to_markdown(index=False, floatfmt=",.2f"))
     report_lines.append("\n\n")
 
   # List Individual Active Portfolios
@@ -376,7 +573,7 @@ def generate_report():
     df = pd.read_csv(f, sep='\t')
     name = os.path.basename(f).replace('.tsv', '').replace('_', ' ').title()
     report_lines.append(f"### {name} (Active - {len(df)} positions)\n")
-    report_lines.append(df.to_markdown(index=False))
+    report_lines.append(df.round(2).to_markdown(index=False, floatfmt=",.2f"))
     report_lines.append("\n\n")
 
   # 2. Complete Global View Section
@@ -385,14 +582,26 @@ def generate_report():
   meta_path = os.path.join(PORTFOLIOS_DIR, "portfolio_summary.tsv")
   if os.path.exists(meta_path):
     meta_df = pd.read_csv(meta_path, sep='\t')
-    # Filter unknown generated example if present
+    # Filter unknown generated example and deprecated ACATS duplicates
     meta_df = meta_df[~meta_df['Portfolio_Name'].str.
                       contains("Example", case=False, na=False)]
+    dep_mask = meta_df['Portfolio_Name'].astype(str).apply(
+        _is_deprecated_account)
+    dep_meta = meta_df[dep_mask]
+    live_meta = meta_df[~dep_mask]
 
-    total_value = meta_df['Total_Value'].sum()
-    total_positions = meta_df['Position_Count'].sum()
-    report_lines.append(f"- **Total Account Value:** ${total_value:,.2f}")
-    report_lines.append(f"- **Total Positions:** {total_positions}\n\n")
+    total_value = float(live_meta['Total_Value'].sum())
+    total_positions = int(live_meta['Position_Count'].sum())
+    report_lines.append(
+        f"- **Total Account Value (Excl. Deprecated Transfers):** "
+        f"${total_value:,.2f}")
+    report_lines.append(f"- **Total Positions:** {total_positions}\n")
+    if not dep_meta.empty:
+      dep_names = ", ".join(dep_meta['Portfolio_Name'].astype(str).tolist())
+      report_lines.append(
+          f"> [!NOTE]\n> Excluded deprecated/transferred accounts from "
+          f"global totals to avoid ACATS double-counting: {dep_names}.\n")
+    report_lines.append("\n")
 
   # Load Combined All Portfolios
   combined_path = os.path.join(PORTFOLIOS_DIR, "tsvs",
@@ -421,17 +630,37 @@ def generate_report():
           f"*Showing top 40 of {len(display_all)} global holdings; remaining "
           f"{len(rest_all)} positions total "
           f"${rest_all['Current_Value'].sum():,.2f}.*\n")
-      report_lines.append(top_all.to_markdown(index=False))
+      report_lines.append(top_all.to_markdown(index=False, floatfmt=",.2f"))
     else:
-      report_lines.append(display_all.to_markdown(index=False))
+      report_lines.append(display_all.to_markdown(index=False, floatfmt=",.2f"))
     report_lines.append("\n\n")
 
-  # List Individual Inactive Portfolios
+  # List Individual Inactive & Deprecated Portfolios
+  regular_inactive = [
+      f for f in sorted(inactive_files)
+      if not _is_deprecated_account(os.path.basename(f).replace('.tsv', ''))
+  ]
+  deprecated_inactive = [
+      f for f in sorted(inactive_files)
+      if _is_deprecated_account(os.path.basename(f).replace('.tsv', ''))
+  ]
   report_lines.append("### Inactive / Set & Forget Portfolios\n")
-  for f in sorted(inactive_files):
+  for f in regular_inactive:
     df = pd.read_csv(f, sep='\t')
     name = os.path.basename(f).replace('.tsv', '').replace('_', ' ').title()
     report_lines.append(_format_inactive_account(df, name))
+
+  if deprecated_inactive:
+    report_lines.append(
+        "### Deprecated / Transferred Accounts (Excluded from Totals)\n")
+    for f in deprecated_inactive:
+      df = pd.read_csv(f, sep='\t')
+      name = os.path.basename(f).replace('.tsv', '').replace('_', ' ').title()
+      val = float(
+          df['Current_Value'].sum()) if 'Current_Value' in df.columns else 0.0
+      report_lines.append(
+          f"- **{name}**: {len(df)} legacy rows "
+          f"(${val:,.2f} prior to ACATS zero-out — excluded from aggregates)\n")
 
   # Write output
   reports_dir = os.path.join(PROJECT_ROOT, "reports")

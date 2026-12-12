@@ -440,14 +440,11 @@ class TestSchwabPortfolioFetcher(unittest.TestCase):
         "0002": "Charles Schwab : ROTH_IRA -0002",
     })
     env_overrides = {
-        "PORTFOLIOS_DATA_DIR":
-            self.temp_dir,
-        "SCHWAB_ACCOUNT_NAMES":
-            acct_map,
+        "PORTFOLIOS_DATA_DIR": self.temp_dir,
+        "SCHWAB_ACCOUNT_NAMES": acct_map,
         "ACTIVE_TRADING_PORTFOLIOS": ("Charles Schwab : INDIVIDUAL -0001,"
                                       "Charles Schwab : ROTH_IRA -0002"),
-        "IGNORED_PORTFOLIO_PREFIXES":
-            "",
+        "IGNORED_PORTFOLIO_PREFIXES": "",
     }
     with patch.dict(os.environ, env_overrides):
       with patch.object(
@@ -728,15 +725,12 @@ class TestSchwabPortfolioFetcher(unittest.TestCase):
         "0002": "Charles Schwab : ROTH_IRA -0002",
     })
     env_overrides = {
-        "PORTFOLIOS_DATA_DIR":
-            self.temp_dir,
-        "SCHWAB_ACCOUNT_NAMES":
-            acct_map,
+        "PORTFOLIOS_DATA_DIR": self.temp_dir,
+        "SCHWAB_ACCOUNT_NAMES": acct_map,
         "ACTIVE_TRADING_PORTFOLIOS": ("Vanguard : INDIVIDUAL -7991,"
                                       "Charles Schwab : INDIVIDUAL -0001,"
                                       "Charles Schwab : ROTH_IRA -0002"),
-        "IGNORED_PORTFOLIO_PREFIXES":
-            "",
+        "IGNORED_PORTFOLIO_PREFIXES": "",
     }
     with patch.dict(os.environ, env_overrides):
       with patch.object(
