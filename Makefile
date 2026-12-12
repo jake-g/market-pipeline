@@ -1,7 +1,7 @@
 # Makefile for market-pipeline
 # Handles setup, testing, formatting, serving, and other utility tasks.
 
-.PHONY: help setup format test test-unit test-auth server server-bg server-stop server-status fetch fetch-data sync-notebooklm sync sync-vault market-fetch shipping-fetch political-fetch reports-macro portfolio portfolio-offline sync-news reports-periodic sync-reports dashboard-build yahoo-creds schwab-auth schwab-check-auth deploy-preview reports-historical notebooklm-auth backup-reports clean
+.PHONY: help setup format test test-unit test-auth server server-bg server-stop server-status fetch fetch-data sync-notebooklm sync sync-vault market-fetch shipping-fetch political-fetch reports-macro portfolio portfolio-offline sync-news reports-periodic sync-reports dashboard-build yahoo-creds schwab-auth schwab-check-auth deploy-preview reports-historical notebooklm-auth backup-reports git-audit git-compact git-backup git-prune-pngs clean
 
 PYTHON_BIN := $(shell which python3.11 2>/dev/null || which python3)
 export PYTHONSAFEPATH := 1
@@ -44,6 +44,10 @@ help:
 	@echo "  make deploy-preview     - Create and push a temporary preview branch to GitHub"
 	@echo "  make reports-historical - Generate historical weekly, monthly, and yearly reports"
 	@echo "  make notebooklm-auth    - Clean stale profile locks and authenticate with NotebookLM"
+	@echo "  make git-audit          - Inspect .git and .private_git storage size, packs & compression"
+	@echo "  make git-compact        - Safely compress & consolidate .git and .private_git packfiles"
+	@echo "  make git-backup         - Create compressed tar.gz backup of .git & .private_git metadata"
+	@echo "  make git-prune-pngs     - Opt-in history rewrite removing old rendered PNG blobs"
 	@echo "  make clean              - Clean up log files, pycache, and tool cache folders"
 	@echo "========================================================="
 
@@ -51,6 +55,7 @@ help:
 setup:
 	@chmod +x run_env_setup.sh
 	@./run_env_setup.sh
+	@venv/bin/python3 .github/scripts/git_maintenance.py configure 2>/dev/null || true
 
 # Format code
 format: setup
@@ -64,6 +69,7 @@ format: setup
 test-unit: setup
 	@echo "🧪 Running Fast Unit Tests..."
 	@venv/bin/python3 -m unittest market_fetcher_test.py shipping_fetcher_test.py political_fetcher_test.py schwab_client_test.py portfolios.test_portfolio_pipeline reports.report_utils_test reports.notebooklm_client_test
+	@venv/bin/python3 -m unittest discover -s .github/scripts -p "*_test.py"
 
 # Run tests
 test: format
@@ -165,6 +171,7 @@ fetch:
 	(git push origin main || echo "No public changes to push or push failed.") && \
 	echo "💾 Syncing private reports and data to Gitea..." && \
 	$(MAKE) private-push && \
+	(venv/bin/python3 .github/scripts/git_maintenance.py check --auto-compact || true) && \
 	$(MAKE) sync-vault
 
 # Alias for make fetch
@@ -344,6 +351,19 @@ private-commit: private-add
 
 private-push: private-commit
 	@$(PRIVATE_GIT) push -u origin main
+
+# Git Storage Maintenance (.git & .private_git)
+git-audit:
+	@venv/bin/python3 .github/scripts/git_maintenance.py audit --top-paths 10
+
+git-compact:
+	@venv/bin/python3 .github/scripts/git_maintenance.py compact
+
+git-backup:
+	@venv/bin/python3 .github/scripts/git_maintenance.py backup
+
+git-prune-pngs:
+	@venv/bin/python3 .github/scripts/git_maintenance.py prune-pngs --confirm-rewrite
 
 # Clean project caches and log files
 clean:
