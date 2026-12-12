@@ -1,13 +1,17 @@
 import argparse
 from datetime import datetime
 import glob
+import io
 import logging
 import os
+import subprocess
 import sys
 import time
-from typing import Dict, List
+from typing import Dict, List, Optional
 
+import matplotlib.dates as mdates
 import matplotlib.pyplot as plt
+import matplotlib.ticker as mticker
 import numpy as np
 import pandas as pd
 import seaborn as sns
@@ -161,6 +165,411 @@ def _is_deprecated_account(name_or_base: str) -> bool:
   """Returns True if an account matches a transferred/deprecated prefix."""
   low = name_or_base.strip().lower()
   return any(low.startswith(p) for p in DEPRECATED_PORTFOLIO_PREFIXES)
+
+
+def _classify_account_bucket(portfolio_name: str) -> str:
+  """Maps an account display name to a stable cross-brokerage bucket."""
+  low = portfolio_name.strip().lower()
+  if "401k" in low or "employee_retirement" in low:
+    return "401(k)"
+  if "roth" in low or "ira" in low:
+    return "Roth IRA"
+  if "hsa" in low or "health_savings" in low:
+    return "HSA"
+  if "wealthfront" in low:
+    return "Wealthfront / Cash"
+  if "performance_plan" in low or "coinbase" in low or "crypto" in low:
+    return "Equity Plan & Crypto"
+  return "Taxable Brokerage"
+
+
+def _load_k401_monthly_history() -> pd.DataFrame:
+  """Loads monthly 401(k) contributions vs. market gains (2018–present)."""
+  matches = sorted(
+      glob.glob(
+          os.path.join(PORTFOLIOS_DIR, "tsvs",
+                       "_k401_monthly_performance*.tsv")))
+  if not matches:
+    return pd.DataFrame()
+  try:
+    df = pd.read_csv(matches[-1], sep="\t")
+    if df.empty or "Year_Month" not in df.columns:
+      return pd.DataFrame()
+    df["Date"] = pd.to_datetime(df["Year_Month"] + "-01")
+    df = df.sort_values("Date").reset_index(drop=True)
+    df["Net_Transactions"] = pd.to_numeric(df["Net_Transactions"],
+                                           errors="coerce").fillna(0.0)
+    df["Cumulative_Balance"] = pd.to_numeric(df["Cumulative_Balance"],
+                                             errors="coerce").fillna(0.0)
+    df["Cumulative_Contributions"] = df["Net_Transactions"].cumsum()
+    df["Cumulative_Gains"] = (df["Cumulative_Balance"] -
+                              df["Cumulative_Contributions"])
+    return df
+  except Exception as exc:
+    logger.warning("Could not load 401(k) monthly history: %s", exc)
+    return pd.DataFrame()
+
+
+def _col_numeric(df: pd.DataFrame, col: str) -> pd.Series:
+  """Returns a numeric Series for ``col`` (zero-filled if missing)."""
+  if col not in df.columns:
+    return pd.Series(0.0, index=df.index, dtype=float)
+  return pd.to_numeric(df[col], errors="coerce").fillna(0.0)
+
+
+def _summarize_snapshot_df(
+    df: pd.DataFrame,
+    date_str: str,
+    k401_contrib: float,
+) -> Optional[Dict[str, float]]:
+  """Aggregates one portfolio_summary.tsv snapshot into bucket totals."""
+  if df.empty or "Portfolio_Name" not in df.columns:
+    return None
+  clean = df[~df["Portfolio_Name"].astype(str).str.
+             contains("Example", case=False, na=False)].copy()
+  names_low = clean["Portfolio_Name"].astype(str).str.lower()
+  # Exclude deprecated Vanguard accounts only once Schwab Roth is present
+  # (post-ACATS), preserving seamless continuity across pre-transfer history.
+  has_schwab_roth = names_low.str.contains("charles schwab.*roth").any()
+  if has_schwab_roth:
+    clean = clean[~clean["Portfolio_Name"].astype(str).
+                  apply(_is_deprecated_account)]
+  if clean.empty:
+    return None
+
+  clean["Total_Value"] = _col_numeric(clean, "Total_Value")
+  clean["Total_Gain_Net"] = _col_numeric(clean, "Total_Gain_Net")
+  clean["Bucket"] = clean["Portfolio_Name"].astype(str).apply(
+      _classify_account_bucket)
+
+  buckets = clean.groupby("Bucket")["Total_Value"].sum().to_dict()
+  total_val = float(clean["Total_Value"].sum())
+  reported_gain = float(clean["Total_Gain_Net"].sum())
+  # Yahoo reports 0.0 unrealized gain for the 401(k); supplement with real
+  # 401(k) cumulative gains when contribution history is available.
+  k401_val = float(buckets.get("401(k)", 0.0))
+  k401_gain = max(0.0, k401_val - k401_contrib) if k401_contrib > 0 else 0.0
+  total_gain = reported_gain + k401_gain
+  total_basis = max(0.0, total_val - total_gain)
+  return {
+      "Date":
+          date_str,  # type: ignore[dict-item]
+      "Total_Net_Worth":
+          round(total_val, 2),
+      "Cost_Basis_Principal":
+          round(total_basis, 2),
+      "Market_Gains":
+          round(total_gain, 2),
+      "Taxable_Brokerage":
+          round(float(buckets.get("Taxable Brokerage", 0.0)), 2),
+      "K401":
+          round(k401_val, 2),
+      "Wealthfront_Cash":
+          round(float(buckets.get("Wealthfront / Cash", 0.0)), 2),
+      "Roth_IRA":
+          round(float(buckets.get("Roth IRA", 0.0)), 2),
+      "HSA":
+          round(float(buckets.get("HSA", 0.0)), 2),
+      "Equity_Plan_Crypto":
+          round(float(buckets.get("Equity Plan & Crypto", 0.0)), 2),
+  }
+
+
+def _load_household_net_worth_history(k401_df: pd.DataFrame,) -> pd.DataFrame:
+  """Builds daily household net worth timeline from .private_git + live TSV."""
+  k401_contrib = (float(k401_df["Cumulative_Contributions"].iloc[-1])
+                  if not k401_df.empty else 0.0)
+  by_date: Dict[str, Dict[str, float]] = {}
+
+  priv_git = os.path.join(PROJECT_ROOT, ".private_git")
+  if os.path.isdir(priv_git):
+    try:
+      log_out = subprocess.check_output(
+          [
+              "git",
+              f"--git-dir={priv_git}",
+              "log",
+              "--reverse",
+              "--pretty=format:%ad|%h",
+              "--date=short",
+              "--",
+              "portfolios/portfolio_summary.tsv",
+          ],
+          text=True,
+          stderr=subprocess.DEVNULL,
+      )
+      for line in log_out.splitlines():
+        if "|" not in line:
+          continue
+        dt_str, sha = line.split("|", 1)
+        try:
+          raw = subprocess.check_output(
+              [
+                  "git",
+                  f"--git-dir={priv_git}",
+                  "show",
+                  f"{sha}:portfolios/portfolio_summary.tsv",
+              ],
+              text=True,
+              stderr=subprocess.DEVNULL,
+          )
+          snap_df = pd.read_csv(io.StringIO(raw), sep="\t")
+          row = _summarize_snapshot_df(snap_df, dt_str, k401_contrib)
+          if row is not None:
+            by_date[dt_str] = row
+        except Exception:
+          continue
+    except Exception as exc:
+      logger.warning("Could not read .private_git net worth history: %s", exc)
+
+  # Append/overlay today's live portfolio_summary.tsv
+  live_path = os.path.join(PORTFOLIOS_DIR, "portfolio_summary.tsv")
+  if os.path.exists(live_path):
+    try:
+      live_df = pd.read_csv(live_path, sep="\t")
+      today_str = datetime.now().strftime("%Y-%m-%d")
+      live_row = _summarize_snapshot_df(live_df, today_str, k401_contrib)
+      if live_row is not None:
+        by_date[today_str] = live_row
+    except Exception as exc:
+      logger.warning("Could not summarize live portfolio_summary.tsv: %s", exc)
+
+  if not by_date:
+    return pd.DataFrame()
+  out_df = pd.DataFrame(by_date.values())
+  out_df["Date"] = pd.to_datetime(out_df["Date"])
+  out_df = out_df.sort_values("Date").reset_index(drop=True)
+  # Persist consolidated history TSV for fast audit/reuse.
+  hist_out = os.path.join(PORTFOLIOS_DIR, "tsvs", "_net_worth_history.tsv")
+  save_df = out_df.copy()
+  save_df["Date"] = save_df["Date"].dt.strftime("%Y-%m-%d")
+  save_df.to_csv(hist_out, sep="\t", index=False)
+  return out_df
+
+
+def create_net_worth_timeline_chart(nw_df: pd.DataFrame, filename: str) -> str:
+  """Plots household net worth by bucket and principal vs. market gains."""
+  if len(nw_df) < 2:
+    return ""
+  fig, (ax_top, ax_bot) = plt.subplots(2,
+                                       1,
+                                       figsize=(12, 8.5),
+                                       sharex=True,
+                                       gridspec_kw={"height_ratios": [1.3, 1]})
+
+  dates = nw_df["Date"]
+  bucket_specs = [
+      ("Taxable_Brokerage", "Taxable Brokerage", "#1D3557"),
+      ("K401", "401(k)", "#2A9D8F"),
+      ("Wealthfront_Cash", "Wealthfront / Cash", "#457B9D"),
+      ("Equity_Plan_Crypto", "Equity Plan & Crypto", "#E9C46A"),
+      ("HSA", "HSA (Schwab + HealthEquity)", "#F4A261"),
+      ("Roth_IRA", "Roth IRA", "#E76F51"),
+  ]
+  stacks = [
+      np.asarray(nw_df[col], dtype=float) / 1e6 for col, _, _ in bucket_specs
+  ]
+  labels = [lab for _, lab, _ in bucket_specs]
+  colors = [clr for _, _, clr in bucket_specs]
+
+  ax_top.stackplot(dates, stacks, labels=labels, colors=colors, alpha=0.82)
+  totals_m = np.asarray(nw_df["Total_Net_Worth"], dtype=float) / 1e6
+  ax_top.plot(dates,
+              totals_m,
+              color="black",
+              linewidth=2.0,
+              label="Total Tracked Net Worth")
+
+  # Annotate major brokerage transfer milestones if inside window.
+  for ev_date, ev_label in (("2026-11-19", "VG 8479→7991 Merge"),
+                            ("2026-12-11", "VG→Schwab ACATS")):
+    ts = pd.Timestamp(ev_date)
+    if dates.min() <= ts <= dates.max():
+      for axis in (ax_top, ax_bot):
+        axis.axvline(ts,
+                     color="#6C757D",
+                     linestyle="--",
+                     linewidth=1.0,
+                     alpha=0.7)
+      ax_top.text(ts,
+                  ax_top.get_ylim()[1] * 0.97,
+                  f" {ev_label}",
+                  fontsize=8,
+                  va="top",
+                  ha="right",
+                  color="#333333")
+
+  ax_top.set_ylabel("Value ($M)")
+  ax_top.set_title("Household Tracked Net Worth & Transfer Continuity",
+                   fontweight="bold")
+  ax_top.yaxis.set_major_formatter(mticker.FormatStrFormatter("$%.2fM"))
+  ax_top.legend(loc="upper left", ncol=3, fontsize=8, framealpha=0.9)
+  ax_top.grid(True, alpha=0.3)
+
+  # Bottom panel: Cost Basis / Principal vs. Total Value (Market Gains shaded).
+  basis_m = np.asarray(nw_df["Cost_Basis_Principal"], dtype=float) / 1e6
+  ax_bot.plot(dates,
+              basis_m,
+              color="#457B9D",
+              linestyle="--",
+              linewidth=2.0,
+              label="Cost Basis / Principal")
+  ax_bot.plot(dates,
+              totals_m,
+              color="#1D3557",
+              linewidth=2.2,
+              label="Total Market Value")
+  ax_bot.fill_between(dates,
+                      basis_m,
+                      totals_m,
+                      where=(totals_m >= basis_m),
+                      color="#2A9D8F",
+                      alpha=0.28,
+                      label="Cumulative Market Gains")
+  ax_bot.set_ylabel("Value ($M)")
+  ax_bot.set_title("Tracked Principal / Cost Basis vs. Market Gains",
+                   fontweight="bold")
+  ax_bot.yaxis.set_major_formatter(mticker.FormatStrFormatter("$%.2fM"))
+  ax_bot.xaxis.set_major_formatter(mdates.DateFormatter("%b %d"))
+  ax_bot.legend(loc="upper left", fontsize=8.5, framealpha=0.9)
+  ax_bot.grid(True, alpha=0.3)
+
+  plt.tight_layout()
+  save_optimized_png(os.path.join(PLOTS_DIR, filename),
+                     dpi=150,
+                     bbox_inches="tight")
+  plt.close()
+  return f"../portfolios/plots/{filename}"
+
+
+def create_retirement_growth_chart(
+    k401_df: pd.DataFrame,
+    live_k401_val: float,
+    filename: str,
+) -> str:
+  """Plots 2018–2026 401(k) contributions vs. gains & tax-advantaged stack."""
+  yearly_matches = sorted(
+      glob.glob(
+          os.path.join(PORTFOLIOS_DIR, "tsvs",
+                       "_retirement_yearly_summary*.tsv")))
+  has_k401 = not k401_df.empty
+  has_yearly = bool(yearly_matches)
+  if not has_k401 and not has_yearly:
+    return ""
+
+  fig, axes = plt.subplots(1,
+                           2 if (has_k401 and has_yearly) else 1,
+                           figsize=(14 if
+                                    (has_k401 and has_yearly) else 8, 5.2))
+  if not isinstance(axes, np.ndarray):
+    axes = np.array([axes])
+
+  ax_idx = 0
+  if has_k401:
+    ax = axes[ax_idx]
+    ax_idx += 1
+    dates = k401_df["Date"].tolist()
+    contribs = (np.asarray(k401_df["Cumulative_Contributions"], dtype=float) /
+                1000.0).tolist()
+    balances = (np.asarray(k401_df["Cumulative_Balance"], dtype=float) /
+                1000.0).tolist()
+    if live_k401_val > 0 and pd.Timestamp.now().normalize() > dates[-1]:
+      dates.append(pd.Timestamp.now().normalize())
+      contribs.append(contribs[-1])
+      balances.append(live_k401_val / 1000.0)
+
+    c_arr = np.asarray(contribs, dtype=float)
+    b_arr = np.asarray(balances, dtype=float)
+    ax.plot(dates,
+            c_arr,
+            color="#457B9D",
+            linestyle="--",
+            linewidth=2.0,
+            label=f"Cumulative Contributions (${c_arr[-1]:,.0f}K)")
+    ax.plot(dates,
+            b_arr,
+            color="#1D3557",
+            linewidth=2.3,
+            label=f"Total 401(k) Balance (${b_arr[-1]:,.0f}K)")
+    ax.fill_between(
+        dates,
+        c_arr,
+        b_arr,
+        where=(b_arr >= c_arr),
+        color="#2A9D8F",
+        alpha=0.30,
+        label=
+        f"Market Gains & Earnings (+${max(0.0, b_arr[-1] - c_arr[-1]):,.0f}K)",
+    )
+    ax.set_ylabel("Value ($K)")
+    ax.set_title("401(k) Long-Term Compounding (2018–Present)",
+                 fontweight="bold")
+    ax.yaxis.set_major_formatter(mticker.FormatStrFormatter("$%.0fK"))
+    ax.legend(loc="upper left", fontsize=8.5, framealpha=0.9)
+    ax.grid(True, alpha=0.3)
+
+  if has_yearly:
+    ax = axes[ax_idx]
+    ydf = pd.read_csv(yearly_matches[-1], sep="\t")
+    years = ydf["Year"].astype(str).tolist()
+    k_emp = (_col_numeric(ydf, "K401_Pre_Tax") +
+             _col_numeric(ydf, "K401_Bonus_Pre_Tax") +
+             _col_numeric(ydf, "K401_After_Tax")) / 1000.0
+    k_match = _col_numeric(ydf, "K401_Employer_Match") / 1000.0
+    ira = (_col_numeric(ydf, "IRA_Trad_Contributions") +
+           _col_numeric(ydf, "IRA_Roth_Direct_Contributions")) / 1000.0
+    hsa = (_col_numeric(ydf, "HSA_Employee") +
+           _col_numeric(ydf, "HSA_Employer")) / 1000.0
+
+    k_emp_v = np.asarray(k_emp, dtype=float)
+    k_match_v = np.asarray(k_match, dtype=float)
+    ira_v = np.asarray(ira, dtype=float)
+    hsa_v = np.asarray(hsa, dtype=float)
+
+    x = np.arange(len(years))
+    ax.bar(x, k_emp_v, label="401(k) Employee", color="#1D3557", alpha=0.9)
+    ax.bar(x,
+           k_match_v,
+           bottom=k_emp_v,
+           label="401(k) Employer Match",
+           color="#2A9D8F",
+           alpha=0.9)
+    ax.bar(x,
+           ira_v,
+           bottom=k_emp_v + k_match_v,
+           label="IRA / Roth",
+           color="#E76F51",
+           alpha=0.9)
+    ax.bar(x,
+           hsa_v,
+           bottom=k_emp_v + k_match_v + ira_v,
+           label="HSA (Emp + Match)",
+           color="#F4A261",
+           alpha=0.9)
+    totals = k_emp_v + k_match_v + ira_v + hsa_v
+    for xi, tot in enumerate(totals):
+      ax.text(xi,
+              tot + 1.0,
+              f"${tot:.0f}K",
+              ha="center",
+              va="bottom",
+              fontsize=8)
+    ax.set_xticks(x)
+    ax.set_xticklabels(years, fontsize=8.5)
+    ax.set_ylabel("Annual Contributions ($K)")
+    ax.set_ylim(0, max(totals) * 1.16 if len(totals) > 0 else 10)
+    ax.set_title("Annual Tax-Advantaged Contributions (401k + IRA + HSA)",
+                 fontweight="bold")
+    ax.yaxis.set_major_formatter(mticker.FormatStrFormatter("$%.0fK"))
+    ax.legend(loc="upper left", fontsize=8, framealpha=0.9)
+    ax.grid(True, axis="y", alpha=0.3)
+
+  plt.tight_layout()
+  save_optimized_png(os.path.join(PLOTS_DIR, filename),
+                     dpi=150,
+                     bbox_inches="tight")
+  plt.close()
+  return f"../portfolios/plots/{filename}"
 
 
 def create_account_stack_chart(account_rows: List[Dict[str, object]],
@@ -378,6 +787,68 @@ def generate_report():
 
     active_agg_df['Discount_to_Intrinsic_Value_Pct'] = discounts
     active_agg_df['Last_EPS_Surprise_Pct'] = eps_surprises
+
+  # 0. Longitudinal Household Net Worth & Transfer Continuity
+  k401_df = _load_k401_monthly_history()
+  nw_df = _load_household_net_worth_history(k401_df)
+  if not nw_df.empty:
+    latest = nw_df.iloc[-1]
+    earliest = nw_df.iloc[0]
+    report_lines.append("## 🧭 Household Net Worth & Transfer Continuity\n")
+    tot_now = float(latest["Total_Net_Worth"])
+    basis_now = float(latest["Cost_Basis_Principal"])
+    gain_now = float(latest["Market_Gains"])
+    gain_share = (gain_now / tot_now * 100.0) if tot_now > 0 else 0.0
+    report_lines.append(
+        f"- **Tracked Household Net Worth:** ${tot_now:,.2f} "
+        f"(as of {latest['Date']:%Y-%m-%d}; {len(nw_df)} snapshots since "
+        f"{earliest['Date']:%Y-%m-%d})")
+    report_lines.append(
+        f"- **Principal / Cost Basis vs. Market Gains:** "
+        f"${basis_now:,.2f} principal + **${gain_now:+,.2f} cumulative gains** "
+        f"({gain_share:.1f}% of net worth; includes 401(k) 2018–2026 growth)\n")
+
+    nw_plot = create_net_worth_timeline_chart(
+        nw_df, "household_net_worth_timeline.png")
+    ret_plot = create_retirement_growth_chart(
+        k401_df,
+        float(latest["K401"]),
+        "retirement_growth_2018_2026.png",
+    )
+    if nw_plot:
+      report_lines.append(f"![Household Net Worth Timeline]({nw_plot})")
+    if ret_plot:
+      report_lines.append(
+          f"\n![Long-Term Retirement Growth 2018-2026]({ret_plot})\n")
+
+    if len(nw_df) >= 2:
+      prev = nw_df.iloc[-2]
+      bucket_cols = [
+          ("Taxable Brokerage", "Taxable_Brokerage"),
+          ("401(k)", "K401"),
+          ("Wealthfront / Cash", "Wealthfront_Cash"),
+          ("Equity Plan & Crypto", "Equity_Plan_Crypto"),
+          ("HSA (Schwab + HealthEquity)", "HSA"),
+          ("Roth IRA", "Roth_IRA"),
+          ("**Total Tracked Net Worth**", "Total_Net_Worth"),
+      ]
+      cont_rows = []
+      for label, col in bucket_cols:
+        p_val = float(prev[col])
+        c_val = float(latest[col])
+        delta = c_val - p_val
+        pct = (delta / p_val * 100.0) if p_val > 0 else 0.0
+        cont_rows.append({
+            "Bucket": label,
+            f"Prior ({prev['Date']:%Y-%m-%d})": round(p_val, 2),
+            f"Current ({latest['Date']:%Y-%m-%d})": round(c_val, 2),
+            "Delta ($)": round(delta, 2),
+            "Delta (%)": round(pct, 2),
+        })
+      report_lines.append("### Transfer Continuity Audit (Prior vs. Current)\n")
+      report_lines.append(
+          pd.DataFrame(cont_rows).to_markdown(index=False, floatfmt=",.2f"))
+      report_lines.append("\n\n---\n")
 
   # 1. Active Portfolio Section
   report_lines.append("## 📈 Active Trading Portfolios\n")
