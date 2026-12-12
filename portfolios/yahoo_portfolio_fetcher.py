@@ -35,6 +35,14 @@ logger = logging.getLogger(__name__)
 IGNORED_PORTFOLIO_PREFIXES = ["wealthfront", "vanguard : employee_retirement"]
 
 
+def get_ignored_portfolio_prefixes() -> List[str]:
+  """Returns lower-cased ignored portfolio prefixes from env or default."""
+  raw = os.environ.get("IGNORED_PORTFOLIO_PREFIXES", "").strip()
+  if raw:
+    return [p.strip().lower() for p in raw.split(",") if p.strip()]
+  return [p.lower() for p in IGNORED_PORTFOLIO_PREFIXES]
+
+
 def safe_portfolio_name(name: str) -> str:
   """Canonical filesystem-safe portfolio name.
 
@@ -857,7 +865,7 @@ def main():
         ] if env_active else []
 
         # Get ignored portfolio prefixes
-        ignored_prefixes = [p.lower() for p in IGNORED_PORTFOLIO_PREFIXES]
+        ignored_prefixes = get_ignored_portfolio_prefixes()
 
         # Ensure tsvs dir exists
         out_dir = os.path.join(portfolios_base_dir, "tsvs")

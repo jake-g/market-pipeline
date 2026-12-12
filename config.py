@@ -47,31 +47,26 @@ NEWS_TOPICS = [
     "HBM Shortage", "Silicon Photonics", "Optical Interconnects",
     "Liquid Cooling", "AI Data Licensing", "AI CapEx ROI",
     "AI Debt Financing", "Neocloud", "AI Bubble", "GPU Rental Prices",
-    "NVIDIA Leadership", "OpenAI IPO", "AI IPO", "SpaceX IPO", "Robotaxi",
-    "Humanoid Robots", "Rack-Scale AI", "Agentic Commerce",
-    "AI Safety Pause", "AI Vulnerability Discovery", "AI Zero-Day Exploits",
-    "Vulnerability Management", "Software Supply Chain Security",
-    "Agentic AI Security",
+    "NVIDIA Leadership", "OpenAI IPO", "Anthropic", "Anthropic IPO",
+    "DeepSeek", "DeepSeek IPO", "Chinese AI", "AI IPO", "SpaceX IPO",
+    "Robotaxi", "Humanoid Robots", "Rack-Scale AI", "Agentic Commerce",
+    "AI Safety Pause", "AI Zero-Day Exploits", "Agentic AI Security",
 
     # Cryptography, Post-Quantum & Formal Math
     "Post-Quantum Cryptography", "Lattice Cryptography", "AI Cryptanalysis",
-    "RSA Factoring", "Elliptic Curve Cryptography", "P vs BQP",
-    "Riemann Hypothesis", "AI Formal Math", "Crypto Agility",
-    "Bitcoin Quantum Resistance",
+    "Riemann Hypothesis", "AI Formal Math", "Bitcoin Quantum Resistance",
 
     # Energy, Grid & Commodities
     "Energy", "Oil", "OPEC+", "Nuclear Energy", "Uranium", "Natural Gas",
-    "Power Grid", "Renewable Energy", "Commodities", "Electricity Demand",
-    "AI Energy Demand", "Data Center Power", "Small Modular Reactors",
-    "Nuclear PPAs", "Gas Turbines", "Grid Transformers", "Copper Demand",
-    "Battery Storage", "Grid Modernization", "Power Grid Constraints",
-    "Geothermal Energy", "Water Security", "Lithium", "Rare Earths",
-    "Data Center Electricity Prices", "Gold Price", "Silver Price",
+    "Power Grid", "Renewable Energy", "Commodities", "AI Energy Demand",
+    "Data Center Power", "Small Modular Reactors", "Nuclear PPAs",
+    "Gas Turbines", "Grid Transformers", "Copper Demand", "Battery Storage",
+    "Grid Modernization", "Geothermal Energy", "Water Security", "Lithium",
+    "Rare Earths", "Gold Price", "Silver Price",
 
     # Supply Chain, Chips, Space & Shipping
     "Supply Chain", "Shipping", "Logistics", "Freight", "Container Rates",
-    "Semiconductor Fabs", "Chip Shortage", "Memory Shortage", "EDA Software",
-    "Advanced Packaging", "CoWoS Packaging", "Foundry Business",
+    "Semiconductor Fabs", "Chip Shortage", "EDA Software", "CoWoS Packaging",
     "Glass Substrates", "Chip Export Controls", "Chinese Semiconductors",
     "Nearshoring", "Commercial Space", "Satellite Direct-to-Cell",
     "Memory Supercycle", "Semiconductor Tariffs", "Port Congestion",
@@ -83,19 +78,19 @@ NEWS_TOPICS = [
     "Japan", "Europe", "South Korea", "Saudi Arabia", "Cuba", "Greenland",
 
     # Macro, Bond Yields, Elections & Geopolitics
-    "Inflation", "Inflation Expectations", "Stagflation", "Federal Reserve",
-    "Fed Rate Hike", "Fed Chair", "Interest Rates", "Treasury Yields",
-    "Bond Vigilantes", "Credit Spreads", "Private Credit", "Recession",
-    "GDP", "US Economy", "US Debt", "Government Shutdown", "Debt Ceiling",
-    "120th Congress", "Split Congress Gridlock",
-    "2028 Presidential Election", "Geopolitics", "War", "Sanctions",
-    "Tariffs", "Trade War", "Tariff Supreme Court", "US China Trade Deal",
-    "Global Markets", "Bitcoin ETF", "Crypto Regulation", "Tokenization",
-    "Stablecoins", "Prediction Markets", "GLP-1 Weight Loss",
-    "Drug Pricing", "De-dollarization", "Commercial Real Estate", "Drones",
-    "Autonomous Drones", "Defense Tech", "Hormuz", "Taiwan Strait",
-    "Russia Ukraine Ceasefire", "France Election 2027", "SaaS Valuation Reset",
-    "Antitrust Big Tech", "Consumer Sentiment", "Labor Market", "Housing Market"
+    "Inflation", "Stagflation", "Federal Reserve", "Fed Chair",
+    "Interest Rates", "Treasury Yields", "Bond Vigilantes", "Credit Spreads",
+    "Private Credit", "Recession", "GDP", "US Economy", "US Debt",
+    "Government Shutdown", "Debt Ceiling", "120th Congress",
+    "Split Congress Gridlock", "2028 Presidential Election", "Geopolitics",
+    "War", "Sanctions", "Tariffs", "Trade War", "Tariff Supreme Court",
+    "US China Trade Deal", "Global Markets", "Bitcoin ETF",
+    "Crypto Regulation", "Tokenization", "Stablecoins", "Prediction Markets",
+    "GLP-1 Weight Loss", "Drug Pricing", "De-dollarization",
+    "Commercial Real Estate", "Autonomous Drones", "Defense Tech", "Hormuz",
+    "Taiwan Strait", "Russia Ukraine Ceasefire", "France Election 2027",
+    "SaaS Valuation Reset", "Antitrust Big Tech", "Consumer Sentiment",
+    "Labor Market", "Housing Market"
 ]
 # yapf: enable
 
@@ -394,6 +389,34 @@ POLITICAL_MARKETS = [
      "slug_or_query": "will-anthropic-ant-q4-revenue-be-above"},
     {"key": "anthropic_vs_openai_val_2026", "category": "markets",
      "slug_or_query": "anthropic-vs-openai-higher-valuation-on-december-31"},
+    # --- 2027 Forward Macro, Fed, AI Competition & Geopolitics ---
+    {"key": "us_recession_2027", "category": "economy",
+     "slug_or_query": "us-recession-by-end-of-2027-20260807185409760"},
+    {"key": "fed_hikes_2027", "category": "fed",
+     "slug_or_query": "how-many-fed-rate-hikes-in-2027"},
+    {"key": "fed_cuts_2027", "category": "fed",
+     "slug_or_query": "how-many-fed-rate-cuts-in-2027"},
+    {"key": "ai_companies_default_2028", "category": "markets",
+     "slug_or_query": "which-ai-companies-default-before-2028"},
+    {"key": "best_ai_model_2026", "category": "markets",
+     "slug_or_query": "which-company-has-best-ai-model-end-of-2026"},
+    {"key": "chinese_best_ai_model_2026", "category": "markets",
+     "slug_or_query":
+         "will-a-chinese-company-have-the-best-ai-model-by-december-31"},
+    {"key": "deepseek_blackwell_chips", "category": "markets",
+     "slug_or_query": "us-confirms-deepseek-used-blackwell-chips-by"},
+    {"key": "iran_blockade_end", "category": "geopolitics",
+     "slug_or_query":
+         "us-announces-end-of-iranian-blockade-byptptpt-20260713152715080"},
+    {"key": "clarity_act_2026", "category": "domestic",
+     "slug_or_query": "clarity-act-signed-into-law-in-2026"},
+    {"key": "anthropic_valuation_2026", "category": "markets",
+     "slug_or_query": "will-anthropics-valuation-hit-by-december-31"},
+    {"key": "sp500_bear_market", "category": "markets",
+     "slug_or_query": "sp-500-bear-market-by"},
+    {"key": "us_equity_stakes_2027", "category": "domestic",
+     "slug_or_query":
+         "which-companies-will-the-us-take-a-stake-in-by-december-31-2027"},
 ]
 
 # Hand-maintained key events (Date, Event, Category, Notes). Extends through

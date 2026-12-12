@@ -24,7 +24,7 @@ if PROJECT_ROOT not in sys.path:
   sys.path.insert(0, PROJECT_ROOT)
 
 import config
-from portfolios.yahoo_portfolio_fetcher import IGNORED_PORTFOLIO_PREFIXES
+from portfolios.yahoo_portfolio_fetcher import get_ignored_portfolio_prefixes
 from portfolios.yahoo_portfolio_fetcher import load_env_file
 from portfolios.yahoo_portfolio_fetcher import prune_stale_portfolio_tsvs
 from portfolios.yahoo_portfolio_fetcher import safe_portfolio_name
@@ -332,7 +332,7 @@ def _is_ignored_portfolio(display_name: str, safe_name: str) -> bool:
   """Checks whether a portfolio matches ``IGNORED_PORTFOLIO_PREFIXES``."""
   candidates = (display_name.lower(), safe_name.lower(),
                 safe_name.lower().replace("_", " "))
-  for prefix in IGNORED_PORTFOLIO_PREFIXES:
+  for prefix in get_ignored_portfolio_prefixes():
     low = prefix.lower()
     if any(
         c.startswith(low) for c in candidates) or safe_name.lower().startswith(

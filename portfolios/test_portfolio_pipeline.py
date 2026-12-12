@@ -446,6 +446,8 @@ class TestSchwabPortfolioFetcher(unittest.TestCase):
             acct_map,
         "ACTIVE_TRADING_PORTFOLIOS": ("Charles Schwab : INDIVIDUAL -0001,"
                                       "Charles Schwab : ROTH_IRA -0002"),
+        "IGNORED_PORTFOLIO_PREFIXES":
+            "",
     }
     with patch.dict(os.environ, env_overrides):
       with patch.object(
@@ -733,6 +735,8 @@ class TestSchwabPortfolioFetcher(unittest.TestCase):
         "ACTIVE_TRADING_PORTFOLIOS": ("Vanguard : INDIVIDUAL -7991,"
                                       "Charles Schwab : INDIVIDUAL -0001,"
                                       "Charles Schwab : ROTH_IRA -0002"),
+        "IGNORED_PORTFOLIO_PREFIXES":
+            "",
     }
     with patch.dict(os.environ, env_overrides):
       with patch.object(
