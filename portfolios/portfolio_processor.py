@@ -1,6 +1,8 @@
+import argparse
 import glob
 import logging
 import os
+from pathlib import Path
 import sys
 import time
 from typing import Any, Dict
@@ -14,6 +16,7 @@ if PROJECT_ROOT not in sys.path:
   sys.path.insert(0, PROJECT_ROOT)
 
 import config
+from portfolios.portfolio_lookthrough import export_lookthrough_portfolio
 from reports.report_utils import enrich_portfolio_df
 
 logger = logging.getLogger(__name__)
@@ -135,6 +138,15 @@ def process_portfolio(tsv_path: str) -> pd.DataFrame:
 
 
 if __name__ == "__main__":
+  parser = argparse.ArgumentParser(
+      description="Enrich portfolio TSVs and export ETF look-through weights.")
+  parser.add_argument(
+      "--offline",
+      action="store_true",
+      help="Use cached ETF holdings only during look-through export.",
+  )
+  cli_args = parser.parse_args()
+
   logging.basicConfig(level=logging.INFO)
   logger.info("Starting Portfolio Batch Processor Engine...")
 
@@ -195,6 +207,14 @@ if __name__ == "__main__":
           f"Failed to process or returned empty dataframe for: {base_name}")
 
   logger.info("Batch Processing Complete.")
+
+  try:
+    export_lookthrough_portfolio(
+        Path(portfolios_dir),
+        offline=cli_args.offline,
+    )
+  except Exception as exc:  # pylint: disable=broad-exception-caught
+    logger.warning("ETF look-through export skipped due to error: %s", exc)
 
   if missing_tickers:
     logger.warning(

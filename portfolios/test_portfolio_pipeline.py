@@ -1027,6 +1027,112 @@ class TestPortfolioLookthrough(unittest.TestCase):
       self.assertTrue(os.path.exists(out_png))
       self.assertGreater(os.path.getsize(out_png), 500)
 
+  def test_export_and_load_lookthrough_skips_deprecated_and_refreshes(
+      self) -> None:
+    from pathlib import Path
+    import time
+
+    from portfolios.portfolio_lookthrough import export_lookthrough_portfolio
+    from portfolios.portfolio_lookthrough import load_lookthrough_portfolio
+    from portfolios.portfolio_lookthrough import load_or_compute_lookthrough
+    from portfolios.portfolio_lookthrough import LOOKTHROUGH_SUMMARY_NAME
+    from portfolios.portfolio_lookthrough import LOOKTHROUGH_TSV_NAME
+
+    with tempfile.TemporaryDirectory() as tmp:
+      pdir = Path(tmp)
+      tsvs = pdir / "tsvs"
+      tsvs.mkdir()
+      cache_file = pdir / "etf_cache.json"
+      cache_file.write_text(
+          json.dumps({
+              "ssga:sptm": {
+                  "ts":
+                      time.time() - 9999999,  # expired, still used offline!
+                  "items": [
+                      ["MSFT", 0.60, "Information Technology"],
+                      ["NVDA", 0.40, "Information Technology"],
+                  ],
+              },
+          }),
+          encoding="utf-8",
+      )
+      # Live Schwab account
+      pd.DataFrame([
+          {
+              "Ticker": "VTI",
+              "Current_Value": 10000.0
+          },
+          {
+              "Ticker": "GOOG",
+              "Current_Value": 2000.0
+          },
+      ]).to_csv(tsvs / "charles_schwab__individual_351.tsv",
+                sep="\t",
+                index=False)
+      # Deprecated Vanguard account (must be skipped!)
+      pd.DataFrame([{
+          "Ticker": "VTI",
+          "Current_Value": 99999.0
+      }]).to_csv(tsvs / "vanguard__individual_7991.tsv", sep="\t", index=False)
+      # Example account (must be skipped!)
+      pd.DataFrame([{
+          "Ticker": "AAPL",
+          "Current_Value": 55555.0
+      }]).to_csv(tsvs / "example_active_account.tsv", sep="\t", index=False)
+
+      df, meta = export_lookthrough_portfolio(
+          pdir,
+          cache_path=cache_file,
+          employee_tickers=("GOOG",),
+          offline=True,
+      )
+      self.assertTrue((tsvs / LOOKTHROUGH_TSV_NAME).exists())
+      self.assertTrue((tsvs / LOOKTHROUGH_SUMMARY_NAME).exists())
+      self.assertEqual(meta["accounts_included"],
+                       ["charles_schwab__individual_351"])
+      self.assertAlmostEqual(float(meta["total_portfolio_value"]), 12000.0)
+      by_t = df.set_index("Ticker").to_dict(orient="index")
+      self.assertAlmostEqual(float(by_t["MSFT"]["ETF_Value"]), 6000.0)
+      self.assertAlmostEqual(float(by_t["NVDA"]["ETF_Value"]), 4000.0)
+      self.assertNotIn("AAPL", by_t)
+
+      loaded_df, loaded_meta = load_lookthrough_portfolio(pdir)
+      self.assertEqual(len(loaded_df), len(df))
+      self.assertEqual(loaded_meta["accounts_included"],
+                       ["charles_schwab__individual_351"])
+
+      # Cached load returns persisted artifact without calling export.
+      cached_df, cached_meta = load_or_compute_lookthrough(
+          pdir,
+          cache_path=cache_file,
+          employee_tickers=("GOOG",),
+          offline=True,
+      )
+      self.assertEqual(len(cached_df), 3)
+      self.assertEqual(cached_meta["total_portfolio_value"], 12000.0)
+
+      # Updating an account TSV with a newer mtime triggers automatic refresh.
+      acct_path = tsvs / "charles_schwab__individual_351.tsv"
+      pd.DataFrame([
+          {
+              "Ticker": "VTI",
+              "Current_Value": 20000.0
+          },
+      ]).to_csv(acct_path, sep="\t", index=False)
+      future_ts = time.time() + 10.0
+      os.utime(acct_path, (future_ts, future_ts))
+
+      refreshed_df, refreshed_meta = load_or_compute_lookthrough(
+          pdir,
+          cache_path=cache_file,
+          employee_tickers=("GOOG",),
+          offline=True,
+      )
+      self.assertAlmostEqual(float(refreshed_meta["total_portfolio_value"]),
+                             20000.0)
+      ref_by_t = refreshed_df.set_index("Ticker").to_dict(orient="index")
+      self.assertAlmostEqual(float(ref_by_t["MSFT"]["ETF_Value"]), 12000.0)
+
 
 if __name__ == '__main__':
   unittest.main()

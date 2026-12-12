@@ -40,8 +40,12 @@ if [[ -f "portfolios/.schwab_tokens.json" ]]; then
     fi
 fi
 
-echo "Processing Portfolios (Metrics Engine)"
-python3 -m portfolios.portfolio_processor 2>&1 | tee "$LOG_DIR/portfolio_processor.log"
+echo "Processing Portfolios (Metrics Engine + ETF Look-Through)"
+if [[ "$OFFLINE" == true ]]; then
+    python3 -m portfolios.portfolio_processor --offline 2>&1 | tee "$LOG_DIR/portfolio_processor.log"
+else
+    python3 -m portfolios.portfolio_processor 2>&1 | tee "$LOG_DIR/portfolio_processor.log"
+fi
 
 echo "Generating Comprehensive Markdown Report"
 python3 reports/generate_portfolio_report.py 2>&1 | tee "$LOG_DIR/generate_portfolio_report.log"

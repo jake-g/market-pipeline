@@ -1,7 +1,7 @@
 # Makefile for market-pipeline
 # Handles setup, testing, formatting, serving, and other utility tasks.
 
-.PHONY: help setup format test test-unit test-auth server server-bg server-stop server-status fetch fetch-data sync-notebooklm sync sync-vault market-fetch shipping-fetch political-fetch reports-macro portfolio portfolio-offline sync-news reports-periodic sync-reports dashboard-build yahoo-creds schwab-auth schwab-check-auth deploy-preview reports-historical notebooklm-auth backup-reports git-audit git-compact git-backup git-prune-pngs clean
+.PHONY: help setup format test test-unit test-auth server server-bg server-stop server-status fetch fetch-data sync-notebooklm sync pull private-pull sync-pc sync-vault market-fetch shipping-fetch political-fetch reports-macro portfolio portfolio-offline sync-news reports-periodic sync-reports dashboard-build yahoo-creds schwab-auth schwab-check-auth deploy-preview reports-historical notebooklm-auth backup-reports git-audit git-compact git-backup git-prune-pngs clean
 
 PYTHON_BIN := $(shell which python3.11 2>/dev/null || which python3)
 export PYTHONSAFEPATH := 1
@@ -21,6 +21,8 @@ help:
 	@echo "  make test-auth          - Verify Yahoo Finance, NotebookLM, and Schwab authentication status"
 	@echo "  make fetch              - Run full daily market data pipeline & commit updates"
 	@echo "  make sync               - Alias for make fetch"
+	@echo "  make pull               - Fast-forward pull public (and private, if present) git repos"
+	@echo "  make sync-pc            - Best-effort remote PC make pull (if PC_SSH & PC_REPO set in .env)"
 	@echo "  make sync-vault         - Sync generated market reports into local Obsidian vault"
 	@echo "  make fetch-data         - Run fast data pipeline only (no NotebookLM upload, ~3m)"
 	@echo "  make sync-notebooklm    - Run NotebookLM pipeline (news feed, periodic reports, PDFs)"
@@ -169,13 +171,27 @@ fetch:
 	(git add market_data/index.json || true) && \
 	(git commit -m "Auto-update market data: $$(date)" || echo "No new market data to commit.") && \
 	(git push origin main || echo "No public changes to push or push failed.") && \
-	echo "💾 Syncing private reports and data to Gitea..." && \
+	echo "💾 Syncing private reports and data to Forgejo..." && \
 	$(MAKE) private-push && \
 	(venv/bin/python3 .github/scripts/git_maintenance.py check --auto-compact || true) && \
+	$(MAKE) sync-pc && \
 	$(MAKE) sync-vault
 
 # Alias for make fetch
 sync: fetch
+
+# Fast-forward pull public (and private, if present) git repositories
+pull:
+	@git pull --ff-only origin main
+	$(if $(wildcard .private_git),@$(MAKE) private-pull)
+
+# Best-effort remote PC pull if PC_SSH and PC_REPO are set in .env or environment
+sync-pc:
+	@set -a; [ -f .env ] && . ./.env; set +a; \
+	if [ -n "$$PC_SSH" ] && [ -n "$$PC_REPO" ]; then \
+		echo "🖥️  Pulling latest public and private repos on PC..."; \
+		ssh -o ConnectTimeout=5 -o BatchMode=yes "$$PC_SSH" "cd /d \"$$PC_REPO\" && make pull" || echo "⚠️  PC sync skipped (PC offline or dirty)."; \
+	fi
 
 # Sync generated market reports into local Obsidian vault (no-op if absent)
 sync-vault: OBSIDIAN_DIR ?= $(abspath $(CURDIR)/../obsidian)
@@ -351,6 +367,9 @@ private-commit: private-add
 
 private-push: private-commit
 	@$(PRIVATE_GIT) push -u origin main
+
+private-pull:
+	@$(PRIVATE_GIT) pull --ff-only origin main
 
 # Git Storage Maintenance (.git & .private_git)
 git-audit:

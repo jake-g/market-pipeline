@@ -78,6 +78,7 @@ The entire intelligence pipeline is automated, running unit validation, code for
 **Architecture & Footprint**:
 - **Logs**: Execution STDOUT and background terminal outputs are piped automatically into `logs/` at the project root via per-command `tee` hooks. Let this populate to track errors or debug missing dependencies without fighting raw console dumps.
 - **TSVs**: All dynamically generated raw Yahoo CSV exports (and post-processor combined metrics files) are generated discretely inside the `portfolios/tsvs/` subset directory.
+- **ETF Look-Through**: `portfolio_processor.py` automatically decomposes broad index ETFs, 401(k) collective trusts, and thematic ETFs (configured via `ETF_SSGA_PROXY_MAP` and `ETF_YFINANCE_TICKERS` in `config.py`, cached 7 days in `.cache/etf_holdings_cache.json`) into `portfolios/tsvs/_combined_lookthrough_portfolio.tsv` and `_combined_lookthrough_summary.json`. Reports can consume it directly via `load_or_compute_lookthrough()`, or you can run `venv/bin/python3 -m portfolios.portfolio_lookthrough` standalone.
 - **Diff Constraints**: When fetching live Yahoo data, the code will dynamically diff your terminal responses against your cache and report raw absolute asset changes.
 - **Offline Mode**: Passing `--offline` executes calculations exclusively utilizing the `portfolios/portfolio.json` snapshot payload safely avoiding `api bans`.
 

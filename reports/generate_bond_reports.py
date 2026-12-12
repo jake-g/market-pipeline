@@ -40,6 +40,7 @@ if PROJECT_ROOT not in sys.path:
   sys.path.insert(0, PROJECT_ROOT)
 
 import config  # noqa: E402
+from portfolios.portfolio_lookthrough import is_deprecated_account  # noqa: E402
 from reports import report_utils as ru  # noqa: E402
 
 matplotlib.use("Agg")
@@ -962,13 +963,15 @@ def plot_decision_tree(out: str) -> None:
 
 
 def discover_household_tsvs(portfolios_dir: str) -> Dict[str, str]:
-  """Lists per-account TSV exports (skips combined / example files)."""
+  """Lists live per-account TSV exports (skips helper/example/deprecated)."""
   out: Dict[str, str] = {}
   for p in sorted(glob.glob(os.path.join(portfolios_dir, "*.tsv"))):
     name = os.path.basename(p)
-    if name.startswith("_combined") or name.startswith("example_"):
+    stem = name[:-4]
+    if (name.startswith("_") or name.startswith("example_") or
+        is_deprecated_account(stem)):
       continue
-    out[name[:-4]] = p
+    out[stem] = p
   return out
 
 
