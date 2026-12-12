@@ -495,6 +495,90 @@ class TestMarketFetcherExtraction(unittest.TestCase):  # pylint: disable=too-man
     self.assertIn(today, df.index)
     self.assertAlmostEqual(df.loc[today, 'Close'], 98.25)
 
+  @patch("market_fetcher.yf.download")
+  def test_update_prices_skips_full_refetch_on_holiday_default_start(
+      self, mock_download):
+    """Existing data starting 2018-01-02 must NOT trigger 8-yr refetch."""
+    crypto = "ETH-USD"
+    crypto_dir = self.test_dir / "tickers" / crypto
+    crypto_dir.mkdir(parents=True, exist_ok=True)
+    today = pd.Timestamp.now().normalize()
+    yesterday = today - pd.Timedelta(days=1)
+    prices_file = crypto_dir / "prices.tsv"
+    pd.DataFrame(
+        {
+            'Open': [100.0, 200.0],
+            'High': [105.0, 205.0],
+            'Low': [95.0, 195.0],
+            'Close': [102.0, 202.0],
+            'Volume': [100, 200],
+        },
+        index=pd.DatetimeIndex([pd.Timestamp('2018-01-02'), yesterday],
+                               name='Date')).to_csv(prices_file, sep='\t')
+    mock_download.return_value = pd.DataFrame(
+        {
+            'Open': [200.0, 203.0],
+            'High': [205.0, 210.0],
+            'Low': [195.0, 199.0],
+            'Close': [202.0, 208.0],
+            'Adj Close': [202.0, 208.0],
+            'Volume': [200, 250],
+        },
+        index=pd.DatetimeIndex([yesterday, today]))
+
+    self.fetcher.update_prices([crypto], start_date="2018-01-01")
+
+    mock_download.assert_called_once()
+    _, kwargs = mock_download.call_args
+    self.assertEqual(kwargs['start'], yesterday.strftime('%Y-%m-%d'))
+
+  @patch("market_fetcher.yf.download")
+  def test_update_prices_refreshes_full_history_on_split(self, mock_download):
+    """A >=15% retroactive adjustment on the anchor bar triggers full reload."""
+    crypto = "SOL-USD"
+    crypto_dir = self.test_dir / "tickers" / crypto
+    crypto_dir.mkdir(parents=True, exist_ok=True)
+    today = pd.Timestamp.now().normalize()
+    yesterday = today - pd.Timedelta(days=1)
+    prices_file = crypto_dir / "prices.tsv"
+    pd.DataFrame(
+        {
+            'Open': [200.0, 210.0],
+            'High': [205.0, 215.0],
+            'Low': [195.0, 205.0],
+            'Close': [200.0, 210.0],
+            'Volume': [100, 100],
+        },
+        index=pd.DatetimeIndex([pd.Timestamp('2020-01-02'), yesterday],
+                               name='Date')).to_csv(prices_file, sep='\t')
+    inc_df = pd.DataFrame(
+        {
+            'Open': [105.0, 106.0],
+            'High': [107.0, 108.0],
+            'Low': [104.0, 105.0],
+            'Close': [105.0, 107.0],
+            'Adj Close': [105.0, 107.0],
+            'Volume': [200, 200],
+        },
+        index=pd.DatetimeIndex([yesterday, today]))
+    full_df = pd.DataFrame(
+        {
+            'Open': [100.0, 105.0, 106.0],
+            'High': [102.5, 107.0, 108.0],
+            'Low': [97.5, 104.0, 105.0],
+            'Close': [100.0, 105.0, 107.0],
+            'Adj Close': [100.0, 105.0, 107.0],
+            'Volume': [200, 200, 200],
+        },
+        index=pd.DatetimeIndex([pd.Timestamp('2020-01-02'), yesterday, today]))
+    mock_download.side_effect = [inc_df, full_df]
+
+    self.fetcher.update_prices([crypto], start_date="2018-01-01")
+
+    self.assertEqual(mock_download.call_count, 2)
+    df = pd.read_csv(prices_file, sep='\t', index_col=0, parse_dates=True)
+    self.assertAlmostEqual(df.loc[pd.Timestamp('2020-01-02'), 'Close'], 100.0)
+
   @patch("market_fetcher.yf.Ticker")
   def test_update_fundamentals(self, mock_ticker_cls):
     # Setup
@@ -616,6 +700,26 @@ class TestMarketFetcherExtraction(unittest.TestCase):  # pylint: disable=too-man
     macro_file = self.test_dir / "macro" / "economic_indicators.tsv"
     df = pd.read_csv(macro_file, sep='\t', index_col=0, parse_dates=True)
     self.assertLessEqual(df.index.max(), pd.Timestamp.today().normalize())
+
+  def test_update_macro_stores_sparse_observations(self):
+    """economic_indicators.tsv stores native sparse dates without ffill."""
+    cpi_df = pd.DataFrame({"CPIAUCSL": [300.0, 301.0]},
+                          index=pd.to_datetime(['2024-01-01', '2024-02-01']))
+    rate_df = pd.DataFrame({"DGS10": [4.1, 4.2, 4.3]},
+                           index=pd.to_datetime(
+                               ['2024-01-01', '2024-01-15', '2024-02-01']))
+    with patch("market_fetcher.fetch_fred_series",
+               side_effect=[cpi_df, rate_df]):
+      with patch("market_fetcher.FRED_SERIES", {
+          "CPI": "CPIAUCSL",
+          "US10Y": "DGS10",
+      }):
+        self.fetcher.update_macro()
+
+    macro_file = self.test_dir / "macro" / "economic_indicators.tsv"
+    df = pd.read_csv(macro_file, sep='\t', index_col=0, parse_dates=True)
+    self.assertTrue(pd.isna(df.loc[pd.Timestamp('2024-01-15'), "CPI"]))
+    self.assertAlmostEqual(df.loc[pd.Timestamp('2024-01-15'), "US10Y"], 4.2)
 
   def test_update_news_sentiment_overwrites_existing_date(self):
     """Intraday news updates must overwrite existing sentiment/volume."""

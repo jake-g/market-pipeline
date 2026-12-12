@@ -396,6 +396,7 @@ def _build_macro_political_snapshot(market_data_dir: str,
       date_col = "DATE" if "DATE" in mdf.columns else mdf.columns[0]
       mdf["_dt"] = pd.to_datetime(mdf[date_col], errors="coerce")
       mdf = mdf[mdf["_dt"] <= end_bound].sort_values("_dt")
+      mdf_daily = mdf.set_index("_dt").ffill().reset_index()
       wanted_macro = [
           "US10Y", "US02Y", "FEDFUNDS", "HY_SPREAD", "WTI_CRUDE", "USD_INDEX",
           "UNRATE", "US_POLICY_UNCERTAINTY", "FREIGHT_PPI",
@@ -405,8 +406,8 @@ def _build_macro_political_snapshot(market_data_dir: str,
       parts = []
       regime_alerts = []
       for col in wanted_macro:
-        if col in mdf.columns:
-          valid = mdf[[date_col, col]].dropna()
+        if col in mdf_daily.columns:
+          valid = mdf_daily[["_dt", col]].dropna()
           if not valid.empty:
             val = float(valid.iloc[-1][col])
             latest_vals[col] = val
@@ -419,13 +420,17 @@ def _build_macro_political_snapshot(market_data_dir: str,
 
       cpi_yoy: Optional[float] = None
       if "CPI" in mdf.columns:
-        cpi_valid = mdf[[date_col, "CPI"]].dropna()
-        if len(cpi_valid) >= 13:
+        cpi_valid = mdf[["_dt", "CPI"]].dropna()
+        if len(cpi_valid) >= 2:
+          latest_dt = cpi_valid.iloc[-1]["_dt"]
           cur_cpi = float(cpi_valid.iloc[-1]["CPI"])
-          prev_cpi = float(cpi_valid.iloc[-13]["CPI"])
-          if prev_cpi > 0:
-            cpi_yoy = (cur_cpi / prev_cpi - 1.0) * 100.0
-            parts.append(f"CPI_YOY={cpi_yoy:.2f}%")
+          yr_ago_rows = cpi_valid[cpi_valid["_dt"] <= latest_dt -
+                                  pd.Timedelta(days=330)]
+          if not yr_ago_rows.empty:
+            prev_cpi = float(yr_ago_rows.iloc[-1]["CPI"])
+            if prev_cpi > 0:
+              cpi_yoy = (cur_cpi / prev_cpi - 1.0) * 100.0
+              parts.append(f"CPI_YOY={cpi_yoy:.2f}%")
       if "US10Y" in latest_vals and "US02Y" in latest_vals:
         parts.append(
             f"YC_10Y_2Y={latest_vals['US10Y'] - latest_vals['US02Y']:+.2f}")

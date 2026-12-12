@@ -105,6 +105,34 @@ def setup_plot_aesthetics():
                 })
 
 
+def save_optimized_png(
+    output_path: str,
+    dpi: int = 150,
+    quantize_colors: int = 256,
+    **savefig_kwargs: Any,
+) -> None:
+  """Saves current Matplotlib figure as a compact palette-optimized PNG.
+
+  Args:
+    output_path: Destination PNG file path.
+    dpi: Resolution in dots per inch (default 150 balances clarity and size).
+    quantize_colors: Palette size for Pillow PNG quantization (0 disables).
+    **savefig_kwargs: Additional keyword arguments passed to ``plt.savefig``.
+  """
+  plt.savefig(output_path, dpi=dpi, **savefig_kwargs)
+  if quantize_colors <= 0:
+    return
+  try:
+    from PIL import Image
+    with Image.open(output_path) as img:
+      rgba = img.convert("RGBA")
+      paletted = rgba.quantize(colors=quantize_colors,
+                               method=Image.Quantize.FASTOCTREE)
+      paletted.save(output_path, format="PNG", optimize=True)
+  except Exception as exc:  # pragma: no cover
+    logger.debug("PNG optimization skipped for %s: %s", output_path, exc)
+
+
 def setup_decision_tree_aesthetics(dot: Digraph):
   """Applies a clean, readable global font and structural style to Graphviz Digraph objects."""
   dot.attr(rankdir="TB",
@@ -2467,7 +2495,7 @@ def load_macro_frame(market_data_dir: str) -> pd.DataFrame:
   date_col = "DATE" if "DATE" in df.columns else df.columns[0]
   df[date_col] = pd.to_datetime(df[date_col])
   df = df.set_index(date_col).sort_index()
-  return df.apply(pd.to_numeric, errors="coerce")
+  return df.apply(pd.to_numeric, errors="coerce").ffill()
 
 
 def macro_asof(macro: pd.DataFrame, when: Any) -> pd.Series:

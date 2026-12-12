@@ -830,8 +830,13 @@ class MarketFetcher:
           existing_min = existing_df.index.min()
           existing_max = existing_df.index.max()
 
-          # Check if we need to backfill older data
+          # Check if we need to backfill older data.
+          # DEFAULT_START_DATE (2018-01-01) is a market holiday, and post-2018
+          # IPOs never have earlier rows, so only backfill when a caller
+          # explicitly asks for an earlier start date than DEFAULT_START_DATE
+          # (with a 7-day holiday buffer).
           req_start_dt = pd.to_datetime(start_date)
+          default_start_dt = pd.to_datetime(config.DEFAULT_START_DATE)
           today_ts = pd.Timestamp.now().normalize()
           is_crypto = ticker.endswith('-USD')
           if not is_crypto and today_ts.weekday() == 5:
@@ -841,10 +846,15 @@ class MarketFetcher:
           else:
             last_market_day = today_ts
 
-          if existing_min > req_start_dt:
+          needs_backfill = (req_start_dt < default_start_dt and
+                            existing_min > req_start_dt + pd.Timedelta(days=7))
+          if needs_backfill:
             self.logger.debug(
-                f"{ticker}: Existing data starts {existing_min.date()}, "
-                f"requested {req_start_dt.date()}. Refetching full history.")
+                "%s: Existing data starts %s, requested %s. Refetching full.",
+                ticker,
+                existing_min.date(),
+                req_start_dt.date(),
+            )
             current_start = start_date
           elif (not is_crypto and today_ts.weekday() >= 5 and
                 existing_max >= last_market_day):
@@ -860,51 +870,80 @@ class MarketFetcher:
     if not fetch_needed:
       return
 
-    cache_key = f"prices_{ticker}_{current_start}"
-    new_data = self._load_cache(cache_key,
+    def _fetch_window(fetch_start: str) -> Optional[pd.DataFrame]:
+      c_key = f"prices_{ticker}_{fetch_start}"
+      cached = self._load_cache(c_key,
                                 expiry_seconds=config.CACHE_EXPIRY_PRICES)
-
-    if new_data is None:
+      if cached is not None:
+        return cached
       try:
         df = yf.download(ticker,
-                         start=current_start,
+                         start=fetch_start,
                          progress=False,
                          auto_adjust=False,
                          threads=False)
-
         if df.empty:
-          self._save_cache(cache_key, pd.DataFrame())
-          return
-
+          self._save_cache(c_key, pd.DataFrame())
+          return pd.DataFrame()
         if isinstance(df.columns, pd.MultiIndex):
           df.columns = df.columns.droplevel(1)
-
         if 'Adj Close' in df.columns:
           # Adj Close is NaN for the current session until Yahoo
           # finalises it; fall back to the raw close for that row.
           df['Close'] = df['Adj Close'].fillna(df['Close'])
-
-        cols = ['Open', 'High', 'Low', 'Close', 'Volume']
-        cols = [c for c in cols if c in df.columns]
-        new_data = df[cols].dropna(subset=['Close'])
-        self._save_cache(cache_key, new_data)
-
+        cols = [
+            c for c in ['Open', 'High', 'Low', 'Close', 'Volume']
+            if c in df.columns
+        ]
+        cleaned = df[cols].dropna(subset=['Close'])
+        self._save_cache(c_key, cleaned)
+        return cleaned
       except Exception as e:
         self.logger.error(f"Failed to fetch {ticker}: {e}")
-        return
+        return None
 
-    if new_data is not None and not new_data.empty:
-      if 'Close' in new_data.columns:
-        new_data = new_data.dropna(subset=['Close'])
-      new_data = new_data.round(2)
-      if not existing_df.empty:
-        combined = pd.concat([existing_df, new_data])
-        combined = combined[~combined.index.duplicated(keep='last')]
-        combined.sort_index(inplace=True)
-      else:
-        combined = new_data
+    new_data = _fetch_window(current_start)
+    if new_data is None or new_data.empty:
+      return
 
-      combined.to_csv(prices_file, sep='\t')
+    if 'Close' in new_data.columns:
+      new_data = new_data.dropna(subset=['Close'])
+    new_data = new_data.round(2)
+
+    # Detect retroactive stock splits on the overlapping anchor date: if the
+    # same historical date's adjusted Close shifted by >= 15%, trigger a
+    # one-time full history refresh for this ticker only.
+    if (not existing_df.empty and current_start != start_date and
+        'Close' in existing_df.columns and 'Close' in new_data.columns):
+      overlap = existing_df.index.intersection(new_data.index)
+      if not overlap.empty:
+        anchor = overlap[0]
+        old_val = float(existing_df.loc[anchor, 'Close'])
+        new_val = float(new_data.loc[anchor, 'Close'])
+        if old_val > 0 and abs(new_val - old_val) / old_val >= 0.15:
+          self.logger.info(
+              "%s: Detected >=15%% adjustment on %s (%.2f -> %.2f); "
+              "refreshing full history.",
+              ticker,
+              anchor.date(),
+              old_val,
+              new_val,
+          )
+          full_data = _fetch_window(start_date)
+          if full_data is not None and not full_data.empty:
+            new_data = full_data.dropna(subset=['Close']).round(2)
+            existing_df = pd.DataFrame()
+
+    if not existing_df.empty:
+      combined = pd.concat([existing_df, new_data])
+      combined = combined[~combined.index.duplicated(keep='last')]
+      combined.sort_index(inplace=True)
+    else:
+      combined = new_data
+
+    if not existing_df.empty and combined.equals(existing_df):
+      return
+    combined.to_csv(prices_file, sep='\t')
 
   def update_prices(self,
                     tickers: List[str],
@@ -2303,8 +2342,10 @@ class MarketFetcher:
       combined_fred = combined_fred.sort_index()
       combined_fred = combined_fred[combined_fred.index <=
                                     pd.Timestamp.today().normalize()]
-      # Forward fill missing lower-frequency data across daily dates
-      combined_fred = combined_fred.ffill().round(4)
+      # Store native sparse observations (no forward-fill on disk) so
+      # monthly/weekly FRED revisions only touch changed observation rows
+      # instead of churning 20k+ daily rows in git. Readers ffill in memory.
+      combined_fred = combined_fred.round(4)
       # Atomic write: downstream report generators may be reading the
       # file concurrently (make fetch runs them in the same pipeline).
       tmp_file = macro_file.with_suffix(".tsv.tmp")
