@@ -212,6 +212,107 @@ SECTORS = {
 CASH_LIKE_TICKERS = ("CASH", "VMFXX", "SGOV", "VBIL", "SHV", "GBIL", "VUSB",
                      "SPAXX", "SWVXX")
 
+# Concentrated employer equity tickers separated in discretionary/ex-emp views.
+EMPLOYEE_STOCK_TICKERS = tuple(
+    t.strip().upper()
+    for t in os.environ.get("EMPLOYEE_STOCK_TICKERS", "GOOG").split(",")
+    if t.strip())
+
+# Transferred/closed brokerage account prefixes excluded from live aggregates.
+DEPRECATED_PORTFOLIO_PREFIXES = (
+    "vanguard : individual",
+    "vanguard : roth_ira",
+    "vanguard__individual",
+    "vanguard__roth_ira",
+)
+
+# Additional 401(k) bond trusts and cash/bond symbols outside config.SECTORS.
+EXTRA_FIXED_INCOME_TICKERS = (
+    "INST TOT BD MKT IX TR",
+    "IGSB",
+    "VTIFX",
+    "VBTIX",
+    "USD",
+    "USDC",
+)
+
+# Non-equity crypto, commodity, and volatility symbols excluded from
+# single-company equity look-through (still tracked in asset-class totals).
+CRYPTO_COMMODITY_TICKERS = (
+    "BTC-USD",
+    "ETH-USD",
+    "SOL-USD",
+    "IBIT",
+    "GLDM",
+    "SLV",
+    "GC=F",
+    "CL=F",
+    "VIXY",
+)
+
+# Canonical ticker aliases (merges dual-class shares & international suffixes).
+TICKER_CANONICAL_MAP = {
+    "GOOGL": "GOOG",
+    "BRK.B": "BRK-B",
+    "BRK/B": "BRK-B",
+    "BRKB": "BRK-B",
+    "BF.B": "BF-B",
+    "BF/B": "BF-B",
+    "TSM.TW": "TSM",
+    "2330.TW": "TSM",
+    "ASML.AS": "ASML",
+    "NVO.CO": "NVO",
+    "NOVO-B.CO": "NVO",
+    "SAP.DE": "SAP",
+    "SMSN": "005930.KS",
+    "A000660": "000660.KS",
+}
+
+# Maps broad/style/sector ETFs & 401(k) collective trusts -> State Street
+# (SSGA) daily constituent XLSX slug for full (99%+) equity look-through.
+ETF_SSGA_PROXY_MAP = {
+    "INSTL 500 INDEX TRUST": "spy",
+    "VIIIX": "spy",
+    "VOO": "spy",
+    "SPY": "spy",
+    "IVV": "spy",
+    "VTI": "sptm",
+    "VTSAX": "sptm",
+    "SCHB": "sptm",
+    "VUG": "spyg",
+    "VIGAX": "spyg",
+    "VIGIX": "spyg",
+    "SCHG": "spyg",
+    "VTV": "spyv",
+    "SCHV": "spyv",
+    "SCHD": "spyv",
+    "VIG": "spyv",
+    "DEVELOPED MKTS IDX TRUST": "spdw",
+    "VTMNX": "spdw",
+    "VEA": "spdw",
+    "EFA": "spdw",
+    "INSTL EXT MARKET IDX TR": "spmd",
+    "VIEIX": "spmd",
+    "VGT": "xlk",
+    "VHT": "xlv",
+    "VPU": "xlu",
+    "VAW": "xlb",
+    "XSD": "xsd",
+}
+
+# Thematic / niche ETFs decomposed via yfinance top_holdings when not in
+# ETF_SSGA_PROXY_MAP.
+# yapf: disable
+ETF_YFINANCE_TICKERS = (
+    "SMH", "SMHX", "CIBR", "SOXX", "SOXQ", "CHAT", "SPCX", "AIPO", "DRAM",
+    "EUV", "NASA", "OZEM", "SCHH", "VEMRX", "VWO", "EEM", "URTH", "VXUS",
+    "QQQ", "IWM", "DIA", "XLE", "XBI", "ITA", "SHLD", "BOTZ", "QTUM", "URA",
+    "URNM", "GRID", "ICLN", "COPX", "LIT", "HACK", "IGV", "KWEB", "FXI",
+    "VYM", "VIS", "VDC", "VDE", "FENY", "FUTY", "NLR", "PAVE", "SRVR", "PPH",
+    "FIW", "UFO", "EWY",
+)
+# yapf: enable
+
 # Political sentiment (political_fetcher.py). Each entry resolves a Polymarket
 # Gamma *event* by slug; if `slug_or_query` contains spaces it is treated as a
 # free-text search instead. Keep this list small and easy to edit.
@@ -517,12 +618,13 @@ CACHE_YAHOO_PORTFOLIO_HOURS = 1  # 1 hour
 CACHE_EXPIRY_NEWS = 14400  # 4 hours
 CACHE_EXPIRY_AV_NEWS = 86400 * 14  # 14 days
 
-# Daily/weekly datasets (Yahoo, AIS, SEC, FRED)
+# Daily/weekly datasets (Yahoo, AIS, SEC, FRED, ETF holdings)
 CACHE_EXPIRY_FUNDAMENTALS = 86400  # 24 hours
 CACHE_EXPIRY_SHIPPING = 86400  # 24 hours
 CACHE_EXPIRY_INSIDER = 86400 * 2  # 48 hours
 CACHE_EXPIRY_MACRO = 86400 * 2  # 48 hours
 CACHE_EXPIRY_POLITICAL = 3600 * 6  # 6 hours (prediction markets move fast)
+CACHE_EXPIRY_ETF_HOLDINGS = 86400 * 7  # 7 days (SSGA/yfinance ETF weights)
 
 # Slow-changing corporate filings (30 days to avoid AlphaVantage rate limits)
 CACHE_EXPIRY_AV_OVERVIEW = 2592000  # 30 days

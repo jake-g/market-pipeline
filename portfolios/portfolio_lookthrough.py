@@ -13,10 +13,12 @@ Data sources (cached locally in ``.cache/etf_holdings_cache.json``, 7-day TTL):
      (``SMH``, ``SMHX``, ``CIBR``, ``SOXX``, ``SOXQ``, ``CHAT``, etc.).
 """
 
+import argparse
+from datetime import datetime
+from datetime import timezone
 import io
 import json
 import logging
-import os
 from pathlib import Path
 import re
 import time
@@ -37,165 +39,19 @@ logger = logging.getLogger(__name__)
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 CACHE_PATH = PROJECT_ROOT / config.CACHE_DIR / "etf_holdings_cache.json"
-CACHE_TTL_SECS = 7 * 24 * 3600
+CACHE_TTL_SECS = config.CACHE_EXPIRY_ETF_HOLDINGS
 
-# Maps portfolio tickers and 401(k) trust names -> SSGA proxy ETF slug for
-# full-constituent (99%+) daily holdings downloads.
-SSGA_PROXY_MAP: Dict[str, str] = {
-    "INSTL 500 INDEX TRUST": "spy",
-    "VIIIX": "spy",
-    "VOO": "spy",
-    "SPY": "spy",
-    "IVV": "spy",
-    "VTI": "sptm",
-    "VTSAX": "sptm",
-    "SCHB": "sptm",
-    "VUG": "spyg",
-    "VIGAX": "spyg",
-    "VIGIX": "spyg",
-    "SCHG": "spyg",
-    "VTV": "spyv",
-    "SCHV": "spyv",
-    "SCHD": "spyv",
-    "VIG": "spyv",
-    "DEVELOPED MKTS IDX TRUST": "spdw",
-    "VTMNX": "spdw",
-    "VEA": "spdw",
-    "EFA": "spdw",
-    "INSTL EXT MARKET IDX TR": "spmd",
-    "VIEIX": "spmd",
-    "VGT": "xlk",
-    "VHT": "xlv",
-    "VPU": "xlu",
-    "VAW": "xlb",
-    "XSD": "xsd",
-}
+LOOKTHROUGH_TSV_NAME = "_combined_lookthrough_portfolio.tsv"
+LOOKTHROUGH_SUMMARY_NAME = "_combined_lookthrough_summary.json"
 
-# Thematic / niche ETFs decomposed via yfinance top_holdings (when not in SSGA).
-YFINANCE_ETF_TICKERS = frozenset({
-    "SMH",
-    "SMHX",
-    "CIBR",
-    "SOXX",
-    "SOXQ",
-    "CHAT",
-    "SPCX",
-    "AIPO",
-    "DRAM",
-    "EUV",
-    "NASA",
-    "OZEM",
-    "SCHH",
-    "VEMRX",
-    "VWO",
-    "EEM",
-    "URTH",
-    "VXUS",
-    "QQQ",
-    "IWM",
-    "DIA",
-    "XLE",
-    "XBI",
-    "ITA",
-    "SHLD",
-    "BOTZ",
-    "QTUM",
-    "URA",
-    "URNM",
-    "GRID",
-    "ICLN",
-    "COPX",
-    "LIT",
-    "HACK",
-    "IGV",
-    "KWEB",
-    "FXI",
-    "VYM",
-    "VIS",
-    "VDC",
-    "VDE",
-    "FENY",
-    "FUTY",
-    "NLR",
-    "PAVE",
-    "SRVR",
-    "PPH",
-    "FIW",
-    "UFO",
-    "EWY",
-})
-
-# Non-equity holdings excluded from single-company stock treemap (still tracked
-# in summary asset-class totals).
-FIXED_INCOME_CASH_TICKERS = frozenset({
-    "CASH",
-    "VMFXX",
-    "SGOV",
-    "VBIL",
-    "SHV",
-    "GBIL",
-    "VUSB",
-    "SPAXX",
-    "SWVXX",
-    "FLRN",
-    "FLTR",
-    "HYLB",
-    "SCHO",
-    "SHY",
-    "SHYG",
-    "SJNK",
-    "USHY",
-    "VCSH",
-    "VGLT",
-    "VGSH",
-    "VGIT",
-    "IEF",
-    "BND",
-    "BNDX",
-    "IGSB",
-    "LQD",
-    "HYG",
-    "TIP",
-    "PFFD",
-    "PFXF",
-    "FAGOX",
-    "FASPX",
-    "VTIFX",
-    "VBTIX",
-    "INST TOT BD MKT IX TR",
-    "USD",
-    "USDC",
-})
-
-CRYPTO_COMMODITY_TICKERS = frozenset({
-    "BTC-USD",
-    "ETH-USD",
-    "SOL-USD",
-    "IBIT",
-    "GLDM",
-    "SLV",
-    "GC=F",
-    "CL=F",
-    "VIXY",
-})
-
-# Merge dual-class / formatting variants into one canonical company ticker.
-TICKER_CANONICAL_MAP: Dict[str, str] = {
-    "GOOGL": "GOOG",
-    "BRK.B": "BRK-B",
-    "BRK/B": "BRK-B",
-    "BRKB": "BRK-B",
-    "BF.B": "BF-B",
-    "BF/B": "BF-B",
-    "TSM.TW": "TSM",
-    "2330.TW": "TSM",
-    "ASML.AS": "ASML",
-    "NVO.CO": "NVO",
-    "NOVO-B.CO": "NVO",
-    "SAP.DE": "SAP",
-    "SMSN": "005930.KS",
-    "A000660": "000660.KS",
-}
+# Re-export core look-through constants from config.py as single source of truth.
+SSGA_PROXY_MAP: Dict[str, str] = config.ETF_SSGA_PROXY_MAP
+YFINANCE_ETF_TICKERS = frozenset(config.ETF_YFINANCE_TICKERS)
+FIXED_INCOME_CASH_TICKERS = (frozenset(config.CASH_LIKE_TICKERS) | frozenset(
+    config.SECTORS.get("Fixed Income & Preferred",
+                       ())) | frozenset(config.EXTRA_FIXED_INCOME_TICKERS))
+CRYPTO_COMMODITY_TICKERS = frozenset(config.CRYPTO_COMMODITY_TICKERS)
+TICKER_CANONICAL_MAP: Dict[str, str] = config.TICKER_CANONICAL_MAP
 
 # Clean sector color palette for Finviz-style treemap tiles.
 SECTOR_PALETTE: Dict[str, str] = {
@@ -230,6 +86,12 @@ SSGA_SECTOR_NORMALIZE: Dict[str, str] = {
     "Materials": "Crypto & Minerals",
     "Real Estate": "Data Center & Infra",
 }
+
+
+def is_deprecated_account(name_or_base: str) -> bool:
+  """Returns True if an account name or TSV stem matches a deprecated prefix."""
+  low = str(name_or_base or "").strip().lower()
+  return any(low.startswith(p) for p in config.DEPRECATED_PORTFOLIO_PREFIXES)
 
 
 def canonicalize_ticker(raw: str) -> str:
@@ -364,6 +226,7 @@ def get_etf_constituents(
     symbol: str,
     cache: Dict[str, Any],
     cache_ttl: int = CACHE_TTL_SECS,
+    offline: bool = False,
 ) -> Tuple[List[Tuple[str, float, str]], bool]:
   """Returns ``(constituents, cache_mutated)`` for an ETF or index trust."""
   upper = str(symbol or "").strip().upper()
@@ -377,9 +240,12 @@ def get_etf_constituents(
 
   now = time.time()
   entry = cache.get(cache_key)
-  if isinstance(entry, dict) and (now - float(entry.get("ts", 0))) < cache_ttl:
-    raw_items = entry.get("items") or []
-    return [(str(x[0]), float(x[1]), str(x[2])) for x in raw_items], False
+  if isinstance(entry, dict) and entry.get("items"):
+    if offline or (now - float(entry.get("ts", 0))) < cache_ttl:
+      raw_items = entry.get("items") or []
+      return [(str(x[0]), float(x[1]), str(x[2])) for x in raw_items], False
+  if offline:
+    return [], False
 
   items = (_fetch_ssga_constituents(ssga_slug)
            if ssga_slug else _fetch_yfinance_constituents(upper))
@@ -404,7 +270,8 @@ def _build_config_sector_map() -> Dict[str, str]:
 def compute_lookthrough_holdings(
     holdings_df: pd.DataFrame,
     cache_path: Path = CACHE_PATH,
-    employee_tickers: Sequence[str] = ("GOOG",),
+    employee_tickers: Sequence[str] = config.EMPLOYEE_STOCK_TICKERS,
+    offline: bool = False,
 ) -> Tuple[pd.DataFrame, Dict[str, float]]:
   """Decomposes portfolio ETFs/trusts into single-company look-through exposure.
 
@@ -412,6 +279,7 @@ def compute_lookthrough_holdings(
     holdings_df: DataFrame with ``Ticker`` and ``Current_Value`` columns.
     cache_path: JSON cache location for ETF constituent lookups.
     employee_tickers: Tickers flagged as employer stock for ex-employee weights.
+    offline: If True, use cached ETF constituents only without network fetches.
 
   Returns:
     Tuple of ``(company_df, summary_metrics)``.
@@ -453,7 +321,7 @@ def compute_lookthrough_holdings(
       continue
 
     total_equity_input += val
-    constituents, mutated = get_etf_constituents(upper, cache)
+    constituents, mutated = get_etf_constituents(upper, cache, offline=offline)
     cache_dirty = cache_dirty or mutated
 
     if constituents:
@@ -545,6 +413,166 @@ def compute_lookthrough_holdings(
       "unique_companies": float(len(comp_df)),
   }
   return comp_df, summary
+
+
+def _list_live_account_tsvs(
+    tsvs_dir: Path,
+    include_deprecated: bool = False,
+) -> List[Path]:
+  """Returns sorted per-account TSV paths, excluding helper/example files."""
+  if not tsvs_dir.is_dir():
+    return []
+  paths: List[Path] = []
+  for p in sorted(tsvs_dir.glob("*.tsv")):
+    stem = p.stem
+    if stem.startswith("_") or "example" in stem.lower():
+      continue
+    if not include_deprecated and is_deprecated_account(stem):
+      continue
+    paths.append(p)
+  return paths
+
+
+def collect_household_holdings(
+    tsvs_dir: Path,
+    include_deprecated: bool = False,
+) -> Tuple[pd.DataFrame, List[str]]:
+  """Aggregates ``Ticker`` & ``Current_Value`` across live per-account TSVs.
+
+  Args:
+    tsvs_dir: Directory containing per-account ``*.tsv`` exports.
+    include_deprecated: Whether to include transferred/deprecated accounts.
+
+  Returns:
+    Tuple of ``(concatenated_holdings_df, account_stems)``.
+  """
+  frames: List[pd.DataFrame] = []
+  accounts: List[str] = []
+  for path in _list_live_account_tsvs(tsvs_dir,
+                                      include_deprecated=include_deprecated):
+    try:
+      df = pd.read_csv(path, sep="\t")
+    except (OSError, pd.errors.EmptyDataError, pd.errors.ParserError) as exc:
+      logger.warning("Skipping unreadable account TSV %s: %s", path.name, exc)
+      continue
+    if {"Ticker", "Current_Value"} <= set(df.columns) and not df.empty:
+      frames.append(df[["Ticker", "Current_Value"]])
+      accounts.append(path.stem)
+  if not frames:
+    return pd.DataFrame(columns=["Ticker", "Current_Value"]), []
+  return pd.concat(frames, ignore_index=True), accounts
+
+
+def export_lookthrough_portfolio(
+    portfolios_dir: Path,
+    cache_path: Path = CACHE_PATH,
+    employee_tickers: Sequence[str] = config.EMPLOYEE_STOCK_TICKERS,
+    offline: bool = False,
+) -> Tuple[pd.DataFrame, Dict[str, Any]]:
+  """Computes and saves ``_combined_lookthrough_portfolio.tsv`` and summary.
+
+  Designed to run automatically inside ``portfolio_processor.py`` during
+  ``make portfolio`` / ``make fetch`` so every downstream report can load a
+  consistent, up-to-date single-company look-through exposure table.
+
+  Args:
+    portfolios_dir: Base ``portfolios/`` directory containing ``tsvs/``.
+    cache_path: JSON cache location for ETF constituent lookups.
+    employee_tickers: Tickers flagged as employer stock for ex-employee weights.
+    offline: If True, use cached ETF constituents only without network calls.
+
+  Returns:
+    Tuple of ``(lookthrough_df, summary_metadata)``.
+  """
+  tsvs_dir = Path(portfolios_dir) / "tsvs"
+  holdings_df, accounts = collect_household_holdings(tsvs_dir)
+  if holdings_df.empty:
+    logger.warning("No live account TSVs found in %s for look-through export.",
+                   tsvs_dir)
+    return pd.DataFrame(), {}
+
+  comp_df, summary = compute_lookthrough_holdings(
+      holdings_df,
+      cache_path=cache_path,
+      employee_tickers=employee_tickers,
+      offline=offline,
+  )
+  if comp_df.empty:
+    return comp_df, {}
+
+  emp_list = sorted({canonicalize_ticker(t) for t in employee_tickers if t})
+  meta: Dict[str, Any] = dict(summary)
+  meta["as_of"] = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+  meta["accounts_included"] = accounts
+  meta["employee_tickers"] = emp_list
+
+  tsv_out = tsvs_dir / LOOKTHROUGH_TSV_NAME
+  summary_out = tsvs_dir / LOOKTHROUGH_SUMMARY_NAME
+  comp_df.to_csv(tsv_out, sep="\t", index=False)
+  summary_out.write_text(json.dumps(meta, indent=2), encoding="utf-8")
+  logger.info(
+      "Exported %s (%d companies across %d accounts; $%.0f total, %.1f%% "
+      "equity coverage)",
+      LOOKTHROUGH_TSV_NAME,
+      len(comp_df),
+      len(accounts),
+      summary["total_portfolio_value"],
+      summary["coverage_pct"],
+  )
+  return comp_df, meta
+
+
+def load_lookthrough_portfolio(
+    portfolios_dir: Path,) -> Tuple[pd.DataFrame, Dict[str, Any]]:
+  """Loads precomputed look-through TSV and summary JSON if present."""
+  tsvs_dir = Path(portfolios_dir) / "tsvs"
+  tsv_path = tsvs_dir / LOOKTHROUGH_TSV_NAME
+  summary_path = tsvs_dir / LOOKTHROUGH_SUMMARY_NAME
+  if not tsv_path.exists() or not summary_path.exists():
+    return pd.DataFrame(), {}
+  try:
+    df = pd.read_csv(tsv_path, sep="\t")
+    meta = json.loads(summary_path.read_text(encoding="utf-8"))
+    if not isinstance(meta, dict):
+      return pd.DataFrame(), {}
+    return df, meta
+  except (OSError, json.JSONDecodeError, pd.errors.EmptyDataError,
+          pd.errors.ParserError) as exc:
+    logger.warning("Could not load look-through artifacts: %s", exc)
+    return pd.DataFrame(), {}
+
+
+def load_or_compute_lookthrough(
+    portfolios_dir: Path,
+    cache_path: Path = CACHE_PATH,
+    employee_tickers: Sequence[str] = config.EMPLOYEE_STOCK_TICKERS,
+    offline: bool = False,
+) -> Tuple[pd.DataFrame, Dict[str, Any]]:
+  """Loads fresh precomputed look-through data, or recomputes and exports it.
+
+  Automatically refreshes if any live per-account TSV is newer than the cached
+  ``_combined_lookthrough_portfolio.tsv`` or if ``employee_tickers`` changed.
+  """
+  tsvs_dir = Path(portfolios_dir) / "tsvs"
+  tsv_path = tsvs_dir / LOOKTHROUGH_TSV_NAME
+  summary_path = tsvs_dir / LOOKTHROUGH_SUMMARY_NAME
+  expected_emp = sorted({canonicalize_ticker(t) for t in employee_tickers if t})
+
+  if tsv_path.exists() and summary_path.exists():
+    live_tsvs = _list_live_account_tsvs(tsvs_dir)
+    lt_mtime = tsv_path.stat().st_mtime
+    newest_acct_mtime = max((p.stat().st_mtime for p in live_tsvs), default=0.0)
+    if lt_mtime >= newest_acct_mtime:
+      df, meta = load_lookthrough_portfolio(portfolios_dir)
+      if not df.empty and meta.get("employee_tickers") == expected_emp:
+        return df, meta
+
+  return export_lookthrough_portfolio(
+      portfolios_dir,
+      cache_path=cache_path,
+      employee_tickers=employee_tickers,
+      offline=offline,
+  )
 
 
 def _worst_aspect_ratio(row_areas: Sequence[float], side: float) -> float:
@@ -789,3 +817,44 @@ def plot_lookthrough_treemap(
   save_optimized_png(output_path, dpi=150)
   plt.close(fig)
   return output_path
+
+
+def main() -> None:
+  """CLI entrypoint to export and inspect household ETF look-through weights."""
+  parser = argparse.ArgumentParser(
+      description="Export household ETF look-through single-company exposure.")
+  parser.add_argument(
+      "--portfolios-dir",
+      default=str(PROJECT_ROOT / "portfolios"),
+      help="Base portfolios directory containing tsvs/.",
+  )
+  parser.add_argument(
+      "--offline",
+      action="store_true",
+      help="Use cached ETF holdings only without network fetches.",
+  )
+  parser.add_argument(
+      "--print-top",
+      type=int,
+      default=15,
+      help="Log top-N underlying companies after export (0 to skip).",
+  )
+  args = parser.parse_args()
+
+  logging.basicConfig(level=logging.INFO, format="%(levelname)s: %(message)s")
+  df, meta = export_lookthrough_portfolio(
+      Path(args.portfolios_dir),
+      offline=args.offline,
+  )
+  if not df.empty and args.print_top > 0:
+    top = df.head(args.print_top)[[
+        "Ticker", "Sector", "Direct_Value", "ETF_Value", "Total_Value",
+        "Equity_Weight_Pct", "Ex_Emp_Weight_Pct", "Top_Sources"
+    ]]
+    logger.info("Top %d look-through holdings (%.1f%% coverage):\n%s",
+                min(args.print_top, len(df)), meta.get("coverage_pct", 0.0),
+                top.to_string(index=False))
+
+
+if __name__ == "__main__":
+  main()
