@@ -949,5 +949,84 @@ class TestSchwabPortfolioFetcher(unittest.TestCase):
     self.assertEqual(zeroed["Day_Change_Pct"], 0.0)
 
 
+class TestPortfolioLookthrough(unittest.TestCase):
+  """Tests for ETF look-through decomposition and squarified treemap layout."""
+
+  def test_squarify_rects_preserves_total_area(self) -> None:
+    from portfolios.portfolio_lookthrough import squarify_rects
+
+    vals = [500.0, 300.0, 120.0, 50.0, 30.0]
+    rects = squarify_rects(vals, 0.0, 0.0, 100.0, 100.0)
+    self.assertEqual(len(rects), len(vals))
+    area = sum(w * h for _, _, w, h in rects)
+    self.assertAlmostEqual(area, 10000.0, places=4)
+    for rx, ry, rw, rh in rects:
+      self.assertGreater(rw, 0.0)
+      self.assertGreater(rh, 0.0)
+      self.assertGreaterEqual(rx, -1e-6)
+      self.assertGreaterEqual(ry, -1e-6)
+
+  def test_compute_lookthrough_and_plot_with_cache(self) -> None:
+    from pathlib import Path
+    import time
+
+    from portfolios.portfolio_lookthrough import compute_lookthrough_holdings
+    from portfolios.portfolio_lookthrough import plot_lookthrough_treemap
+
+    with tempfile.TemporaryDirectory() as tmp:
+      cache_file = Path(tmp) / "etf_cache.json"
+      cache_file.write_text(
+          json.dumps({
+              "ssga:sptm": {
+                  "ts":
+                      time.time(),
+                  "items": [
+                      ["AAPL", 0.40, "Information Technology"],
+                      ["GOOG", 0.30, "Communication Services"],
+                      ["NVDA", 0.30, "Information Technology"],
+                  ],
+              },
+          }),
+          encoding="utf-8",
+      )
+      holdings = pd.DataFrame([
+          {
+              "Ticker": "VTI",
+              "Current_Value": 10000.0
+          },
+          {
+              "Ticker": "GOOG",
+              "Current_Value": 5000.0
+          },
+          {
+              "Ticker": "GOOGL",
+              "Current_Value": 1000.0
+          },
+          {
+              "Ticker": "CASH",
+              "Current_Value": 2000.0
+          },
+      ])
+      comp_df, summary = compute_lookthrough_holdings(
+          holdings,
+          cache_path=cache_file,
+          employee_tickers=("GOOG",),
+      )
+      self.assertAlmostEqual(summary["fixed_income_cash_value"], 2000.0)
+      self.assertAlmostEqual(summary["coverage_pct"], 100.0)
+      by_t = comp_df.set_index("Ticker").to_dict(orient="index")
+      # GOOG direct (5000 + 1000 GOOGL) + VTI 30% (3000) = 9000
+      self.assertAlmostEqual(float(by_t["GOOG"]["Direct_Value"]), 6000.0)
+      self.assertAlmostEqual(float(by_t["GOOG"]["ETF_Value"]), 3000.0)
+      self.assertAlmostEqual(float(by_t["GOOG"]["Total_Value"]), 9000.0)
+      self.assertAlmostEqual(float(by_t["AAPL"]["Total_Value"]), 4000.0)
+
+      out_png = str(Path(tmp) / "treemap.png")
+      saved = plot_lookthrough_treemap(comp_df, out_png, "Test Treemap")
+      self.assertEqual(saved, out_png)
+      self.assertTrue(os.path.exists(out_png))
+      self.assertGreater(os.path.getsize(out_png), 500)
+
+
 if __name__ == '__main__':
   unittest.main()

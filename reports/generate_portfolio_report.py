@@ -27,6 +27,8 @@ PORTFOLIOS_DIR = os.path.join(PROJECT_ROOT, "portfolios")
 if PROJECT_ROOT not in sys.path:
   sys.path.insert(0, PROJECT_ROOT)
 import config
+from portfolios.portfolio_lookthrough import compute_lookthrough_holdings
+from portfolios.portfolio_lookthrough import plot_lookthrough_treemap
 from portfolios.yahoo_portfolio_fetcher import load_env_file
 from portfolios.yahoo_portfolio_fetcher import safe_portfolio_name
 from reports.report_utils import build_decision_tree
@@ -159,6 +161,12 @@ def create_pie_chart(df: pd.DataFrame,
                      bbox_inches='tight')
   plt.close()
   return f"../portfolios/plots/{filename}"
+
+
+def _fmt_signed_usd(val: float) -> str:
+  """Formats a signed USD amount with sign before ``$`` (e.g. ``-$1,234.56``)."""
+  sign = "+" if val >= 0 else "-"
+  return f"{sign}${abs(val):,.2f}"
 
 
 def _is_deprecated_account(name_or_base: str) -> bool:
@@ -805,7 +813,8 @@ def generate_report():
         f"{earliest['Date']:%Y-%m-%d})")
     report_lines.append(
         f"- **Principal / Cost Basis vs. Market Gains:** "
-        f"${basis_now:,.2f} principal + **${gain_now:+,.2f} cumulative gains** "
+        f"${basis_now:,.2f} principal + "
+        f"**{_fmt_signed_usd(gain_now)} cumulative gains** "
         f"({gain_share:.1f}% of net worth; includes 401(k) 2018–2026 growth)\n")
 
     nw_plot = create_net_worth_timeline_chart(
@@ -842,7 +851,7 @@ def generate_report():
             "Bucket": label,
             f"Prior ({prev['Date']:%Y-%m-%d})": round(p_val, 2),
             f"Current ({latest['Date']:%Y-%m-%d})": round(c_val, 2),
-            "Delta ($)": round(delta, 2),
+            "Delta (USD)": round(delta, 2),
             "Delta (%)": round(pct, 2),
         })
       report_lines.append("### Transfer Continuity Audit (Prior vs. Current)\n")
@@ -870,8 +879,8 @@ def generate_report():
 
     report_lines.append(f"- **Active Tracked Value:** ${total_active_val:,.2f}")
     report_lines.append(
-        f"- **Active Daily Change:** ${total_active_day:+,.2f} | "
-        f"**Unrealized P&L:** ${total_active_pnl:+,.2f} "
+        f"- **Active Daily Change:** {_fmt_signed_usd(total_active_day)} | "
+        f"**Unrealized P&L:** {_fmt_signed_usd(total_active_pnl)} "
         f"({total_active_pnl_pct:+.2f}%)")
     if emp_val > 0:
       report_lines.append(
@@ -1047,7 +1056,92 @@ def generate_report():
     report_lines.append(df.round(2).to_markdown(index=False, floatfmt=",.2f"))
     report_lines.append("\n\n")
 
-  # 2. Complete Global View Section
+  # 2. Global Look-Through Company Exposure (Top 100 — Direct + ETFs + 401k)
+  regular_inactive = [
+      f for f in sorted(inactive_files)
+      if not _is_deprecated_account(os.path.basename(f).replace('.tsv', ''))
+  ]
+  deprecated_inactive = [
+      f for f in sorted(inactive_files)
+      if _is_deprecated_account(os.path.basename(f).replace('.tsv', ''))
+  ]
+  lt_frames = []
+  for f in sorted(active_files) + regular_inactive:
+    try:
+      acct_df = pd.read_csv(f, sep='\t')
+      if {'Ticker', 'Current_Value'} <= set(acct_df.columns):
+        lt_frames.append(acct_df[['Ticker', 'Current_Value']])
+    except Exception:
+      continue
+  if lt_frames:
+    all_live_holdings = pd.concat(lt_frames, ignore_index=True)
+    lt_df, lt_summary = compute_lookthrough_holdings(
+        all_live_holdings,
+        employee_tickers=EMPLOYEE_STOCK_TICKERS,
+    )
+    if not lt_df.empty:
+      report_lines.append(
+          "---\n\n## 🧩 Global Look-Through Company Exposure (Top 100)\n")
+      emp_label = ", ".join(EMPLOYEE_STOCK_TICKERS)
+      report_lines.append(
+          f"- **Total Household Portfolio Analyzed:** "
+          f"${lt_summary['total_portfolio_value']:,.2f} across "
+          f"**{int(lt_summary['unique_companies']):,} unique underlying "
+          f"companies** (Equities: ${lt_summary['total_equity_value']:,.2f} "
+          f"with **{lt_summary['coverage_pct']:.1f}%** look-through coverage; "
+          f"Fixed Income/Cash: ${lt_summary['fixed_income_cash_value']:,.2f}; "
+          f"Crypto/Gold: ${lt_summary['crypto_commodity_value']:,.2f})\n")
+      report_lines.append(
+          "> [!NOTE]\n> Decomposes broad index ETFs (`VTI`, `VUG`, `VTV`, "
+          "`VGT`, `VEA`, `SCHG`, `SCHD`, `VIG`, `VHT`, `VPU`, `VAW`), 401(k) "
+          "trusts (`Instl 500 Index Trust`, `Developed Mkts Idx Trust`, "
+          "`Instl Ext Market Idx Tr`), and thematic ETFs (`SMH`, `SMHX`, "
+          "`CIBR`, `SOXX`, `CHAT`) into individual company weights, combined "
+          "with direct Schwab & Wealthfront holdings.\n")
+
+      full_tm_path = os.path.join(PLOTS_DIR, "global_lookthrough_treemap.png")
+      ex_tm_path = os.path.join(PLOTS_DIR,
+                                "global_lookthrough_ex_goog_treemap.png")
+      if plot_lookthrough_treemap(
+          lt_df,
+          full_tm_path,
+          "Household Look-Through Exposure — Top 100 Companies (All Accounts)",
+          top_n=100,
+      ):
+        report_lines.append(
+            "![Global Look-Through Top 100 Treemap]"
+            "(../portfolios/plots/global_lookthrough_treemap.png)\n")
+      if plot_lookthrough_treemap(
+          lt_df,
+          ex_tm_path,
+          f"Household Look-Through Exposure — Top 100 Companies "
+          f"(Ex-{emp_label} Employee Stock)",
+          top_n=100,
+          exclude_tickers=EMPLOYEE_STOCK_TICKERS,
+      ):
+        report_lines.append(
+            f"![Global Look-Through Top 100 Ex-{emp_label} Treemap]"
+            f"(../portfolios/plots/global_lookthrough_ex_goog_treemap.png)\n")
+
+      report_lines.append(
+          "### Top 25 Underlying Companies (Direct vs. ETF / 401k Look-Through)\n"
+      )
+      top25 = lt_df.head(25)[[
+          "Ticker", "Sector", "Direct_Value", "ETF_Value", "Total_Value",
+          "Equity_Weight_Pct", "Ex_Emp_Weight_Pct", "Top_Sources"
+      ]].rename(
+          columns={
+              "Direct_Value": "Direct (USD)",
+              "ETF_Value": "Via ETFs/401k (USD)",
+              "Total_Value": "Total (USD)",
+              "Equity_Weight_Pct": "Equity %",
+              "Ex_Emp_Weight_Pct": f"Ex-{emp_label} %",
+              "Top_Sources": "Top Sources",
+          })
+      report_lines.append(top25.to_markdown(index=False, floatfmt=",.2f"))
+      report_lines.append("\n")
+
+  # 3. Complete Global View Section
   report_lines.append("---\n\n## 🌍 Full Global Portfolio View\n")
 
   meta_path = os.path.join(PORTFOLIOS_DIR, "portfolio_summary.tsv")
@@ -1107,14 +1201,6 @@ def generate_report():
     report_lines.append("\n\n")
 
   # List Individual Inactive & Deprecated Portfolios
-  regular_inactive = [
-      f for f in sorted(inactive_files)
-      if not _is_deprecated_account(os.path.basename(f).replace('.tsv', ''))
-  ]
-  deprecated_inactive = [
-      f for f in sorted(inactive_files)
-      if _is_deprecated_account(os.path.basename(f).replace('.tsv', ''))
-  ]
   report_lines.append("### Inactive / Set & Forget Portfolios\n")
   for f in regular_inactive:
     df = pd.read_csv(f, sep='\t')

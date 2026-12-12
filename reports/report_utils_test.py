@@ -18,6 +18,7 @@ from reports.report_utils import backtest_fixed_weights
 from reports.report_utils import build_ticker_context_markdown
 from reports.report_utils import capture_ratios
 from reports.report_utils import classify_holding
+from reports.report_utils import clean_md
 from reports.report_utils import cluster_order
 from reports.report_utils import compute_sector_summary
 from reports.report_utils import conditional_base_rates
@@ -573,6 +574,23 @@ class TestPortfolioDiagnostics(unittest.TestCase):
     pt = portfolio_point(self.weekly, {"MKT": 50, "INDEP": 50})
     self.assertIn("enb", pt)
     self.assertGreater(pt["enb"], 1.5)
+
+
+class TestCleanMd(unittest.TestCase):
+  """Tests for clean_md() KaTeX currency escaping and whitespace cleanup."""
+
+  def test_escapes_currency_dollars_outside_code(self):
+    raw = ("- **Active Daily Change:** -$1,643.08 | **Unrealized P&L:** "
+           "+$615,185.23 (+44.46%)  \n"
+           "- Inline code `$100.00` stays raw; prose $50.00 escapes.\n"
+           "```\n$200.00 in fenced block\n```\n")
+    cleaned = clean_md(raw)
+    self.assertIn(r"-\$1,643.08 | **Unrealized P&L:** +\$615,185.23", cleaned)
+    self.assertIn("`$100.00`", cleaned)
+    self.assertIn(r"prose \$50.00 escapes.", cleaned)
+    self.assertIn("$200.00 in fenced block", cleaned)
+    # Idempotency check: re-running clean_md must not double-escape.
+    self.assertEqual(clean_md(cleaned), cleaned)
 
 
 if __name__ == "__main__":

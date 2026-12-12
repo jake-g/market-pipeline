@@ -35,13 +35,33 @@ logging.getLogger("fontTools").setLevel(logging.WARNING)
 # STRING & FORMATTING UTILITIES
 # ==========================================
 
+_CURRENCY_DOLLAR_RE = re.compile(r"(?<!\\)\$(?=[+-]?\d)")
+
+
+def _escape_currency_dollars(line: str) -> str:
+  """Escapes currency ``$`` signs outside inline backtick spans for KaTeX."""
+  if "$" not in line:
+    return line
+  parts = line.split("`")
+  for i in range(0, len(parts), 2):
+    parts[i] = _CURRENCY_DOLLAR_RE.sub(r"\\$", parts[i])
+  return "`".join(parts)
+
 
 def clean_md(text: str) -> str:
-  """Sanitizes markdown strings to prevent whitespace and EOF check failures."""
+  """Sanitizes markdown strings for formatting checks and KaTeX safety."""
   if not text:
     return "\n"
-  lines = [l.rstrip() for l in text.splitlines()]
-  return "\n".join(lines).rstrip("\r\n") + "\n"
+  cleaned_lines: List[str] = []
+  in_fence = False
+  for raw_line in text.splitlines():
+    line = raw_line.rstrip()
+    if line.lstrip().startswith("```"):
+      in_fence = not in_fence
+      cleaned_lines.append(line)
+      continue
+    cleaned_lines.append(line if in_fence else _escape_currency_dollars(line))
+  return "\n".join(cleaned_lines).rstrip("\r\n") + "\n"
 
 
 # ==========================================
@@ -127,7 +147,8 @@ def save_optimized_png(
     with Image.open(output_path) as img:
       rgba = img.convert("RGBA")
       paletted = rgba.quantize(colors=quantize_colors,
-                               method=Image.Quantize.FASTOCTREE)
+                               method=Image.Quantize.FASTOCTREE,
+                               dither=Image.Dither.NONE)
       paletted.save(output_path, format="PNG", optimize=True)
   except Exception as exc:  # pragma: no cover
     logger.debug("PNG optimization skipped for %s: %s", output_path, exc)
@@ -1784,6 +1805,8 @@ def render_markdown_to_pdf(md_path: str,
     return f"![{alt_text}]({abs_uri})"
 
   md_text = re.sub(r'!\[([^\]]*)\]\(([^)]+)\)', make_abs_path, md_text)
+  # Python-Markdown treats \$ literally; restore currency $ before PDF render.
+  md_text = md_text.replace(r"\$", "$")
 
   html_body = markdown.markdown(md_text,
                                 extensions=['tables', 'fenced_code', 'nl2br'])
