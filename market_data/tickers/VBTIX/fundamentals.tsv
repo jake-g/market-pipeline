@@ -25,23 +25,23 @@ exchangeDataDelayedBy	15
 exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
-fiftyDayAverage	9.3258
-fiftyDayAverageChange	0.014200211
-fiftyDayAverageChangePercent	0.0015226802
-fiftyTwoWeekChangePercent	-4.4989767
+fiftyDayAverage	9.3312
+fiftyDayAverageChange	0.058800697
+fiftyDayAverageChangePercent	0.0063015153
+fiftyTwoWeekChangePercent	-4.000002
 fiftyTwoWeekHigh	9.88
-fiftyTwoWeekHighChange	-0.53999996
-fiftyTwoWeekHighChangePercent	-0.054655865
+fiftyTwoWeekHighChange	-0.48999977
+fiftyTwoWeekHighChangePercent	-0.049595118
 fiftyTwoWeekLow	9.2
-fiftyTwoWeekLowChange	0.14000034
-fiftyTwoWeekLowChangePercent	0.015217429
+fiftyTwoWeekLowChange	0.19000053
+fiftyTwoWeekLowChangePercent	0.020652233
 fiftyTwoWeekRange	9.2 - 9.88
 firstTradeDateMilliseconds	811431000000
 fullExchangeName	Nasdaq
-fulldayChange	-0.01
-fulldayChangePercent	-0.10695187
-fulldayPrice	9.34
-fundInceptionDate	1175558400
+fulldayChange	0.01
+fulldayChangePercent	0.1066098
+fulldayPrice	9.39
+fundInceptionDate	534643200
 gmtOffSetMilliseconds	-18000000
 hasPrePostMarketData	False
 isCMEFuture	False
@@ -51,7 +51,7 @@ lastDividendValue	0.3615
 longBusinessSummary	This index measures the performance of a wide spectrum of public, investment-grade, taxable, fixed income securities in the United States-including government, corporate, and international dollar-denominated bonds, as well as mortgage-backed and asset-backed securities-all with maturities of more than 1 year. All of the fund's investments will be selected through the sampling process, and at least 80% of its assets will be invested in bonds held in the index.
 longName	Vanguard Total Bond Market Index I
 market	us_market
-marketState	POST
+marketState	POSTPOST
 maxAge	86400
 messageBoardId	finmb_33837570
 morningStarOverallRating	3
@@ -59,16 +59,16 @@ morningStarRiskRating	2
 netAssets	400235594000.0
 netExpenseRatio	0.025
 phone	800-523-1036
-previousClose	9.35
+previousClose	9.38
 priceHint	2
 quoteSourceName	Delayed Quote
 quoteType	MUTUALFUND
 region	US
-regularMarketChange	-0.01
-regularMarketChangePercent	-0.10695187
-regularMarketPreviousClose	9.35
-regularMarketPrice	9.34
-regularMarketTime	1796821676
+regularMarketChange	0.01
+regularMarketChangePercent	0.1066098
+regularMarketPreviousClose	9.38
+regularMarketPrice	9.39
+regularMarketTime	1797032996
 shortName	Vanguard Bond Index Fund Total 
 sourceInterval	15
 symbol	VBTIX
@@ -77,9 +77,9 @@ tradeable	False
 trailingPegRatio	None
 trailingThreeMonthReturns	-0.08862
 triggerable	False
-twoHundredDayAverage	9.53375
-twoHundredDayAverageChange	-0.19374943
-twoHundredDayAverageChangePercent	-0.02032248
+twoHundredDayAverage	9.52885
+twoHundredDayAverageChange	-0.13884926
+twoHundredDayAverageChangePercent	-0.014571461
 typeDisp	Fund
 yield	0.042
 ytdReturn	-0.2994

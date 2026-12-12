@@ -1,23 +1,23 @@
 Metric	Value
 allTimeHigh	50.96
 allTimeLow	36.9
-ask	40.61
-askSize	3300
-averageDailyVolume10Day	2379670
-averageDailyVolume3Month	1874825
-averageVolume	1874825
-averageVolume10days	2379670
+ask	40.45
+askSize	10000
+averageDailyVolume10Day	2323880
+averageDailyVolume3Month	1883353
+averageVolume	1883353
+averageVolume10days	2323880
 beta3Year	0.39
-bid	40.6
-bidSize	12600
+bid	40.44
+bidSize	10200
 category	High Yield Bond
 companyOfficers	[]
 corporateActions	[]
 cryptoTradeable	False
 currency	USD
 customPriceAlertConfidence	HIGH
-dayHigh	40.61
-dayLow	40.505
+dayHigh	40.4951
+dayLow	40.39
 displayName	0-5 Year HY Corp Bond ETF
 dividendYield	7.21
 epsTrailingTwelveMonths	3.927258
@@ -27,23 +27,23 @@ exchangeDataDelayedBy	0
 exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
-fiftyDayAverage	41.0004
-fiftyDayAverageChange	-0.4104004
-fiftyDayAverageChangePercent	-0.010009668
-fiftyTwoWeekChangePercent	-5.567205
+fiftyDayAverage	40.9684
+fiftyDayAverageChange	-0.4883995
+fiftyDayAverageChangePercent	-0.011921371
+fiftyTwoWeekChangePercent	-5.8535457
 fiftyTwoWeekHigh	43.14
-fiftyTwoWeekHighChange	-2.5499992
-fiftyTwoWeekHighChangePercent	-0.05910986
-fiftyTwoWeekLow	40.505
-fiftyTwoWeekLowChange	0.084999084
-fiftyTwoWeekLowChangePercent	0.0020984837
-fiftyTwoWeekRange	40.505 - 43.14
+fiftyTwoWeekHighChange	-2.6599998
+fiftyTwoWeekHighChangePercent	-0.06165971
+fiftyTwoWeekLow	40.37
+fiftyTwoWeekLowChange	0.11000061
+fiftyTwoWeekLowChangePercent	0.0027248107
+fiftyTwoWeekRange	40.37 - 43.14
 firstTradeDateMilliseconds	1382016600000
-fiveYearAverageReturn	0.044742197
+fiveYearAverageReturn	0.0440493
 fullExchangeName	NYSEArca
 fulldayChange	0.069999695
-fulldayChangePercent	0.17266822
-fulldayPrice	40.59
+fulldayChangePercent	0.17339534
+fulldayPrice	40.48
 fundFamily	iShares
 fundInceptionDate	1381795200
 gmtOffSetMilliseconds	-18000000
@@ -54,51 +54,51 @@ legalType	Exchange Traded Fund
 longBusinessSummary	The index is designed to reflect the performance of U.S. dollar-denominated high yield corporate debt. The fund will invest at least 80% of its assets in the component securities of the underlying index, and the fund will invest at least 90% of its assets in fixed income securities of the types included in the underlying index that BFA believes will help the fund track the underlying index.
 longName	iShares 0-5 Year High Yield Corporate Bond ETF
 market	us_market
-marketState	POST
+marketState	POSTPOST
 maxAge	86400
 messageBoardId	finmb_243961960
-navPrice	40.4973
+navPrice	40.41136
 netAssets	7671412700.0
 netExpenseRatio	0.3
-open	40.53
+open	40.41
 phone	415-670-2000
-postMarketChange	-0.23649979
-postMarketChangePercent	-0.58351785
-postMarketPrice	40.2935
-postMarketTime	1796684517
-previousClose	40.54
+postMarketChange	-0.040000916
+postMarketChangePercent	-0.09881649
+postMarketPrice	40.44
+postMarketTime	1797023004
+previousClose	40.37
 priceHint	2
-quoteSourceName	Delayed Quote
+quoteSourceName	Nasdaq Real Time Price
 quoteType	ETF
 region	US
-regularMarketChange	0.0499992
-regularMarketChangePercent	0.123333
-regularMarketDayHigh	40.61
-regularMarketDayLow	40.505
-regularMarketDayRange	40.505 - 40.61
-regularMarketOpen	40.53
-regularMarketPreviousClose	40.54
-regularMarketPrice	40.59
-regularMarketTime	1796850000
-regularMarketVolume	1653013
+regularMarketChange	0.110001
+regularMarketChangePercent	0.272481
+regularMarketDayHigh	40.4951
+regularMarketDayLow	40.39
+regularMarketDayRange	40.39 - 40.4951
+regularMarketOpen	40.41
+regularMarketPreviousClose	40.37
+regularMarketPrice	40.48
+regularMarketTime	1797022800
+regularMarketVolume	2282271
 sharesOutstanding	64800000
 shortName	iShares 0-5 Year High Yield Cor
 sourceInterval	15
 symbol	SHYG
-threeYearAverageReturn	0.0617259
+threeYearAverageReturn	0.060239702
 totalAssets	7671412736
 tradeable	False
 trailingAnnualDividendRate	0.0
 trailingAnnualDividendYield	0.0
-trailingPE	10.335456
+trailingPE	10.307446
 trailingPegRatio	None
 trailingThreeMonthNavReturns	-1.70761
 trailingThreeMonthReturns	-1.70761
 triggerable	True
-twoHundredDayAverage	41.94495
-twoHundredDayAverageChange	-1.35495
-twoHundredDayAverageChangePercent	-0.032303054
+twoHundredDayAverage	41.92155
+twoHundredDayAverageChange	-1.4415512
+twoHundredDayAverageChangePercent	-0.034386877
 typeDisp	ETF
-volume	1653013
+volume	2282271
 yield	0.0721
 ytdReturn	0.99926

@@ -1,21 +1,21 @@
 Metric	Value
-52WeekChange	0.26999784
-SandP52WeekChange	0.053784966
+52WeekChange	0.22692966
+SandP52WeekChange	0.032099962
 address1	One Apple Park Way
 address2	MS 927-4GC
 allTimeHigh	360.83
 allTimeLow	0.049107
-ask	355.97
+ask	340.47
 askSize	4
 auditRisk	2
 averageAnalystRating	2.2 - Buy
-averageDailyVolume10Day	38572930
-averageDailyVolume3Month	43219641
-averageVolume	43219641
-averageVolume10days	38572930
+averageDailyVolume10Day	36212910
+averageDailyVolume3Month	42445461
+averageVolume	42445461
+averageVolume10days	36212910
 beta	1.071
-bid	350.03
-bidSize	4
+bid	336.0
+bidSize	1
 boardRisk	3
 bookValue	7.713
 city	Cupertino
@@ -26,18 +26,18 @@ corporateActions	[]
 country	United States
 cryptoTradeable	False
 currency	USD
-currentPrice	352.27
+currentPrice	338.65
 currentRatio	1.023
 customPriceAlertConfidence	HIGH
-dateShortInterest	1794528000
-dayHigh	353.8446
-dayLow	348.14
+dateShortInterest	1795996800
+dayHigh	342.3525
+dayLow	338.17
 debtToEquity	84.286
 discount_to_intrinsic_value	24.93
 displayName	Apple
 dividendDate	1794787200
 dividendRate	1.08
-dividendYield	0.31
+dividendYield	0.32
 earningsCallTimestampEnd	1793656800
 earningsCallTimestampStart	1793656800
 earningsGrowth	0.141
@@ -47,12 +47,12 @@ earningsTimestampEnd	1801170000
 earningsTimestampStart	1801170000
 ebitda	171486003200
 ebitdaMargins	0.35813
-enterpriseToEbitda	30.072
-enterpriseToRevenue	10.77
-enterpriseValue	5157008965632
-epsCurrentYear	9.41678
+enterpriseToEbitda	29.154
+enterpriseToRevenue	10.441
+enterpriseValue	4999479820288
+epsCurrentYear	9.41415
 epsForward	10.57294
-epsTrailingTwelveMonths	9.1
+epsTrailingTwelveMonths	8.98
 eps_normalized_growth	0.2721811749141858
 esgPopulated	False
 exDividendDate	1794441600
@@ -61,29 +61,29 @@ exchangeDataDelayedBy	15
 exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
-fiftyDayAverage	345.178
-fiftyDayAverageChange	7.09198
-fiftyDayAverageChangePercent	0.020545863
-fiftyTwoWeekChangePercent	26.999783
+fiftyDayAverage	345.8036
+fiftyDayAverageChange	-7.153595
+fiftyDayAverageChangePercent	-0.020686872
+fiftyTwoWeekChangePercent	22.692966
 fiftyTwoWeekHigh	360.83
-fiftyTwoWeekHighChange	-8.559998
-fiftyTwoWeekHighChangePercent	-0.023723077
+fiftyTwoWeekHighChange	-22.179993
+fiftyTwoWeekHighChangePercent	-0.061469372
 fiftyTwoWeekLow	243.42
-fiftyTwoWeekLowChange	108.84999
-fiftyTwoWeekLowChangePercent	0.44716945
+fiftyTwoWeekLowChange	95.229996
+fiftyTwoWeekLowChangePercent	0.3912168
 fiftyTwoWeekRange	243.42 - 360.83
 financialCurrency	USD
 firstTradeDateMilliseconds	345479400000
 fiveYearAvgDividendYield	0.46
 floatShares	14507477291
 forwardEps	10.57294
-forwardPE	33.318073
+forwardPE	32.02988
 freeCashflow	105658376192
 fullExchangeName	NasdaqGS
 fullTimeEmployees	167000
-fulldayChange	-4.359375
-fulldayChangePercent	-1.231288
-fulldayPrice	349.6906
+fulldayChange	-1.9685059
+fulldayChangePercent	-0.57654744
+fulldayPrice	338.65
 gmtOffSetMilliseconds	-18000000
 governanceEpochDate	1796083200
 graham_intrinsic_value	471.55
@@ -91,7 +91,7 @@ grossMargins	0.48786
 grossProfits	233602007040
 hasPrePostMarketData	True
 heldPercentInsiders	0.01686
-heldPercentInstitutions	0.66498
+heldPercentInstitutions	0.66537005
 impliedSharesOutstanding	14532182000
 industry	Consumer Electronics
 industryDisp	Consumer Electronics
@@ -108,8 +108,8 @@ lastSplitFactor	4:1
 longBusinessSummary	Apple Inc. designs, manufactures, and markets smartphones, personal computers, tablets, wearables, and accessories. The company offers iPhone, a line of smartphones; Mac, a line of personal computers; iPad, a line of multi-purpose tablets; and wearables, home, and accessories, including Apple Watch, AirPods, Beats products, Apple Vision Pro, Apple TV 4K, HomePod, and Apple HomeView, as well as Apple branded and third-party accessories. It also provides advertising services comprising third-party licensing arrangements and own advertising platforms; AppleCare and cloud services; and payment services, including Apple Card and Apple Pay. In addition, the company operates App Store that allow customers to discover and download applications and digital content, such as books, music, video, games, and podcasts. Further, it provides digital content through subscription-based services, including Apple Arcade, a game service; Apple Fitness+, a personalized fitness service; Apple Music, which offers users a curated listening experience; Apple News+, a news and magazine service; and Apple TV, which offers original content and live sports. The company sells its products and resells third-party products through its retail and online stores, and direct sales force; its services through its various service platforms; and third-party cellular network carriers and other resellers. It serves consumer, small and mid-sized business, education, enterprise, and government markets. The company operates in North and South America, European countries, India, the Middle East, Africa, China mainland, Hong Kong, Taiwan, Japan, Australia, New Zealand, and rest of Asia. The company was formerly known as Apple Computer, Inc. and changed its name to Apple Inc. in January 2007. Apple Inc. was founded in 1976 and is headquartered in Cupertino, California.
 longName	Apple Inc.
 market	us_market
-marketCap	5119251841024
-marketState	POST
+marketCap	4921323159552
+marketState	POSTPOST
 maxAge	86400
 messageBoardId	finmb_24937
 mostRecentQuarter	1790380800
@@ -117,22 +117,22 @@ netIncomeToCommon	132175003648
 nextFiscalYearEnd	1821916800
 nonDilutedMarketCap	5072894092560
 numberOfAnalystOpinions	38
-open	353.56
+open	341.13
 operatingCashflow	145096998912
 operatingMargins	0.33009997
 overallRisk	1
 payoutRatio	0.118
-pegRatio	3.9
+pegRatio	4.0
 phone	(408) 996-1010
-postMarketChange	-2.5793762
-postMarketChangePercent	-0.7322157
-postMarketPrice	349.6906
-postMarketTime	1796862313
-previousClose	354.05
-priceEpsCurrentYear	37.40875
+postMarketChange	0.8114929
+postMarketChangePercent	0.23962584
+postMarketPrice	339.4615
+postMarketTime	1797037173
+previousClose	341.43
+priceEpsCurrentYear	35.972443
 priceHint	2
-priceToBook	45.67224
-priceToSalesTrailing12Months	10.691078
+priceToBook	43.90639
+priceToSalesTrailing12Months	10.277723
 profitMargins	0.27604
 quickRatio	0.827
 quoteSourceName	Nasdaq Real Time Price
@@ -140,16 +140,16 @@ quoteType	EQUITY
 recommendationKey	buy
 recommendationMean	2.15909
 region	US
-regularMarketChange	-1.7799988
-regularMarketChangePercent	-0.50275356
-regularMarketDayHigh	353.8446
-regularMarketDayLow	348.14
-regularMarketDayRange	348.14 - 353.8446
-regularMarketOpen	353.56
-regularMarketPreviousClose	354.05
-regularMarketPrice	352.27
-regularMarketTime	1796850001
-regularMarketVolume	30576722
+regularMarketChange	-2.78
+regularMarketChangePercent	-0.814222
+regularMarketDayHigh	342.3525
+regularMarketDayLow	338.17
+regularMarketDayRange	338.17 - 342.3525
+regularMarketOpen	341.13
+regularMarketPreviousClose	341.43
+regularMarketPrice	338.65
+regularMarketTime	1797022801
+regularMarketVolume	40734396
 returnOnAssets	0.25868
 returnOnEquity	1.42257
 revenueGrowth	0.117
@@ -159,19 +159,19 @@ sectorDisp	Technology
 sectorKey	technology
 shareHolderRightsRisk	1
 sharesOutstanding	14532182000
-sharesPercentSharesOut	0.0099
-sharesShort	143471087
-sharesShortPreviousMonthDate	1792022400
-sharesShortPriorMonth	131591865
+sharesPercentSharesOut	0.0113
+sharesShort	164838306
+sharesShortPreviousMonthDate	1793318400
+sharesShortPriorMonth	144791472
 shortName	Apple Inc.
-shortPercentOfFloat	0.0099
-shortRatio	3.04
+shortPercentOfFloat	0.0114
+shortRatio	3.23
 sourceInterval	15
 state	CA
 symbol	AAPL
 targetHighPrice	425.0
 targetLowPrice	250.0
-targetMeanPrice	348.62158
+targetMeanPrice	349.41104
 targetMedianPrice	360.0
 totalCash	56722001920
 totalCashPerShare	3.903
@@ -179,15 +179,15 @@ totalDebt	94478999552
 totalRevenue	478833999872
 tradeable	False
 trailingAnnualDividendRate	1.06
-trailingAnnualDividendYield	0.0029939273
-trailingEps	9.1
-trailingPE	38.710987
+trailingAnnualDividendYield	0.0031045894
+trailingEps	8.98
+trailingPE	37.711582
 trailingPegRatio	None
 triggerable	True
-twoHundredDayAverage	307.8938
-twoHundredDayAverageChange	44.37619
-twoHundredDayAverageChangePercent	0.14412823
+twoHundredDayAverage	308.63046
+twoHundredDayAverageChange	30.019531
+twoHundredDayAverageChangePercent	0.09726691
 typeDisp	Equity
-volume	30576722
+volume	40734396
 website	https://www.apple.com
 zip	95014

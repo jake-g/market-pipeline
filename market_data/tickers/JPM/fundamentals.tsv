@@ -1,40 +1,40 @@
 Metric	Value
-52WeekChange	0.004579067
-SandP52WeekChange	0.053784966
+52WeekChange	-0.048160255
+SandP52WeekChange	0.032099962
 address1	270 Park Avenue
 allTimeHigh	366.5
 allTimeLow	3.208333
-ask	313.5
-askSize	80
+ask	304.09
+askSize	40
 auditRisk	6
 averageAnalystRating	2.0 - Buy
-averageDailyVolume10Day	6682370
-averageDailyVolume3Month	7548477
-averageVolume	7548477
-averageVolume10days	6682370
+averageDailyVolume10Day	6913490
+averageDailyVolume3Month	7669174
+averageVolume	7669174
+averageVolume10days	6913490
 beta	1.026
-bid	312.0
-bidSize	80
+bid	303.9
+bidSize	120
 boardRisk	6
 bookValue	132.297
 city	New York
 companyOfficers	[{'maxAge': 1, 'name': 'Mr. James  Dimon', 'age': 69, 'title': 'Chairman & CEO', 'yearBorn': 1956, 'fiscalYear': 2025, 'totalPay': 8087852, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Douglas B. Petno', 'age': 59, 'title': 'CEO of the Commercial & Investment Bank and Co-President', 'yearBorn': 1966, 'fiscalYear': 2025, 'totalPay': 11631825, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Troy Larry Rohrbaugh', 'age': 55, 'title': 'CEO of Consumer & Community Banking and Co-President', 'yearBorn': 1970, 'fiscalYear': 2025, 'totalPay': 11608676, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Jeremy  Barnum', 'age': 52, 'title': 'Executive VP & CFO', 'yearBorn': 1973, 'fiscalYear': 2025, 'totalPay': 8400000, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Ms. Mary Callahan Erdoes', 'age': 58, 'title': 'Chief Executive Officer of Asset & Wealth Management and Executive VP', 'yearBorn': 1967, 'fiscalYear': 2025, 'totalPay': 13000000, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Daniel Eduardo Pinto', 'age': 62, 'title': 'Vice Chairman', 'yearBorn': 1963, 'fiscalYear': 2025, 'totalPay': 6616871, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Todd Anthony Combs M.B.A.', 'age': 54, 'title': 'Head Strategic Investment Group of Security & Resiliency Initiative', 'yearBorn': 1971, 'fiscalYear': 2025, 'totalPay': 147717, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Ms. Jennifer A. Piepszak', 'age': 54, 'title': 'Chief Operating Officer', 'yearBorn': 1971, 'fiscalYear': 2025, 'totalPay': 7855000, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Ms. Elena A. Korablina', 'age': 51, 'title': 'MD, Firmwide Controller & Principal Accounting Officer', 'yearBorn': 1974, 'fiscalYear': 2025, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Ms. Lori Ann Beer', 'age': 57, 'title': 'Global Chief Information Officer', 'yearBorn': 1968, 'fiscalYear': 2025, 'exercisedValue': 0, 'unexercisedValue': 0}]
 compensationAsOfEpochDate	1767139200
 compensationRisk	4
-corporateActions	[]
+corporateActions	[{'header': 'Dividend', 'message': 'JPM announced a cash dividend of $1.65 with an ex-date of Jan. 6, 2027', 'meta': {'eventType': 'DIVIDEND', 'dateEpochMs': 1799211600000, 'amount': '1.65'}}]
 country	United States
 cryptoTradeable	False
 currency	USD
-currentPrice	312.69
+currentPrice	302.9
 customPriceAlertConfidence	HIGH
-dateShortInterest	1794528000
-dayHigh	314.74
-dayLow	308.288
+dateShortInterest	1795996800
+dayHigh	307.18
+dayLow	301.0
 discount_to_intrinsic_value	74.55
 displayName	JPMorgan Chase
 dividendDate	1793404800
 dividendRate	6.6
-dividendYield	2.1
+dividendYield	2.18
 earningsCallTimestampEnd	1799933400
 earningsCallTimestampStart	1799933400
 earningsGrowth	0.099
@@ -44,41 +44,41 @@ earningsTimestampEnd	1799933400
 earningsTimestampStart	1799933400
 ebitdaMargins	0.0
 enterpriseToEbitda	-
-enterpriseToRevenue	3.12
-enterpriseValue	595163545600
-epsCurrentYear	23.91318
-epsForward	25.66724
-epsTrailingTwelveMonths	23.59
+enterpriseToRevenue	2.988
+enterpriseValue	569908658176
+epsCurrentYear	23.89366
+epsForward	25.67273
+epsTrailingTwelveMonths	23.84
 eps_normalized_growth	0.32078141218656864
 esgPopulated	False
-exDividendDate	1791244800
+exDividendDate	1799193600
 exchange	NYQ
 exchangeDataDelayedBy	20
 exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
-fiftyDayAverage	331.5852
-fiftyDayAverageChange	-18.895203
-fiftyDayAverageChangePercent	-0.056984458
-fiftyTwoWeekChangePercent	0.45790672
+fiftyDayAverage	330.5864
+fiftyDayAverageChange	-27.686401
+fiftyDayAverageChangePercent	-0.08374937
+fiftyTwoWeekChangePercent	-4.8160257
 fiftyTwoWeekHigh	366.5
-fiftyTwoWeekHighChange	-53.809998
-fiftyTwoWeekHighChangePercent	-0.14682128
+fiftyTwoWeekHighChange	-63.600006
+fiftyTwoWeekHighChangePercent	-0.17353344
 fiftyTwoWeekLow	279.1
-fiftyTwoWeekLowChange	33.589996
-fiftyTwoWeekLowChangePercent	0.12035111
+fiftyTwoWeekLowChange	23.799988
+fiftyTwoWeekLowChangePercent	0.08527405
 fiftyTwoWeekRange	279.1 - 366.5
 financialCurrency	USD
 firstTradeDateMilliseconds	322151400000
 fiveYearAvgDividendYield	2.24
 floatShares	2641508223
-forwardEps	25.66724
-forwardPE	12.182455
+forwardEps	25.67273
+forwardPE	11.7985115
 fullExchangeName	NYSE
 fullTimeEmployees	322964
-fulldayChange	1.9700012
-fulldayChangePercent	0.63236326
-fulldayPrice	313.5
+fulldayChange	0.8699951
+fulldayChangePercent	0.28695664
+fulldayPrice	302.9
 gmtOffSetMilliseconds	-18000000
 governanceEpochDate	1796083200
 graham_intrinsic_value	1266.68
@@ -86,7 +86,7 @@ grossMargins	0.0
 grossProfits	190732992512
 hasPrePostMarketData	True
 heldPercentInsiders	0.00421
-heldPercentInstitutions	0.75545
+heldPercentInstitutions	0.75584
 impliedSharesOutstanding	2655609509
 industry	Banks - Diversified
 industryDisp	Banks - Diversified
@@ -103,8 +103,8 @@ lastSplitFactor	3:2
 longBusinessSummary	JPMorgan Chase & Co. operates as a bank and financial holding company in the United States, rest of North America, Europe, the Middle East, Africa, the Asia Pacific, Latin America, and the Caribbean. It operates in three segments: Consumer & Community Banking, Commercial & Investment Bank, and Asset & Wealth Management. The company offers deposit, investment and lending products, and cash management; mortgage origination and servicing activities; residential mortgages and home equity loans; and credit cards, payment solutions, travel services, merchant offers, lifestyle benefits, auto loans, and leases to consumers and small businesses through bank branches, ATMs, and digital and telephone banking. It also provides investment banking, market-making, financing, custody, and securities products and services; corporate strategy and structure advisory, equity and debt market capital-raising, and loan origination and syndication services; cash and derivative instruments, risk management solutions, prime brokerage, clearing, and research; and fund services, liquidity and trading services, and data solutions products for large corporations, financial institutions, merchants, start-ups, small and midsized companies, local governments, municipalities, nonprofits, and commercial real estate clients. In addition, the company offers multi-asset investment management solutions in equities, fixed income, alternatives, and money market funds to institutional clients and retail investors; retirement products and services, estate planning, lending, deposits, and investment management products to high-net-worth clients; and financial transaction processing. JPMorgan Chase & Co. was founded in 1799 and is headquartered in New York, New York.
 longName	JPMorgan Chase & Co.
 market	us_market
-marketCap	830382604288
-marketState	POST
+marketCap	804384145408
+marketState	POSTPOST
 maxAge	86400
 messageBoardId	finmb_658776
 mostRecentQuarter	1790726400
@@ -112,38 +112,38 @@ netIncomeToCommon	64526999552
 nextFiscalYearEnd	1798675200
 nonDilutedMarketCap	840925307119
 numberOfAnalystOpinions	24
-open	311.07
+open	301.35
 operatingCashflow	-84158996480
 operatingMargins	0.44787997
 overallRisk	3
 payoutRatio	0.258
-pegRatio	1.56
+pegRatio	1.53
 phone	212 270 6000
-postMarketChange	0.80999756
-postMarketChangePercent	0.25904173
-postMarketPrice	313.5
-postMarketTime	1796862285
-previousClose	311.53
-priceEpsCurrentYear	13.076053
+postMarketChange	1.1499939
+postMarketChangePercent	0.37966126
+postMarketPrice	304.05
+postMarketTime	1797036270
+previousClose	303.18
+priceEpsCurrentYear	12.677003
 priceHint	2
-priceToBook	2.3635457
-priceToSalesTrailing12Months	4.353639
+priceToBook	2.2895455
+priceToSalesTrailing12Months	4.217331
 profitMargins	0.34592
 quoteSourceName	Nasdaq Real Time Price
 quoteType	EQUITY
 recommendationKey	buy
 recommendationMean	2.0
 region	US
-regularMarketChange	1.16
-regularMarketChangePercent	0.372357
-regularMarketDayHigh	314.74
-regularMarketDayLow	308.288
-regularMarketDayRange	308.288 - 314.74
-regularMarketOpen	311.07
-regularMarketPreviousClose	311.53
-regularMarketPrice	312.69
-regularMarketTime	1796850002
-regularMarketVolume	8086675
+regularMarketChange	-0.279999
+regularMarketChangePercent	-0.092354
+regularMarketDayHigh	307.18
+regularMarketDayLow	301.0
+regularMarketDayRange	301.0 - 307.18
+regularMarketOpen	301.35
+regularMarketPreviousClose	303.18
+regularMarketPrice	302.9
+regularMarketTime	1797022802
+regularMarketVolume	7854106
 returnOnAssets	0.01367
 returnOnEquity	0.18013
 revenueGrowth	0.102
@@ -153,13 +153,13 @@ sectorDisp	Financial Services
 sectorKey	financial-services
 shareHolderRightsRisk	3
 sharesOutstanding	2655609509
-sharesPercentSharesOut	0.009
-sharesShort	23836236
-sharesShortPreviousMonthDate	1792022400
-sharesShortPriorMonth	25598896
+sharesPercentSharesOut	0.0098
+sharesShort	25947928
+sharesShortPreviousMonthDate	1793318400
+sharesShortPriorMonth	23729547
 shortName	JP Morgan Chase & Co.
-shortPercentOfFloat	0.009
-shortRatio	3.37
+shortPercentOfFloat	0.0098
+shortRatio	3.52
 sourceInterval	15
 state	NY
 symbol	JPM
@@ -173,15 +173,15 @@ totalDebt	1335691968512
 totalRevenue	190732992512
 tradeable	False
 trailingAnnualDividendRate	6.15
-trailingAnnualDividendYield	0.019741278
-trailingEps	23.59
-trailingPE	13.255193
+trailingAnnualDividendYield	0.02028498
+trailingEps	23.84
+trailingPE	12.705537
 trailingPegRatio	None
 triggerable	True
-twoHundredDayAverage	325.689
-twoHundredDayAverageChange	-12.998993
-twoHundredDayAverageChangePercent	-0.039912287
+twoHundredDayAverage	325.76535
+twoHundredDayAverageChange	-22.865356
+twoHundredDayAverageChangePercent	-0.070189655
 typeDisp	Equity
-volume	8086675
+volume	7854106
 website	https://www.jpmorganchase.com
 zip	10017

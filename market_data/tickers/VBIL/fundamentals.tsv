@@ -3,10 +3,10 @@ allTimeHigh	75.77
 allTimeLow	75.01
 ask	75.52
 askSize	104
-averageDailyVolume10Day	6088240
-averageDailyVolume3Month	4150007
-averageVolume	4150007
-averageVolume10days	6088240
+averageDailyVolume10Day	5621870
+averageDailyVolume3Month	4221957
+averageVolume	4221957
+averageVolume10days	5621870
 beta3Year	0.0
 bid	75.51
 bidSize	3
@@ -16,8 +16,8 @@ corporateActions	[]
 cryptoTradeable	False
 currency	USD
 customPriceAlertConfidence	HIGH
-dayHigh	75.61
-dayLow	75.59
+dayHigh	75.64
+dayLow	75.62
 displayName	0-3 Month Treasury Bill ETF
 dividendYield	3.5
 esgPopulated	False
@@ -26,22 +26,22 @@ exchangeDataDelayedBy	15
 exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
-fiftyDayAverage	75.6333
-fiftyDayAverageChange	-0.033302307
-fiftyDayAverageChangePercent	-0.00044031275
-fiftyTwoWeekChangePercent	0.13246536
+fiftyDayAverage	75.6289
+fiftyDayAverageChange	0.011100769
+fiftyDayAverageChangePercent	0.00014677946
+fiftyTwoWeekChangePercent	0.11917353
 fiftyTwoWeekHigh	75.77
-fiftyTwoWeekHighChange	-0.16999817
-fiftyTwoWeekHighChangePercent	-0.002243608
+fiftyTwoWeekHighChange	-0.12999725
+fiftyTwoWeekHighChangePercent	-0.0017156824
 fiftyTwoWeekLow	75.31
-fiftyTwoWeekLowChange	0.29000092
-fiftyTwoWeekLowChangePercent	0.0038507625
+fiftyTwoWeekLowChange	0.33000183
+fiftyTwoWeekLowChangePercent	0.0043819128
 fiftyTwoWeekRange	75.31 - 75.77
 firstTradeDateMilliseconds	1739370600000
 fullExchangeName	NasdaqGM
-fulldayChange	0.010002136
-fulldayChangePercent	0.01323209
-fulldayPrice	75.6
+fulldayChange	0.029502869
+fulldayChangePercent	0.039019797
+fulldayPrice	75.64
 fundFamily	Vanguard
 fundInceptionDate	1739145600
 gmtOffSetMilliseconds	-18000000
@@ -53,33 +53,33 @@ legalType	Exchange Traded Fund
 longBusinessSummary	The index includes U.S. treasury bills that have maturities of 3 months or less. Under normal circumstances, the fund will generally invest all, but at least 80% of its assets, plus the amount of any borrowings for investment purposes, in the bonds that make up the Target Index.
 longName	Vanguard 0-3 Month Treasury Bill ETF
 market	us_market
-marketState	POST
+marketState	POSTPOST
 maxAge	86400
 messageBoardId	finmb_1905582167
-navPrice	75.59
+navPrice	75.6
 netAssets	15388612600.0
 netExpenseRatio	0.06
-open	75.6
+open	75.6226
 phone	800-523-1036
-postMarketChange	0.0
-postMarketChangePercent	0.0
-postMarketPrice	75.6
-postMarketTime	1796861260
-previousClose	75.59
+postMarketChange	-0.00049591064
+postMarketChangePercent	-0.0006556196
+postMarketPrice	75.6395
+postMarketTime	1797036758
+previousClose	75.61
 priceHint	2
 quoteSourceName	Nasdaq Real Time Price
 quoteType	ETF
 region	US
-regularMarketChange	0.010002136
-regularMarketChangePercent	0.01323209
-regularMarketDayHigh	75.61
-regularMarketDayLow	75.59
-regularMarketDayRange	75.59 - 75.61
-regularMarketOpen	75.6
-regularMarketPreviousClose	75.59
-regularMarketPrice	75.6
-regularMarketTime	1796850001
-regularMarketVolume	6136538
+regularMarketChange	0.0299988
+regularMarketChangePercent	0.0396757
+regularMarketDayHigh	75.64
+regularMarketDayLow	75.62
+regularMarketDayRange	75.62 - 75.64
+regularMarketOpen	75.6226
+regularMarketPreviousClose	75.61
+regularMarketPrice	75.64
+regularMarketTime	1797022800
+regularMarketVolume	4915568
 shortName	Vanguard 0-3 Month Treasury Bil
 sourceInterval	15
 symbol	VBIL
@@ -91,10 +91,10 @@ trailingPegRatio	None
 trailingThreeMonthNavReturns	0.95535
 trailingThreeMonthReturns	0.95535
 triggerable	True
-twoHundredDayAverage	75.59242
-twoHundredDayAverageChange	0.007575989
-twoHundredDayAverageChangePercent	0.000100221536
+twoHundredDayAverage	75.59263
+twoHundredDayAverageChange	0.04737091
+twoHundredDayAverageChangePercent	0.0006266605
 typeDisp	ETF
-volume	6136538
+volume	4915568
 yield	0.035
 ytdReturn	3.38957

@@ -1,20 +1,20 @@
 Metric	Value
-52WeekChange	-0.5245955
-SandP52WeekChange	0.053784966
+52WeekChange	-0.5385612
+SandP52WeekChange	0.032099962
 address1	300 Boston Scientific Way
 allTimeHigh	109.5
 allTimeLow	2.34375
 ask	43.99
-askSize	100
+askSize	300
 auditRisk	10
 averageAnalystRating	1.9 - Buy
-averageDailyVolume10Day	13893250
-averageDailyVolume3Month	18112523
-averageVolume	18112523
-averageVolume10days	13893250
+averageDailyVolume10Day	13490530
+averageDailyVolume3Month	17768584
+averageVolume	17768584
+averageVolume10days	13490530
 beta	0.556
-bid	43.0
-bidSize	1100
+bid	44.1
+bidSize	400
 boardRisk	8
 bookValue	17.682
 city	Marlborough
@@ -25,12 +25,12 @@ corporateActions	[]
 country	United States
 cryptoTradeable	False
 currency	USD
-currentPrice	43.87
+currentPrice	43.96
 currentRatio	1.365
 customPriceAlertConfidence	HIGH
-dateShortInterest	1794528000
-dayHigh	44.56
-dayLow	42.9651
+dateShortInterest	1795996800
+dayHigh	44.88
+dayLow	43.04
 debtToEquity	46.199
 discount_to_intrinsic_value	-148.63
 displayName	Boston Scientific
@@ -44,12 +44,12 @@ earningsTimestampEnd	1802266200
 earningsTimestampStart	1802266200
 ebitda	5569999872
 ebitdaMargins	0.26436
-enterpriseToEbitda	13.496
-enterpriseToRevenue	3.568
-enterpriseValue	75175387136
+enterpriseToEbitda	13.197
+enterpriseToRevenue	3.489
+enterpriseValue	73508495360
 epsCurrentYear	3.1716
 epsForward	3.12951
-epsTrailingTwelveMonths	2.36
+epsTrailingTwelveMonths	2.3
 eps_normalized_growth	-0.06402656543133523
 esgPopulated	False
 exchange	NYQ
@@ -57,28 +57,28 @@ exchangeDataDelayedBy	20
 exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
-fiftyDayAverage	43.874
-fiftyDayAverageChange	-0.0040016174
-fiftyDayAverageChangePercent	-9.120703e-05
-fiftyTwoWeekChangePercent	-52.45955
+fiftyDayAverage	43.8552
+fiftyDayAverageChange	0.10479736
+fiftyDayAverageChangePercent	0.0023896222
+fiftyTwoWeekChangePercent	-53.85612
 fiftyTwoWeekHigh	100.9
-fiftyTwoWeekHighChange	-57.030003
-fiftyTwoWeekHighChangePercent	-0.5652131
+fiftyTwoWeekHighChange	-56.940002
+fiftyTwoWeekHighChangePercent	-0.5643211
 fiftyTwoWeekLow	39.57
-fiftyTwoWeekLowChange	4.299999
-fiftyTwoWeekLowChangePercent	0.10866816
+fiftyTwoWeekLowChange	4.3899994
+fiftyTwoWeekLowChangePercent	0.11094262
 fiftyTwoWeekRange	39.57 - 100.9
 financialCurrency	USD
 firstTradeDateMilliseconds	706282200000
 floatShares	1445211771
 forwardEps	3.12951
-forwardPE	14.018169
+forwardPE	14.046927
 freeCashflow	2491875072
 fullExchangeName	NYSE
 fullTimeEmployees	59000
-fulldayChange	-0.27000046
-fulldayChangePercent	-0.61266273
-fulldayPrice	43.8
+fulldayChange	1.4300003
+fulldayChangePercent	3.347379
+fulldayPrice	43.96
 gmtOffSetMilliseconds	-18000000
 governanceEpochDate	1796083200
 graham_intrinsic_value	18.02
@@ -86,7 +86,7 @@ grossMargins	0.67977995
 grossProfits	14323000320
 hasPrePostMarketData	True
 heldPercentInsiders	0.00312
-heldPercentInstitutions	0.96809995
+heldPercentInstitutions	0.96935
 impliedSharesOutstanding	1449473222
 industry	Medical Devices
 industryDisp	Medical Devices
@@ -101,8 +101,8 @@ lastSplitFactor	2:1
 longBusinessSummary	Boston Scientific Corporation develops, manufactures, and markets medical devices for use in various interventional medical specialties worldwide. The company operates in two segments, MedSurg and Cardiovascular. It offers devices to diagnose and treat a range of gastrointestinal conditions, such as resolution clips, biliary stent systems, stents and electrocautery enhanced delivery systems, SpyGlass, single-use scopes used for diagnostic and therapeutic procedures in the pancreaticobiliary system, in endoscopic retrograde cholangiopancreatography procedures, and single-use duodenoscopes, as well as endoluminal surgery and infection prevention products; devices to treat urological conditions, including ureteral stents, catheters, baskets, guidewires, urinary and bowel dysfunction, sheaths, balloons, single-use digital flexible ureteroscopes, holmium laser systems, penile implants, artificial urinary sphincter, laser system, and hydrogel systems; and devices to treat neurological movement disorders and manage chronic pain, such as spinal cord stimulator systems, radiofrequency ablation, and intraosseous nerve ablation and deep brain stimulation systems. The company also provides technologies for diagnosing and treating a range of diseases and abnormalities of the heart; WATCHMAN FLX, a left atrial appendage closure (LAAC) device; and implantable devices that monitor the heart and deliver electricity to treat cardiac abnormalities, such as cardioverter and cardiac resynchronization therapy defibrillators, MRI S-ICD systems, cardiac resynchronization therapy pacemakers, remote patient management systems, insertable cardiac monitor systems, and remote cardiac monitoring systems. In addition, it offers diagnosis and treatment of rate and rhythm disorders of the heart; peripheral arterial and venous diseases; and products to diagnose and treat forms of cancer. The company was incorporated in 1979 and is headquartered in Marlborough, Massachusetts.
 longName	Boston Scientific Corporation
 market	us_market
-marketCap	63588392960
-marketState	POST
+marketCap	63718842368
+marketState	POSTPOST
 maxAge	86400
 messageBoardId	finmb_317627
 mostRecentQuarter	1790726400
@@ -110,39 +110,39 @@ netIncomeToCommon	3502000128
 nextFiscalYearEnd	1798675200
 nonDilutedMarketCap	61356201487
 numberOfAnalystOpinions	28
-open	44.34
+open	43.09
 operatingCashflow	4233999872
 operatingMargins	0.19639
 overallRisk	7
 payoutRatio	0.0
-pegRatio	0.75
+pegRatio	0.74
 phone	508 683 4000
-postMarketChange	-0.069999695
-postMarketChangePercent	-0.15956165
-postMarketPrice	43.8
-postMarketTime	1796857939
-previousClose	44.07
-priceEpsCurrentYear	13.832134
+postMarketChange	0.19000244
+postMarketChangePercent	0.43221667
+postMarketPrice	44.15
+postMarketTime	1797034360
+previousClose	42.72
+priceEpsCurrentYear	13.860512
 priceHint	2
-priceToBook	2.4810543
-priceToSalesTrailing12Months	3.0179589
+priceToBook	2.486144
+priceToSalesTrailing12Months	3.0241501
 profitMargins	0.16621
 quickRatio	0.622
-quoteSourceName	Nasdaq Real Time Price
+quoteSourceName	Delayed Quote
 quoteType	EQUITY
 recommendationKey	buy
 recommendationMean	1.90323
 region	US
-regularMarketChange	-0.200001
-regularMarketChangePercent	-0.453825
-regularMarketDayHigh	44.56
-regularMarketDayLow	42.9651
-regularMarketDayRange	42.9651 - 44.56
-regularMarketOpen	44.34
-regularMarketPreviousClose	44.07
-regularMarketPrice	43.87
-regularMarketTime	1796850002
-regularMarketVolume	14997351
+regularMarketChange	1.24
+regularMarketChangePercent	2.90262
+regularMarketDayHigh	44.88
+regularMarketDayLow	43.04
+regularMarketDayRange	43.04 - 44.88
+regularMarketOpen	43.09
+regularMarketPreviousClose	42.72
+regularMarketPrice	43.96
+regularMarketTime	1797022802
+regularMarketVolume	12898339
 returnOnAssets	0.05867
 returnOnEquity	0.14116
 revenueGrowth	0.014
@@ -152,19 +152,19 @@ sectorDisp	Healthcare
 sectorKey	healthcare
 shareHolderRightsRisk	4
 sharesOutstanding	1449473222
-sharesPercentSharesOut	0.0214
-sharesShort	31041636
-sharesShortPreviousMonthDate	1792022400
-sharesShortPriorMonth	40708019
+sharesPercentSharesOut	0.0215
+sharesShort	31172737
+sharesShortPreviousMonthDate	1793318400
+sharesShortPriorMonth	35113858
 shortName	Boston Scientific Corporation
-shortPercentOfFloat	0.0214
-shortRatio	1.62
+shortPercentOfFloat	0.0215
+shortRatio	1.88
 sourceInterval	15
 state	MA
 symbol	BSX
 targetHighPrice	60.0
 targetLowPrice	41.0
-targetMeanPrice	49.59857
+targetMeanPrice	49.88429
 targetMedianPrice	49.0
 totalCash	609000000
 totalCashPerShare	0.42
@@ -173,14 +173,14 @@ totalRevenue	21070000128
 tradeable	False
 trailingAnnualDividendRate	0.0
 trailingAnnualDividendYield	0.0
-trailingEps	2.36
-trailingPE	18.588984
+trailingEps	2.3
+trailingPE	19.113043
 trailingPegRatio	None
 triggerable	True
-twoHundredDayAverage	51.38545
-twoHundredDayAverageChange	-7.5154495
-twoHundredDayAverageChangePercent	-0.14625637
+twoHundredDayAverage	51.07525
+twoHundredDayAverageChange	-7.1152496
+twoHundredDayAverageChangePercent	-0.13930915
 typeDisp	Equity
-volume	14997351
+volume	12898339
 website	https://www.bostonscientific.com
 zip	01752-1234

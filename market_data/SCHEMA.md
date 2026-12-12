@@ -22,12 +22,12 @@ This report documents the file structures and column data types used in `market_
 ### `news.tsv` - News Data (RSS + AlphaVantage Sentiment)
 | Column | Type | Example |
 |---|---|---|
-| Date | str | 2026-12-09 |
+| Date | str | 2026-12-11 |
 | Source | str | Yahoo |
-| Sentiment | float64 | 0.125 |
-| Headline | str | Trump Tells the Fed “There Is No Inflation” Bef... |
-| Summary | str | The president says growth should never be stifl... |
-| URL | str | https://247wallst.com/investing/2026/12/09/trum... |
+| Sentiment | float64 | 0.0 |
+| Headline | str | Prices Fell 0.1% In November. Gasoline Did All ... |
+| Summary | str | For questions about this article or underlying ... |
+| URL | str | https://www.trefis.com/stock/spy/articles/63366... |
 
 ## 2. Topic Files (Example: `Data Center Power`)
 ### `news.tsv` - Topic News
@@ -56,11 +56,11 @@ This report documents the file structures and column data types used in `market_
 | USD_CNY | float64 | 6.6701 |
 | USD_EUR | float64 | 1.0841 |
 | USD_JPY | float64 | 160.55 |
-| FOOD_CPI | float64 | 352.359 |
+| FOOD_CPI | float64 | 353.273 |
 | CORN_PRICE | float64 | 216.9233 |
 | WHEAT_PRICE | float64 | 217.4911 |
 | SUGAR_PRICE | float64 | 20.2186 |
-| WTI_CRUDE | float64 | 86.72 |
+| WTI_CRUDE | float64 | 84.21 |
 | NAT_GAS_PRICE | float64 | 2.9995 |
 | COPPER_PRICE | float64 | 14507.9736 |
 | ELECTRIC_POWER_INDEX | float64 | 108.4495 |
@@ -69,7 +69,7 @@ This report documents the file structures and column data types used in `market_
 | LIFE_EXPECTANCY | float64 | 78.8902 |
 | US_POPULATION | float64 | 343289.575 |
 | DISPOSABLE_INCOME | float64 | 18460.3 |
-| HOUSEHOLD_NET_WORTH | float64 | 195870496.0 |
+| HOUSEHOLD_NET_WORTH | float64 | 196262455.0 |
 | CREDIT_CARD_DELINQUENCY | float64 | 2.62 |
 | GDP | float64 | 33056.203 |
 | REAL_GDP | float64 | 24665.201 |
@@ -80,29 +80,29 @@ This report documents the file structures and column data types used in `market_
 | SAVINGS_RATE | float64 | 4.1 |
 | M2_MONEY | float64 | 23532.8 |
 | M2_VELOCITY | float64 | 1.419 |
-| FED_ASSETS | float64 | 6737773.0 |
-| CPI | float64 | 337.476 |
+| FED_ASSETS | float64 | 6743107.0 |
+| CPI | float64 | 337.196 |
 | FEDFUNDS | float64 | 3.88 |
-| US02Y | float64 | 4.79 |
-| US10Y | float64 | 5.01 |
-| US30Y | float64 | 5.37 |
-| HY_SPREAD | float64 | 3.63 |
-| CORP_SPREAD | float64 | 0.96 |
+| US02Y | float64 | 4.78 |
+| US10Y | float64 | 4.93 |
+| US30Y | float64 | 5.3 |
+| HY_SPREAD | float64 | 3.76 |
+| CORP_SPREAD | float64 | 0.97 |
 | BAA_SPREAD | float64 | 1.56 |
 | AAA_SPREAD | float64 | 1.09 |
-| FEDFUNDS_UPPER | float64 | 4.0 |
-| SOFR | float64 | 3.91 |
-| US03M | float64 | 4.37 |
-| US01Y | float64 | 4.68 |
-| US05Y | float64 | 4.84 |
-| US10Y_REAL | float64 | 2.89 |
-| BREAKEVEN_10Y | float64 | 2.13 |
-| TERM_PREMIUM_10Y | float64 | 0.8733 |
-| HY_YIELD | float64 | 8.47 |
-| CORP_YIELD | float64 | 5.94 |
-| US_POLICY_UNCERTAINTY | float64 | 500.67 |
+| FEDFUNDS_UPPER | float64 | 4.25 |
+| SOFR | float64 | 4.15 |
+| US03M | float64 | 4.36 |
+| US01Y | float64 | 4.7 |
+| US05Y | float64 | 4.78 |
+| US10Y_REAL | float64 | 2.8 |
+| BREAKEVEN_10Y | float64 | 2.09 |
+| TERM_PREMIUM_10Y | float64 | 0.9048 |
+| HY_YIELD | float64 | 8.55 |
+| CORP_YIELD | float64 | 5.89 |
+| US_POLICY_UNCERTAINTY | float64 | 641.91 |
 | EUROPE_POLICY_UNCERTAINTY | float64 | 408.0419 |
-| GLOBAL_POLICY_UNCERTAINTY | float64 | 241.6905 |
-| ST_LOUIS_FIN_STRESS | float64 | -0.143 |
+| GLOBAL_POLICY_UNCERTAINTY | float64 | 308.1449 |
+| ST_LOUIS_FIN_STRESS | float64 | -0.4519 |
 | KANSAS_CITY_FIN_STRESS | float64 | -0.6239 |
 | CHICAGO_FED_ACTIVITY | float64 | -0.06 |

@@ -1,21 +1,21 @@
 Metric	Value
-52WeekChange	-0.26407725
-SandP52WeekChange	0.053784966
+52WeekChange	-0.30384076
+SandP52WeekChange	0.032099962
 address1	733 Seymour Street
 address2	Suite 2100
 allTimeHigh	69.99
 allTimeLow	2.40625
-ask	36.86
-askSize	600
+ask	34.87
+askSize	100
 auditRisk	3
 averageAnalystRating	2.3 - Buy
-averageDailyVolume10Day	5258780
-averageDailyVolume3Month	4592996
-averageVolume	4592996
-averageVolume10days	5258780
+averageDailyVolume10Day	5157220
+averageDailyVolume3Month	4699793
+averageVolume	4699793
+averageVolume10days	5157220
 beta	1.618
-bid	36.8
-bidSize	200
+bid	34.68
+bidSize	400
 boardRisk	8
 bookValue	17.945
 city	Vancouver
@@ -26,18 +26,18 @@ corporateActions	[]
 country	Canada
 cryptoTradeable	False
 currency	USD
-currentPrice	36.75
+currentPrice	34.62
 currentRatio	2.718
 customPriceAlertConfidence	HIGH
-dateShortInterest	1794528000
-dayHigh	36.91
-dayLow	34.965
+dateShortInterest	1795996800
+dayHigh	35.285
+dayLow	34.045
 debtToEquity	11.402
 discount_to_intrinsic_value	83.56
 displayName	Pan American Silver
 dividendDate	1795737600
 dividendRate	0.74
-dividendYield	2.07
+dividendYield	2.14
 earningsCallTimestampEnd	1793890800
 earningsCallTimestampStart	1793890800
 earningsGrowth	0.955
@@ -47,12 +47,12 @@ earningsTimestampEnd	1802898000
 earningsTimestampStart	1802898000
 ebitda	2215000064
 ebitdaMargins	0.4963
-enterpriseToEbitda	6.456
-enterpriseToRevenue	3.204
-enterpriseValue	14299833344
-epsCurrentYear	3.18875
-epsForward	3.88111
-epsTrailingTwelveMonths	3.81
+enterpriseToEbitda	6.059
+enterpriseToRevenue	3.007
+enterpriseValue	13421587456
+epsCurrentYear	3.1025
+epsForward	3.64556
+epsTrailingTwelveMonths	3.8
 eps_normalized_growth	0.43287477583413647
 esgPopulated	False
 exDividendDate	1794787200
@@ -62,29 +62,29 @@ exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
 fax	604 684 0147
-fiftyDayAverage	39.8056
-fiftyDayAverageChange	-3.0555992
-fiftyDayAverageChangePercent	-0.07676305
-fiftyTwoWeekChangePercent	-26.407724
+fiftyDayAverage	39.4
+fiftyDayAverageChange	-4.7800026
+fiftyDayAverageChangePercent	-0.12131986
+fiftyTwoWeekChangePercent	-30.384075
 fiftyTwoWeekHigh	69.99
-fiftyTwoWeekHighChange	-33.239998
-fiftyTwoWeekHighChangePercent	-0.47492498
+fiftyTwoWeekHighChange	-35.37
+fiftyTwoWeekHighChangePercent	-0.5053579
 fiftyTwoWeekLow	29.43
-fiftyTwoWeekLowChange	7.3199997
-fiftyTwoWeekLowChangePercent	0.24872577
+fiftyTwoWeekLowChange	5.1899986
+fiftyTwoWeekLowChangePercent	0.17635061
 fiftyTwoWeekRange	29.43 - 69.99
 financialCurrency	USD
 firstTradeDateMilliseconds	802963800000
-fiveYearAvgDividendYield	1.67
+fiveYearAvgDividendYield	1.68
 floatShares	412062237
-forwardEps	3.88111
-forwardPE	9.468941
+forwardEps	3.64556
+forwardPE	9.496483
 freeCashflow	1359325056
 fullExchangeName	NYSE
 fullTimeEmployees	9348
-fulldayChange	0.9399986
-fulldayChangePercent	2.6249611
-fulldayPrice	36.75
+fulldayChange	0.2486
+fulldayChangePercent	0.7180821
+fulldayPrice	34.62
 gmtOffSetMilliseconds	-18000000
 governanceEpochDate	1796083200
 graham_intrinsic_value	212.59
@@ -92,7 +92,7 @@ grossMargins	0.55165
 grossProfits	2462000128
 hasPrePostMarketData	True
 heldPercentInsiders	0.00062
-heldPercentInstitutions	0.6111
+heldPercentInstitutions	0.61129004
 impliedSharesOutstanding	412322216
 industry	Gold
 industryDisp	Gold
@@ -107,8 +107,8 @@ lastFiscalYearEnd	1767139200
 longBusinessSummary	Pan American Silver Corp. engages in the exploration, mine development, extraction, processing, refining, and reclamation of mines in Chile, Peru, Brazil, Mexico, Canada, Argentina, Bolivia, and Guatemala. The Silver segment includes the La Colorada, Juanicipio, Cerro Moro, Huaron, and San Vicente mines. The Gold segment comprises the Jacobina, El Peñon, Timmins, Shahuindo, Minera Florida, and Dolores mines. It explores silver, gold, zinc, lead, and copper deposits. The company was formerly known as Pan American Minerals Corp. and changed its name to Pan American Silver Corp. in April 1995. Pan American Silver Corp. was incorporated in 1979 and is headquartered in Vancouver, Canada.
 longName	Pan American Silver Corp.
 market	us_market
-marketCap	15152840704
-marketState	POST
+marketCap	14274594816
+marketState	POSTPOST
 maxAge	86400
 messageBoardId	finmb_387933
 mostRecentQuarter	1790726400
@@ -116,22 +116,22 @@ netIncomeToCommon	1568999936
 nextFiscalYearEnd	1798675200
 nonDilutedMarketCap	13370274058
 numberOfAnalystOpinions	7
-open	36.57
+open	35.24
 operatingCashflow	1751000064
 operatingMargins	0.39032
 overallRisk	7
 payoutRatio	0.18
 pegRatio	0.37
 phone	604 684 1175
-postMarketChange	0.0
-postMarketChangePercent	0.0
-postMarketPrice	36.75
-postMarketTime	1796862040
-previousClose	35.81
-priceEpsCurrentYear	11.524892
+postMarketChange	0.2486
+postMarketChangePercent	0.7180821
+postMarketPrice	34.8686
+postMarketTime	1797035430
+previousClose	34.62
+priceEpsCurrentYear	11.158743
 priceHint	2
-priceToBook	2.0479243
-priceToSalesTrailing12Months	3.395214
+priceToBook	1.9292282
+priceToSalesTrailing12Months	3.1984303
 profitMargins	0.35156
 quickRatio	1.991
 quoteSourceName	Nasdaq Real Time Price
@@ -139,16 +139,16 @@ quoteType	EQUITY
 recommendationKey	buy
 recommendationMean	2.25
 region	US
-regularMarketChange	0.939999
-regularMarketChangePercent	2.62496
-regularMarketDayHigh	36.91
-regularMarketDayLow	34.965
-regularMarketDayRange	34.965 - 36.91
-regularMarketOpen	36.57
-regularMarketPreviousClose	35.81
-regularMarketPrice	36.75
-regularMarketTime	1796850002
-regularMarketVolume	6696271
+regularMarketChange	0.0
+regularMarketChangePercent	0.0
+regularMarketDayHigh	35.285
+regularMarketDayLow	34.045
+regularMarketDayRange	34.045 - 35.285
+regularMarketOpen	35.24
+regularMarketPreviousClose	34.62
+regularMarketPrice	34.62
+regularMarketTime	1797022803
+regularMarketVolume	3484155
 returnOnAssets	0.11269
 returnOnEquity	0.22389
 revenueGrowth	0.177
@@ -158,18 +158,18 @@ sectorDisp	Basic Materials
 sectorKey	basic-materials
 shareHolderRightsRisk	1
 sharesOutstanding	412322216
-sharesPercentSharesOut	0.0269
-sharesShort	11085121
-sharesShortPreviousMonthDate	1792022400
-sharesShortPriorMonth	6498878
+sharesPercentSharesOut	0.027999999
+sharesShort	11547030
+sharesShortPreviousMonthDate	1793318400
+sharesShortPriorMonth	8163310
 shortName	Pan American Silver Corp.
-shortRatio	2.11
+shortRatio	1.76
 sourceInterval	15
 state	BC
 symbol	PAAS
 targetHighPrice	80.0
 targetLowPrice	36.0
-targetMeanPrice	54.45714
+targetMeanPrice	53.88571
 targetMedianPrice	53.0
 totalCash	1700000000
 totalCashPerShare	4.123
@@ -177,15 +177,15 @@ totalDebt	844000000
 totalRevenue	4463000064
 tradeable	False
 trailingAnnualDividendRate	0.684
-trailingAnnualDividendYield	0.01910081
-trailingEps	3.81
-trailingPE	9.645669
+trailingAnnualDividendYield	0.019757366
+trailingEps	3.8
+trailingPE	9.110526
 trailingPegRatio	None
 triggerable	True
-twoHundredDayAverage	48.8234
-twoHundredDayAverageChange	-12.073399
-twoHundredDayAverageChangePercent	-0.24728714
+twoHundredDayAverage	48.53195
+twoHundredDayAverageChange	-13.911953
+twoHundredDayAverageChangePercent	-0.28665555
 typeDisp	Equity
-volume	6696271
+volume	3484155
 website	https://www.panamericansilver.com
 zip	V6B 0S6

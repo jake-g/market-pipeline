@@ -1,17 +1,17 @@
 Metric	Value
-52WeekChange	-0.5811639
-SandP52WeekChange	0.053784966
+52WeekChange	-0.5874613
+SandP52WeekChange	0.032099962
 address1	775 Heinz Avenue
 allTimeHigh	58.15
 allTimeLow	0.36
-ask	10.74
+ask	10.65
 askSize	1
 auditRisk	8
 averageAnalystRating	1.9 - Buy
-averageDailyVolume10Day	26311160
-averageDailyVolume3Month	17892595
-averageVolume	17892595
-averageVolume10days	26311160
+averageDailyVolume10Day	27640210
+averageDailyVolume3Month	18201017
+averageVolume	18201017
+averageVolume10days	27640210
 beta	2.229
 bid	9.2
 bidSize	1
@@ -25,12 +25,12 @@ corporateActions	[]
 country	United States
 cryptoTradeable	False
 currency	USD
-currentPrice	11.3
+currentPrice	10.27
 currentRatio	5.293
 customPriceAlertConfidence	HIGH
-dateShortInterest	1794528000
-dayHigh	11.53
-dayLow	10.6559
+dateShortInterest	1795996800
+dayHigh	10.875
+dayLow	10.19
 debtToEquity	1.331
 displayName	Rigetti Computing
 dividendYield	0.0
@@ -41,9 +41,9 @@ earningsTimestampEnd	1804194000
 earningsTimestampStart	1804194000
 ebitda	-98193000
 ebitdaMargins	0.0
-enterpriseToEbitda	-35.617
-enterpriseToRevenue	272.868
-enterpriseValue	3497351168
+enterpriseToEbitda	-33.383
+enterpriseToRevenue	255.752
+enterpriseValue	3277969920
 epsCurrentYear	-0.20625
 epsForward	-0.219
 epsTrailingTwelveMonths	-0.29
@@ -53,35 +53,35 @@ exchangeDataDelayedBy	15
 exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
-fiftyDayAverage	11.4629
-fiftyDayAverageChange	-0.16289997
-fiftyDayAverageChangePercent	-0.0142110605
-fiftyTwoWeekChangePercent	-58.116386
+fiftyDayAverage	11.2725
+fiftyDayAverageChange	-1.0024996
+fiftyDayAverageChangePercent	-0.08893321
+fiftyTwoWeekChangePercent	-58.746128
 fiftyTwoWeekHigh	28.06
-fiftyTwoWeekHighChange	-16.759998
-fiftyTwoWeekHighChangePercent	-0.59729147
+fiftyTwoWeekHighChange	-17.789999
+fiftyTwoWeekHighChangePercent	-0.6339986
 fiftyTwoWeekLow	6.87
-fiftyTwoWeekLowChange	4.4300003
-fiftyTwoWeekLowChangePercent	0.6448327
+fiftyTwoWeekLowChange	3.4000006
+fiftyTwoWeekLowChangePercent	0.49490547
 fiftyTwoWeekRange	6.87 - 28.06
 financialCurrency	USD
 firstTradeDateMilliseconds	1619098200000
 floatShares	337007124
 forwardEps	-0.219
-forwardPE	-51.598175
+forwardPE	-46.89498
 freeCashflow	-27094500
 fullExchangeName	NasdaqCM
 fullTimeEmployees	162
-fulldayChange	0.4833002
-fulldayChangePercent	4.417735
-fulldayPrice	11.4233
+fulldayChange	-0.27999973
+fulldayChangePercent	-2.6266391
+fulldayPrice	10.27
 gmtOffSetMilliseconds	-18000000
 governanceEpochDate	1796083200
 grossMargins	0.39596
 grossProfits	5075000
 hasPrePostMarketData	True
 heldPercentInsiders	0.01679
-heldPercentInstitutions	0.50667
+heldPercentInstitutions	0.50689
 impliedSharesOutstanding	342783018
 industry	Computer Hardware
 industryDisp	Computer Hardware
@@ -94,8 +94,8 @@ lastFiscalYearEnd	1767139200
 longBusinessSummary	Rigetti Computing, Inc., through its subsidiaries, builds and operates quantum computers and the superconducting quantum processors the United States, the United Kingdom, rest of Europe, Asia, and internationally. The company offers quantum processing units (QPUs) and quantum computing systems to provide access to quantum computing systems through the cloud in the form of quantum computing as a service (QCaaS). It provides Novera, a 9-qubit chip QPU that features tunable couplers for fast two-qubit operations and a 5-qubit chip for testing single-qubit operations; Novera QPU that is based in fourth generation Ankaa-class architecture; 36-qubit Cepheus-1-36Q system, a multi-chip quantum computer; and 84-qubit Ankaa-3 quantum computer. The company also sells access to its quantum computers through QCaaS. In addition, the company offers Rigetti quantum cloud services, a platform that provides support for various range of programming capabilities, public or private clouds integration, and connectivity, as well as quantum operating system software that supports public and private cloud architectures. Further, it offers QCS Outpost, a distributed software environment for operating, administering, and monitoring the overall system; Rigetti Foundry Services that delivers superconducting quantum chips to advance and accelerate quantum information science and technology research and development; and professional services, such as algorithm development, benchmarking, quantum application programming, and software development. The company serves commercial enterprises, government organizations, and international government entities, as well as academia, defense laboratories, and national laboratories. Rigetti Computing, Inc. was founded in 2013 and is headquartered in Berkeley, California.
 longName	Rigetti Computing, Inc.
 market	us_market
-marketCap	3873447936
-marketState	POST
+marketCap	3520381696
+marketState	POSTPOST
 maxAge	86400
 messageBoardId	finmb_270093415
 mostRecentQuarter	1790726400
@@ -103,20 +103,20 @@ netIncomeToCommon	-40841000
 nextFiscalYearEnd	1798675200
 nonDilutedMarketCap	2774828530
 numberOfAnalystOpinions	13
-open	10.92
+open	10.625
 operatingCashflow	-63962000
 operatingMargins	-8.56644
 overallRisk	8
 phone	510 210 5550
-postMarketChange	0.1232996
-postMarketChangePercent	1.0911468
-postMarketPrice	11.4233
-postMarketTime	1796862376
-previousClose	10.94
-priceEpsCurrentYear	-54.78788
+postMarketChange	0.10999966
+postMarketChangePercent	1.0710775
+postMarketPrice	10.38
+postMarketTime	1797037094
+previousClose	10.66
+priceEpsCurrentYear	-49.79394
 priceHint	2
-priceToBook	7.147375
-priceToSalesTrailing12Months	302.21173
+priceToBook	6.495889
+priceToSalesTrailing12Months	274.66504
 profitMargins	0.0
 quickRatio	5.041
 quoteSourceName	Nasdaq Real Time Price
@@ -124,16 +124,16 @@ quoteType	EQUITY
 recommendationKey	buy
 recommendationMean	1.92857
 region	US
-regularMarketChange	0.3600006
-regularMarketChangePercent	3.2906823
-regularMarketDayHigh	11.53
-regularMarketDayLow	10.6559
-regularMarketDayRange	10.6559 - 11.53
-regularMarketOpen	10.92
-regularMarketPreviousClose	10.94
-regularMarketPrice	11.3
-regularMarketTime	1796850001
-regularMarketVolume	28389637
+regularMarketChange	-0.389999
+regularMarketChangePercent	-3.65853
+regularMarketDayHigh	10.875
+regularMarketDayLow	10.19
+regularMarketDayRange	10.19 - 10.875
+regularMarketOpen	10.625
+regularMarketPreviousClose	10.66
+regularMarketPrice	10.27
+regularMarketTime	1797022800
+regularMarketVolume	15955575
 returnOnAssets	-0.10943
 returnOnEquity	-0.08939
 revenueGrowth	-0.275
@@ -143,17 +143,17 @@ sectorDisp	Technology
 sectorKey	technology
 shareHolderRightsRisk	8
 sharesOutstanding	342783018
-sharesPercentSharesOut	0.2014
-sharesShort	69026618
-sharesShortPreviousMonthDate	1792022400
-sharesShortPriorMonth	71041710
+sharesPercentSharesOut	0.2062
+sharesShort	70694850
+sharesShortPreviousMonthDate	1793318400
+sharesShortPriorMonth	68286874
 shortName	Rigetti Computing, Inc.
-shortPercentOfFloat	0.2022
-shortRatio	4.13
+shortPercentOfFloat	0.20709999
+shortRatio	3.75
 sourceInterval	15
 state	CA
 symbol	RGTI
-syntheticPEG	1.8762972727272724
+syntheticPEG	1.7052719999999997
 targetHighPrice	40.0
 targetLowPrice	7.12
 targetMeanPrice	18.99077
@@ -168,10 +168,10 @@ trailingAnnualDividendYield	0.0
 trailingEps	-0.29
 trailingPegRatio	None
 triggerable	True
-twoHundredDayAverage	15.964425
-twoHundredDayAverageChange	-4.664425
-twoHundredDayAverageChangePercent	-0.2921762
+twoHundredDayAverage	15.903675
+twoHundredDayAverageChange	-5.6336746
+twoHundredDayAverageChangePercent	-0.3542373
 typeDisp	Equity
-volume	28389637
+volume	15955575
 website	https://www.rigetti.com
 zip	94710

@@ -1,14 +1,14 @@
 Metric	Value
 allTimeHigh	174.79
 allTimeLow	13.923333
-ask	161.4
-askSize	100
-averageDailyVolume10Day	8371810
-averageDailyVolume3Month	9254646
-averageVolume	9254646
-averageVolume10days	8371810
+ask	156.7
+askSize	200
+averageDailyVolume10Day	6778580
+averageDailyVolume3Month	9180973
+averageVolume	9180973
+averageVolume10days	6778580
 beta3Year	0.87
-bid	159.84
+bid	156.39
 bidSize	200
 category	Health
 companyOfficers	[]
@@ -16,8 +16,8 @@ corporateActions	[]
 cryptoTradeable	False
 currency	USD
 customPriceAlertConfidence	HIGH
-dayHigh	161.33
-dayLow	158.215
+dayHigh	158.43
+dayLow	155.52
 displayName	S&P Biotech ETF
 dividendYield	0.34
 esgPopulated	False
@@ -26,23 +26,23 @@ exchangeDataDelayedBy	0
 exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
-fiftyDayAverage	153.281
-fiftyDayAverageChange	7.2389984
-fiftyDayAverageChangePercent	0.047226977
-fiftyTwoWeekChangePercent	29.102825
+fiftyDayAverage	153.3312
+fiftyDayAverageChange	2.9987946
+fiftyDayAverageChangePercent	0.019557627
+fiftyTwoWeekChangePercent	27.085197
 fiftyTwoWeekHigh	169.89
-fiftyTwoWeekHighChange	-9.369995
-fiftyTwoWeekHighChangePercent	-0.055153307
+fiftyTwoWeekHighChange	-13.559998
+fiftyTwoWeekHighChangePercent	-0.079816334
 fiftyTwoWeekLow	118.19
-fiftyTwoWeekLowChange	42.33
-fiftyTwoWeekLowChangePercent	0.35815212
+fiftyTwoWeekLowChange	38.14
+fiftyTwoWeekLowChangePercent	0.32270074
 fiftyTwoWeekRange	118.19 - 169.89
 firstTradeDateMilliseconds	1139236200000
-fiveYearAverageReturn	0.0632267
+fiveYearAverageReturn	0.074539095
 fullExchangeName	NYSEArca
-fulldayChange	3.396988
-fulldayChangePercent	2.1558595
-fulldayPrice	160.967
+fulldayChange	0.22000122
+fulldayChangePercent	0.14059383
+fulldayPrice	156.33
 fundFamily	State Street Investment Management
 fundInceptionDate	1138665600
 gmtOffSetMilliseconds	-18000000
@@ -53,46 +53,46 @@ legalType	Exchange Traded Fund
 longBusinessSummary	In seeking to track the performance of the S&P Biotechnology Select Industry Index (the "index"), the fund employs a sampling strategy. Under normal market conditions, it will invest at least 80% of its net assets (plus the amount of borrowings for investment purposes) in the securities comprising the index it seeks to track.
 longName	State Street SPDR S&P Biotech ETF
 market	us_market
-marketState	POST
+marketState	POSTPOST
 maxAge	86400
 messageBoardId	finmb_26755274
-navPrice	157.59602
+navPrice	156.50862
 netAssets	10864179200.0
 netExpenseRatio	0.35
-open	158.66
-postMarketChange	0.44699097
-postMarketChangePercent	0.27846435
-postMarketPrice	160.967
-postMarketTime	1796861706
-previousClose	157.57
+open	156.69
+postMarketChange	0.36999512
+postMarketChangePercent	0.2366757
+postMarketPrice	156.7
+postMarketTime	1797036032
+previousClose	156.48
 priceHint	2
-quoteSourceName	Nasdaq Real Time Price
+quoteSourceName	Delayed Quote
 quoteType	ETF
 region	US
-regularMarketChange	2.95
-regularMarketChangePercent	1.87218
-regularMarketDayHigh	161.33
-regularMarketDayLow	158.215
-regularMarketDayRange	158.215 - 161.33
-regularMarketOpen	158.66
-regularMarketPreviousClose	157.57
-regularMarketPrice	160.52
-regularMarketTime	1796850000
-regularMarketVolume	6144063
+regularMarketChange	-0.149994
+regularMarketChangePercent	-0.095855
+regularMarketDayHigh	158.43
+regularMarketDayLow	155.52
+regularMarketDayRange	155.52 - 158.43
+regularMarketOpen	156.69
+regularMarketPreviousClose	156.48
+regularMarketPrice	156.33
+regularMarketTime	1797022800
+regularMarketVolume	5983077
 shortName	State Street SPDR S&P Biotech E
 sourceInterval	15
 symbol	XBI
-threeYearAverageReturn	0.259667
+threeYearAverageReturn	0.2567557
 totalAssets	10864179200
 tradeable	False
 trailingPegRatio	None
 trailingThreeMonthNavReturns	-1.40023
 trailingThreeMonthReturns	-1.40023
 triggerable	True
-twoHundredDayAverage	145.3249
-twoHundredDayAverageChange	15.195099
-twoHundredDayAverageChangePercent	0.104559496
+twoHundredDayAverage	145.6227
+twoHundredDayAverageChange	10.707306
+twoHundredDayAverageChangePercent	0.07352773
 typeDisp	ETF
-volume	6144063
+volume	5983077
 yield	0.0034
 ytdReturn	31.5442

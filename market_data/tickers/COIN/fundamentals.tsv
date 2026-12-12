@@ -1,21 +1,21 @@
 Metric	Value
-52WeekChange	-0.64131737
-SandP52WeekChange	0.053784966
+52WeekChange	-0.6239064
+SandP52WeekChange	0.032099962
 address1	One Madison Avenue
 address2	Suite 2400
 allTimeHigh	444.65
 allTimeLow	31.55
-ask	160.0
-askSize	14
+ask	103.61
+askSize	7
 auditRisk	10
 averageAnalystRating	1.8 - Buy
-averageDailyVolume10Day	11301670
-averageDailyVolume3Month	9486512
-averageVolume	9486512
-averageVolume10days	11301670
+averageDailyVolume10Day	12036000
+averageDailyVolume3Month	9675090
+averageVolume	9675090
+averageVolume10days	12036000
 beta	3.407
-bid	105.22
-bidSize	1
+bid	94.5
+bidSize	10
 boardRisk	10
 bookValue	52.653
 city	New York
@@ -26,12 +26,12 @@ corporateActions	[]
 country	United States
 cryptoTradeable	False
 currency	USD
-currentPrice	107.39
+currentPrice	97.53
 currentRatio	2.425
 customPriceAlertConfidence	HIGH
-dateShortInterest	1794528000
-dayHigh	111.72
-dayLow	103.46
+dateShortInterest	1795996800
+dayHigh	100.415
+dayLow	97.05
 debtToEquity	49.395
 discount_to_intrinsic_value	-413.62
 displayName	Coinbase Global
@@ -45,12 +45,12 @@ earningsTimestampEnd	1802379600
 earningsTimestampStart	1802379600
 ebitda	271502016
 ebitdaMargins	0.0499
-enterpriseToEbitda	97.597
-enterpriseToRevenue	4.87
-enterpriseValue	26497746944
+enterpriseToEbitda	90.966
+enterpriseToRevenue	4.539
+enterpriseValue	24697354240
 epsCurrentYear	-0.2607
 epsForward	2.4906
-epsTrailingTwelveMonths	-2.77
+epsTrailingTwelveMonths	-3.02
 eps_normalized_growth	-0.1247628031454382
 esgPopulated	False
 exchange	NMS
@@ -58,28 +58,28 @@ exchangeDataDelayedBy	15
 exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
-fiftyDayAverage	144.7284
-fiftyDayAverageChange	-37.338394
-fiftyDayAverageChangePercent	-0.2579894
-fiftyTwoWeekChangePercent	-64.13174
-fiftyTwoWeekHigh	279.44
-fiftyTwoWeekHighChange	-172.05
-fiftyTwoWeekHighChangePercent	-0.61569566
+fiftyDayAverage	141.3594
+fiftyDayAverageChange	-43.829407
+fiftyDayAverageChangePercent	-0.31005654
+fiftyTwoWeekChangePercent	-62.390636
+fiftyTwoWeekHigh	278.2
+fiftyTwoWeekHighChange	-180.67001
+fiftyTwoWeekHighChangePercent	-0.6494249
 fiftyTwoWeekLow	90.32
-fiftyTwoWeekLowChange	17.07
-fiftyTwoWeekLowChangePercent	0.18899468
-fiftyTwoWeekRange	90.32 - 279.44
+fiftyTwoWeekLowChange	7.209999
+fiftyTwoWeekLowChangePercent	0.07982727
+fiftyTwoWeekRange	90.32 - 278.2
 financialCurrency	USD
 firstTradeDateMilliseconds	1618407000000
 floatShares	220751795
 forwardEps	2.4906
-forwardPE	43.118122
+forwardPE	39.159237
 freeCashflow	3681990144
 fullExchangeName	NasdaqGS
 fullTimeEmployees	4951
-fulldayChange	9.723
-fulldayChangePercent	9.854058
-fulldayPrice	108.393
+fulldayChange	-2.0299988
+fulldayChangePercent	-2.0180922
+fulldayPrice	97.53
 gmtOffSetMilliseconds	-18000000
 governanceEpochDate	1796083200
 graham_intrinsic_value	37.57
@@ -87,7 +87,7 @@ grossMargins	0.85321
 grossProfits	4642619904
 hasPrePostMarketData	True
 heldPercentInsiders	0.01334
-heldPercentInstitutions	0.66558
+heldPercentInstitutions	0.66573
 impliedSharesOutstanding	264763418
 industry	Financial Data & Stock Exchanges
 industryDisp	Financial Data & Stock Exchanges
@@ -100,8 +100,8 @@ lastFiscalYearEnd	1767139200
 longBusinessSummary	Coinbase Global, Inc. operates platform for crypto assets in the United States and internationally. It provides the primary financial account in the crypto economy for consumers; a brokerage platform with a pool of liquidity across the crypto marketplace for institutions; and a suite of products granting access to build onchain for developers. The company was founded in 2012 and is based in New York, New York.
 longName	Coinbase Global, Inc.
 market	us_market
-marketCap	28432943104
-marketState	POST
+marketCap	25822375936
+marketState	POSTPOST
 maxAge	86400
 messageBoardId	finmb_377154867
 mostRecentQuarter	1790726400
@@ -109,22 +109,22 @@ netIncomeToCommon	-701620992
 nextFiscalYearEnd	1798675200
 nonDilutedMarketCap	28800964609
 numberOfAnalystOpinions	35
-open	103.46
+open	99.55
 operatingCashflow	1409211008
 operatingMargins	0.00124
 overallRisk	10
 payoutRatio	0.0
 pegRatio	0.55
 phone	888 908 7930
-postMarketChange	1.0029984
-postMarketChangePercent	0.9339774
-postMarketPrice	108.393
-postMarketTime	1796862354
-previousClose	98.67
-priceEpsCurrentYear	-411.92944
+postMarketChange	1.0299988
+postMarketChangePercent	1.056084
+postMarketPrice	98.56
+postMarketTime	1797037134
+previousClose	100.59
+priceEpsCurrentYear	-374.1082
 priceHint	2
-priceToBook	2.0395799
-priceToSalesTrailing12Months	5.22534
+priceToBook	1.8523161
+priceToSalesTrailing12Months	4.745576
 profitMargins	-0.12894
 quickRatio	1.262
 quoteSourceName	Nasdaq Real Time Price
@@ -132,16 +132,16 @@ quoteType	EQUITY
 recommendationKey	buy
 recommendationMean	1.82051
 region	US
-regularMarketChange	8.720001
-regularMarketChangePercent	8.837541
-regularMarketDayHigh	111.72
-regularMarketDayLow	103.46
-regularMarketDayRange	103.46 - 111.72
-regularMarketOpen	103.46
-regularMarketPreviousClose	98.67
-regularMarketPrice	107.39
-regularMarketTime	1796850001
-regularMarketVolume	14757438
+regularMarketChange	-3.06
+regularMarketChangePercent	-3.04205
+regularMarketDayHigh	100.415
+regularMarketDayLow	97.05
+regularMarketDayRange	97.05 - 100.415
+regularMarketOpen	99.55
+regularMarketPreviousClose	100.59
+regularMarketPrice	97.53
+regularMarketTime	1797022801
+regularMarketVolume	6227058
 returnOnAssets	0.00014
 returnOnEquity	-0.046830002
 revenueGrowth	-0.342
@@ -151,13 +151,13 @@ sectorDisp	Financial Services
 sectorKey	financial-services
 shareHolderRightsRisk	10
 sharesOutstanding	223729527
-sharesPercentSharesOut	0.092700005
-sharesShort	24531708
-sharesShortPreviousMonthDate	1792022400
-sharesShortPriorMonth	23767692
+sharesPercentSharesOut	0.10569999
+sharesShort	27980900
+sharesShortPreviousMonthDate	1793318400
+sharesShortPriorMonth	22834387
 shortName	Coinbase Global, Inc.
-shortPercentOfFloat	0.111099996
-shortRatio	3.01
+shortPercentOfFloat	0.1267
+shortRatio	2.92
 sourceInterval	15
 state	NY
 symbol	COIN
@@ -172,14 +172,14 @@ totalRevenue	5441357824
 tradeable	False
 trailingAnnualDividendRate	0.0
 trailingAnnualDividendYield	0.0
-trailingEps	-2.77
+trailingEps	-3.02
 trailingPE	59.25
 trailingPegRatio	None
 triggerable	True
-twoHundredDayAverage	169.19
-twoHundredDayAverageChange	-61.800003
-twoHundredDayAverageChangePercent	-0.36526984
+twoHundredDayAverage	168.50005
+twoHundredDayAverageChange	-70.97005
+twoHundredDayAverageChangePercent	-0.4211871
 typeDisp	Equity
-volume	14757438
+volume	6227058
 website	https://www.coinbase.com
 zip	10010

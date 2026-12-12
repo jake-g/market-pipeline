@@ -1,23 +1,23 @@
 Metric	Value
 allTimeHigh	105.09
 allTimeLow	99.56
-ask	99.92
-askSize	17800
-averageDailyVolume10Day	924740
-averageDailyVolume3Month	859249
-averageVolume	859249
-averageVolume10days	924740
+ask	0.0
+askSize	16600
+averageDailyVolume10Day	1017270
+averageDailyVolume3Month	863255
+averageVolume	863255
+averageVolume10days	1017270
 beta3Year	0.02
-bid	99.91
-bidSize	20800
+bid	0.0
+bidSize	16000
 category	Ultrashort Bond
 companyOfficers	[]
 corporateActions	[]
 cryptoTradeable	False
 currency	USD
 customPriceAlertConfidence	HIGH
-dayHigh	99.93
-dayLow	99.91
+dayHigh	99.97
+dayLow	99.96
 displayName	Access Treasury 0-1 Year ETF
 dividendYield	3.57
 esgPopulated	False
@@ -26,23 +26,23 @@ exchangeDataDelayedBy	0
 exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
-fiftyDayAverage	99.9968
-fiftyDayAverageChange	-0.08679962
-fiftyDayAverageChangePercent	-0.00086802396
-fiftyTwoWeekChangePercent	-0.14992356
+fiftyDayAverage	99.9898
+fiftyDayAverageChange	-0.019798279
+fiftyDayAverageChangePercent	-0.00019800299
+fiftyTwoWeekChangePercent	-0.1598537
 fiftyTwoWeekHigh	100.26
-fiftyTwoWeekHighChange	-0.34999847
-fiftyTwoWeekHighChangePercent	-0.0034909083
+fiftyTwoWeekHighChange	-0.29000092
+fiftyTwoWeekHighChangePercent	-0.0028924886
 fiftyTwoWeekLow	99.82
-fiftyTwoWeekLowChange	0.09000397
-fiftyTwoWeekLowChangePercent	0.0009016627
+fiftyTwoWeekLowChange	0.15000153
+fiftyTwoWeekLowChangePercent	0.0015027202
 fiftyTwoWeekRange	99.82 - 100.26
 firstTradeDateMilliseconds	1473859800000
-fiveYearAverageReturn	0.0371122
+fiveYearAverageReturn	0.0371745
 fullExchangeName	NYSEArca
-fulldayChange	0.010597229
-fulldayChangePercent	0.010607837
-fulldayPrice	99.9106
+fulldayChange	0.039596558
+fulldayChangePercent	0.039624296
+fulldayPrice	99.97
 fundFamily	Goldman Sachs
 fundInceptionDate	1473120000
 gmtOffSetMilliseconds	-18000000
@@ -53,37 +53,37 @@ legalType	Exchange Traded Fund
 longBusinessSummary	The fund seeks to achieve its investment objective by investing at least 80% of its assets (exclusive of collateral held from securities lending) in securities included in its underlying index. The index is designed to measure the performance of U.S. Treasury Securities with a maximum remaining maturity of 12 months. The investment adviser uses a representative sampling strategy to manage the fund.
 longName	Goldman Sachs Access Treasury 0-1 Year ETF
 market	us_market
-marketState	POST
+marketState	POSTPOST
 maxAge	86400
 messageBoardId	finmb_379291762
-navPrice	99.91
+navPrice	99.94
 netAssets	7661431800.0
 netExpenseRatio	0.12
-open	99.92
+open	99.96
 phone	(212) 902-1000
-postMarketChange	0.0005950928
-postMarketChangePercent	0.0005956288
-postMarketPrice	99.9106
-postMarketTime	1796850026
-previousClose	99.9
+postMarketChange	-0.0004043579
+postMarketChangePercent	-0.00040447924
+postMarketPrice	99.9696
+postMarketTime	1797030381
+previousClose	99.93
 priceHint	2
 quoteSourceName	Nasdaq Real Time Price
 quoteType	ETF
 region	US
-regularMarketChange	0.0100021
-regularMarketChangePercent	0.0100121
-regularMarketDayHigh	99.93
-regularMarketDayLow	99.91
-regularMarketDayRange	99.91 - 99.93
-regularMarketOpen	99.92
-regularMarketPreviousClose	99.9
-regularMarketPrice	99.91
-regularMarketTime	1796850000
-regularMarketVolume	761535
+regularMarketChange	0.0400009
+regularMarketChangePercent	0.0400289
+regularMarketDayHigh	99.97
+regularMarketDayLow	99.96
+regularMarketDayRange	99.96 - 99.97
+regularMarketOpen	99.96
+regularMarketPreviousClose	99.93
+regularMarketPrice	99.97
+regularMarketTime	1797022800
+regularMarketVolume	1012520
 shortName	Goldman Sachs Access Treasury 0
 sourceInterval	15
 symbol	GBIL
-threeYearAverageReturn	0.043390397
+threeYearAverageReturn	0.043494802
 totalAssets	7661431808
 tradeable	False
 trailingAnnualDividendRate	0.0
@@ -92,10 +92,10 @@ trailingPegRatio	None
 trailingThreeMonthNavReturns	0.91313
 trailingThreeMonthReturns	0.91313
 triggerable	True
-twoHundredDayAverage	100.02635
-twoHundredDayAverageChange	-0.11634827
-twoHundredDayAverageChangePercent	-0.0011631761
+twoHundredDayAverage	100.02395
+twoHundredDayAverageChange	-0.05394745
+twoHundredDayAverageChangePercent	-0.0005393453
 typeDisp	ETF
-volume	761535
+volume	1012520
 yield	0.0357
 ytdReturn	3.2365
