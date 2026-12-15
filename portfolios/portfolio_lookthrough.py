@@ -88,10 +88,17 @@ SSGA_SECTOR_NORMALIZE: Dict[str, str] = {
 }
 
 
+def _norm_account_key(val: str) -> str:
+  """Normalizes display names and TSV stems to a canonical underscore key."""
+  return re.sub(r"[\s:_-]+", "_", str(val or "").strip().lower()).strip("_")
+
+
 def is_deprecated_account(name_or_base: str) -> bool:
   """Returns True if an account name or TSV stem matches a deprecated prefix."""
-  low = str(name_or_base or "").strip().lower()
-  return any(low.startswith(p) for p in config.DEPRECATED_PORTFOLIO_PREFIXES)
+  norm = _norm_account_key(name_or_base)
+  return any(
+      norm.startswith(_norm_account_key(p))
+      for p in config.DEPRECATED_PORTFOLIO_PREFIXES)
 
 
 def canonicalize_ticker(raw: str) -> str:

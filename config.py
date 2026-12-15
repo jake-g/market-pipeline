@@ -222,8 +222,7 @@ EMPLOYEE_STOCK_TICKERS = tuple(
 DEPRECATED_PORTFOLIO_PREFIXES = (
     "vanguard : individual",
     "vanguard : roth_ira",
-    "vanguard__individual",
-    "vanguard__roth_ira",
+    "healthequity : health_savings_account",
 )
 
 # Additional 401(k) bond trusts and cash/bond symbols outside config.SECTORS.
