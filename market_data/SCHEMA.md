@@ -22,12 +22,12 @@ This report documents the file structures and column data types used in `market_
 ### `news.tsv` - News Data (RSS + AlphaVantage Sentiment)
 | Column | Type | Example |
 |---|---|---|
-| Date | str | 2026-12-11 |
-| Source | str | Yahoo |
-| Sentiment | float64 | 0.0 |
-| Headline | str | Prices Fell 0.1% In November. Gasoline Did All ... |
+| Date | str | 2026-12-14 |
+| Source | str | Google |
+| Sentiment | float64 | 0.25 |
+| Headline | str | Top Chinese officials step up warnings over AI ... |
 | Summary | str | For questions about this article or underlying ... |
-| URL | str | https://www.trefis.com/stock/spy/articles/63366... |
+| URL | str | https://news.google.com/rss/articles/CBMirwFBVV... |
 
 ## 2. Topic Files (Example: `Data Center Power`)
 ### `news.tsv` - Topic News
@@ -52,10 +52,10 @@ This report documents the file structures and column data types used in `market_
 | TECH_PULSE | float64 | 104.5491 |
 | CHINA_IMPORTS | float64 | 32782.2193 |
 | TARIFFS | float64 | 275.296 |
-| USD_INDEX | float64 | 124.5892 |
-| USD_CNY | float64 | 6.6701 |
-| USD_EUR | float64 | 1.0841 |
-| USD_JPY | float64 | 160.55 |
+| USD_INDEX | float64 | 125.1602 |
+| USD_CNY | float64 | 6.6808 |
+| USD_EUR | float64 | 1.079 |
+| USD_JPY | float64 | 161.33 |
 | FOOD_CPI | float64 | 353.273 |
 | CORN_PRICE | float64 | 216.9233 |
 | WHEAT_PRICE | float64 | 217.4911 |
@@ -83,24 +83,24 @@ This report documents the file structures and column data types used in `market_
 | FED_ASSETS | float64 | 6743107.0 |
 | CPI | float64 | 337.196 |
 | FEDFUNDS | float64 | 3.88 |
-| US02Y | float64 | 4.78 |
-| US10Y | float64 | 4.93 |
-| US30Y | float64 | 5.3 |
-| HY_SPREAD | float64 | 3.76 |
-| CORP_SPREAD | float64 | 0.97 |
-| BAA_SPREAD | float64 | 1.56 |
-| AAA_SPREAD | float64 | 1.09 |
+| US02Y | float64 | 4.74 |
+| US10Y | float64 | 4.88 |
+| US30Y | float64 | 5.26 |
+| HY_SPREAD | float64 | 3.8 |
+| CORP_SPREAD | float64 | 0.99 |
+| BAA_SPREAD | float64 | 1.6 |
+| AAA_SPREAD | float64 | 1.12 |
 | FEDFUNDS_UPPER | float64 | 4.25 |
-| SOFR | float64 | 4.15 |
-| US03M | float64 | 4.36 |
-| US01Y | float64 | 4.7 |
-| US05Y | float64 | 4.78 |
-| US10Y_REAL | float64 | 2.8 |
-| BREAKEVEN_10Y | float64 | 2.09 |
+| SOFR | float64 | 4.13 |
+| US03M | float64 | 4.37 |
+| US01Y | float64 | 4.69 |
+| US05Y | float64 | 4.73 |
+| US10Y_REAL | float64 | 2.79 |
+| BREAKEVEN_10Y | float64 | 2.08 |
 | TERM_PREMIUM_10Y | float64 | 0.9048 |
-| HY_YIELD | float64 | 8.55 |
+| HY_YIELD | float64 | 8.56 |
 | CORP_YIELD | float64 | 5.89 |
-| US_POLICY_UNCERTAINTY | float64 | 641.91 |
+| US_POLICY_UNCERTAINTY | float64 | 713.7 |
 | EUROPE_POLICY_UNCERTAINTY | float64 | 408.0419 |
 | GLOBAL_POLICY_UNCERTAINTY | float64 | 308.1449 |
 | ST_LOUIS_FIN_STRESS | float64 | -0.4519 |

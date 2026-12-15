@@ -1,6 +1,6 @@
 Metric	Value
-52WeekChange	0.36233103
-SandP52WeekChange	0.032099962
+52WeekChange	0.43375814
+SandP52WeekChange	0.036625743
 address1	1555 Palm Beach Lakes Boulevard
 allTimeHigh	1714.09
 allTimeLow	5.85
@@ -8,10 +8,10 @@ ask	1322.0
 askSize	1
 auditRisk	10
 averageAnalystRating	1.2 - Strong Buy
-averageDailyVolume10Day	696000
-averageDailyVolume3Month	907144
-averageVolume	907144
-averageVolume10days	696000
+averageDailyVolume10Day	715100
+averageDailyVolume3Month	903846
+averageVolume	903846
+averageVolume10days	715100
 beta	1.68
 bid	1324.6
 bidSize	1
@@ -21,22 +21,22 @@ city	West Palm Beach
 companyOfficers	[{'maxAge': 1, 'name': 'Mr. Michael R. Hsing', 'age': 65, 'title': 'Founder, Chairman, President & CEO', 'yearBorn': 1960, 'fiscalYear': 2025, 'totalPay': 7244404, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Deming  Xiao', 'age': 62, 'title': 'Executive Vice President of Global Operations', 'yearBorn': 1963, 'fiscalYear': 2025, 'totalPay': 3771994, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Ms. Saria  Tseng', 'age': 54, 'title': 'EVP of Strategic Corporate Development, General Counsel & Corporate Secretary', 'yearBorn': 1971, 'fiscalYear': 2025, 'totalPay': 3772180, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Maurice  Sciammas', 'age': 65, 'title': 'Executive Vice President of Worldwide Sales & Marketing', 'yearBorn': 1960, 'fiscalYear': 2025, 'totalPay': 3769595, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Tony  Balow', 'age': 55, 'title': 'CFO & VP', 'yearBorn': 1970, 'fiscalYear': 2025, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Robert W. Dean II', 'age': 60, 'title': 'VP & Chief Accounting Officer', 'yearBorn': 1965, 'fiscalYear': 2025, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Ms. Genevieve  Cunningham', 'title': 'Senior Manager of Marketing Communications', 'fiscalYear': 2025, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Arthur  Lee', 'title': 'Finance Manager', 'fiscalYear': 2025, 'exercisedValue': 0, 'unexercisedValue': 0}]
 compensationAsOfEpochDate	1767139200
 compensationRisk	4
-corporateActions	[]
+corporateActions	[{'header': 'Dividend', 'message': 'MPWR announced a cash dividend of $2.00 with an ex-date of Dec. 31, 2026', 'meta': {'eventType': 'DIVIDEND', 'dateEpochMs': 1798693200000, 'amount': '2.00'}}]
 country	United States
 cryptoTradeable	False
 currency	USD
-currentPrice	1361.21
+currentPrice	1288.3
 currentRatio	3.702
 customPriceAlertConfidence	HIGH
 dateShortInterest	1795996800
-dayHigh	1370.63
-dayLow	1285.0
+dayHigh	1377.545
+dayLow	1283.0
 debtToEquity	0.572
 discount_to_intrinsic_value	-37.92
 displayName	Monolithic Power Systems
-dividendDate	1792022400
+dividendDate	1799971200
 dividendRate	8.0
-dividendYield	0.62
+dividendYield	0.59
 earningsCallTimestampEnd	1793307600
 earningsCallTimestampStart	1793307600
 earningsGrowth	0.473
@@ -46,43 +46,43 @@ earningsTimestampEnd	1801774800
 earningsTimestampStart	1801774800
 ebitda	1167911936
 ebitdaMargins	0.31241
-enterpriseToEbitda	52.927
-enterpriseToRevenue	16.535
-enterpriseValue	61814521856
+enterpriseToEbitda	52.879
+enterpriseToRevenue	16.52
+enterpriseValue	61757952000
 epsCurrentYear	29.23958
 epsForward	46.64835
 epsTrailingTwelveMonths	18.13
 eps_normalized_growth	0.601639456229996
 esgPopulated	False
-exDividendDate	1790726400
+exDividendDate	1798675200
 exchange	NMS
 exchangeDataDelayedBy	15
 exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
-fiftyDayAverage	1302.3826
-fiftyDayAverageChange	58.827393
-fiftyDayAverageChangePercent	0.045169055
-fiftyTwoWeekChangePercent	36.233105
+fiftyDayAverage	1302.3875
+fiftyDayAverageChange	-14.087402
+fiftyDayAverageChangePercent	-0.010816598
+fiftyTwoWeekChangePercent	43.375813
 fiftyTwoWeekHigh	1714.09
-fiftyTwoWeekHighChange	-352.88
-fiftyTwoWeekHighChangePercent	-0.20587018
+fiftyTwoWeekHighChange	-425.78992
+fiftyTwoWeekHighChangePercent	-0.24840581
 fiftyTwoWeekLow	906.33
-fiftyTwoWeekLowChange	454.87994
-fiftyTwoWeekLowChangePercent	0.50189215
+fiftyTwoWeekLowChange	381.97003
+fiftyTwoWeekLowChangePercent	0.42144695
 fiftyTwoWeekRange	906.33 - 1714.09
 financialCurrency	USD
 firstTradeDateMilliseconds	1100874600000
 fiveYearAvgDividendYield	0.62
 floatShares	47013327
 forwardEps	46.64835
-forwardPE	29.180239
+forwardPE	27.61727
 freeCashflow	506380128
 fullExchangeName	NasdaqGS
 fullTimeEmployees	4501
-fulldayChange	68.54004
-fulldayChangePercent	5.3154063
-fulldayPrice	1361.21
+fulldayChange	-68.56995
+fulldayChangePercent	-5.037426
+fulldayPrice	1288.3
 gmtOffSetMilliseconds	-18000000
 governanceEpochDate	1796083200
 graham_intrinsic_value	954.05
@@ -90,7 +90,7 @@ grossMargins	0.55263
 grossProfits	2065940992
 hasPrePostMarketData	True
 heldPercentInsiders	0.03573
-heldPercentInstitutions	0.98901004
+heldPercentInstitutions	0.98905
 impliedSharesOutstanding	48768000
 industry	Semiconductors
 industryDisp	Semiconductors
@@ -105,7 +105,7 @@ lastFiscalYearEnd	1767139200
 longBusinessSummary	Monolithic Power Systems, Inc. provides semiconductor-based power electronics solutions in China, Taiwan, South Korea, Southeast Asia, Europe, the United States, Japan, and internationally. The company offers direct current (DC) to DC solutions to convert and control voltages within a range of electronic systems, such as cloud-based and on-premises CPU servers and workstations, AI systems, memory, storage solutions, notebooks, infotainment, power sources, home appliances, network infrastructure, and satellite communications. It also provides alternating current (AC) to DC; driver metal-oxide-semiconductor field-effect transistors; power management integrated circuits (ICs); and current limit switch and lighting control products. The company serves storage and computing, enterprise data, automotive, communications, consumer, and industrial end markets through third-party distributors and value-added resellers. Monolithic Power Systems, Inc. was incorporated in 1997 and is based in West Palm Beach, Florida.
 longName	Monolithic Power Systems, Inc.
 market	us_market
-marketCap	66383486976
+marketCap	62827814912
 marketState	POSTPOST
 maxAge	86400
 messageBoardId	finmb_3051626
@@ -114,22 +114,22 @@ netIncomeToCommon	893246976
 nextFiscalYearEnd	1798675200
 nonDilutedMarketCap	65050659840
 numberOfAnalystOpinions	14
-open	1303.265
+open	1341.04
 operatingCashflow	872984000
 operatingMargins	0.29496
 overallRisk	9
 payoutRatio	0.4165
-pegRatio	2.19
+pegRatio	2.29
 phone	561 839 3999
-postMarketChange	-3.209961
-postMarketChangePercent	-0.23581673
-postMarketPrice	1358.0
-postMarketTime	1797035640
-previousClose	1289.46
-priceEpsCurrentYear	46.553677
+postMarketChange	6.699951
+postMarketChangePercent	0.5200614
+postMarketPrice	1295.0
+postMarketTime	1797296375
+previousClose	1361.21
+priceEpsCurrentYear	44.060143
 priceHint	2
-priceToBook	17.788013
-priceToSalesTrailing12Months	17.757235
+priceToBook	16.835241
+priceToSalesTrailing12Months	16.80611
 profitMargins	0.23893999
 quickRatio	2.424
 quoteSourceName	Nasdaq Real Time Price
@@ -137,16 +137,16 @@ quoteType	EQUITY
 recommendationKey	none
 recommendationMean	1.1875
 region	US
-regularMarketChange	71.75
-regularMarketChangePercent	5.56434
-regularMarketDayHigh	1370.63
-regularMarketDayLow	1285.0
-regularMarketDayRange	1285.0 - 1370.63
-regularMarketOpen	1303.265
-regularMarketPreviousClose	1289.46
-regularMarketPrice	1361.21
-regularMarketTime	1797022802
-regularMarketVolume	761992
+regularMarketChange	-72.9099
+regularMarketChangePercent	-5.35626
+regularMarketDayHigh	1377.545
+regularMarketDayLow	1283.0
+regularMarketDayRange	1283.0 - 1377.545
+regularMarketOpen	1341.04
+regularMarketPreviousClose	1361.21
+regularMarketPrice	1288.3
+regularMarketTime	1797282001
+regularMarketVolume	725027
 returnOnAssets	0.15524
 returnOnEquity	0.24466999
 revenueGrowth	0.631
@@ -176,15 +176,15 @@ totalDebt	21371000
 totalRevenue	3738391040
 tradeable	False
 trailingAnnualDividendRate	7.56
-trailingAnnualDividendYield	0.0058629196
+trailingAnnualDividendYield	0.005553882
 trailingEps	18.13
-trailingPE	75.08053
+trailingPE	71.05902
 trailingPegRatio	None
 triggerable	True
-twoHundredDayAverage	1339.795
-twoHundredDayAverageChange	21.414917
-twoHundredDayAverageChangePercent	0.015983727
+twoHundredDayAverage	1340.7004
+twoHundredDayAverageChange	-52.40039
+twoHundredDayAverageChangePercent	-0.039084338
 typeDisp	Equity
-volume	761992
+volume	725027
 website	https://www.monolithicpower.com
 zip	33401

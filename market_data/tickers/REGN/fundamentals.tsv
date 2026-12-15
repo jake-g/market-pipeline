@@ -1,6 +1,6 @@
 Metric	Value
-52WeekChange	0.39702415
-SandP52WeekChange	0.032099962
+52WeekChange	0.38330102
+SandP52WeekChange	0.036625743
 address1	777 Old Saw Mill River Road
 allTimeHigh	1211.2
 allTimeLow	3.0
@@ -8,13 +8,13 @@ ask	1000.0
 askSize	1
 auditRisk	8
 averageAnalystRating	1.8 - Buy
-averageDailyVolume10Day	906240
-averageDailyVolume3Month	870190
-averageVolume	870190
-averageVolume10days	906240
+averageDailyVolume10Day	926410
+averageDailyVolume3Month	871749
+averageVolume	871749
+averageVolume10days	926410
 beta	0.082
-bid	1045.82
-bidSize	2
+bid	1035.67
+bidSize	1
 boardRisk	10
 bookValue	333.926
 city	Tarrytown
@@ -25,12 +25,12 @@ corporateActions	[]
 country	United States
 cryptoTradeable	False
 currency	USD
-currentPrice	1041.1
+currentPrice	1034.47
 currentRatio	3.353
 customPriceAlertConfidence	HIGH
 dateShortInterest	1795996800
-dayHigh	1056.22
-dayLow	1031.74
+dayHigh	1048.42
+dayLow	1024.24
 debtToEquity	8.081
 discount_to_intrinsic_value	59.29
 displayName	Regeneron Pharmaceuticals
@@ -46,12 +46,12 @@ earningsTimestampEnd	1801143000
 earningsTimestampStart	1801143000
 ebitda	5646499840
 ebitdaMargins	0.33418998
-enterpriseToEbitda	17.237
-enterpriseToRevenue	5.76
-enterpriseValue	97326145536
+enterpriseToEbitda	17.216
+enterpriseToRevenue	5.754
+enterpriseValue	97212751872
 epsCurrentYear	68.97925
-epsForward	72.5764
-epsTrailingTwelveMonths	44.88
+epsForward	72.68985
+epsTrailingTwelveMonths	45.24
 eps_normalized_growth	0.518707327762042
 esgPopulated	False
 exDividendDate	1795132800
@@ -60,36 +60,36 @@ exchangeDataDelayedBy	15
 exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
-fiftyDayAverage	887.5012
-fiftyDayAverageChange	153.59875
-fiftyDayAverageChangePercent	0.17306878
-fiftyTwoWeekChangePercent	39.702415
+fiftyDayAverage	893.627
+fiftyDayAverageChange	140.84296
+fiftyDayAverageChangePercent	0.15760821
+fiftyTwoWeekChangePercent	38.3301
 fiftyTwoWeekHigh	1068.0
-fiftyTwoWeekHighChange	-26.900024
-fiftyTwoWeekHighChangePercent	-0.02518729
+fiftyTwoWeekHighChange	-33.53003
+fiftyTwoWeekHighChangePercent	-0.03139516
 fiftyTwoWeekLow	591.52
-fiftyTwoWeekLowChange	449.57996
-fiftyTwoWeekLowChangePercent	0.76004183
+fiftyTwoWeekLowChange	442.94995
+fiftyTwoWeekLowChangePercent	0.7488334
 fiftyTwoWeekRange	591.52 - 1068.0
 financialCurrency	USD
 firstTradeDateMilliseconds	670602600000
-floatShares	96285778
-forwardEps	72.5764
-forwardPE	14.344883
+floatShares	96273736
+forwardEps	72.68985
+forwardPE	14.231285
 freeCashflow	2579912448
 fullExchangeName	NasdaqGS
 fullTimeEmployees	15410
-fulldayChange	5.5
-fulldayChangePercent	0.5310931
-fulldayPrice	1041.1
+fulldayChange	-9.819946
+fulldayChangePercent	-0.94322795
+fulldayPrice	1034.47
 gmtOffSetMilliseconds	-18000000
 governanceEpochDate	1796083200
 graham_intrinsic_value	2381.73
 grossMargins	0.46734002
 grossProfits	7896200192
 hasPrePostMarketData	True
-heldPercentInsiders	0.022249999
-heldPercentInstitutions	0.92329
+heldPercentInsiders	0.02234
+heldPercentInstitutions	0.92331004
 impliedSharesOutstanding	103447859
 industry	Biotechnology
 industryDisp	Biotechnology
@@ -104,7 +104,7 @@ lastFiscalYearEnd	1767139200
 longBusinessSummary	Regeneron Pharmaceuticals, Inc. discovers, invents, develops, manufactures, and commercializes medicines to treat various diseases worldwide. The company develops product candidates to treat eye, allergic and inflammatory, cardiovascular, metabolic, neurological, infectious, and rare diseases; and cancer, hematologic conditions. It also offers EYLEA injections for wet age-related macular degeneration and diabetic macular edema; myopic choroidal neovascularization; diabetic retinopathy; neovascular glaucoma; retinopathy of prematurity; Dupixent injection to treat atopic dermatitis and asthma; Libtayo injection for metastatic or locally advanced cutaneous squamous cell carcinoma; Praluent injection to treat heterozygous familial hypercholesterolemia (HoFH); and Kevzara solution for rheumatoid arthritis. It has license and collaboration agreement with Bayer for the development and commercialization of EYLEA 8 mg and EYLEA; Alnylam Pharmaceuticals, Inc. to discover, develop, and commercialize RNAi therapeutics for diseases by addressing therapeutic disease targets expressed in eye and central nervous system; Intellia Therapeutics, Inc. to advance CRISPR/Cas9 gene-editing technology for in vivo therapeutic development for therapies focused on neurological and muscular diseases; Hansoh Pharmaceuticals Group Company Limited to acquire development and commercial rights for HS-20094, a dual GLP-1/GIP receptor; and Tessera Therapeutics, Inc. develops and commercializes TSRA-196, an investigational gene editing therapy for Alpha-1 antitrypsin deficiency. The company has a strategic collaboration with Telix Pharmaceuticals Limited to develop and commercialize radiopharmaceutical therapies. It also has a strategic collaboration with CytomX Therapeutics, Inc. to create conditionally-activated bispecific cancer therapies. It has a strategic alliance with Sanofi to develop long-acting immunology antibodies. The company was incorporated in 1988 and is based in Tarrytown, New York.
 longName	Regeneron Pharmaceuticals, Inc.
 market	us_market
-marketCap	107699560448
+marketCap	107013701632
 marketState	POSTPOST
 maxAge	86400
 messageBoardId	finmb_33715
@@ -113,22 +113,22 @@ netIncomeToCommon	4817399808
 nextFiscalYearEnd	1798675200
 nonDilutedMarketCap	97472710664
 numberOfAnalystOpinions	28
-open	1031.74
+open	1048.42
 operatingCashflow	4846000128
 operatingMargins	0.30383
 overallRisk	10
 payoutRatio	0.08180001
-pegRatio	7.58
+pegRatio	7.44
 phone	914 847 7000
-postMarketChange	0.0
-postMarketChangePercent	0.0
-postMarketPrice	1041.1
-postMarketTime	1797022818
-previousClose	1035.6
-priceEpsCurrentYear	15.092945
+postMarketChange	-1.0300293
+postMarketChangePercent	-0.09957073
+postMarketPrice	1033.44
+postMarketTime	1797282464
+previousClose	1041.1
+priceEpsCurrentYear	14.996829
 priceHint	2
-priceToBook	3.1177566
-priceToSalesTrailing12Months	6.3741884
+priceToBook	3.0979018
+priceToSalesTrailing12Months	6.3335958
 profitMargins	0.28511998
 quickRatio	2.722
 quoteSourceName	Nasdaq Real Time Price
@@ -136,16 +136,16 @@ quoteType	EQUITY
 recommendationKey	buy
 recommendationMean	1.7931
 region	US
-regularMarketChange	5.5
-regularMarketChangePercent	0.531093
-regularMarketDayHigh	1056.22
-regularMarketDayLow	1031.74
-regularMarketDayRange	1031.74 - 1056.22
-regularMarketOpen	1031.74
-regularMarketPreviousClose	1035.6
-regularMarketPrice	1041.1
-regularMarketTime	1797022801
-regularMarketVolume	628666
+regularMarketChange	-6.63
+regularMarketChangePercent	-0.636827
+regularMarketDayHigh	1048.42
+regularMarketDayLow	1024.24
+regularMarketDayRange	1024.24 - 1048.42
+regularMarketOpen	1048.42
+regularMarketPreviousClose	1041.1
+regularMarketPrice	1034.47
+regularMarketTime	1797282000
+regularMarketVolume	674248
 returnOnAssets	0.07587
 returnOnEquity	0.14948
 revenueGrowth	0.363
@@ -175,15 +175,15 @@ totalDebt	2707000064
 totalRevenue	16896199680
 tradeable	False
 trailingAnnualDividendRate	3.7
-trailingAnnualDividendYield	0.003572808
-trailingEps	44.88
-trailingPE	23.197414
+trailingAnnualDividendYield	0.0035539335
+trailingEps	45.24
+trailingPE	22.866268
 trailingPegRatio	None
 triggerable	True
-twoHundredDayAverage	765.7891
-twoHundredDayAverageChange	275.31085
-twoHundredDayAverageChangePercent	0.35951263
+twoHundredDayAverage	767.1407
+twoHundredDayAverageChange	267.32928
+twoHundredDayAverageChangePercent	0.34847492
 typeDisp	Equity
-volume	628666
+volume	674248
 website	https://www.regeneron.com
 zip	10591-6707

@@ -1,21 +1,21 @@
 Metric	Value
-52WeekChange	0.05317974
-SandP52WeekChange	0.032099962
+52WeekChange	0.063836694
+SandP52WeekChange	0.036625743
 address1	601 West 2nd Street
 address2	Floor 32
 allTimeHigh	208.14
 allTimeLow	12.0
-ask	164.0
-askSize	200
+ask	0.0
+askSize	300
 auditRisk	2
 averageAnalystRating	1.4 - Strong Buy
-averageDailyVolume10Day	2791790
-averageDailyVolume3Month	2406006
-averageVolume	2406006
-averageVolume10days	2791790
+averageDailyVolume10Day	2875190
+averageDailyVolume3Month	2401933
+averageVolume	2401933
+averageVolume10days	2875190
 beta	1.021
-bid	162.6
-bidSize	200
+bid	0.0
+bidSize	100
 boardRisk	2
 bookValue	73.037
 city	Austin
@@ -26,18 +26,18 @@ corporateActions	[{'header': 'Dividend', 'message': 'DLR announced a cash divide
 country	United States
 cryptoTradeable	False
 currency	USD
-currentPrice	162.65
+currentPrice	160.88
 currentRatio	0.575
 customPriceAlertConfidence	HIGH
 dateShortInterest	1795996800
-dayHigh	164.84
-dayLow	160.85
+dayHigh	166.02
+dayLow	160.88
 debtToEquity	69.085
 discount_to_intrinsic_value	-32.31
 displayName	Digital Realty Trust
 dividendDate	1799971200
 dividendRate	4.88
-dividendYield	3.02
+dividendYield	3.0
 earningsCallTimestampEnd	1793307600
 earningsCallTimestampStart	1793307600
 earningsGrowth	2.205
@@ -47,12 +47,12 @@ earningsTimestampEnd	1802379600
 earningsTimestampStart	1802379600
 ebitda	3367802112
 ebitdaMargins	0.47563
-enterpriseToEbitda	24.98
-enterpriseToRevenue	11.881
-enterpriseValue	84127670272
-epsCurrentYear	3.29187
-epsForward	2.89259
-epsTrailingTwelveMonths	2.43
+enterpriseToEbitda	24.877
+enterpriseToRevenue	11.832
+enterpriseValue	83779616768
+epsCurrentYear	3.28787
+epsForward	2.98859
+epsTrailingTwelveMonths	2.37
 eps_normalized_growth	12.466028380738496
 esgPopulated	False
 exDividendDate	1797292800
@@ -62,29 +62,29 @@ exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
 fax	415 738 6501
-fiftyDayAverage	174.8756
-fiftyDayAverageChange	-12.225601
-fiftyDayAverageChangePercent	-0.06991027
-fiftyTwoWeekChangePercent	5.317974
+fiftyDayAverage	174.5988
+fiftyDayAverageChange	-13.718796
+fiftyDayAverageChangePercent	-0.07857326
+fiftyTwoWeekChangePercent	6.3836694
 fiftyTwoWeekHigh	208.14
-fiftyTwoWeekHighChange	-45.490005
-fiftyTwoWeekHighChangePercent	-0.21855484
+fiftyTwoWeekHighChange	-47.259995
+fiftyTwoWeekHighChangePercent	-0.22705868
 fiftyTwoWeekLow	146.23
-fiftyTwoWeekLowChange	16.419998
-fiftyTwoWeekLowChangePercent	0.11228885
+fiftyTwoWeekLowChange	14.650009
+fiftyTwoWeekLowChangePercent	0.10018471
 fiftyTwoWeekRange	146.23 - 208.14
 financialCurrency	USD
 firstTradeDateMilliseconds	1099056600000
 fiveYearAvgDividendYield	3.27
 floatShares	358580990
-forwardEps	2.89259
-forwardPE	56.22988
+forwardEps	2.98859
+forwardPE	53.831406
 freeCashflow	3930522112
 fullExchangeName	NYSE
 fullTimeEmployees	4282
-fulldayChange	0.84999084
-fulldayChangePercent	0.52533424
-fulldayPrice	162.65
+fulldayChange	-1.769989
+fulldayChangePercent	-1.0882195
+fulldayPrice	160.88
 gmtOffSetMilliseconds	-18000000
 governanceEpochDate	1796083200
 graham_intrinsic_value	124.01
@@ -92,7 +92,7 @@ grossMargins	0.57032
 grossProfits	4038275072
 hasPrePostMarketData	True
 heldPercentInsiders	0.00029999999
-heldPercentInstitutions	1.00245
+heldPercentInstitutions	1.0025
 impliedSharesOutstanding	384990884
 industry	REIT - Specialty
 industryDisp	REIT - Specialty
@@ -107,7 +107,7 @@ lastFiscalYearEnd	1767139200
 longBusinessSummary	Digital Realty Trust, Inc. brings companies and data together by delivering the full spectrum of data center, colocation and interconnection solutions. Platform DIGITAL, the company's global data center platform, provides customers with a secure data meeting place and a proven Pervasive Datacenter Architecture (PDx) solution methodology for powering innovation, from cloud and digital transformation to emerging technologies like artificial intelligence (AI), and efficiently managing Data Gravity challenges. Digital Realty gives its customers access to the connected data communities that matter to them with a global data center footprint of 300+ facilities in 55+ metros across 30+ countries on six continents. Digital Realty Trust, Inc. was founded in 2004 and is based in Austin, Texas.
 longName	Digital Realty Trust, Inc.
 market	us_market
-marketCap	62618763264
+marketCap	61937336320
 marketState	POSTPOST
 maxAge	86400
 messageBoardId	finmb_11041860
@@ -116,22 +116,22 @@ netIncomeToCommon	885832000
 nextFiscalYearEnd	1798675200
 nonDilutedMarketCap	63335536240
 numberOfAnalystOpinions	33
-open	161.74
+open	164.67
 operatingCashflow	2696439040
 operatingMargins	0.18853001
 overallRisk	7
 payoutRatio	2.0591002
-pegRatio	830.96
+pegRatio	811.21
 phone	737 281 0101
 postMarketChange	0.0
 postMarketChangePercent	0.0
-postMarketPrice	162.65
-postMarketTime	1797027652
-previousClose	161.8
-priceEpsCurrentYear	49.409603
+postMarketPrice	160.88
+postMarketTime	1797282049
+previousClose	162.65
+priceEpsCurrentYear	48.931377
 priceHint	2
-priceToBook	2.2269533
-priceToSalesTrailing12Months	8.843545
+priceToBook	2.2027192
+priceToSalesTrailing12Months	8.747308
 profitMargins	0.13086
 quickRatio	0.574
 quoteSourceName	Delayed Quote
@@ -139,16 +139,16 @@ quoteType	EQUITY
 recommendationKey	strong_buy
 recommendationMean	1.41176
 region	US
-regularMarketChange	0.849991
-regularMarketChangePercent	0.525334
-regularMarketDayHigh	164.84
-regularMarketDayLow	160.85
-regularMarketDayRange	160.85 - 164.84
-regularMarketOpen	161.74
-regularMarketPreviousClose	161.8
-regularMarketPrice	162.65
-regularMarketTime	1797022803
-regularMarketVolume	1759887
+regularMarketChange	-1.76999
+regularMarketChangePercent	-1.08822
+regularMarketDayHigh	166.02
+regularMarketDayLow	160.88
+regularMarketDayRange	160.88 - 166.02
+regularMarketOpen	164.67
+regularMarketPreviousClose	162.65
+regularMarketPrice	160.88
+regularMarketTime	1797282002
+regularMarketVolume	2119488
 returnOnAssets	0.01585
 returnOnEquity	0.03339
 revenueGrowth	0.207
@@ -170,7 +170,7 @@ state	TX
 symbol	DLR
 targetHighPrice	250.0
 targetLowPrice	190.0
-targetMeanPrice	223.54546
+targetMeanPrice	222.39394
 targetMedianPrice	225.0
 totalCash	837094016
 totalCashPerShare	2.213
@@ -178,15 +178,15 @@ totalDebt	20891783168
 totalRevenue	7080731136
 tradeable	False
 trailingAnnualDividendRate	4.88
-trailingAnnualDividendYield	0.030160692
-trailingEps	2.43
-trailingPE	66.93415
+trailingAnnualDividendYield	0.030003076
+trailingEps	2.37
+trailingPE	67.88186
 trailingPegRatio	None
 triggerable	True
-twoHundredDayAverage	183.84915
-twoHundredDayAverageChange	-21.199158
-twoHundredDayAverageChangePercent	-0.115307346
+twoHundredDayAverage	183.78055
+twoHundredDayAverageChange	-22.900543
+twoHundredDayAverageChangePercent	-0.12460809
 typeDisp	Equity
-volume	1759887
+volume	2119488
 website	https://www.digitalrealty.com
 zip	78701

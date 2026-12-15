@@ -1,18 +1,18 @@
 Metric	Value
-52WeekChange	-0.1350109
-SandP52WeekChange	0.032099962
+52WeekChange	-0.10059023
+SandP52WeekChange	0.036625743
 address1	1 Rocket Road
 allTimeHigh	225.64
 allTimeLow	104.83
-ask	142.3
-askSize	1
+ask	147.21
+askSize	5
 averageAnalystRating	1.7 - Buy
-averageDailyVolume10Day	80875740
-averageDailyVolume3Month	99345141
-averageVolume	99345141
-averageVolume10days	80875740
-bid	140.82
-bidSize	1
+averageDailyVolume10Day	97844460
+averageDailyVolume3Month	101776738
+averageVolume	101776738
+averageVolume10days	97844460
+bid	146.52
+bidSize	34
 bookValue	13.018
 city	Starbase
 companyOfficers	[{'maxAge': 1, 'name': 'Mr. Elon R. Musk', 'age': 54, 'title': 'Founder, Chairman, CTO & CEO', 'yearBorn': 1971, 'fiscalYear': 2025, 'totalPay': 54080, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Ms. Gwynne E. Shotwell', 'age': 61, 'title': 'President, COO & Director', 'yearBorn': 1964, 'fiscalYear': 2025, 'totalPay': 1110222, 'exercisedValue': 44800664, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Bret W. Johnsen', 'age': 56, 'title': 'CFO & Secretary', 'yearBorn': 1969, 'fiscalYear': 2025, 'totalPay': 825000, 'exercisedValue': 41906656, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Ms. Andrea D. Williams', 'title': 'Head of Investor Relations', 'fiscalYear': 2025, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Michael  Sagan', 'title': 'Senior Director of Legal', 'fiscalYear': 2025, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Timothy R. Hughes', 'title': 'Senior VP of Global Business & Government Affairs', 'fiscalYear': 2025, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Richard J. Lee', 'title': 'Treasurer', 'fiscalYear': 2025, 'exercisedValue': 0, 'unexercisedValue': 0}]
@@ -21,12 +21,12 @@ corporateActions	[]
 country	United States
 cryptoTradeable	False
 currency	USD
-currentPrice	144.76
+currentPrice	146.95
 currentRatio	3.084
 customPriceAlertConfidence	HIGH
 dateShortInterest	1795996800
-dayHigh	145.99
-dayLow	136.6
+dayHigh	148.8274
+dayLow	143.79
 debtToEquity	22.186
 displayName	SpaceX
 dividendYield	0.0
@@ -37,9 +37,9 @@ earningsTimestampEnd	1802206800
 earningsTimestampStart	1802206800
 ebitda	11736000512
 ebitdaMargins	0.36626
-enterpriseToEbitda	156.793
-enterpriseToRevenue	57.427
-enterpriseValue	1840118628352
+enterpriseToEbitda	165.738
+enterpriseToRevenue	60.703
+enterpriseValue	1945100353536
 epsCurrentYear	0.29354
 epsForward	2.74233
 epsTrailingTwelveMonths	0.24
@@ -49,33 +49,33 @@ exchangeDataDelayedBy	15
 exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
-fiftyDayAverage	143.7032
-fiftyDayAverageChange	1.0567932
-fiftyDayAverageChangePercent	0.007353999
-fiftyTwoWeekChangePercent	-13.50109
+fiftyDayAverage	143.637
+fiftyDayAverageChange	3.3130035
+fiftyDayAverageChangePercent	0.023065113
+fiftyTwoWeekChangePercent	-10.059023
 fiftyTwoWeekHigh	225.64
-fiftyTwoWeekHighChange	-80.880005
-fiftyTwoWeekHighChangePercent	-0.3584471
+fiftyTwoWeekHighChange	-78.69
+fiftyTwoWeekHighChangePercent	-0.34874138
 fiftyTwoWeekLow	104.83
-fiftyTwoWeekLowChange	39.929993
-fiftyTwoWeekLowChangePercent	0.38090235
+fiftyTwoWeekLowChange	42.119995
+fiftyTwoWeekLowChangePercent	0.40179333
 fiftyTwoWeekRange	104.83 - 225.64
 financialCurrency	USD
 firstTradeDateMilliseconds	1781271000000
 floatShares	4673515644
 forwardEps	2.74233
-forwardPE	52.787224
+forwardPE	53.585815
 fullExchangeName	NasdaqGS
 fullTimeEmployees	21000
-fulldayChange	5.3399963
-fulldayChangePercent	3.835653
-fulldayPrice	144.76
+fulldayChange	1.0400085
+fulldayChangePercent	0.7184364
+fulldayPrice	146.95
 gmtOffSetMilliseconds	-18000000
 grossMargins	0.56755
 grossProfits	18186000384
 hasPrePostMarketData	True
 heldPercentInsiders	0.12645
-heldPercentInstitutions	0.49347
+heldPercentInstitutions	0.49348
 impliedSharesOutstanding	13581063709
 industry	Aerospace & Defense
 industryDisp	Aerospace & Defense
@@ -88,7 +88,7 @@ lastFiscalYearEnd	1767139200
 longBusinessSummary	Space Exploration Technologies Corp. provides satellite-based broadband services in the United States, Ireland, Canada, and internationally. It operates through three operating segments: Space, Connectivity, and AI. The Space segment designs, manufactures, and launches reusable rockets to provide access to space. It also provides launch services for the deployment of payloads to intended orbits for commercial and government customers utilizing Falcon 9 and Falcon Heavy; and engages in the launch and development for the development of spacecraft and the provision of launch and mission services for government agency space programs utilizing Falcon 9, Falcon Heavy, Starship, and Dragon. Its company's Connectivity segment operates broadband data and communications network by various Starlink satellites in low-earth orbit, delivering connectivity to various consumers, enterprise, and government customers. The company's AI segment operates a vertically integrated AI platform spanning a frontier LLM Grok; AI solutions for consumer and enterprise customers; X, a real-time information, entertainment, and free speech platform; and AI computational infrastructure. Space Exploration Technologies Corp. was incorporated in 2002 and is based in Starbase, Texas.
 longName	Space Exploration Technologies Corp.
 market	us_market
-marketCap	1965994803200
+marketCap	1995737399296
 marketState	POSTPOST
 maxAge	86400
 messageBoardId	finmb_7702894
@@ -98,20 +98,20 @@ newListingDate	2026-06-12
 nextFiscalYearEnd	1798675200
 nonDilutedMarketCap	1811034845594
 numberOfAnalystOpinions	39
-open	138.6575
+open	144.84
 operatingCashflow	15761999872
 operatingMargins	0.01794
 payoutRatio	0.0
 phone	310 363 6000
-postMarketChange	-0.19999695
-postMarketChangePercent	-0.1381576
-postMarketPrice	144.56
-postMarketTime	1797037199
-previousClose	139.22
-priceEpsCurrentYear	493.15253
+postMarketChange	-1.2529907
+postMarketChangePercent	-0.8526647
+postMarketPrice	145.697
+postMarketTime	1797296399
+previousClose	144.76
+priceEpsCurrentYear	500.6132
 priceHint	2
-priceToBook	11.1199875
-priceToSalesTrailing12Months	61.354893
+priceToBook	11.288217
+priceToSalesTrailing12Months	62.2831
 profitMargins	-0.08613
 quickRatio	2.945
 quoteSourceName	Nasdaq Real Time Price
@@ -119,16 +119,16 @@ quoteType	EQUITY
 recommendationKey	buy
 recommendationMean	1.7381
 region	US
-regularMarketChange	5.53999
-regularMarketChangePercent	3.97931
-regularMarketDayHigh	145.99
-regularMarketDayLow	136.6
-regularMarketDayRange	136.6 - 145.99
-regularMarketOpen	138.6575
-regularMarketPreviousClose	139.22
-regularMarketPrice	144.76
-regularMarketTime	1797022801
-regularMarketVolume	219468697
+regularMarketChange	2.19
+regularMarketChangePercent	1.51285
+regularMarketDayHigh	148.8274
+regularMarketDayLow	143.79
+regularMarketDayRange	143.79 - 148.8274
+regularMarketOpen	144.84
+regularMarketPreviousClose	144.76
+regularMarketPrice	146.95
+regularMarketTime	1797282000
+regularMarketVolume	108676039
 revenueGrowth	1.614
 revenuePerShare	5.173
 sector	Industrials
@@ -145,7 +145,7 @@ shortRatio	1.5
 sourceInterval	15
 state	TX
 symbol	SPCX
-syntheticPEG	0.3270583890954151
+syntheticPEG	0.3320062887236679
 targetHighPrice	800.0
 targetLowPrice	70.0
 targetMeanPrice	252.41846
@@ -158,13 +158,13 @@ tradeable	False
 trailingAnnualDividendRate	0.0
 trailingAnnualDividendYield	0.0
 trailingEps	0.24
-trailingPE	603.1667
+trailingPE	612.2917
 trailingPegRatio	None
 triggerable	True
-twoHundredDayAverage	143.58627
-twoHundredDayAverageChange	1.1737213
-twoHundredDayAverageChangePercent	0.008174328
+twoHundredDayAverage	143.5955
+twoHundredDayAverageChange	3.3544922
+twoHundredDayAverageChangePercent	0.023360705
 typeDisp	Equity
-volume	219468697
+volume	108676039
 website	https://www.spacex.com
 zip	78521

@@ -1,6 +1,6 @@
 Metric	Value
-52WeekChange	0.71941257
-SandP52WeekChange	0.032099962
+52WeekChange	0.76667464
+SandP52WeekChange	0.036625743
 address1	1000 North West Street
 address2	Suite 1200
 allTimeHigh	329.88
@@ -9,10 +9,10 @@ ask	155.33
 askSize	1
 auditRisk	7
 averageAnalystRating	1.5 - Strong Buy
-averageDailyVolume10Day	30189300
-averageDailyVolume3Month	26023403
-averageVolume	26023403
-averageVolume10days	30189300
+averageDailyVolume10Day	30249150
+averageDailyVolume3Month	25971885
+averageVolume	25971885
+averageVolume10days	30249150
 beta	2.396
 bid	140.47
 bidSize	1
@@ -22,22 +22,22 @@ city	Wilmington
 companyOfficers	[{'maxAge': 1, 'name': 'Mr. Matthew J. Murphy', 'age': 52, 'title': 'CEO & Chairman', 'yearBorn': 1973, 'fiscalYear': 2026, 'totalPay': 4864280, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Christopher R. Koopmans', 'age': 48, 'title': 'President & COO', 'yearBorn': 1977, 'fiscalYear': 2026, 'totalPay': 2119420, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Daniel J. Durn', 'age': 59, 'title': 'CFO, Executive VP & Principal Financial Officer', 'yearBorn': 1966, 'fiscalYear': 2026, 'totalPay': 127802, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Mark J. Casper Esq.', 'age': 57, 'title': 'Executive VP, Secretary & Chief Legal Officer', 'yearBorn': 1968, 'fiscalYear': 2026, 'totalPay': 1299434, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Willem A. Meintjes', 'age': 44, 'title': 'Advisor', 'yearBorn': 1981, 'fiscalYear': 2026, 'totalPay': 1811433, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Sandeep  Bharathi', 'age': 54, 'title': 'President of Data Center Group', 'yearBorn': 1971, 'fiscalYear': 2026, 'totalPay': 2169438, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Justin  Scarpulla', 'age': 52, 'title': 'Senior VP & Chief Accounting Officer', 'yearBorn': 1973, 'fiscalYear': 2026, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Ross Clark Seymore', 'title': 'Senior Vice President of Investor Relations', 'fiscalYear': 2026, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Gary  Ignatin', 'title': 'Executive Vice President of Corporate Development', 'fiscalYear': 2026, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Mike  Roberts', 'title': 'Senior VP & Chief Marketing Officer', 'fiscalYear': 2026, 'exercisedValue': 0, 'unexercisedValue': 0}]
 compensationAsOfEpochDate	1798675200
 compensationRisk	10
-corporateActions	[]
+corporateActions	[{'header': 'Dividend', 'message': 'MRVL announced a cash dividend of $0.06 with an ex-date of Jan. 8, 2027', 'meta': {'eventType': 'DIVIDEND', 'dateEpochMs': 1799384400000, 'amount': '0.06'}}]
 country	United States
 cryptoTradeable	False
 currency	USD
-currentPrice	148.86
+currentPrice	147.51
 currentRatio	3.02
 customPriceAlertConfidence	HIGH
 dateShortInterest	1795996800
-dayHigh	150.98
-dayLow	142.34
+dayHigh	160.0
+dayLow	147.36
 debtToEquity	27.78
 discount_to_intrinsic_value	-529.71
 displayName	Marvell
-dividendDate	1793232000
+dividendDate	1801094400
 dividendRate	0.24
-dividendYield	0.17
+dividendYield	0.16
 earningsCallTimestampEnd	1796160600
 earningsCallTimestampStart	1796160600
 earningsGrowth	-0.659
@@ -47,43 +47,43 @@ earningsTimestampEnd	1804194000
 earningsTimestampStart	1804194000
 ebitda	3154099968
 ebitdaMargins	0.29951
-enterpriseToEbitda	40.856
-enterpriseToRevenue	12.237
-enterpriseValue	128862593024
+enterpriseToEbitda	41.507
+enterpriseToRevenue	12.432
+enterpriseValue	130917580800
 epsCurrentYear	4.34378
 epsForward	8.75282
 epsTrailingTwelveMonths	3.22
 eps_normalized_growth	-0.7257897583009283
 esgPopulated	False
-exDividendDate	1791504000
+exDividendDate	1799366400
 exchange	NMS
 exchangeDataDelayedBy	15
 exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
-fiftyDayAverage	193.6742
-fiftyDayAverageChange	-44.814194
-fiftyDayAverageChangePercent	-0.2313896
-fiftyTwoWeekChangePercent	71.94125
+fiftyDayAverage	191.2898
+fiftyDayAverageChange	-43.7798
+fiftyDayAverageChangePercent	-0.22886637
+fiftyTwoWeekChangePercent	76.667465
 fiftyTwoWeekHigh	329.88
-fiftyTwoWeekHighChange	-181.02
-fiftyTwoWeekHighChangePercent	-0.548745
+fiftyTwoWeekHighChange	-182.37001
+fiftyTwoWeekHighChangePercent	-0.55283743
 fiftyTwoWeekLow	70.69
-fiftyTwoWeekLowChange	78.17
-fiftyTwoWeekLowChangePercent	1.1058141
+fiftyTwoWeekLowChange	76.81999
+fiftyTwoWeekLowChangePercent	1.0867165
 fiftyTwoWeekRange	70.69 - 329.88
 financialCurrency	USD
 firstTradeDateMilliseconds	962371800000
 fiveYearAvgDividendYield	0.28
 floatShares	875170210
 forwardEps	8.75282
-forwardPE	17.00709
+forwardPE	16.852854
 freeCashflow	1574537472
 fullExchangeName	NasdaqGS
 fullTimeEmployees	7480
-fulldayChange	4.630005
-fulldayChangePercent	3.1893675
-fulldayPrice	148.86
+fulldayChange	-0.2899933
+fulldayChangePercent	-0.1948094
+fulldayPrice	147.51
 gmtOffSetMilliseconds	-18000000
 governanceEpochDate	1796083200
 graham_intrinsic_value	23.02
@@ -91,7 +91,7 @@ grossMargins	0.52532
 grossProfits	5532100096
 hasPrePostMarketData	True
 heldPercentInsiders	0.00495
-heldPercentInstitutions	0.80871004
+heldPercentInstitutions	0.80874
 impliedSharesOutstanding	899978000
 industry	Semiconductors
 industryDisp	Semiconductors
@@ -107,33 +107,33 @@ lastSplitFactor	2:1
 longBusinessSummary	Marvell Technology, Inc., together with its subsidiaries, provides data infrastructure semiconductor solutions and spanning the data center core to network edge in the United States, Argentina, China, India, Israel, Japan, Singapore, South Korea, Taiwan, Vietnam, and internationally. The company develops and scales system-on-a-chip architectures, integrating analog, mixed-signal, and digital signal processing functionality. It offers a portfolio of ethernet solutions, including spanning controllers, network adapters, physical transceivers, and switches; single or multiple core processors; and custom application specific integrated circuits, interconnects, fibre channel adapters, and processors. The company also provides interconnect products, including pulse amplitude modulation, coherent and coherent-lite digital signal processors (DSPs), laser drivers, trans-impedance amplifiers, silicon photonics, co-packaged optics, linear pluggable optics chipsets, data center interconnect, active electrical cable DSPs and peripheral component interconnect express retimer solutions; fibre channel products comprising host bus adapters and controllers for server and storage system connectivity; storage controllers for hard disk drives and solid-state-drives; host system interfaces, including serial advanced technology attachment and serial attached SCSI, peripheral component interconnect express, compute express link switches, non-volatile memory express (NVMe), and NVMe over fabrics; and develops ultra accelerator linkTM switches and ethernet for scale-up networking switches. The company serves data centers, communications, and other markets. It offers its products through direct customers and distributors. The company has collaboration with to address AI infrastructure needs at the server and pod levels. Marvell Technology, Inc. was incorporated in 1995 and is headquartered in Wilmington, Delaware.
 longName	Marvell Technology, Inc.
 market	us_market
-marketCap	133970722816
+marketCap	132755750912
 marketState	POSTPOST
 maxAge	86400
 messageBoardId	finmb_31158
 mostRecentQuarter	1793404800
-nameChangeDate	2026-12-11
+nameChangeDate	2026-12-14
 netIncomeToCommon	1431699968
 nextFiscalYearEnd	1801353600
 nonDilutedMarketCap	130232113760
 numberOfAnalystOpinions	38
-open	144.96
+open	151.74
 operatingCashflow	2393499904
 operatingMargins	0.17999001
 overallRisk	9
 payoutRatio	0.15
-pegRatio	16.89
+pegRatio	17.13
 phone	302 295 4840
-postMarketChange	0.94000244
-postMarketChangePercent	0.63146746
-postMarketPrice	149.8
-postMarketTime	1797037195
+postMarketChange	1.6746979
+postMarketChangePercent	1.1353115
+postMarketPrice	149.1847
+postMarketTime	1797296383
 prevName	Marvell Technology Group Ltd.
-previousClose	145.17
-priceEpsCurrentYear	34.26969
+previousClose	148.86
+priceEpsCurrentYear	33.9589
 priceHint	2
-priceToBook	8.815065
-priceToSalesTrailing12Months	12.721558
+priceToBook	8.735122
+priceToSalesTrailing12Months	12.606186
 profitMargins	0.13595
 quickRatio	2.237
 quoteSourceName	Nasdaq Real Time Price
@@ -141,16 +141,16 @@ quoteType	EQUITY
 recommendationKey	strong_buy
 recommendationMean	1.45238
 region	US
-regularMarketChange	3.69
-regularMarketChangePercent	2.54185
-regularMarketDayHigh	150.98
-regularMarketDayLow	142.34
-regularMarketDayRange	142.34 - 150.98
-regularMarketOpen	144.96
-regularMarketPreviousClose	145.17
-regularMarketPrice	148.86
-regularMarketTime	1797022801
-regularMarketVolume	18742205
+regularMarketChange	-1.35001
+regularMarketChangePercent	-0.906896
+regularMarketDayHigh	160.0
+regularMarketDayLow	147.36
+regularMarketDayRange	147.36 - 160.0
+regularMarketOpen	151.74
+regularMarketPreviousClose	148.86
+regularMarketPrice	147.51
+regularMarketTime	1797282001
+regularMarketVolume	21336758
 returnOnAssets	0.047340002
 returnOnEquity	0.08645
 revenueGrowth	0.521
@@ -172,7 +172,7 @@ state	DE
 symbol	MRVL
 targetHighPrice	370.0
 targetLowPrice	145.0
-targetMeanPrice	254.33058
+targetMeanPrice	254.8569
 targetMedianPrice	250.0
 totalCash	3921999872
 totalCashPerShare	4.466
@@ -182,13 +182,13 @@ tradeable	False
 trailingAnnualDividendRate	0.0
 trailingAnnualDividendYield	0.0
 trailingEps	3.22
-trailingPE	46.229813
+trailingPE	45.81056
 trailingPegRatio	None
 triggerable	True
-twoHundredDayAverage	192.9408
-twoHundredDayAverageChange	-44.080795
-twoHundredDayAverageChangePercent	-0.22846799
+twoHundredDayAverage	193.28865
+twoHundredDayAverageChange	-45.778656
+twoHundredDayAverageChangePercent	-0.23684089
 typeDisp	Equity
-volume	18742205
+volume	21336758
 website	https://www.marvell.com
 zip	19801

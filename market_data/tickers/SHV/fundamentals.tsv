@@ -1,23 +1,23 @@
 Metric	Value
 allTimeHigh	112.99
 allTimeLow	102.23
-ask	110.16
-askSize	140500
-averageDailyVolume10Day	3276000
-averageDailyVolume3Month	3954839
-averageVolume	3954839
-averageVolume10days	3276000
+ask	0.0
+askSize	66800
+averageDailyVolume10Day	3367770
+averageDailyVolume3Month	3972041
+averageVolume	3972041
+averageVolume10days	3367770
 beta3Year	0.01
-bid	110.15
-bidSize	154100
+bid	0.0
+bidSize	4400
 category	Ultrashort Bond
 companyOfficers	[]
 corporateActions	[]
 cryptoTradeable	False
 currency	USD
 customPriceAlertConfidence	HIGH
-dayHigh	110.16
-dayLow	110.15
+dayHigh	110.17
+dayLow	110.16
 displayName	0–1 Year Treasury Bond ETF
 dividendDate	1522972800
 dividendYield	3.64
@@ -27,10 +27,10 @@ exchangeDataDelayedBy	20
 exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
-fiftyDayAverage	110.1874
-fiftyDayAverageChange	-0.027397156
-fiftyDayAverageChangePercent	-0.00024864145
-fiftyTwoWeekChangePercent	-0.16319156
+fiftyDayAverage	110.1896
+fiftyDayAverageChange	-0.029594421
+fiftyDayAverageChangePercent	-0.00026857728
+fiftyTwoWeekChangePercent	-0.14503002
 fiftyTwoWeekHigh	110.45
 fiftyTwoWeekHighChange	-0.2899933
 fiftyTwoWeekHighChangePercent	-0.0026255618
@@ -39,10 +39,10 @@ fiftyTwoWeekLowChange	0.30000305
 fiftyTwoWeekLowChangePercent	0.002730776
 fiftyTwoWeekRange	109.86 - 110.45
 firstTradeDateMilliseconds	1168525800000
-fiveYearAverageReturn	0.0372361
+fiveYearAverageReturn	0.037311498
 fullExchangeName	NYSE
-fulldayChange	0.03199768
-fulldayChangePercent	0.0290571
+fulldayChange	0.009994507
+fulldayChangePercent	0.009072718
 fulldayPrice	110.16
 fundFamily	iShares
 fundInceptionDate	1167955200
@@ -57,34 +57,34 @@ market	us_market
 marketState	POSTPOST
 maxAge	86400
 messageBoardId	finmb_31131108
-navPrice	110.10813
+navPrice	110.14317
 netAssets	20918794200.0
 netExpenseRatio	0.15
 open	110.16
 phone	415-670-2000
-postMarketChange	-0.008003235
-postMarketChangePercent	-0.0072651003
-postMarketPrice	110.152
-postMarketTime	1797037191
-previousClose	110.12
+postMarketChange	0.0
+postMarketChangePercent	0.0
+postMarketPrice	110.16
+postMarketTime	1797293734
+previousClose	110.16
 priceHint	2
-quoteSourceName	Nasdaq Real Time Price
+quoteSourceName	Delayed Quote
 quoteType	ETF
 region	US
-regularMarketChange	0.0400009
-regularMarketChangePercent	0.0363248
-regularMarketDayHigh	110.16
-regularMarketDayLow	110.15
-regularMarketDayRange	110.15 - 110.16
+regularMarketChange	0.0
+regularMarketChangePercent	0.0
+regularMarketDayHigh	110.17
+regularMarketDayLow	110.16
+regularMarketDayRange	110.16 - 110.17
 regularMarketOpen	110.16
-regularMarketPreviousClose	110.12
+regularMarketPreviousClose	110.16
 regularMarketPrice	110.16
-regularMarketTime	1797022841
-regularMarketVolume	3177037
+regularMarketTime	1797282026
+regularMarketVolume	3221668
 shortName	iShares 0-1 Year Treasury Bond 
 sourceInterval	15
 symbol	SHV
-threeYearAverageReturn	0.0435124
+threeYearAverageReturn	0.043638702
 totalAssets	20918794240
 tradeable	False
 trailingAnnualDividendRate	0.0
@@ -93,10 +93,10 @@ trailingPegRatio	None
 trailingThreeMonthNavReturns	0.91021
 trailingThreeMonthReturns	0.91021
 triggerable	True
-twoHundredDayAverage	110.21475
-twoHundredDayAverageChange	-0.054748535
-twoHundredDayAverageChangePercent	-0.0004967442
+twoHundredDayAverage	110.21375
+twoHundredDayAverageChange	-0.053749084
+twoHundredDayAverageChangePercent	-0.00048768037
 typeDisp	ETF
-volume	3177037
+volume	3221668
 yield	0.0364
 ytdReturn	3.24666

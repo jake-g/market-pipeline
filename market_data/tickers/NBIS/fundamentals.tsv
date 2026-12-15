@@ -1,6 +1,6 @@
 Metric	Value
-52WeekChange	0.028965712
-SandP52WeekChange	0.032099962
+52WeekChange	0.038821816
+SandP52WeekChange	0.036625743
 address1	Schiphol Boulevard 165
 address2	Schiphol P7
 allTimeHigh	299.86
@@ -9,15 +9,15 @@ ask	87.8
 askSize	41
 auditRisk	3
 averageAnalystRating	1.8 - Buy
-averageDailyVolume10Day	24311810
-averageDailyVolume3Month	24878669
-averageVolume	24878669
-averageVolume10days	24311810
+averageDailyVolume10Day	24821540
+averageDailyVolume3Month	25063015
+averageVolume	25063015
+averageVolume10days	24821540
 beta	1.659
 bid	73.04
 bidSize	1
 boardRisk	9
-bookValue	41.966
+bookValue	41.987
 city	Schiphol
 companyOfficers	[{'maxAge': 1, 'name': 'Mr. Arkady  Volozh', 'age': 61, 'title': 'Founder, CEO & Non-Independent Executive Director', 'yearBorn': 1964, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Ms. Maria del Dado Alonso Sanchez', 'title': 'Chief Financial Officer', 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Dr. Ophir  Nave', 'age': 55, 'title': 'COO & Non-Independent Executive Director', 'yearBorn': 1970, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Danila  Shtan', 'title': 'Chief Technology Officer', 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Neil A. Doshi', 'title': 'VP & Head of Investor Relations', 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Attorney Yael  Almog', 'age': 57, 'title': 'General Counsel', 'yearBorn': 1968, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Tom  Blackwell', 'title': 'Chief Communications Officer', 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Ms. Lindsey  Irvine', 'title': 'Chief Marketing Officer', 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Roman  Chernin', 'title': 'Chief Business Officer', 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Ms. Elena  Bunina', 'age': 48, 'title': 'Head of Science and Education & Non-Independent Non-Executive Director', 'yearBorn': 1977, 'exercisedValue': 0, 'unexercisedValue': 0}]
 compensationRisk	10
@@ -25,12 +25,12 @@ corporateActions	[]
 country	Netherlands
 cryptoTradeable	False
 currency	USD
-currentPrice	84.29
+currentPrice	84.4
 currentRatio	5.306
 customPriceAlertConfidence	HIGH
 dateShortInterest	1795996800
-dayHigh	91.1093
-dayLow	82.78
+dayHigh	89.92
+dayLow	83.4
 debtToEquity	130.875
 displayName	Nebius
 dividendYield	0.0
@@ -41,11 +41,11 @@ earningsTimestampEnd	1802352600
 earningsTimestampStart	1802352600
 ebitda	612200000
 ebitdaMargins	0.27957
-enterpriseToEbitda	57.335
-enterpriseToRevenue	16.029
-enterpriseValue	35100585984
+enterpriseToEbitda	54.546
+enterpriseToRevenue	15.249
+enterpriseValue	33392963584
 epsCurrentYear	-1.12417
-epsForward	-3.04414
+epsForward	-2.90634
 epsTrailingTwelveMonths	-0.26
 esgPopulated	False
 exchange	NMS
@@ -53,35 +53,35 @@ exchangeDataDelayedBy	15
 exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
-fiftyDayAverage	147.3402
-fiftyDayAverageChange	-63.050194
-fiftyDayAverageChangePercent	-0.42792258
-fiftyTwoWeekChangePercent	2.8965712
+fiftyDayAverage	144.3804
+fiftyDayAverageChange	-59.9804
+fiftyDayAverageChangePercent	-0.4154331
+fiftyTwoWeekChangePercent	3.8821816
 fiftyTwoWeekHigh	299.86
-fiftyTwoWeekHighChange	-215.56998
-fiftyTwoWeekHighChangePercent	-0.7189021
+fiftyTwoWeekHighChange	-215.45999
+fiftyTwoWeekHighChangePercent	-0.7185353
 fiftyTwoWeekLow	73.52
-fiftyTwoWeekLowChange	10.770004
-fiftyTwoWeekLowChangePercent	0.14649081
+fiftyTwoWeekLowChange	10.880005
+fiftyTwoWeekLowChangePercent	0.14798701
 fiftyTwoWeekRange	73.52 - 299.86
 financialCurrency	USD
 firstTradeDateMilliseconds	1729517400000
 floatShares	249880900
-forwardEps	-3.04414
-forwardPE	-27.689264
+forwardEps	-2.90634
+forwardPE	-29.039963
 freeCashflow	-20390912000
 fullExchangeName	NasdaqGS
 fullTimeEmployees	1543
-fulldayChange	-5.090004
-fulldayChangePercent	-5.6411433
-fulldayPrice	84.29
+fulldayChange	0.7099991
+fulldayChangePercent	0.8423289
+fulldayPrice	84.4
 gmtOffSetMilliseconds	-18000000
 governanceEpochDate	1796083200
 grossMargins	0.75998
 grossProfits	1664199936
 hasPrePostMarketData	True
 heldPercentInsiders	0.03127
-heldPercentInstitutions	0.70938003
+heldPercentInstitutions	0.70941
 impliedSharesOutstanding	292902405
 industry	Internet Content & Information
 industryDisp	Internet Content & Information
@@ -92,33 +92,33 @@ language	en-US
 lastFiscalYearEnd	1767139200
 longBusinessSummary	Nebius Group N.V., a technology company, engages in building full-stack infrastructure to service the global AI industry in the United States, the United Kingdom, and internationally. It offers Nebius builds full-stack infrastructure for AI, including large-scale GPU clusters, cloud platforms, and tools and services for developers. The company also provides TripleTen, an edtech platform for re-skilling individuals for careers in technolgy; and Avride, which develops autonomous driving technology for self-driving cars and delivery robotics. It has a strategic alliance with NVIDIA Corporation to support the expansion of the company's AI cloud infrastructure. The company was formerly known as Yandex N.V. and changed its name to Nebius Group N.V. in August 2024. Nebius Group N.V. was founded in 1989 and is based in Schiphol, the Netherlands.
 market	us_market
-marketCap	24688744448
+marketCap	24720963584
 marketState	POSTPOST
 maxAge	86400
 messageBoardId	finmb_52034495
 mostRecentQuarter	1790726400
-nameChangeDate	2026-12-11
+nameChangeDate	2026-12-14
 netIncomeToCommon	122900000
 nextFiscalYearEnd	1798675200
 nonDilutedMarketCap	28645855208
 numberOfAnalystOpinions	22
-open	91.015
+open	83.83
 operatingCashflow	5065399808
 operatingMargins	-0.18667999
 overallRisk	10
 payoutRatio	0.0
 pegRatio	0.25
 phone	31 847 734 2000
-postMarketChange	0.8499985
-postMarketChangePercent	1.0084214
-postMarketPrice	85.14
-postMarketTime	1797037190
+postMarketChange	0.8149948
+postMarketChangePercent	0.96563363
+postMarketPrice	85.215
+postMarketTime	1797296393
 prevName	Yandex N.V.
-previousClose	90.23
-priceEpsCurrentYear	-74.97977
+previousClose	84.29
+priceEpsCurrentYear	-75.07762
 priceHint	2
-priceToBook	2.0085309
-priceToSalesTrailing12Months	11.274429
+priceToBook	2.0101461
+priceToSalesTrailing12Months	11.289143
 profitMargins	0.05685
 quickRatio	4.847
 quoteSourceName	Nasdaq Real Time Price
@@ -126,16 +126,16 @@ quoteType	EQUITY
 recommendationKey	buy
 recommendationMean	1.75
 region	US
-regularMarketChange	-5.94
-regularMarketChangePercent	-6.58318
-regularMarketDayHigh	91.1093
-regularMarketDayLow	82.78
-regularMarketDayRange	82.78 - 91.1093
-regularMarketOpen	91.015
-regularMarketPreviousClose	90.23
-regularMarketPrice	84.29
-regularMarketTime	1797022800
-regularMarketVolume	24959657
+regularMarketChange	0.110001
+regularMarketChangePercent	0.130503
+regularMarketDayHigh	89.92
+regularMarketDayLow	83.4
+regularMarketDayRange	83.4 - 89.92
+regularMarketOpen	83.83
+regularMarketPreviousClose	84.29
+regularMarketPrice	84.4
+regularMarketTime	1797282000
+regularMarketVolume	20743855
 returnOnAssets	-0.0104600005
 returnOnEquity	0.01455
 revenueGrowth	5.713
@@ -169,10 +169,10 @@ trailingEps	-0.26
 trailingPE	83.69531
 trailingPegRatio	None
 triggerable	True
-twoHundredDayAverage	179.71075
-twoHundredDayAverageChange	-95.42075
-twoHundredDayAverageChangePercent	-0.53096855
+twoHundredDayAverage	179.6078
+twoHundredDayAverageChange	-95.2078
+twoHundredDayAverageChangePercent	-0.53008723
 typeDisp	Equity
-volume	24959657
+volume	20743855
 website	https://nebius.com
 zip	1118 BG

@@ -1,21 +1,21 @@
 Metric	Value
-52WeekChange	0.12448406
-SandP52WeekChange	0.032099962
+52WeekChange	0.10173142
+SandP52WeekChange	0.036625743
 address1	800 Capitol Street
 address2	Suite 3000
 allTimeHigh	249.92
 allTimeLow	1.375
-ask	244.0
-askSize	200
+ask	0.0
+askSize	100
 auditRisk	1
 averageAnalystRating	1.7 - Buy
-averageDailyVolume10Day	1749730
-averageDailyVolume3Month	2199634
-averageVolume	2199634
-averageVolume10days	1749730
+averageDailyVolume10Day	1831990
+averageDailyVolume3Month	2188038
+averageVolume	2188038
+averageVolume10days	1831990
 beta	0.367
-bid	240.28
-bidSize	300
+bid	0.0
+bidSize	200
 boardRisk	1
 bookValue	24.809
 city	Houston
@@ -26,18 +26,18 @@ corporateActions	[]
 country	United States
 cryptoTradeable	False
 currency	USD
-currentPrice	240.53
+currentPrice	239.09
 currentRatio	0.822
 customPriceAlertConfidence	HIGH
 dateShortInterest	1795996800
-dayHigh	243.0
-dayLow	240.3001
+dayHigh	242.75
+dayLow	238.0
 debtToEquity	237.252
 discount_to_intrinsic_value	38.11
 displayName	Waste Management
 dividendDate	1797552000
 dividendRate	3.78
-dividendYield	1.56
+dividendYield	1.57
 earningsCallTimestampEnd	1793196000
 earningsCallTimestampStart	1793196000
 earningsGrowth	0.376
@@ -47,11 +47,11 @@ earningsTimestampEnd	1801083600
 earningsTimestampStart	1801083600
 ebitda	7888000000
 ebitdaMargins	0.30257
-enterpriseToEbitda	15.159
-enterpriseToRevenue	4.587
-enterpriseValue	119572586496
-epsCurrentYear	8.10211
-epsForward	8.94647
+enterpriseToEbitda	14.989
+enterpriseToRevenue	4.535
+enterpriseValue	118236528640
+epsCurrentYear	8.10147
+epsForward	8.94456
 epsTrailingTwelveMonths	7.62
 eps_normalized_growth	0.3218922864716993
 esgPopulated	False
@@ -61,29 +61,29 @@ exchangeDataDelayedBy	20
 exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
-fiftyDayAverage	232.8022
-fiftyDayAverageChange	7.7277985
-fiftyDayAverageChangePercent	0.0331947
-fiftyTwoWeekChangePercent	12.448406
+fiftyDayAverage	233.5748
+fiftyDayAverageChange	5.5151978
+fiftyDayAverageChangePercent	0.023612127
+fiftyTwoWeekChangePercent	10.1731415
 fiftyTwoWeekHigh	249.92
-fiftyTwoWeekHighChange	-9.389999
-fiftyTwoWeekHighChangePercent	-0.037572023
+fiftyTwoWeekHighChange	-10.830002
+fiftyTwoWeekHighChangePercent	-0.043333873
 fiftyTwoWeekLow	200.58
-fiftyTwoWeekLowChange	39.949997
-fiftyTwoWeekLowChangePercent	0.19917238
+fiftyTwoWeekLowChange	38.509995
+fiftyTwoWeekLowChangePercent	0.19199319
 fiftyTwoWeekRange	200.58 - 249.92
 financialCurrency	USD
 firstTradeDateMilliseconds	582989400000
 fiveYearAvgDividendYield	1.5
 floatShares	396382366
-forwardEps	8.94647
-forwardPE	26.885464
+forwardEps	8.94456
+forwardPE	26.730213
 freeCashflow	2479124992
 fullExchangeName	NYSE
 fullTimeEmployees	60500
-fulldayChange	-1.449997
-fulldayChangePercent	-0.5980602
-fulldayPrice	240.53
+fulldayChange	0.02999878
+fulldayChangePercent	0.012471949
+fulldayPrice	239.09
 gmtOffSetMilliseconds	-18000000
 governanceEpochDate	1796083200
 graham_intrinsic_value	396.0
@@ -91,7 +91,7 @@ grossMargins	0.40387002
 grossProfits	10529000448
 hasPrePostMarketData	True
 heldPercentInsiders	0.00263
-heldPercentInstitutions	0.85583
+heldPercentInstitutions	0.85577005
 impliedSharesOutstanding	397634916
 industry	Waste Management
 industryDisp	Waste Management
@@ -106,7 +106,7 @@ lastFiscalYearEnd	1767139200
 longBusinessSummary	Waste Management, Inc., through its subsidiaries, provides environmental solutions to residential, commercial, industrial, and municipal customers in the United States, Canada, Western Europe, and internationally. It offers collection services, including picking up and transporting waste and recyclable materials from where it was generated to a transfer station, recovery facility, or disposal site; owns and operates transfer stations; and owns, develops, and operates landfill gas-to-energy facilities that produce renewable electricity and renewable natural gas. It also operates materials processing and commodities recycling services, including cardboard, paper, glass, metals, plastics, construction and demolition materials, and other recycling commodities are recovered for resale or redirected for other purposes; markets and resells recycling commodities; recycling brokerage services, such as managing the marketing of recyclable materials for third parties; and other strategic business solutions. In addition, the company collects recyclable food and yard waste, as well as markets and sells mulch, compost, soil amendments, and renewable energy; offers remediation and construction, and industrial waste services; and manages and markets fly ash. Further, it provides Regulated Waste and Compliance Services (RWCS), which offers compliance programs, as well as collection, processing, and disposal of regulated and specialized waste, including medical, pharmaceutical, and hazardous waste; and Secure Information Destruction (SID) services that include the collection of personal and confidential information for secure destruction and recycling of sorted office paper. The company was formerly known as USA Waste Services, Inc. and changed its name to Waste Management, Inc. in 1998. Waste Management, Inc. was founded in 1968 and is based in Houston, Texas.
 longName	Waste Management, Inc.
 market	us_market
-marketCap	95643123712
+marketCap	95070527488
 marketState	POSTPOST
 maxAge	86400
 messageBoardId	finmb_190694
@@ -115,39 +115,39 @@ netIncomeToCommon	3070000128
 nextFiscalYearEnd	1798675200
 nonDilutedMarketCap	95666984440
 numberOfAnalystOpinions	26
-open	241.77
+open	241.68
 operatingCashflow	6565000192
 operatingMargins	0.18913999
 overallRisk	1
 payoutRatio	0.48029998
-pegRatio	2.44
+pegRatio	2.41
 phone	713 512 6200
-postMarketChange	0.47000122
-postMarketChangePercent	0.19540232
-postMarketPrice	241.0
-postMarketTime	1797028638
-previousClose	242.45
-priceEpsCurrentYear	29.687328
+postMarketChange	0.16000366
+postMarketChangePercent	0.06692194
+postMarketPrice	239.25
+postMarketTime	1797292541
+previousClose	240.53
+priceEpsCurrentYear	29.511929
 priceHint	2
-priceToBook	9.6952715
-priceToSalesTrailing12Months	3.6687045
+priceToBook	9.637228
+priceToSalesTrailing12Months	3.6467407
 profitMargins	0.11776
 quickRatio	0.721
-quoteSourceName	Delayed Quote
+quoteSourceName	Nasdaq Real Time Price
 quoteType	EQUITY
 recommendationKey	buy
 recommendationMean	1.72414
 region	US
-regularMarketChange	-1.92
-regularMarketChangePercent	-0.791915
-regularMarketDayHigh	243.0
-regularMarketDayLow	240.3001
-regularMarketDayRange	240.3001 - 243.0
-regularMarketOpen	241.77
-regularMarketPreviousClose	242.45
-regularMarketPrice	240.53
-regularMarketTime	1797022802
-regularMarketVolume	1799852
+regularMarketChange	-1.44
+regularMarketChangePercent	-0.598679
+regularMarketDayHigh	242.75
+regularMarketDayLow	238.0
+regularMarketDayRange	238.0 - 242.75
+regularMarketOpen	241.68
+regularMarketPreviousClose	240.53
+regularMarketPrice	239.09
+regularMarketTime	1797282002
+regularMarketVolume	1497553
 returnOnAssets	0.0669
 returnOnEquity	0.31679
 revenueGrowth	0.063
@@ -169,23 +169,23 @@ state	TX
 symbol	WM
 targetHighPrice	290.0
 targetLowPrice	220.0
-targetMeanPrice	260.26923
-targetMedianPrice	260.0
+targetMeanPrice	260.84616
+targetMedianPrice	261.5
 totalCash	247000000
 totalCashPerShare	0.621
 totalDebt	23412000768
 totalRevenue	26069999616
 tradeable	False
 trailingAnnualDividendRate	3.66
-trailingAnnualDividendYield	0.015095897
+trailingAnnualDividendYield	0.015216397
 trailingEps	7.62
-trailingPE	31.565617
+trailingPE	31.37664
 trailingPegRatio	None
 triggerable	True
-twoHundredDayAverage	227.0953
-twoHundredDayAverageChange	13.434692
-twoHundredDayAverageChangePercent	0.059158828
+twoHundredDayAverage	227.12845
+twoHundredDayAverageChange	11.961548
+twoHundredDayAverageChangePercent	0.052664243
 typeDisp	Equity
-volume	1799852
+volume	1497553
 website	https://www.wm.com
 zip	77002
