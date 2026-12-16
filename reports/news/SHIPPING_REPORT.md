@@ -12,34 +12,34 @@ This report monitors global maritime chokepoints (Strait of Hormuz, Malacca Stra
 ## Chokepoint Status
 | Chokepoint    |   Vessels |   Congestion Index |
 |---------------|-----------|--------------------|
-| Hormuz        |         2 |               0.03 |
-| Bab_el_Mandeb |        26 |               0.37 |
-| Panama_Canal  |        25 |               0.69 |
-| Suez_Canal    |        49 |               0.7  |
-| Malacca       |       235 |               1.07 |
-| Taiwan_Strait |       246 |               1.12 |
+| Hormuz        |         1 |               0.02 |
+| Bab_el_Mandeb |        24 |               0.34 |
+| Suez_Canal    |        37 |               0.53 |
+| Panama_Canal  |        27 |               0.75 |
+| Malacca       |       240 |               1.09 |
+| Taiwan_Strait |       242 |               1.1  |
 
-Data as of 2026-12-06
+Data as of 2026-12-13
 
 ## Major Port Calls (7-day avg vs prior 4 weeks)
 | Port                   | Country                  | Last Date   |   7d Avg Calls |   4w Avg Calls | Δ%     |   Container 7d |   Tanker 7d |
 |------------------------|--------------------------|-------------|----------------|----------------|--------|----------------|-------------|
-| Singapore              | Singapore                | 2026-12-04  |          110.4 |          115.7 | -4.5%  |           32.3 |        68   |
-| Rotterdam              | The Netherlands          | 2026-12-04  |           81.4 |           80.6 | +1.1%  |           17.7 |        42.6 |
-| Shanghai               | China                    | 2026-12-04  |           75.3 |           79.9 | -5.7%  |           29.7 |        15   |
-| Antwerp                | Belgium                  | 2026-12-04  |           50.3 |           56.3 | -10.7% |           11.7 |        29.3 |
-| Ningbo                 | China                    | 2026-12-04  |           50.3 |           49.2 | +2.3%  |           31   |        11.9 |
-| Busan                  | Korea                    | 2026-12-04  |           46.4 |           46   | +1.0%  |           28   |         6.7 |
-| Kaohsiung              | Taiwan Province of China | 2026-12-04  |           29   |           28.2 | +2.7%  |           17.9 |         4.1 |
-| Houston (US-TX)        | United States            | 2026-12-04  |           20.1 |           20.4 | -1.1%  |            2.6 |        13.3 |
-| Hamburg                | Germany                  | 2026-12-04  |           16.3 |           16.4 | -0.9%  |            8.7 |         4.4 |
-| Los Angeles-Long Beach | United States            | 2026-12-04  |            8.9 |            9.8 | -9.5%  |            4.9 |         2   |
-| Jebel Ali              | United Arab Emirates     | 2026-12-04  |            4.1 |            4.9 | -15.9% |            2   |         0.7 |
+| Singapore              | Singapore                | 2026-12-11  |          115.7 |          114.8 | +0.8%  |           33.4 |        72   |
+| Rotterdam              | The Netherlands          | 2026-12-11  |           82.4 |           80.7 | +2.2%  |           17.3 |        42.4 |
+| Shanghai               | China                    | 2026-12-11  |           69.4 |           79.2 | -12.4% |           27.6 |        14   |
+| Antwerp                | Belgium                  | 2026-12-11  |           54.3 |           54.2 | +0.1%  |           10.9 |        32.4 |
+| Ningbo                 | China                    | 2026-12-11  |           46.1 |           49.6 | -6.9%  |           29   |         9.4 |
+| Busan                  | Korea                    | 2026-12-11  |           43.9 |           45.8 | -4.3%  |           24.6 |         7.6 |
+| Kaohsiung              | Taiwan Province of China | 2026-12-11  |           25.6 |           27.8 | -8.1%  |           16.7 |         2.7 |
+| Houston (US-TX)        | United States            | 2026-12-11  |           20.1 |           20.2 | -0.4%  |            3   |        13   |
+| Hamburg                | Germany                  | 2026-12-11  |           16.4 |           16.1 | +2.0%  |            8.4 |         3.6 |
+| Los Angeles-Long Beach | United States            | 2026-12-11  |           10.9 |            9.8 | +10.9% |            5.9 |         1.7 |
+| Jebel Ali              | United Arab Emirates     | 2026-12-11  |            4   |            4.8 | -17.0% |            1.3 |         0.7 |
 
 Source: IMF PortWatch `Daily_Ports_Data` (`port_calls.tsv`).
 
 ## Shipping Macro Metrics
 | Metric                              |   Latest | YoY Chg       | Date       |
 |-------------------------------------|----------|---------------|------------|
-| Ocean Freight PPI (PCU483111483111) |   572.97 | (+36.20% YoY) | 2026-10-01 |
+| Ocean Freight PPI (PCU483111483111) |   587.67 | (+45.92% YoY) | 2026-11-01 |
 | US Customs Duties (B235RC1Q027SBEA) |   275.3  | (-17.51% YoY) | 2026-07-01 |

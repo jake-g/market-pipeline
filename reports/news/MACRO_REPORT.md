@@ -1,6 +1,6 @@
 # Macroeconomic Regime Report
 
-*Generated 2026-12-14. All statistics are computed on
+*Generated 2026-12-15. All statistics are computed on
 native FRED observations (not the forward-filled daily grid); Δ columns are
 percentage changes for levels and percentage-point (pp) changes for rates,
 spreads and ratios.*
@@ -112,7 +112,7 @@ right rebases commodities and the dollar to 100 at the window start.
 |-------------|----------|--------|--------|--------|--------|----------|------|------------|
 | WTI_CRUDE   |    84.21 | -10.8% | -10.6% | +42.6% |    0.3 |       67 | ↓    | 2026-12-08 |
 | USD_INDEX   |   125.16 | +2.5%  | +5.9%  | +4.3%  |    1.3 |       89 | →    | 2026-12-11 |
-| USD_CNY     |     6.68 | +0.2%  | -0.4%  | -5.3%  |   -1.2 |       12 | →    | 2026-12-11 |
+| USD_CNY     |     6.68 | +0.2%  | -0.4%  | -5.3%  |   -1.2 |       11 | →    | 2026-12-11 |
 | USD_EUR     |     1.08 | -3.3%  | -7.0%  | -8.2%  |   -0.4 |       33 | →    | 2026-12-11 |
 | USD_JPY     |   161.33 | +1.6%  | +5.0%  | +4.0%  |    1.3 |       97 | →    | 2026-12-11 |
 
