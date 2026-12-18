@@ -5,7 +5,7 @@ import os
 from pathlib import Path
 import sys
 import time
-from typing import Any, Dict
+from typing import Any, Dict, Iterable, List, Optional
 
 import numpy as np
 import pandas as pd
@@ -137,6 +137,118 @@ def process_portfolio(tsv_path: str) -> pd.DataFrame:
   return full_df
 
 
+def export_watchlist_csv(
+    tickers: Iterable[str],
+    output_path: Path,
+) -> Path:
+  """Writes uppercase ticker symbols (one per line, no header) to a CSV.
+
+  Args:
+    tickers: Ordered iterable of ticker symbols to write.
+    output_path: Destination CSV path for thinkorswim watchlist import.
+
+  Returns:
+    Path to the written CSV file.
+  """
+  seen = set()
+  cleaned: List[str] = []
+  for raw in tickers:
+    sym = str(raw).strip().upper()
+    if sym and sym != "CASH" and sym not in seen:
+      seen.add(sym)
+      cleaned.append(sym)
+  output_path.parent.mkdir(parents=True, exist_ok=True)
+  output_path.write_text("\n".join(cleaned) + "\n", encoding="utf-8")
+  logger.info("Exported %d watchlist tickers to %s", len(cleaned), output_path)
+  return output_path
+
+
+def export_watchlists(
+    df: pd.DataFrame,
+    watchlists_dir: Path,
+    top_n: Optional[int] = None,
+) -> Dict[str, Path]:
+  """Exports config-driven thinkorswim watchlists from an active portfolio.
+
+  Uses ``config.py`` classifications (``ETF_SSGA_PROXY_MAP``,
+  ``BROAD_INDEX_SSGA_PROXIES``, ``ETF_YFINANCE_TICKERS``, ``SECTORS``,
+  ``CASH_LIKE_TICKERS``, ``EXTRA_FIXED_INCOME_TICKERS``, and
+  ``CRYPTO_COMMODITY_TICKERS``) to split active holdings into:
+    - ``combined_active.csv``: All unique non-CASH active tickers (A-Z).
+    - ``core_indexes.csv``: Top ``top_n`` broad/core index ETFs by weight.
+    - ``top_stocks.csv``: Top ``top_n`` individual company stocks by weight.
+    - ``sectors.csv``: All sector and thematic ETFs by weight.
+
+  Args:
+    df: Enriched active portfolio DataFrame with ``Ticker`` and weight columns.
+    watchlists_dir: Output directory for generated CSV files.
+    top_n: Max tickers for ranked watchlists (defaults to
+      ``config.WATCHLIST_TOP_N``).
+
+  Returns:
+    Mapping of watchlist name to written CSV ``Path``.
+  """
+  limit = config.WATCHLIST_TOP_N if top_n is None else top_n
+  weight_col = ("Portfolio_Weight_Pct"
+                if "Portfolio_Weight_Pct" in df.columns else "Current_Value")
+  ranked = df.copy()
+  ranked["_ticker_norm"] = ranked["Ticker"].astype(str).str.strip().str.upper()
+  ranked = ranked[~ranked["_ticker_norm"].isin(["", "CASH", "NAN"])]
+  if weight_col in ranked.columns:
+    ranked = ranked.sort_values(by=weight_col, ascending=False)
+
+  fixed_income_cash = (set(config.CASH_LIKE_TICKERS) |
+                       set(config.SECTORS.get("Fixed Income & Preferred", ())) |
+                       set(config.EXTRA_FIXED_INCOME_TICKERS))
+  crypto_commodity = set(config.CRYPTO_COMMODITY_TICKERS)
+  mutual_funds = set(config.SECTORS.get("Mutual Funds", ()))
+  broad_market_sector = set(config.SECTORS.get("Broad Market & Intl ETFs", ()))
+  broad_index_proxies = set(config.BROAD_INDEX_SSGA_PROXIES)
+  ssga_proxy_map = config.ETF_SSGA_PROXY_MAP
+  yfinance_etfs = set(config.ETF_YFINANCE_TICKERS)
+
+  core_indexes: List[str] = []
+  sector_etfs: List[str] = []
+  top_stocks: List[str] = []
+  all_active: List[str] = []
+
+  for sym in ranked["_ticker_norm"].tolist():
+    if sym in all_active:
+      continue
+    all_active.append(sym)
+
+    ssga_proxy = ssga_proxy_map.get(sym)
+    is_sector_ssga = (ssga_proxy is not None and
+                      ssga_proxy not in broad_index_proxies)
+    is_core_index = (ssga_proxy
+                     in broad_index_proxies) or (sym in broad_market_sector and
+                                                 not is_sector_ssga)
+    is_sector_etf = (not is_core_index) and (is_sector_ssga or
+                                             sym in yfinance_etfs)
+
+    if is_core_index:
+      core_indexes.append(sym)
+    elif is_sector_etf:
+      sector_etfs.append(sym)
+    elif (sym not in fixed_income_cash and sym not in crypto_commodity and
+          sym not in mutual_funds):
+      top_stocks.append(sym)
+
+  return {
+      "combined_active":
+          export_watchlist_csv(sorted(all_active),
+                               watchlists_dir / "combined_active.csv"),
+      "core_indexes":
+          export_watchlist_csv(core_indexes[:limit],
+                               watchlists_dir / "core_indexes.csv"),
+      "top_stocks":
+          export_watchlist_csv(top_stocks[:limit],
+                               watchlists_dir / "top_stocks.csv"),
+      "sectors":
+          export_watchlist_csv(sector_etfs, watchlists_dir / "sectors.csv"),
+  }
+
+
 if __name__ == "__main__":
   parser = argparse.ArgumentParser(
       description="Enrich portfolio TSVs and export ETF look-through weights.")
@@ -183,15 +295,17 @@ if __name__ == "__main__":
 
   for filepath in target_files:
     base_name = os.path.basename(filepath)
-    output_path = filepath
 
     logger.info(f"Running processor on: {base_name}")
     enriched_df = process_portfolio(filepath)
 
     if enriched_df is not None and not enriched_df.empty:
       # Overwrite the original TSV with the appended metrics columns
-      enriched_df.to_csv(output_path, sep='\t', index=False)
+      enriched_df.to_csv(filepath, sep='\t', index=False)
       logger.info(f"Successfully appended metrics and saved: {base_name}")
+
+      if base_name == "_combined_active_portfolio.tsv":
+        export_watchlists(enriched_df, Path(portfolios_dir) / "watchlists")
 
       # Check for missing tickers in combined portfolios
       if base_name in [

@@ -312,6 +312,14 @@ ETF_YFINANCE_TICKERS = (
 )
 # yapf: enable
 
+# SSGA proxy slugs that represent broad/core market indexes (as opposed to
+# sector ETFs like xlk, xlv, xlu, xlb, xsd). Used for programmatic watchlist
+# classification.
+BROAD_INDEX_SSGA_PROXIES = ("spy", "sptm", "spyg", "spyv", "spdw", "spmd")
+
+# Default cap for weight-ranked watchlists (core_indexes, top_stocks).
+WATCHLIST_TOP_N = 10
+
 # Political sentiment (political_fetcher.py). Each entry resolves a Polymarket
 # Gamma *event* by slug; if `slug_or_query` contains spaces it is treated as a
 # free-text search instead. Keep this list small and easy to edit.
