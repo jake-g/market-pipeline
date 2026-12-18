@@ -1,41 +1,41 @@
 Metric	Value
-52WeekChange	-0.043356776
-SandP52WeekChange	0.036625743
+52WeekChange	0.010126591
+SandP52WeekChange	0.029420972
 address1	8020 Katy Freeway
 allTimeHigh	209.87
 allTimeLow	1.0
 ask	0.0
-askSize	200
+askSize	100
 auditRisk	2
 averageAnalystRating	2.2 - Buy
-averageDailyVolume10Day	3044890
-averageDailyVolume3Month	4408923
-averageVolume	4408923
-averageVolume10days	3044890
+averageDailyVolume10Day	2673850
+averageDailyVolume3Month	4324079
+averageVolume	4324079
+averageVolume10days	2673850
 beta	0.909
 bid	0.0
-bidSize	100
+bidSize	200
 boardRisk	1
 bookValue	-8.038
 city	Houston
 companyOfficers	[{'maxAge': 1, 'name': 'Mr. Christian H. Hillabrant', 'age': 59, 'title': 'CEO, President & Director', 'yearBorn': 1966, 'fiscalYear': 2025, 'totalPay': 2007765, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Sunit S. Patel C.F.A.', 'age': 63, 'title': 'Executive VP & CFO', 'yearBorn': 1962, 'fiscalYear': 2025, 'totalPay': 1407317, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Edward B. Adams Jr.', 'age': 56, 'title': 'Executive VP & General Counsel', 'yearBorn': 1969, 'fiscalYear': 2025, 'totalPay': 1250099, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Ms. Catherine  Piche', 'age': 54, 'title': 'Advisor', 'yearBorn': 1971, 'fiscalYear': 2025, 'totalPay': 1360250, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Robert Sean Collins', 'age': 58, 'title': 'Principal Accounting Officer, Vice President & Controller', 'yearBorn': 1967, 'fiscalYear': 2025, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Hamilton  West', 'title': 'VP of Corporate Finance and Treasurer', 'fiscalYear': 2025, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Mark  Lennon', 'title': 'Senior VP & Chief Information Officer', 'fiscalYear': 2025, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Ms. Fiona  McKone', 'title': 'Vice President of Communications & Marketing', 'fiscalYear': 2025, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Timothy P. Grace', 'age': 61, 'title': 'Executive VP & Chief Human Resources Officer', 'yearBorn': 1964, 'fiscalYear': 2025, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Kristoffer  Hinson', 'age': 42, 'title': 'Executive VP & Chief Commercial Officer', 'yearBorn': 1983, 'fiscalYear': 2025, 'exercisedValue': 0, 'unexercisedValue': 0}]
 compensationAsOfEpochDate	1767139200
 compensationRisk	9
-corporateActions	[{'header': 'Dividend', 'message': 'CCI announced a cash dividend of $1.062 with an ex-date of Dec. 15, 2026', 'meta': {'eventType': 'DIVIDEND', 'dateEpochMs': 1797310800000, 'amount': '1.062'}}]
+corporateActions	[]
 country	United States
 cryptoTradeable	False
 currency	USD
-currentPrice	85.64
+currentPrice	88.11
 currentRatio	0.231
 customPriceAlertConfidence	HIGH
 dateShortInterest	1795996800
-dayHigh	86.64
-dayLow	85.37
+dayHigh	88.63
+dayLow	86.8
 discount_to_intrinsic_value	-347.67
 displayName	Crown Castle
 dividendDate	1798675200
 dividendRate	4.25
-dividendYield	4.96
+dividendYield	4.84
 earningsCallTimestampEnd	1792615500
 earningsCallTimestampStart	1792615500
 earningsGrowth	-0.105
@@ -45,9 +45,9 @@ earningsTimestampEnd	1801688400
 earningsTimestampStart	1801688400
 ebitda	2646000128
 ebitdaMargins	0.64789003
-enterpriseToEbitda	22.384
-enterpriseToRevenue	14.502
-enterpriseValue	59227209728
+enterpriseToEbitda	22.781
+enterpriseToRevenue	14.76
+enterpriseValue	60278149120
 epsCurrentYear	2.52035
 epsForward	2.94632
 epsTrailingTwelveMonths	2.49
@@ -60,29 +60,29 @@ exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
 fax	713 570 3100
-fiftyDayAverage	83.3096
-fiftyDayAverageChange	2.3303986
-fiftyDayAverageChangePercent	0.027972749
-fiftyTwoWeekChangePercent	-4.3356776
+fiftyDayAverage	84.4498
+fiftyDayAverageChange	3.660202
+fiftyDayAverageChangePercent	0.04334175
+fiftyTwoWeekChangePercent	1.0126591
 fiftyTwoWeekHigh	95.07
-fiftyTwoWeekHighChange	-9.43
-fiftyTwoWeekHighChangePercent	-0.09919007
+fiftyTwoWeekHighChange	-6.959999
+fiftyTwoWeekHighChangePercent	-0.073209204
 fiftyTwoWeekLow	65.32
-fiftyTwoWeekLowChange	20.32
-fiftyTwoWeekLowChangePercent	0.31108388
+fiftyTwoWeekLowChange	22.79
+fiftyTwoWeekLowChangePercent	0.34889776
 fiftyTwoWeekRange	65.32 - 95.07
 financialCurrency	USD
 firstTradeDateMilliseconds	903447000000
-fiveYearAvgDividendYield	4.9
+fiveYearAvgDividendYield	4.92
 floatShares	424477053
 forwardEps	2.94632
-forwardPE	29.066767
+forwardPE	29.905102
 freeCashflow	981000000
 fullExchangeName	NYSE
 fullTimeEmployees	1500
-fulldayChange	-2.1500015
-fulldayChangePercent	-2.5113907
-fulldayPrice	85.64
+fulldayChange	0.33000183
+fulldayChangePercent	0.37594193
+fulldayPrice	88.11
 gmtOffSetMilliseconds	-18000000
 governanceEpochDate	1796083200
 graham_intrinsic_value	19.0
@@ -90,7 +90,7 @@ grossMargins	0.73678
 grossProfits	3008999936
 hasPrePostMarketData	True
 heldPercentInsiders	0.00137
-heldPercentInstitutions	0.99557
+heldPercentInstitutions	0.99596
 impliedSharesOutstanding	425481189
 industry	REIT - Specialty
 industryDisp	REIT - Specialty
@@ -98,56 +98,56 @@ industryKey	reit-specialty
 isCMEFuture	False
 isEarningsDateEstimate	True
 language	en-US
-lastDividendDate	1789430400
+lastDividendDate	1797292800
 lastDividendValue	1.063
 lastFiscalYearEnd	1767139200
 longBusinessSummary	Crown Castle owns, operates and leases approximately 40,000 cell towers across the U.S. This nationwide portfolio serves as the foundation of wireless connectivity that provides cities and communities access to essential data, technology and wireless service  bringing information, ideas, innovations and the connectivity of modern life to help people and businesses thrive. Crown Castle Inc. was established in 1994 and was incorporated in Delaware.
 longName	Crown Castle Inc.
 market	us_market
-marketCap	36438208512
+marketCap	37489147904
 marketState	POSTPOST
 maxAge	86400
 messageBoardId	finmb_27198
 mostRecentQuarter	1790726400
-nameChangeDate	2026-12-14
+nameChangeDate	2026-12-17
 netIncomeToCommon	1080000000
 nextFiscalYearEnd	1798675200
 nonDilutedMarketCap	34566091794
 numberOfAnalystOpinions	22
-open	86.28
+open	87.11
 operatingCashflow	1966000000
 operatingMargins	0.47821
 overallRisk	4
 payoutRatio	1.7068
-pegRatio	28.18
+pegRatio	28.9
 phone	713 570 3000
 postMarketChange	0.0
 postMarketChangePercent	0.0
-postMarketPrice	85.64
-postMarketTime	1797285900
+postMarketPrice	88.11
+postMarketTime	1797541483
 prevName	Crown Castle International Corp. (REIT)
-previousClose	85.61
-priceEpsCurrentYear	33.97941
+previousClose	87.78
+priceEpsCurrentYear	34.95943
 priceHint	2
-priceToBook	-10.654391
-priceToSalesTrailing12Months	8.922186
+priceToBook	-10.961682
+priceToSalesTrailing12Months	9.179517
 profitMargins	0.20127001
 quickRatio	0.138
-quoteSourceName	Delayed Quote
+quoteSourceName	Nasdaq Real Time Price
 quoteType	EQUITY
 recommendationKey	buy
 recommendationMean	2.17391
 region	US
-regularMarketChange	0.0299988
-regularMarketChangePercent	0.0350412
-regularMarketDayHigh	86.64
-regularMarketDayLow	85.37
-regularMarketDayRange	85.37 - 86.64
-regularMarketOpen	86.28
-regularMarketPreviousClose	85.61
-regularMarketPrice	85.64
-regularMarketTime	1797282002
-regularMarketVolume	2056918
+regularMarketChange	0.330002
+regularMarketChangePercent	0.375942
+regularMarketDayHigh	88.63
+regularMarketDayLow	86.8
+regularMarketDayRange	86.8 - 88.63
+regularMarketOpen	87.11
+regularMarketPreviousClose	87.78
+regularMarketPrice	88.11
+regularMarketTime	1797541202
+regularMarketVolume	5291217
 returnOnAssets	0.04685
 returnOnEquity	-2.067
 revenueGrowth	-0.072
@@ -177,15 +177,15 @@ totalDebt	22922000384
 totalRevenue	4084000000
 tradeable	False
 trailingAnnualDividendRate	4.25
-trailingAnnualDividendYield	0.049643733
+trailingAnnualDividendYield	0.048416495
 trailingEps	2.49
-trailingPE	34.393574
+trailingPE	35.385544
 trailingPegRatio	None
 triggerable	True
-twoHundredDayAverage	82.21885
-twoHundredDayAverageChange	3.4211502
-twoHundredDayAverageChangePercent	0.04161029
+twoHundredDayAverage	82.16875
+twoHundredDayAverageChange	5.9412537
+twoHundredDayAverageChangePercent	0.072305515
 typeDisp	Equity
-volume	2056918
+volume	5291217
 website	https://www.crowncastle.com
 zip	77024-1908

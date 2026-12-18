@@ -1,43 +1,43 @@
 Metric	Value
-52WeekChange	0.3216275
-SandP52WeekChange	0.036625743
+52WeekChange	0.308352
+SandP52WeekChange	0.029420972
 address1	1111 Bagby Street
 address2	Sky Lobby 2
 allTimeHigh	165.93
 allTimeLow	2.03125
 ask	0.0
-askSize	200
+askSize	100
 auditRisk	9
 averageAnalystRating	2.4 - Buy
-averageDailyVolume10Day	3655100
-averageDailyVolume3Month	3359280
-averageVolume	3359280
-averageVolume10days	3655100
+averageDailyVolume10Day	3582500
+averageDailyVolume3Month	3383268
+averageVolume	3383268
+averageVolume10days	3582500
 beta	0.299
 bid	0.0
-bidSize	400
+bidSize	100
 boardRisk	5
 bookValue	63.664
 city	Houston
 companyOfficers	[{'maxAge': 1, 'name': 'Mr. Ezra Y. Yacob', 'age': 48, 'title': 'CEO & Chairman', 'yearBorn': 1977, 'fiscalYear': 2025, 'totalPay': 4847008, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Ms. Ann D. Janssen', 'age': 60, 'title': 'Executive VP & CFO', 'yearBorn': 1965, 'fiscalYear': 2025, 'totalPay': 1787354, 'exercisedValue': 0, 'unexercisedValue': 1130262}, {'maxAge': 1, 'name': 'Mr. Jeffrey R. Leitzell', 'age': 45, 'title': 'Executive VP & COO', 'yearBorn': 1980, 'fiscalYear': 2025, 'totalPay': 1962005, 'exercisedValue': 393989, 'unexercisedValue': 731403}, {'maxAge': 1, 'name': 'Mr. Michael P. Donaldson', 'age': 62, 'title': 'Executive VP & Chief Legal Officer', 'yearBorn': 1963, 'fiscalYear': 2025, 'totalPay': 1996068, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Laura B. Distefano', 'title': 'VP & Chief Accounting Officer', 'fiscalYear': 2025, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Sandeep  Bhakhri', 'title': 'Senior VP and Chief Information & Technology Officer', 'fiscalYear': 2025, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Pearce Wheless Hammond Jr., C.F.A.', 'title': 'Vice President of Investor Relations', 'fiscalYear': 2025, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Lori A. Geiger', 'title': 'Vice President of Marketing', 'fiscalYear': 2025, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Chase  Krieger', 'title': 'Vice President of Corporate Development', 'fiscalYear': 2025, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Ms. Michele L. Hatz', 'title': 'Senior VP & Chief Human Resources Officer', 'fiscalYear': 2025, 'exercisedValue': 0, 'unexercisedValue': 0}]
 compensationAsOfEpochDate	1767139200
 compensationRisk	3
-corporateActions	[]
+corporateActions	[{'header': 'Dividend', 'message': 'EOG announced a cash dividend of $1.10 with an ex-date of Jan. 15, 2027', 'meta': {'eventType': 'DIVIDEND', 'dateEpochMs': 1799989200000, 'amount': '1.10'}}]
 country	United States
 cryptoTradeable	False
 currency	USD
-currentPrice	138.49
+currentPrice	138.6
 currentRatio	1.899
 customPriceAlertConfidence	HIGH
 dateShortInterest	1795996800
-dayHigh	141.885
-dayLow	138.48
+dayHigh	138.64
+dayLow	135.58
 debtToEquity	24.96
 discount_to_intrinsic_value	81.23
 displayName	EOG Resources
 dividendDate	1801180800
 dividendRate	4.4
-dividendYield	3.14
+dividendYield	3.28
 earningsCallTimestampEnd	1793977200
 earningsCallTimestampStart	1793977200
 earningsGrowth	0.974
@@ -47,10 +47,10 @@ earningsTimestampEnd	1803416400
 earningsTimestampStart	1803416400
 ebitda	16060999680
 ebitdaMargins	0.55052
-enterpriseToEbitda	4.627
-enterpriseToRevenue	2.547
-enterpriseValue	74319880192
-epsCurrentYear	18.77058
+enterpriseToEbitda	4.631
+enterpriseToRevenue	2.549
+enterpriseValue	74376912896
+epsCurrentYear	18.82402
 epsForward	17.0108
 epsTrailingTwelveMonths	15.49
 eps_normalized_growth	1.9863980336813896
@@ -62,29 +62,29 @@ exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
 fax	713 651 6995
-fiftyDayAverage	152.1704
-fiftyDayAverageChange	-13.680389
-fiftyDayAverageChangePercent	-0.08990178
-fiftyTwoWeekChangePercent	32.16275
+fiftyDayAverage	151.743
+fiftyDayAverageChange	-13.14299
+fiftyDayAverageChangePercent	-0.08661349
+fiftyTwoWeekChangePercent	30.8352
 fiftyTwoWeekHigh	165.93
-fiftyTwoWeekHighChange	-27.439987
-fiftyTwoWeekHighChangePercent	-0.16537087
+fiftyTwoWeekHighChange	-27.329987
+fiftyTwoWeekHighChangePercent	-0.16470793
 fiftyTwoWeekLow	101.59
-fiftyTwoWeekLowChange	36.90001
-fiftyTwoWeekLowChangePercent	0.36322483
+fiftyTwoWeekLowChange	37.01001
+fiftyTwoWeekLowChangePercent	0.3643076
 fiftyTwoWeekRange	101.59 - 165.93
 financialCurrency	USD
 firstTradeDateMilliseconds	623511000000
-fiveYearAvgDividendYield	2.63
+fiveYearAvgDividendYield	2.64
 floatShares	516275481
 forwardEps	17.0108
-forwardPE	8.141299
+forwardPE	8.147765
 freeCashflow	5560249856
 fullExchangeName	NYSE
 fullTimeEmployees	3400
-fulldayChange	-1.5399933
-fulldayChangePercent	-1.0999953
-fulldayPrice	138.49
+fulldayChange	5.25
+fulldayChangePercent	3.9106145
+fulldayPrice	138.6
 gmtOffSetMilliseconds	-18000000
 governanceEpochDate	1796083200
 graham_intrinsic_value	807.11
@@ -108,7 +108,7 @@ lastSplitFactor	2:1
 longBusinessSummary	EOG Resources, Inc., together with its subsidiaries, explores for, develops, produces, and markets crude oil, natural gas liquids, and natural gas in producing basins in the United States, the Republic of Trinidad and Tobago, and internationally. The company also offers crude oil and condensate, and gathering, processing and marketing. The company was formerly known as Enron Oil & Gas Company. EOG Resources, Inc. was incorporated in 1985 and is headquartered in Houston, Texas.
 longName	EOG Resources, Inc.
 market	us_market
-marketCap	71804887040
+marketCap	71861919744
 marketState	POSTPOST
 maxAge	86400
 messageBoardId	finmb_269660
@@ -117,22 +117,22 @@ netIncomeToCommon	8185999872
 nextFiscalYearEnd	1798675200
 nonDilutedMarketCap	75356497116
 numberOfAnalystOpinions	30
-open	140.59
+open	135.9
 operatingCashflow	14060000256
 operatingMargins	0.3547
 overallRisk	3
 payoutRatio	0.2634
-pegRatio	0.37
+pegRatio	0.35
 phone	713 651 7000
-postMarketChange	0.0
-postMarketChangePercent	0.0
-postMarketPrice	138.49
-postMarketTime	1797282608
-previousClose	140.0
-priceEpsCurrentYear	7.3780355
+postMarketChange	0.59999084
+postMarketChangePercent	0.4328938
+postMarketPrice	139.2
+postMarketTime	1797555002
+previousClose	134.25
+priceEpsCurrentYear	7.362933
 priceHint	2
-priceToBook	2.1753268
-priceToSalesTrailing12Months	2.461263
+priceToBook	2.1770546
+priceToSalesTrailing12Months	2.463218
 profitMargins	0.28059
 quickRatio	1.638
 quoteSourceName	Delayed Quote
@@ -140,16 +140,16 @@ quoteType	EQUITY
 recommendationKey	buy
 recommendationMean	2.42424
 region	US
-regularMarketChange	-1.50999
-regularMarketChangePercent	-1.07857
-regularMarketDayHigh	141.885
-regularMarketDayLow	138.48
-regularMarketDayRange	138.48 - 141.885
-regularMarketOpen	140.59
-regularMarketPreviousClose	140.0
-regularMarketPrice	138.49
-regularMarketTime	1797282002
-regularMarketVolume	3533774
+regularMarketChange	4.35001
+regularMarketChangePercent	3.24023
+regularMarketDayHigh	138.64
+regularMarketDayLow	135.58
+regularMarketDayRange	135.58 - 138.64
+regularMarketOpen	135.9
+regularMarketPreviousClose	134.25
+regularMarketPrice	138.6
+regularMarketTime	1797541202
+regularMarketVolume	4004808
 returnOnAssets	0.11903
 returnOnEquity	0.25829
 revenueGrowth	0.427
@@ -170,24 +170,24 @@ sourceInterval	15
 state	TX
 symbol	EOG
 targetHighPrice	200.0
-targetLowPrice	147.0
-targetMeanPrice	166.2
-targetMedianPrice	163.5
+targetLowPrice	137.0
+targetMeanPrice	164.93333
+targetMedianPrice	161.0
 totalCash	5746999808
 totalCashPerShare	11.084
 totalDebt	8262000128
 totalRevenue	29173999616
 tradeable	False
 trailingAnnualDividendRate	4.08
-trailingAnnualDividendYield	0.029142857
+trailingAnnualDividendYield	0.030391062
 trailingEps	15.49
-trailingPE	8.940607
+trailingPE	8.947709
 trailingPegRatio	None
 triggerable	True
-twoHundredDayAverage	142.2894
-twoHundredDayAverageChange	-3.7993927
-twoHundredDayAverageChangePercent	-0.026701868
+twoHundredDayAverage	142.42755
+twoHundredDayAverageChange	-3.8275452
+twoHundredDayAverageChangePercent	-0.02687363
 typeDisp	Equity
-volume	3533774
+volume	4004808
 website	https://www.eogresources.com
 zip	77002

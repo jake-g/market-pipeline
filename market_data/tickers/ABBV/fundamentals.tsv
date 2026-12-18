@@ -1,6 +1,6 @@
 Metric	Value
-52WeekChange	0.27843487
-SandP52WeekChange	0.036625743
+52WeekChange	0.2768154
+SandP52WeekChange	0.029420972
 address1	1 North Waukegan Road
 allTimeHigh	302.98
 allTimeLow	33.33
@@ -8,34 +8,34 @@ ask	0.0
 askSize	160
 auditRisk	6
 averageAnalystRating	1.7 - Buy
-averageDailyVolume10Day	5911020
-averageDailyVolume3Month	5243206
-averageVolume	5243206
-averageVolume10days	5911020
+averageDailyVolume10Day	5873780
+averageDailyVolume3Month	5413823
+averageVolume	5413823
+averageVolume10days	5873780
 beta	0.199
 bid	0.0
-bidSize	160
+bidSize	40
 boardRisk	5
 bookValue	-2.593
 city	North Chicago
 companyOfficers	[{'maxAge': 1, 'name': 'Mr. Robert A. Michael CPA', 'age': 55, 'title': 'CEO & Chairman of the Board', 'yearBorn': 1970, 'fiscalYear': 2025, 'totalPay': 7416293, 'exercisedValue': 0, 'unexercisedValue': 38921088}, {'maxAge': 1, 'name': 'Mr. Scott T. Reents', 'age': 58, 'title': 'Executive VP & CFO', 'yearBorn': 1967, 'fiscalYear': 2025, 'totalPay': 3946913, 'exercisedValue': 0, 'unexercisedValue': 13317257}, {'maxAge': 1, 'name': 'Dr. Azita  Saleki Ph.D.', 'age': 62, 'title': 'Executive VP & COO', 'yearBorn': 1963, 'fiscalYear': 2025, 'totalPay': 4072891, 'exercisedValue': 6082652, 'unexercisedValue': 35551848}, {'maxAge': 1, 'name': 'Dr. Roopal B. Thakkar M.D.', 'age': 53, 'title': 'Executive VP of Research & Development and Chief Scientific Officer', 'yearBorn': 1972, 'fiscalYear': 2025, 'totalPay': 3555921, 'exercisedValue': 0, 'unexercisedValue': 4641851}, {'maxAge': 1, 'name': 'Mr. Jeffrey Ryan Stewart', 'age': 56, 'title': 'Executive VP & Chief Commercial Officer', 'yearBorn': 1969, 'fiscalYear': 2025, 'totalPay': 5003102, 'exercisedValue': 3353224, 'unexercisedValue': 19454704}, {'maxAge': 1, 'name': 'Ms. Linda  Ray', 'title': 'Senior VP & Chief Information Officer', 'fiscalYear': 2025, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Ms. Elizabeth  Shea', 'title': 'Senior Vice President of Investor Relations', 'fiscalYear': 2025, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Perry C. Siatis', 'age': 50, 'title': 'Executive VP, General Counsel & Secretary', 'yearBorn': 1975, 'fiscalYear': 2025, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Demetris D. Crum', 'age': 44, 'title': 'Executive VP & Chief Human Resources Officer', 'yearBorn': 1981, 'fiscalYear': 2025, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Wulff-Erik  von Borcke', 'title': 'Senior VP & President of Oncology', 'fiscalYear': 2025, 'exercisedValue': 0, 'unexercisedValue': 0}]
 compensationAsOfEpochDate	1767139200
 compensationRisk	2
-corporateActions	[]
+corporateActions	[{'header': 'Dividend', 'message': 'ABBV announced a cash dividend of $1.82 with an ex-date of Jan. 15, 2027', 'meta': {'eventType': 'DIVIDEND', 'dateEpochMs': 1799989200000, 'amount': '1.82'}}]
 country	United States
 cryptoTradeable	False
 currency	USD
-currentPrice	286.58
+currentPrice	284.88
 currentRatio	0.87
 customPriceAlertConfidence	HIGH
 dateShortInterest	1795996800
-dayHigh	291.8
-dayLow	286.2601
+dayHigh	285.57
+dayLow	279.9
 discount_to_intrinsic_value	4.01
 displayName	AbbVie
 dividendDate	1802736000
 dividendRate	6.92
-dividendYield	2.38
+dividendYield	2.43
 earningsCallTimestampEnd	1793365200
 earningsCallTimestampStart	1793365200
 earningsGrowth	22.821
@@ -45,9 +45,9 @@ earningsTimestampEnd	1801661400
 earningsTimestampStart	1801661400
 ebitda	31850999808
 ebitdaMargins	0.48249
-enterpriseToEbitda	18.12
-enterpriseToRevenue	8.743
-enterpriseValue	577151500288
+enterpriseToEbitda	18.026
+enterpriseToRevenue	8.697
+enterpriseValue	574146543616
 epsCurrentYear	13.98647
 epsForward	16.22362
 epsTrailingTwelveMonths	5.82
@@ -59,29 +59,29 @@ exchangeDataDelayedBy	20
 exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
-fiftyDayAverage	286.5498
-fiftyDayAverageChange	0.030181885
-fiftyDayAverageChangePercent	0.00010532858
-fiftyTwoWeekChangePercent	27.843487
+fiftyDayAverage	287.6766
+fiftyDayAverageChange	-2.7966003
+fiftyDayAverageChangePercent	-0.009721334
+fiftyTwoWeekChangePercent	27.681541
 fiftyTwoWeekHigh	302.98
-fiftyTwoWeekHighChange	-16.400024
-fiftyTwoWeekHighChangePercent	-0.054129064
+fiftyTwoWeekHighChange	-18.100006
+fiftyTwoWeekHighChangePercent	-0.059739936
 fiftyTwoWeekLow	190.75
-fiftyTwoWeekLowChange	95.82999
-fiftyTwoWeekLowChangePercent	0.50238526
+fiftyTwoWeekLowChange	94.130005
+fiftyTwoWeekLowChangePercent	0.49347317
 fiftyTwoWeekRange	190.75 - 302.98
 financialCurrency	USD
 firstTradeDateMilliseconds	1357137000000
-fiveYearAvgDividendYield	3.36
+fiveYearAvgDividendYield	3.35
 floatShares	1764522977
 forwardEps	16.22362
-forwardPE	17.664368
+forwardPE	17.559584
 freeCashflow	17693124608
 fullExchangeName	NYSE
 fullTimeEmployees	57000
-fulldayChange	-3.8599854
-fulldayChangePercent	-1.3274591
-fulldayPrice	286.58
+fulldayChange	1.5
+fulldayChangePercent	0.52724075
+fulldayPrice	284.88
 gmtOffSetMilliseconds	-18000000
 governanceEpochDate	1796083200
 graham_intrinsic_value	303.25
@@ -89,7 +89,7 @@ grossMargins	0.73724
 grossProfits	48668000256
 hasPrePostMarketData	True
 heldPercentInsiders	0.00189
-heldPercentInstitutions	0.77589995
+heldPercentInstitutions	0.77575994
 impliedSharesOutstanding	1767616306
 industry	Drug Manufacturers - General
 industryDisp	Drug Manufacturers - General
@@ -103,7 +103,7 @@ lastFiscalYearEnd	1767139200
 longBusinessSummary	AbbVie Inc., a research-based biopharmaceutical company, engages in the research and development, manufacturing, commercializing, and sale of medicines and therapies worldwide. The company offers Skyrizi to treat autoimmune diseases; Rinvoq to treat inflammatory diseases; Imbruvica for the treatment of adult patients with blood cancers; Venclexta to treat blood cancers; Elahere to treat various cancer; and Epkinly to treat lymphoma; and Emrelis for the treatment of lung cancer. It also provides facial injectables, plastics and regenerative medicine, body contouring, and skincare products; botox Cosmetic for the treatment of glabellar lines, crow's feet, forehead lines, and platysma bands; Juvederm Collection to treat volume loss in the temples, undereye, cheeks, chin, lips and lower face; Vraylar to treat schizophrenia, bipolar disorder, and depressive disorder; Duodopa to treat Parkinson's disease; Ubrelvy to treat migraine; Qulipta for episodic and chronic migraine; and Vyalev for the treatment of motor fluctuations, as well as Botox Therapeutic to treat chronic migraine, overactive bladder, spasticity, cervical dystonia, and other conditions. In addition, the company offers Ozurdex for visual impairment; Lumigan/Ganfort and Alphagan/Combigan for the reduction of elevated intraocular pressure in patients with open angle glaucoma or ocular hypertension; and other eye care products, including Refresh/Optive, Xen, Durysta, and Restasis. Further, it provides Mavyret to treat chronic hepatitis C virus genotype 1-6 infection; Creon, a pancreatic enzyme therapy; and Linzess/Constella to treat irritable bowel syndrome with constipation and chronic idiopathic constipation. The company was incorporated in 2012 and is headquartered in North Chicago, Illinois.
 longName	AbbVie Inc.
 market	us_market
-marketCap	506563428352
+marketCap	503558537216
 marketState	POSTPOST
 maxAge	86400
 messageBoardId	finmb_141885706
@@ -112,39 +112,39 @@ netIncomeToCommon	10302999552
 nextFiscalYearEnd	1798675200
 nonDilutedMarketCap	505891786777
 numberOfAnalystOpinions	27
-open	290.88
+open	283.67
 operatingCashflow	20088999936
 operatingMargins	0.36635
 overallRisk	7
 payoutRatio	1.1735
-pegRatio	7.09
+pegRatio	6.93
 phone	847 932 7900
-postMarketChange	1.4200134
-postMarketChangePercent	0.49550334
-postMarketPrice	288.0
-postMarketTime	1797295945
-previousClose	290.78
-priceEpsCurrentYear	20.489801
+postMarketChange	1.1199951
+postMarketChangePercent	0.39314628
+postMarketPrice	286.0
+postMarketTime	1797553126
+previousClose	284.5
+priceEpsCurrentYear	20.368256
 priceHint	2
-priceToBook	-110.52063
-priceToSalesTrailing12Months	7.673576
+priceToBook	-109.86503
+priceToSalesTrailing12Months	7.628057
 profitMargins	0.15666
 quickRatio	0.563
-quoteSourceName	Nasdaq Real Time Price
+quoteSourceName	Delayed Quote
 quoteType	EQUITY
 recommendationKey	buy
 recommendationMean	1.7
 region	US
-regularMarketChange	-4.20001
-regularMarketChangePercent	-1.4444
-regularMarketDayHigh	291.8
-regularMarketDayLow	286.2601
-regularMarketDayRange	286.2601 - 291.8
-regularMarketOpen	290.88
-regularMarketPreviousClose	290.78
-regularMarketPrice	286.58
-regularMarketTime	1797282166
-regularMarketVolume	7335154
+regularMarketChange	0.380005
+regularMarketChangePercent	0.133569
+regularMarketDayHigh	285.57
+regularMarketDayLow	279.9
+regularMarketDayRange	279.9 - 285.57
+regularMarketOpen	283.67
+regularMarketPreviousClose	284.5
+regularMarketPrice	284.88
+regularMarketTime	1797541372
+regularMarketVolume	4711385
 returnOnAssets	0.10736
 returnOnEquity	62.25
 revenueGrowth	0.103
@@ -174,15 +174,15 @@ totalDebt	81317003264
 totalRevenue	66013999104
 tradeable	False
 trailingAnnualDividendRate	6.92
-trailingAnnualDividendYield	0.023798062
+trailingAnnualDividendYield	0.024323374
 trailingEps	5.82
-trailingPE	49.240547
+trailingPE	48.948452
 trailingPegRatio	None
 triggerable	True
-twoHundredDayAverage	246.9446
-twoHundredDayAverageChange	39.63539
-twoHundredDayAverageChangePercent	0.16050318
+twoHundredDayAverage	247.70164
+twoHundredDayAverageChange	37.17836
+twoHundredDayAverageChangePercent	0.15009332
 typeDisp	Equity
-volume	7335154
+volume	4711385
 website	https://www.abbvie.com
 zip	60064-6400

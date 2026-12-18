@@ -2,14 +2,14 @@ Metric	Value
 allTimeHigh	45.6
 allTimeLow	25.93
 ask	0.0
-askSize	36600
-averageDailyVolume10Day	1477800
-averageDailyVolume3Month	1548436
-averageVolume	1548436
-averageVolume10days	1477800
+askSize	58500
+averageDailyVolume10Day	1624560
+averageDailyVolume3Month	1554274
+averageVolume	1554274
+averageVolume10days	1624560
 beta3Year	0.0
 bid	0.0
-bidSize	95500
+bidSize	99500
 category	Ultrashort Bond
 companyOfficers	[]
 corporateActions	[]
@@ -17,7 +17,7 @@ cryptoTradeable	False
 currency	USD
 customPriceAlertConfidence	HIGH
 dayHigh	30.75
-dayLow	30.74
+dayLow	30.73
 displayName	Bloomberg Inv Grade Fltg Rt ETF
 dividendYield	4.24
 esgPopulated	False
@@ -26,10 +26,10 @@ exchangeDataDelayedBy	0
 exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
-fiftyDayAverage	30.7616
-fiftyDayAverageChange	-0.021600723
-fiftyDayAverageChangePercent	-0.00070219766
-fiftyTwoWeekChangePercent	-0.16239285
+fiftyDayAverage	30.7614
+fiftyDayAverageChange	-0.021400452
+fiftyDayAverageChangePercent	-0.00069569174
+fiftyTwoWeekChangePercent	0.19556284
 fiftyTwoWeekHigh	30.87
 fiftyTwoWeekHighChange	-0.13000107
 fiftyTwoWeekHighChangePercent	-0.004211243
@@ -38,10 +38,10 @@ fiftyTwoWeekLowChange	0.11000061
 fiftyTwoWeekLowChangePercent	0.0035912704
 fiftyTwoWeekRange	30.63 - 30.87
 firstTradeDateMilliseconds	1322749800000
-fiveYearAverageReturn	0.046145402
+fiveYearAverageReturn	0.046282303
 fullExchangeName	NYSEArca
-fulldayChange	0.00049972534
-fulldayChangePercent	0.0016256517
+fulldayChange	0.0
+fulldayChangePercent	0.0
 fulldayPrice	30.74
 fundFamily	State Street Investment Management
 fundInceptionDate	1322611200
@@ -56,33 +56,33 @@ market	us_market
 marketState	POSTPOST
 maxAge	86400
 messageBoardId	finmb_143773983
-navPrice	30.72807
+navPrice	30.73391
 netAssets	3455377410.0
 netExpenseRatio	0.15
-open	30.75
-postMarketChange	0.00049972534
-postMarketChangePercent	0.0016256517
-postMarketPrice	30.7405
-postMarketTime	1797282071
+open	30.74
+postMarketChange	0.0
+postMarketChangePercent	0.0
+postMarketPrice	30.74
+postMarketTime	1797541520
 previousClose	30.74
 priceHint	2
-quoteSourceName	Delayed Quote
+quoteSourceName	Nasdaq Real Time Price
 quoteType	ETF
 region	US
 regularMarketChange	0.0
 regularMarketChangePercent	0.0
 regularMarketDayHigh	30.75
-regularMarketDayLow	30.74
-regularMarketDayRange	30.74 - 30.75
-regularMarketOpen	30.75
+regularMarketDayLow	30.73
+regularMarketDayRange	30.73 - 30.75
+regularMarketOpen	30.74
 regularMarketPreviousClose	30.74
 regularMarketPrice	30.74
-regularMarketTime	1797282000
-regularMarketVolume	1405957
+regularMarketTime	1797541200
+regularMarketVolume	1221637
 shortName	State Street SPDR Bloomberg Inv
 sourceInterval	15
 symbol	FLRN
-threeYearAverageReturn	0.052581202
+threeYearAverageReturn	0.051894203
 totalAssets	3455377408
 tradeable	False
 trailingAnnualDividendRate	0.0
@@ -91,10 +91,10 @@ trailingPegRatio	None
 trailingThreeMonthNavReturns	0.97463
 trailingThreeMonthReturns	0.97463
 triggerable	True
-twoHundredDayAverage	30.77495
-twoHundredDayAverageChange	-0.034950256
-twoHundredDayAverageChangePercent	-0.0011356722
+twoHundredDayAverage	30.77465
+twoHundredDayAverageChange	-0.034650803
+twoHundredDayAverageChangePercent	-0.0011259528
 typeDisp	ETF
-volume	1405957
+volume	1221637
 yield	0.0424
 ytdReturn	3.83253

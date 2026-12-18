@@ -1,5 +1,5 @@
 Metric	Value
-52WeekChange	16.762316
+52WeekChange	18.926144
 allTimeHigh	15.84
 allTimeLow	0.398
 ask	0.0
@@ -14,30 +14,30 @@ corporateActions	[]
 cryptoTradeable	False
 currency	USD
 customPriceAlertConfidence	LOW
-dayHigh	4.903
-dayLow	4.843
+dayHigh	4.9830003
+dayLow	4.939
 displayName	CBOE Interest Rate 10 Year T
 esgPopulated	False
 exchange	CGI
 exchangeDataDelayedBy	15
 exchangeTimezoneName	America/Chicago
 exchangeTimezoneShortName	CST
-fiftyDayAverage	5.04062
-fiftyDayAverageChange	-0.18161964
-fiftyDayAverageChangePercent	-0.036031213
-fiftyTwoWeekChangePercent	16.762316
+fiftyDayAverage	5.01534
+fiftyDayAverageChange	-0.044340134
+fiftyDayAverageChangePercent	-0.008840903
+fiftyTwoWeekChangePercent	18.926144
 fiftyTwoWeekHigh	5.364
-fiftyTwoWeekHighChange	-0.50499964
-fiftyTwoWeekHighChangePercent	-0.094146095
+fiftyTwoWeekHighChange	-0.39300013
+fiftyTwoWeekHighChangePercent	-0.073266245
 fiftyTwoWeekLow	3.956
-fiftyTwoWeekLowChange	0.9030001
-fiftyTwoWeekLowChangePercent	0.22826089
+fiftyTwoWeekLowChange	1.0149996
+fiftyTwoWeekLowChangePercent	0.2565722
 fiftyTwoWeekRange	3.956 - 5.364
 firstTradeDateMilliseconds	-252326400000
 fullExchangeName	Cboe Indices
-fulldayChange	-0.024000168
-fulldayChangePercent	-0.49150452
-fulldayPrice	4.859
+fulldayChange	0.07599974
+fulldayChangePercent	1.5525993
+fulldayPrice	4.9709997
 gmtOffSetMilliseconds	-21600000
 hasPrePostMarketData	False
 isCMEFuture	False
@@ -47,20 +47,20 @@ market	usir_market
 marketState	POSTPOST
 maxAge	86400
 messageBoardId	finmb_INDEXTNX
-open	4.881
-previousClose	4.8830004
+open	4.9509997
+previousClose	4.895
 priceHint	4
 quoteType	INDEX
 region	US
-regularMarketChange	-0.024000168
-regularMarketChangePercent	-0.49150452
-regularMarketDayHigh	4.903
-regularMarketDayLow	4.843
-regularMarketDayRange	4.843 - 4.903
-regularMarketOpen	4.881
-regularMarketPreviousClose	4.8830004
-regularMarketPrice	4.859
-regularMarketTime	1797278392
+regularMarketChange	0.07599974
+regularMarketChangePercent	1.5525993
+regularMarketDayHigh	4.9830003
+regularMarketDayLow	4.939
+regularMarketDayRange	4.939 - 4.9830003
+regularMarketOpen	4.9509997
+regularMarketPreviousClose	4.895
+regularMarketPrice	4.9709997
+regularMarketTime	1797537595
 regularMarketVolume	0
 shortName	10-Year Bond
 sourceInterval	15
@@ -68,8 +68,8 @@ symbol	^TNX
 tradeable	False
 trailingPegRatio	None
 triggerable	False
-twoHundredDayAverage	4.663995
-twoHundredDayAverageChange	0.19500542
-twoHundredDayAverageChangePercent	0.041810814
+twoHundredDayAverage	4.67663
+twoHundredDayAverageChange	0.2943697
+twoHundredDayAverageChangePercent	0.06294484
 typeDisp	Index
 volume	0
