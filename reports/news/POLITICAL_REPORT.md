@@ -1,27 +1,27 @@
 # Political Sentiment Report
 
-*Generated 2026-12-17. Probabilities are Polymarket
+*Generated 2026-12-20. Probabilities are Polymarket
 Yes-prices (0–100%); Δ columns are percentage-point changes versus the
 nearest prior print 1 / 7 / 30 days earlier.*
 
 > [!NOTE]
 > Sources: Polymarket Gamma/CLOB (odds, volume) and VoteHub (approval polls,
-> 14-day trailing mean). Data as of 2026-12-17.
+> 14-day trailing mean). Data as of 2026-12-20.
 
 ## Regime Dashboard
 | Signal                        | Outcome           | Prob   | Δ1d   | Δ7d   | Δ30d   | As of      |
 |-------------------------------|-------------------|--------|-------|-------|--------|------------|
-| Jan 2027 FOMC (top)           | 25 bps increase   | 82.5%  | +4.0  | +16.0 | +22.0  | 2026-12-17 |
-| Mar 2027 FOMC (top)           | 25 bps increase   | 58.5%  | +2.0  | -3.0  | -1.0   | 2026-12-17 |
-| Fed hikes in 2027 (top)       | 2                 | 40.5%  | -1.0  | —     | —      | 2026-12-17 |
-| Fed funds end-2027 (top)      | 4.75%             | 19.0%  | -4.0  | +5.0  | -1.5   | 2026-12-17 |
-| US recession 2027             | Yes               | 33.5%  | -0.5  | —     | —      | 2026-12-17 |
-| Shutdown by Dec 31            | December 31       | 0.3%   | -0.1  | -22.2 | -32.2  | 2026-12-17 |
-| Taiwan invasion by 2027       | Yes               | 6.5%   | -1.0  | -2.0  | -2.0   | 2026-12-17 |
-| Iran blockade end (top)       | June 30, 2027     | 46.5%  | -6.5  | —     | —      | 2026-12-17 |
-| AI bubble burst (top)         | December 31, 2026 | 100.0% | +0.2  | +75.4 | +91.5  | 2026-12-17 |
-| AI default <2028 (top)        | Nscale            | 36.5%  | -3.0  | —     | —      | 2026-12-17 |
-| Best AI model end-2026        | OpenAI            | 67.4%  | +8.3  | —     | —      | 2026-12-17 |
+| Jan 2027 FOMC (top)           | 25 bps increase   | 84.5%  | +2.0  | +10.0 | +33.0  | 2026-12-20 |
+| Mar 2027 FOMC (top)           | 25 bps increase   | 57.5%  | -1.0  | -4.0  | +14.5  | 2026-12-20 |
+| Fed hikes in 2027 (top)       | 2                 | 38.5%  | -2.0  | +4.0  | —      | 2026-12-20 |
+| Fed funds end-2027 (top)      | 4.75%             | 26.5%  | +7.5  | +4.0  | +6.0   | 2026-12-20 |
+| US recession 2027             | Yes               | 30.5%  | -3.0  | -3.0  | —      | 2026-12-20 |
+| Shutdown by Dec 31            | December 31       | 0.2%   | -0.1  | -3.4  | -35.2  | 2026-12-20 |
+| Taiwan invasion by 2027       | Yes               | 7.5%   | +1.0  | +0.0  | +0.0   | 2026-12-20 |
+| Iran blockade end (top)       | June 30, 2027     | 45.5%  | -1.0  | —     | —      | 2026-12-20 |
+| AI bubble burst (top)         | December 31, 2026 | 100.0% | +0.0  | +52.8 | +44.6  | 2026-12-20 |
+| AI default <2028 (top)        | Nscale            | 28.0%  | -8.5  | -7.5  | —      | 2026-12-20 |
+| Best AI model end-2026        | OpenAI            | 73.6%  | +6.2  | +69.0 | —      | 2026-12-20 |
 | House → Democrats (resolved)  | Democratic Party  | 100.0% | +0.0  | +0.0  | +8.5   | 2026-11-24 |
 | Senate → Democrats (resolved) | Democratic Party  | 100.0% | +0.0  | +0.0  | +32.5  | 2026-11-24 |
 | Trump approve (14d)           | Approve           | 36.1%  | -0.5  | +0.7  | -6.9   | 2026-12-01 |
@@ -30,24 +30,24 @@ nearest prior print 1 / 7 / 30 days earlier.*
 ## Biggest Movers (7-day, volume ≥ \$10K)
 | Key                      | Outcome                      | Prob   | Δ1d   | Δ7d   | Δ30d   | Volume   |
 |--------------------------|------------------------------|--------|-------|-------|--------|----------|
-| trump_meetings_2026      | Mohammed bin Salman          | 2.5%   | +0.8  | -92.6 | -82.0  | \$180K    |
-| ai_bubble_burst          | December 31, 2026            | 100.0% | +0.2  | +75.4 | +91.5  | \$5.0M    |
-| next_millennium_ai       | Riemann Hypothesis           | 100.0% | +0.0  | +64.2 | +95.5  | \$598K    |
+| best_ai_model_2026       | Google                       | 6.3%   | -2.6  | -79.1 | —      | \$1.5M    |
+| next_millennium_ai       | Riemann Hypothesis           | 100.0% | +0.0  | +76.3 | +26.9  | \$598K    |
+| best_ai_model_2026       | OpenAI                       | 73.6%  | +6.2  | +69.0 | —      | \$1.0M    |
 | eth_price_2026           | ↓ 2,000                      | 84.0%  | +17.0 | +57.5 | +54.5  | \$773K    |
 | btc_price_2026           | ↓ 45,000                     | 91.0%  | +16.4 | +54.9 | +84.7  | \$310K    |
+| ai_bubble_burst          | December 31, 2026            | 100.0% | +0.0  | +52.8 | +44.6  | \$5.0M    |
 | btc_price_2026           | ↓ 50,000                     | 75.2%  | +48.7 | +44.7 | +67.8  | \$10.5M   |
-| ai_bubble_burst          | June 30, 2027                | 100.0% | +0.1  | +41.5 | +82.0  | \$553K    |
-| btc_price_2026           | ↑ 55,000                     | 11.5%  | +0.0  | -41.5 | —      | \$226K    |
-| bills_law_2026           | Export-control chip security | 18.0%  | +6.5  | -41.0 | -34.5  | \$42K     |
-| russia_ukraine_ceasefire | June 30, 2027                | 100.0% | +0.0  | +40.5 | —      | \$294K    |
-| bills_law_2026           | AI-chip export licensing     | 15.5%  | -2.5  | -35.0 | -25.0  | \$33K     |
 | wti_nov_2026             | ↑ \$90                        | 11.0%  | +1.5  | -33.0 | —      | \$99K     |
+| anthropic_valuation_2026 | ↑\$2.25T                      | 36.2%  | +20.9 | +32.7 | —      | \$373K    |
+| us5y_low_2026            | Below 4.70%                  | 90.2%  | -5.0  | +32.2 | —      | \$26K     |
+| bills_law_2026           | Export-control chip security | 45.0%  | +27.0 | +31.5 | -11.0  | \$72K     |
+| us5y_low_2026            | Below 4.65%                  | 82.5%  | -1.5  | +29.0 | —      | \$81K     |
 
 ## Market Read-Through
-- **Rates gate unlikely to release**: Jan 2027 FOMC `25 bps increase` at 82% — hike priced.
+- **Rates gate unlikely to release**: Jan 2027 FOMC `25 bps increase` at 84% — hike priced.
 - **Oil tail open**: Hormuz-normal-by-Dec-31 only 6%.
 - **Gridlock priced**: Dem House 100% / Senate 100% — expect veto politics, little fiscal legislation.
-- **Recession risk elevated**: 2027 recession 34%.
+- **Recession risk elevated**: 2027 recession 30%.
 
 ## Markets by Category
 
@@ -59,18 +59,18 @@ nearest prior print 1 / 7 / 30 days earlier.*
 | approval_low_2026 | 34%                      | 14.0%  | +5.5  |
 | approval_trump    | Disapprove               | 61.3%  | -0.5  |
 | approval_trump    | Approve                  | 36.1%  | +0.7  |
-| dem_nominee_2028  | Jon Ossoff               | 22.8%  | +0.9  |
+| dem_nominee_2028  | Jon Ossoff               | 22.8%  | +0.3  |
 | dem_nominee_2028  | Alexandria Ocasio-Cortez | 15.9%  | -1.2  |
-| dem_nominee_2028  | Gavin Newsom             | 13.0%  | +1.3  |
+| dem_nominee_2028  | Gavin Newsom             | 13.5%  | +0.8  |
 | gop_nominee_2028  | Robert F. Kennedy Jr.    | 49.0%  | +0.0  |
-| gop_nominee_2028  | J.D. Vance               | 32.1%  | -2.1  |
-| gop_nominee_2028  | Marco Rubio              | 24.6%  | +4.6  |
+| gop_nominee_2028  | J.D. Vance               | 31.1%  | -3.1  |
+| gop_nominee_2028  | Marco Rubio              | 21.6%  | -1.8  |
 | house_2026        | Democratic Party         | 100.0% | +0.0  |
 | house_2026        | Party A                  | 0.0%   | +0.0  |
 | house_2026        | Party B                  | 0.0%   | +0.0  |
-| pres_winner_2028  | Jon Ossoff               | 14.2%  | -2.7  |
+| pres_winner_2028  | Jon Ossoff               | 16.4%  | -1.3  |
 | pres_winner_2028  | Alexandria Ocasio-Cortez | 11.6%  | +1.0  |
-| pres_winner_2028  | Marco Rubio              | 11.3%  | +2.4  |
+| pres_winner_2028  | Marco Rubio              | 9.8%   | -0.6  |
 | senate_2026       | Democratic Party         | 100.0% | +0.0  |
 | senate_2026       | Party A                  | 0.0%   | +0.0  |
 | senate_2026       | Party B                  | 0.0%   | +0.0  |
@@ -82,38 +82,38 @@ nearest prior print 1 / 7 / 30 days earlier.*
 ### Fed & Rates
 | Key                   | Outcome          | Prob   | Δ7d   |
 |-----------------------|------------------|--------|-------|
-| fed_cuts_2026         | 0 (0 bps)        | 99.7%  | +0.1  |
+| fed_cuts_2026         | 0 (0 bps)        | 99.7%  | +0.2  |
 | fed_cuts_2026         | 1 (25 bps)       | 0.1%   | +0.0  |
 | fed_cuts_2026         | 4 (100 bps)      | 0.1%   | +0.0  |
-| fed_cuts_2027         | 0                | 60.5%  | —     |
-| fed_cuts_2027         | 1                | 16.5%  | —     |
-| fed_cuts_2027         | 2                | 13.5%  | —     |
+| fed_cuts_2027         | 0                | 58.5%  | +0.0  |
+| fed_cuts_2027         | 1                | 20.5%  | +6.0  |
+| fed_cuts_2027         | 2                | 13.4%  | -0.6  |
 | fed_decision_dec_2026 | 25 bps increase  | 100.0% | +0.0  |
 | fed_decision_dec_2026 | 25 bps decrease  | 0.0%   | +0.0  |
 | fed_decision_dec_2026 | 50+ bps decrease | 0.0%   | +0.0  |
-| fed_decision_jan_2027 | 25 bps increase  | 82.5%  | +16.0 |
-| fed_decision_jan_2027 | No change        | 16.5%  | -14.0 |
-| fed_decision_jan_2027 | 50+ bps increase | 0.9%   | -0.4  |
-| fed_decision_mar_2027 | 25 bps increase  | 58.5%  | -3.0  |
-| fed_decision_mar_2027 | No change        | 35.5%  | +1.0  |
-| fed_decision_mar_2027 | 25 bps decrease  | 3.5%   | +0.5  |
-| fed_emergency_cut     | Yes              | 0.4%   | -0.3  |
-| fed_hikes_2026        | 2 (50 bps)       | 99.7%  | -0.2  |
+| fed_decision_jan_2027 | 25 bps increase  | 84.5%  | +10.0 |
+| fed_decision_jan_2027 | No change        | 13.5%  | -9.0  |
+| fed_decision_jan_2027 | 50+ bps increase | 1.1%   | -0.4  |
+| fed_decision_mar_2027 | 25 bps increase  | 57.5%  | -4.0  |
+| fed_decision_mar_2027 | No change        | 37.0%  | +2.5  |
+| fed_decision_mar_2027 | 25 bps decrease  | 3.6%   | +0.4  |
+| fed_emergency_cut     | Yes              | 0.2%   | -0.2  |
+| fed_hikes_2026        | 2 (50 bps)       | 99.9%  | +0.1  |
 | fed_hikes_2026        | 1 (25 bps)       | 1.1%   | -0.6  |
 | fed_hikes_2026        | 3 (75 bps)       | 0.1%   | -0.1  |
-| fed_hikes_2027        | 2                | 40.5%  | —     |
-| fed_hikes_2027        | 1                | 27.5%  | —     |
-| fed_hikes_2027        | 3                | 21.5%  | —     |
+| fed_hikes_2027        | 2                | 38.5%  | +4.0  |
+| fed_hikes_2027        | 1                | 27.0%  | -1.5  |
+| fed_hikes_2027        | 3                | 24.0%  | +2.5  |
 | fed_rate_end_2026     | 4.25%            | 100.0% | +0.0  |
 | fed_rate_end_2026     | 3.25%            | 0.7%   | +0.2  |
 | fed_rate_end_2026     | 3.5%             | 0.4%   | +0.0  |
-| fed_rate_end_2027     | 4.75%            | 19.0%  | +5.0  |
-| fed_rate_end_2027     | 4.25%            | 15.5%  | -15.0 |
-| fed_rate_end_2027     | 4.0%             | 12.5%  | +0.0  |
-| powell_out            | Yes              | 1.1%   | +0.1  |
-| us10y_high_2026       | 5.3%             | 2.8%   | -4.9  |
-| us10y_high_2026       | 5.4%             | 1.9%   | -2.5  |
-| us10y_high_2026       | 5.5%             | 1.3%   | -1.8  |
+| fed_rate_end_2027     | 4.75%            | 26.5%  | +4.0  |
+| fed_rate_end_2027     | 4.25%            | 17.5%  | +0.5  |
+| fed_rate_end_2027     | 4.5%             | 13.0%  | -1.5  |
+| powell_out            | Yes              | 1.2%   | +0.6  |
+| us10y_high_2026       | 5.3%             | 1.8%   | -2.5  |
+| us10y_high_2026       | 5.4%             | 1.0%   | -3.5  |
+| us10y_high_2026       | 5.7%             | 1.0%   | -0.1  |
 | us5y_low_2026         | Below 4.70%      | 90.2%  | +32.2 |
 | us5y_low_2026         | Below 4.65%      | 82.5%  | +29.0 |
 | us5y_low_2026         | Below 4.60%      | 59.5%  | +20.0 |
@@ -124,36 +124,36 @@ nearest prior print 1 / 7 / 30 days earlier.*
 | Key                   | Outcome                             | Prob   | Δ7d   |
 |-----------------------|-------------------------------------|--------|-------|
 | bills_law_2026        | Data center utility cost protection | 86.0%  | -8.0  |
-| bills_law_2026        | Export-control chip security        | 18.0%  | -41.0 |
-| bills_law_2026        | AI-chip export licensing            | 15.5%  | -35.0 |
-| china_gdp_2026        | 4.0–5.0%                            | 99.2%  | +1.0  |
-| china_gdp_2026        | 3.0–4.0%                            | 0.6%   | +0.2  |
-| china_gdp_2026        | 5.0–6.0%                            | 0.6%   | -1.0  |
-| china_tariff_2026     | 5–15%                               | 92.0%  | -0.5  |
-| china_tariff_2026     | 15–25%                              | 4.1%   | +0.3  |
-| china_tariff_2026     | 35%+                                | 1.2%   | -1.0  |
-| clarity_act_2026      | Yes                                 | 0.3%   | —     |
-| ez_inflation_2026     | 3.1%+                               | 94.0%  | +3.7  |
+| bills_law_2026        | Export-control chip security        | 45.0%  | +31.5 |
+| bills_law_2026        | AI-chip export licensing            | 31.9%  | +10.5 |
+| china_gdp_2026        | 4.0–5.0%                            | 99.2%  | +0.6  |
+| china_gdp_2026        | 3.0–4.0%                            | 0.7%   | +0.2  |
+| china_gdp_2026        | 5.0–6.0%                            | 0.5%   | +0.0  |
+| china_tariff_2026     | 5–15%                               | 95.5%  | -0.5  |
+| china_tariff_2026     | 15–25%                              | 4.2%   | +1.4  |
+| china_tariff_2026     | <5%                                 | 3.3%   | +2.8  |
+| clarity_act_2026      | Yes                                 | 0.2%   | -0.6  |
+| ez_inflation_2026     | 3.1%+                               | 97.4%  | +7.2  |
 | ez_inflation_2026     | 1.6–1.8%                            | 2.7%   | —     |
-| ez_inflation_2026     | 1.0–1.2%                            | 2.1%   | +0.0  |
-| gov_shutdown          | December 31, 2027                   | 58.5%  | -3.5  |
-| gov_shutdown          | March 20, 2027                      | 23.5%  | —     |
+| ez_inflation_2026     | 2.5–2.7%                            | 1.9%   | +0.5  |
+| gov_shutdown          | December 31, 2027                   | 55.0%  | -8.0  |
+| gov_shutdown          | March 20, 2027                      | 29.0%  | -3.0  |
 | gov_shutdown          | December 12                         | 3.1%   | -15.3 |
 | trade_deals_2026      | Pakistan                            | 8.2%   | -0.3  |
 | trade_deals_2026      | South Africa                        | 7.0%   | -1.0  |
 | trade_deals_2026      | Israel                              | 6.6%   | +2.2  |
-| trump_impeached_2026  | December 31, 2027                   | 54.5%  | -4.0  |
-| trump_impeached_2026  | September 30, 2027                  | 45.5%  | —     |
-| trump_impeached_2026  | June 30, 2027                       | 31.5%  | -5.5  |
+| trump_impeached_2026  | December 31, 2027                   | 57.5%  | -1.0  |
+| trump_impeached_2026  | September 30, 2027                  | 48.5%  | —     |
+| trump_impeached_2026  | June 30, 2027                       | 34.5%  | +1.5  |
 | us_default_2027       | Yes                                 | 0.4%   | +0.0  |
-| us_equity_stakes_2027 | IonQ                                | 55.0%  | —     |
-| us_equity_stakes_2027 | Nvidia                              | 54.5%  | —     |
+| us_equity_stakes_2027 | Nvidia                              | 55.5%  | +1.5  |
 | us_equity_stakes_2027 | Micron                              | 54.5%  | —     |
+| us_equity_stakes_2027 | Anthropic                           | 53.5%  | —     |
 | us_inflation_oct_2026 | 3.7%                                | 100.0% | +3.8  |
 | us_inflation_oct_2026 | 3.5%                                | 0.6%   | -0.3  |
 | us_inflation_oct_2026 | 3.3%                                | 0.1%   | —     |
-| us_recession_2026     | Yes                                 | 1.2%   | -0.5  |
-| us_recession_2027     | Yes                                 | 33.5%  | —     |
+| us_recession_2026     | Yes                                 | 1.4%   | -0.3  |
+| us_recession_2027     | Yes                                 | 30.5%  | -3.0  |
 | wti_nov_2026          | ↓ \$85                               | 99.0%  | +12.5 |
 | wti_nov_2026          | ↓ \$90                               | 65.0%  | +17.5 |
 | wti_nov_2026          | ↓ \$80                               | 62.0%  | +21.5 |
@@ -162,164 +162,162 @@ nearest prior print 1 / 7 / 30 days earlier.*
 | Key                           | Outcome                                                    | Prob   | Δ7d   |
 |-------------------------------|------------------------------------------------------------|--------|-------|
 | bab_el_mandeb_closed          | December 31                                                | 2.2%   | -1.3  |
-| bab_el_mandeb_closed          | Yes                                                        | 2.1%   | -0.7  |
+| bab_el_mandeb_closed          | Yes                                                        | 0.9%   | -0.3  |
 | bab_el_mandeb_closed          | October 31                                                 | 0.1%   | -0.4  |
-| china_japan_clash             | Yes                                                        | 0.8%   | -0.9  |
-| china_taiwan_blockade         | December 31, 2027                                          | 9.5%   | +0.0  |
-| china_taiwan_blockade         | June 30, 2027                                              | 4.5%   | -2.0  |
+| china_japan_clash             | Yes                                                        | 0.6%   | -0.3  |
+| china_taiwan_blockade         | December 31, 2027                                          | 10.5%  | -1.0  |
+| china_taiwan_blockade         | June 30, 2027                                              | 4.5%   | -0.5  |
 | china_taiwan_blockade         | Yes                                                        | 1.7%   | -1.1  |
-| china_taiwan_clash            | Yes                                                        | 0.6%   | -0.8  |
-| china_taiwan_invasion         | Yes                                                        | 0.4%   | -0.4  |
-| china_taiwan_invasion_2027    | Yes                                                        | 6.5%   | -2.0  |
-| china_taiwan_invasion_mid2027 | Yes                                                        | 4.3%   | -0.3  |
-| greenland_acquire             | Yes                                                        | 0.2%   | -0.6  |
+| china_taiwan_clash            | Yes                                                        | 0.7%   | -0.3  |
+| china_taiwan_invasion         | Yes                                                        | 0.2%   | -0.2  |
+| china_taiwan_invasion_2027    | Yes                                                        | 7.5%   | +0.0  |
+| china_taiwan_invasion_mid2027 | Yes                                                        | 4.2%   | -0.4  |
+| greenland_acquire             | Yes                                                        | 0.2%   | -0.4  |
 | hormuz_traffic_normal         | December 15                                                | 50.0%  | +0.0  |
 | hormuz_traffic_normal         | Yes                                                        | 6.5%   | -4.0  |
-| hormuz_traffic_normal         | Strait of Hormuz traffic returns to normal by December 31? | 0.4%   | -0.6  |
-| india_pakistan_strike         | Yes                                                        | 2.8%   | +0.2  |
-| iran_blockade_end             | June 30, 2027                                              | 46.5%  | —     |
-| iran_blockade_end             | March 31                                                   | 33.5%  | —     |
-| iran_blockade_end             | February 28                                                | 20.5%  | —     |
-| iran_leadership_change        | December 31, 2027                                          | 33.5%  | +7.0  |
-| iran_leadership_change        | June 30, 2027                                              | 21.5%  | +1.0  |
-| iran_leadership_change        | March 31, 2027                                             | 8.5%   | -2.0  |
+| hormuz_traffic_normal         | Strait of Hormuz traffic returns to normal by December 31? | 0.4%   | +0.0  |
+| india_pakistan_strike         | Yes                                                        | 0.4%   | -1.7  |
+| iran_blockade_end             | June 30, 2027                                              | 45.5%  | —     |
+| iran_blockade_end             | March 31                                                   | 32.5%  | -2.5  |
+| iran_blockade_end             | February 28                                                | 20.0%  | -3.5  |
+| iran_leadership_change        | December 31, 2027                                          | 32.5%  | +6.0  |
+| iran_leadership_change        | June 30, 2027                                              | 21.5%  | +0.0  |
+| iran_leadership_change        | March 31, 2027                                             | 8.0%   | -1.5  |
 | iran_nuclear_deal             | December 31                                                | 2.9%   | -1.0  |
-| iran_nuclear_deal             | Yes                                                        | 1.2%   | -0.3  |
+| iran_nuclear_deal             | Yes                                                        | 0.9%   | -0.2  |
 | iran_nuclear_deal             | November 30                                                | 0.2%   | -1.3  |
-| iran_regime_fall_2026         | Yes                                                        | 0.4%   | -0.9  |
+| iran_regime_fall_2026         | Yes                                                        | 0.2%   | -0.7  |
 | israel_iran_ceasefire         | December 10                                                | 100.0% | —     |
 | israel_iran_ceasefire         | December 9                                                 | 100.0% | —     |
 | israel_iran_ceasefire         | December 1                                                 | 100.0% | —     |
-| israel_strike_countries_2026  | 4                                                          | 95.4%  | +1.9  |
-| israel_strike_countries_2026  | 5                                                          | 2.5%   | -0.6  |
+| israel_strike_countries_2026  | 4                                                          | 96.4%  | -0.4  |
+| israel_strike_countries_2026  | 5                                                          | 2.8%   | +0.1  |
 | israel_strike_countries_2026  | 6                                                          | 1.1%   | +0.0  |
-| kim_out                       | Yes                                                        | 0.5%   | -0.3  |
+| kim_out                       | Yes                                                        | 0.2%   | -0.4  |
 | nk_invade_sk                  | Yes                                                        | 0.4%   | -0.3  |
-| putin_out                     | June 30, 2027                                              | 7.5%   | -1.0  |
-| putin_out                     | March 31, 2027                                             | 3.7%   | -0.8  |
+| putin_out                     | June 30, 2027                                              | 7.5%   | +0.0  |
+| putin_out                     | March 31, 2027                                             | 3.6%   | +0.1  |
 | putin_out                     | December 31, 2026                                          | 0.5%   | +0.0  |
-| russia_ukraine_ceasefire      | April 30, 2027                                             | 100.0% | —     |
-| russia_ukraine_ceasefire      | December 31                                                | 100.0% | —     |
-| russia_ukraine_ceasefire      | January 31, 2027                                           | 100.0% | —     |
+| russia_ukraine_ceasefire      | April 30, 2027                                             | 100.0% | +0.0  |
+| russia_ukraine_ceasefire      | December 31                                                | 100.0% | +0.0  |
+| russia_ukraine_ceasefire      | January 31, 2027                                           | 100.0% | +0.0  |
 | trump_meetings_2026           | Vladimir Putin                                             | 98.6%  | +9.1  |
 | trump_meetings_2026           | Gadi Eisenkot                                              | 50.0%  | +0.0  |
 | trump_meetings_2026           | Aleksandr Lukashenko                                       | 2.7%   | +1.1  |
-| ukraine_nato                  | Yes                                                        | 0.4%   | -0.3  |
-| us_china_military_clash       | Yes                                                        | 0.4%   | -0.7  |
-| us_invade_iran                | Yes                                                        | 1.5%   | -1.5  |
-| us_iran_hormuz_deal           | December 31, 2027                                          | 54.0%  | -2.5  |
-| us_iran_hormuz_deal           | June 30, 2027                                              | 40.0%  | +3.5  |
-| us_iran_hormuz_deal           | March 31, 2027                                             | 25.5%  | +5.0  |
-| us_russia_nuclear_deal        | Yes                                                        | 2.1%   | +0.0  |
-| us_strike_cuba                | Yes                                                        | 9.4%   | +5.8  |
-| venezuela_leader_2026         | Nicolás Maduro                                             | 83.4%  | -10.6 |
-| venezuela_leader_2026         | Delcy Rodríguez                                            | 16.0%  | +10.5 |
-| venezuela_leader_2026         | No Head of State                                           | 0.8%   | +0.5  |
-| xi_out                        | Yes                                                        | 0.4%   | -0.1  |
-| zelenskyy_out_2026            | Yes                                                        | 0.7%   | -0.2  |
+| ukraine_nato                  | Yes                                                        | 0.5%   | -0.2  |
+| us_china_military_clash       | Yes                                                        | 0.4%   | -0.4  |
+| us_invade_iran                | Yes                                                        | 0.9%   | -0.9  |
+| us_iran_hormuz_deal           | December 31, 2027                                          | 48.0%  | -9.0  |
+| us_iran_hormuz_deal           | June 30, 2027                                              | 38.5%  | +2.0  |
+| us_iran_hormuz_deal           | March 31, 2027                                             | 22.5%  | -0.5  |
+| us_russia_nuclear_deal        | Yes                                                        | 1.6%   | -0.6  |
+| us_strike_cuba                | Yes                                                        | 11.3%  | +0.5  |
+| venezuela_leader_2026         | Nicolás Maduro                                             | 87.6%  | -9.0  |
+| venezuela_leader_2026         | Delcy Rodríguez                                            | 12.2%  | +8.9  |
+| venezuela_leader_2026         | No Head of State                                           | 0.4%   | +0.1  |
+| xi_out                        | Yes                                                        | 0.2%   | -0.2  |
+| zelenskyy_out_2026            | Yes                                                        | 0.8%   | -0.1  |
 
 ![political_geopolitics.png](rendered/political_geopolitics.png)
 
 ### Markets & IPOs
 | Key                          | Outcome                   | Prob   | Δ7d   |
 |------------------------------|---------------------------|--------|-------|
-| ai_bubble_burst              | December 31, 2026         | 100.0% | +75.4 |
-| ai_bubble_burst              | June 30, 2027             | 100.0% | +41.5 |
+| ai_bubble_burst              | December 31, 2026         | 100.0% | +52.8 |
+| ai_bubble_burst              | June 30, 2027             | 100.0% | +28.5 |
 | ai_bubble_burst              | December 31, 2025         | 0.0%   | —     |
-| ai_companies_default_2028    | Nscale                    | 36.5%  | —     |
-| ai_companies_default_2028    | Fluidstack                | 23.5%  | —     |
-| ai_companies_default_2028    | Applied Digital           | 20.5%  | —     |
+| ai_companies_default_2028    | Nscale                    | 28.0%  | -7.5  |
+| ai_companies_default_2028    | Applied Digital           | 22.5%  | -3.0  |
+| ai_companies_default_2028    | Fluidstack                | 21.5%  | +5.0  |
 | ai_math_problems_2026        | Riemann Hypothesis        | 21.5%  | -22.0 |
-| ai_math_problems_2026        | Twin Prime Conjecture     | 11.8%  | +3.3  |
-| ai_math_problems_2026        | Legendre's Conjecture     | 9.2%   | —     |
+| ai_math_problems_2026        | Twin Prime Conjecture     | 12.0%  | +9.0  |
+| ai_math_problems_2026        | Yang-Mills                | 10.3%  | +5.8  |
 | anthropic_ipo                | December 15, 2026         | 100.0% | +0.9  |
 | anthropic_ipo                | December 31, 2026         | 100.0% | +0.9  |
 | anthropic_ipo                | November 19, 2026         | 100.0% | —     |
-| anthropic_q4_rev             | \$20.5B                    | 86.4%  | -2.8  |
-| anthropic_q4_rev             | \$21B                      | 69.5%  | +3.0  |
-| anthropic_q4_rev             | \$21.5B                    | 58.5%  | +6.0  |
+| anthropic_q4_rev             | \$20.5B                    | 87.5%  | -1.9  |
+| anthropic_q4_rev             | \$21B                      | 75.0%  | +7.5  |
+| anthropic_q4_rev             | \$21.5B                    | 66.5%  | +14.0 |
 | anthropic_valuation_2026     | ↑\$2.0T                    | 52.0%  | —     |
 | anthropic_valuation_2026     | ↑\$1.75T                   | 52.0%  | —     |
-| anthropic_valuation_2026     | ↑\$2.25T                   | 15.3%  | —     |
-| anthropic_vs_openai_val_2026 | Yes                       | 98.6%  | +6.0  |
-| b300_rental_jan_2027         | Above \$6.00               | 98.4%  | +1.6  |
-| b300_rental_jan_2027         | Above \$9.00               | 83.5%  | -1.0  |
-| b300_rental_jan_2027         | Above \$9.50               | 74.5%  | +0.0  |
-| best_ai_model_2026           | OpenAI                    | 67.4%  | —     |
-| best_ai_model_2026           | Anthropic                 | 21.5%  | —     |
-| best_ai_model_2026           | Google                    | 9.0%   | —     |
-| btc_ath_by                   | Yes                       | 0.2%   | -0.1  |
-| btc_gold_spx_2026            | S&P 500                   | 98.9%  | +2.7  |
-| btc_gold_spx_2026            | Gold                      | 0.9%   | -2.9  |
-| btc_gold_spx_2026            | Bitcoin                   | 0.2%   | -0.1  |
+| anthropic_valuation_2026     | ↑\$2.25T                   | 36.2%  | +32.7 |
+| anthropic_vs_openai_val_2026 | Yes                       | 99.5%  | +7.5  |
+| b300_rental_jan_2027         | Above \$6.00               | 98.4%  | +0.7  |
+| b300_rental_jan_2027         | Above \$9.00               | 85.5%  | -2.0  |
+| b300_rental_jan_2027         | Above \$9.50               | 74.5%  | -5.0  |
+| best_ai_model_2026           | OpenAI                    | 73.6%  | +69.0 |
+| best_ai_model_2026           | Anthropic                 | 17.5%  | +10.0 |
+| best_ai_model_2026           | Google                    | 6.3%   | -79.1 |
+| btc_ath_by                   | Yes                       | 0.1%   | -0.1  |
+| btc_gold_spx_2026            | S&P 500                   | 99.3%  | +1.9  |
+| btc_gold_spx_2026            | Gold                      | 0.7%   | -1.9  |
+| btc_gold_spx_2026            | Bitcoin                   | 0.1%   | -0.1  |
 | btc_price_2026               | ↓ 45,000                  | 91.0%  | +54.9 |
 | btc_price_2026               | ↓ 50,000                  | 75.2%  | +44.7 |
 | btc_price_2026               | ↓ 55,000                  | 56.5%  | +4.0  |
-| btc_replace_sha256_2026      | December 31, 2030         | 27.0%  | +3.0  |
-| btc_replace_sha256_2026      | December 31, 2028         | 19.5%  | +0.0  |
-| btc_replace_sha256_2026      | December 31, 2027         | 14.0%  | -4.0  |
-| chinese_best_ai_model_2026   | #3                        | 2.5%   | —     |
-| chinese_best_ai_model_2026   | #1                        | 0.8%   | —     |
-| cmi_riemann_solved           | December 31, 2027         | 14.5%  | +1.5  |
-| cmi_riemann_solved           | December 31, 2026         | 0.9%   | -1.2  |
-| deepseek_blackwell_chips     | March 31, 2027            | 25.0%  | —     |
-| deepseek_blackwell_chips     | December 31, 2026         | 5.5%   | —     |
+| btc_replace_sha256_2026      | December 31, 2030         | 23.5%  | -0.5  |
+| btc_replace_sha256_2026      | December 31, 2028         | 19.0%  | -0.5  |
+| btc_replace_sha256_2026      | December 31, 2027         | 15.5%  | -18.0 |
+| chinese_best_ai_model_2026   | #3                        | 7.2%   | +1.6  |
+| chinese_best_ai_model_2026   | #1                        | 0.8%   | +0.1  |
+| cmi_riemann_solved           | December 31, 2027         | 15.5%  | +2.5  |
+| cmi_riemann_solved           | December 31, 2026         | 0.7%   | -1.0  |
+| deepseek_blackwell_chips     | March 31, 2027            | 22.5%  | +5.0  |
+| deepseek_blackwell_chips     | December 31, 2026         | 3.0%   | -5.0  |
 | eth_price_2026               | ↓ 2,000                   | 84.0%  | +57.5 |
 | eth_price_2026               | ↓ 1,500                   | 52.8%  | -1.6  |
 | eth_price_2026               | ↓ 1,750                   | 35.5%  | +23.0 |
-| h100_rental_jan_2027         | Above \$1.50               | 99.0%  | +0.8  |
-| h100_rental_jan_2027         | Above \$2.10               | 96.2%  | -1.3  |
-| h100_rental_jan_2027         | Above \$2.30               | 87.5%  | -5.0  |
+| h100_rental_jan_2027         | Above \$1.50               | 99.1%  | +0.6  |
+| h100_rental_jan_2027         | Above \$2.10               | 94.5%  | -2.9  |
+| h100_rental_jan_2027         | Above \$2.30               | 90.5%  | -3.0  |
 | ipos_2026                    | Anthropic                 | 99.6%  | +2.4  |
 | ipos_2026                    | Canva                     | 11.2%  | +8.6  |
 | ipos_2026                    | Freddie Mac               | 5.4%   | -0.6  |
-| jensen_out_again             | December 31, 2027         | 36.5%  | -5.0  |
-| jensen_out_again             | June 30, 2027             | 32.5%  | -2.0  |
-| jensen_out_again             | March 31, 2027            | 26.0%  | -2.5  |
-| largest_company_2026         | Apple                     | 98.4%  | +0.1  |
-| largest_company_2026         | NVIDIA                    | 0.7%   | -0.6  |
-| largest_company_2026         | Alphabet                  | 0.2%   | -0.1  |
-| largest_ipo_2026             | SpaceX                    | 99.4%  | +0.1  |
+| jensen_out_again             | December 31, 2027         | 37.5%  | -4.0  |
+| jensen_out_again             | June 30, 2027             | 26.5%  | -7.5  |
+| jensen_out_again             | March 31, 2027            | 18.5%  | -5.0  |
+| largest_company_2026         | Apple                     | 99.0%  | +0.2  |
+| largest_company_2026         | NVIDIA                    | 0.9%   | +0.1  |
+| largest_company_2026         | Alphabet                  | 0.1%   | +0.0  |
+| largest_ipo_2026             | SpaceX                    | 99.8%  | +0.4  |
 | largest_ipo_2026             | xAI                       | 25.5%  | +0.0  |
 | largest_ipo_2026             | Anthropic                 | 3.2%   | -3.5  |
 | new_nvidia_ceo_2026          | Yes                       | 100.0% | +0.0  |
-| next_millennium_ai           | Riemann Hypothesis        | 100.0% | +64.2 |
+| next_millennium_ai           | Riemann Hypothesis        | 100.0% | +76.3 |
 | next_millennium_ai           | Yes                       | 100.0% | —     |
-| next_millennium_ai           | Birch and Swinnerton-Dyer | 0.0%   | -10.7 |
-| openai_agi_2026              | Yes                       | 1.8%   | -1.7  |
-| openai_ipo                   | June 30, 2027             | 59.0%  | +30.5 |
-| openai_ipo                   | March 31, 2027            | 23.0%  | +14.0 |
-| openai_ipo                   | December 31, 2026         | 0.3%   | -0.3  |
-| rsa_2048_factored            | December 31, 2028         | 23.5%  | -0.5  |
-| rsa_2048_factored            | December 31, 2027         | 14.5%  | -1.0  |
+| next_millennium_ai           | Birch and Swinnerton-Dyer | 0.0%   | -13.9 |
+| openai_agi_2026              | Yes                       | 3.4%   | +0.8  |
+| openai_ipo                   | June 30, 2027             | 55.5%  | +4.5  |
+| openai_ipo                   | March 31, 2027            | 20.0%  | +3.5  |
+| openai_ipo                   | December 31, 2026         | 0.2%   | -0.4  |
+| rsa_2048_factored            | December 31, 2028         | 27.5%  | +3.5  |
+| rsa_2048_factored            | December 31, 2027         | 14.5%  | +0.0  |
 | rsa_2048_factored            | June 30, 2027             | 7.5%   | -2.0  |
-| sp500_bear_market            | June 30                   | 53.0%  | —     |
-| sp500_bear_market            | March 31                  | 38.0%  | —     |
-| sp500_bear_market            | December 31               | 1.6%   | —     |
-| tesla_spacex_merger          | December 31, 2027         | 49.0%  | -10.5 |
-| tesla_spacex_merger          | June 30, 2027             | 31.0%  | -22.5 |
-| tesla_spacex_merger          | February 28, 2027         | 5.1%   | -15.3 |
+| sp500_bear_market            | June 30                   | 37.5%  | -9.0  |
+| sp500_bear_market            | March 31                  | 23.5%  | -10.0 |
+| sp500_bear_market            | December 31               | 0.6%   | -5.9  |
+| tesla_spacex_merger          | December 31, 2027         | 53.0%  | -10.0 |
+| tesla_spacex_merger          | June 30, 2027             | 25.5%  | -23.5 |
+| tesla_spacex_merger          | February 28, 2027         | 5.9%   | -5.1  |
 
 ### Foreign Politics
 | Key               | Outcome                            | Prob   | Δ7d   |
 |-------------------|------------------------------------|--------|-------|
-| france_pres_2027  | Marine Le Pen                      | 45.6%  | +7.7  |
-| france_pres_2027  | David Lisnard                      | 34.5%  | -5.3  |
-| france_pres_2027  | Jean-Luc Mélenchon                 | 9.5%   | -2.0  |
-| japan_pm_out      | Yes                                | 0.4%   | -0.9  |
-| leader_out_2026   | Netanyahu - Israel PM              | 100.0% | +3.7  |
+| france_pres_2027  | Marine Le Pen                      | 46.8%  | +4.4  |
+| france_pres_2027  | David Lisnard                      | 31.1%  | -0.6  |
+| france_pres_2027  | Jean-Luc Mélenchon                 | 8.5%   | -2.0  |
+| japan_pm_out      | Yes                                | 0.4%   | -0.1  |
+| leader_out_2026   | Netanyahu - Israel PM              | 100.0% | +0.0  |
 | leader_out_2026   | Díaz-Canel - Cuba President        | 0.8%   | -0.3  |
 | leader_out_2026   | Trump - USA President              | 0.5%   | -0.5  |
-| modi_out          | Yes                                | 0.4%   | -0.8  |
-| taiwan_local_2026 | Kuomintang (KMT)                   | 100.0% | +5.3  |
-| taiwan_local_2026 | Democratic Progressive Party (DPP) | 0.0%   | -5.0  |
+| modi_out          | Yes                                | 0.2%   | -0.4  |
+| taiwan_local_2026 | Kuomintang (KMT)                   | 100.0% | +3.2  |
+| taiwan_local_2026 | Democratic Progressive Party (DPP) | 0.0%   | -2.5  |
 | taiwan_local_2026 | Other                              | 0.0%   | —     |
 
 ## Upcoming Key Events (next 90 days)
 | Date       | Event                                         | Category   | Notes                                                    |
 |------------|-----------------------------------------------|------------|----------------------------------------------------------|
-| 2026-12-17 | BoE decision                                  | cb         | approx                                                   |
-| 2026-12-18 | BoJ decision                                  | cb         | Dec 17-18                                                |
 | 2027-01-01 | Brazil presidential inauguration              | foreign    |                                                          |
 | 2027-01-01 | NSA CNSA 2.0 PQC acquisition mandate          | domestic   | New National Security Systems must support ML-KEM/ML-DSA |
 | 2027-01-03 | 120th Congress convenes                       | congress   | Speaker vote                                             |

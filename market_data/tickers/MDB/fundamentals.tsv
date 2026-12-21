@@ -1,6 +1,6 @@
 Metric	Value
-52WeekChange	-0.39028692
-SandP52WeekChange	0.029420972
+52WeekChange	-0.38505274
+SandP52WeekChange	0.061472774
 address1	1633 Broadway
 address2	38th Floor
 allTimeHigh	590.0
@@ -9,10 +9,10 @@ ask	320.38
 askSize	1
 auditRisk	1
 averageAnalystRating	1.5 - Strong Buy
-averageDailyVolume10Day	2354550
-averageDailyVolume3Month	2221684
-averageVolume	2221684
-averageVolume10days	2354550
+averageDailyVolume10Day	1837390
+averageDailyVolume3Month	2218290
+averageVolume	2218290
+averageVolume10days	1837390
 beta	1.747
 bid	327.69
 bidSize	1
@@ -26,12 +26,12 @@ corporateActions	[]
 country	United States
 cryptoTradeable	False
 currency	USD
-currentPrice	269.76
+currentPrice	270.38
 currentRatio	4.396
 customPriceAlertConfidence	HIGH
 dateShortInterest	1795996800
-dayHigh	272.95
-dayLow	263.33
+dayHigh	275.735
+dayLow	269.0
 debtToEquity	1.707
 displayName	MongoDB
 dividendYield	0.0
@@ -42,9 +42,9 @@ earningsTimestampEnd	1804021200
 earningsTimestampStart	1804021200
 ebitda	67079000
 ebitdaMargins	0.022850001
-enterpriseToEbitda	288.982
-enterpriseToRevenue	6.602
-enterpriseValue	19384604672
+enterpriseToEbitda	289.726
+enterpriseToRevenue	6.619
+enterpriseValue	19434520576
 epsCurrentYear	6.68372
 epsForward	8.17256
 epsTrailingTwelveMonths	1.49
@@ -54,35 +54,35 @@ exchangeDataDelayedBy	15
 exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
-fiftyDayAverage	325.3266
-fiftyDayAverageChange	-55.56659
-fiftyDayAverageChangePercent	-0.17080247
-fiftyTwoWeekChangePercent	-39.028694
+fiftyDayAverage	321.4418
+fiftyDayAverageChange	-51.0618
+fiftyDayAverageChangePercent	-0.15885238
+fiftyTwoWeekChangePercent	-38.505276
 fiftyTwoWeekHigh	473.1
-fiftyTwoWeekHighChange	-203.34
-fiftyTwoWeekHighChangePercent	-0.4298034
+fiftyTwoWeekHighChange	-202.72
+fiftyTwoWeekHighChangePercent	-0.4284929
 fiftyTwoWeekLow	215.68
-fiftyTwoWeekLowChange	54.080017
-fiftyTwoWeekLowChangePercent	0.25074193
+fiftyTwoWeekLowChange	54.700012
+fiftyTwoWeekLowChangePercent	0.25361654
 fiftyTwoWeekRange	215.68 - 473.1
 financialCurrency	USD
 firstTradeDateMilliseconds	1508419800000
 floatShares	78546951
 forwardEps	8.17256
-forwardPE	33.00802
+forwardPE	33.08388
 freeCashflow	629396224
 fullExchangeName	NasdaqGM
 fullTimeEmployees	5870
-fulldayChange	7.76001
-fulldayChangePercent	2.9932537
-fulldayPrice	269.76
+fulldayChange	2.9899902
+fulldayChangePercent	1.108389
+fulldayPrice	270.38
 gmtOffSetMilliseconds	-18000000
 governanceEpochDate	1796083200
 grossMargins	0.72901
 grossProfits	2140497024
 hasPrePostMarketData	True
 heldPercentInsiders	0.02607
-heldPercentInstitutions	0.94868
+heldPercentInstitutions	0.94905
 impliedSharesOutstanding	80508954
 industry	Software - Infrastructure
 industryDisp	Software - Infrastructure
@@ -94,8 +94,8 @@ lastFiscalYearEnd	1769817600
 longBusinessSummary	MongoDB, Inc., together with its subsidiaries, provides general purpose database platform worldwide. The company offers MongoDB Atlas, a hosted multi-cloud database-as-a-service solution; MongoDB Enterprise Advanced, a commercial database server for enterprise customers to run in the cloud, on-premises, or in a hybrid environment; and Community Server, a free-to-download version of its database, which includes the functionality that developers need to get started with MongoDB. It offers professional services comprising consulting and training. The company was formerly known as 10gen, Inc. and changed its name to MongoDB, Inc. in August 2013. MongoDB, Inc. was incorporated in 2007 and is headquartered in New York, New York.
 longName	MongoDB, Inc.
 market	us_market
-marketCap	21718095872
-marketState	POSTPOST
+marketCap	21768011776
+marketState	CLOSED
 maxAge	86400
 messageBoardId	finmb_46952162
 mostRecentQuarter	1793404800
@@ -103,22 +103,22 @@ netIncomeToCommon	121873000
 nextFiscalYearEnd	1801353600
 nonDilutedMarketCap	23031057891
 numberOfAnalystOpinions	37
-open	266.41
+open	269.0
 operatingCashflow	696825984
 operatingMargins	0.01347
 overallRisk	5
 payoutRatio	0.0
 pegRatio	1.67
 phone	646 727 4092
-postMarketChange	-1.2600098
-postMarketChangePercent	-0.46708545
-postMarketPrice	268.5
-postMarketTime	1797555376
-previousClose	259.25
-priceEpsCurrentYear	40.36076
+postMarketChange	2.369995
+postMarketChangePercent	0.8765423
+postMarketPrice	272.75
+postMarketTime	1797639333
+previousClose	269.76
+priceEpsCurrentYear	40.45352
 priceHint	2
-priceToBook	7.3145337
-priceToSalesTrailing12Months	7.396761
+priceToBook	7.3313446
+priceToSalesTrailing12Months	7.413761
 profitMargins	0.04151
 quickRatio	4.023
 quoteSourceName	Nasdaq Real Time Price
@@ -126,16 +126,16 @@ quoteType	EQUITY
 recommendationKey	strong_buy
 recommendationMean	1.4878
 region	US
-regularMarketChange	10.51
-regularMarketChangePercent	4.05401
-regularMarketDayHigh	272.95
-regularMarketDayLow	263.33
-regularMarketDayRange	263.33 - 272.95
-regularMarketOpen	266.41
-regularMarketPreviousClose	259.25
-regularMarketPrice	269.76
-regularMarketTime	1797541201
-regularMarketVolume	1679233
+regularMarketChange	0.6199951
+regularMarketChangePercent	0.22983211
+regularMarketDayHigh	275.735
+regularMarketDayLow	269.0
+regularMarketDayRange	269.0 - 275.735
+regularMarketOpen	269.0
+regularMarketPreviousClose	269.76
+regularMarketPrice	270.38
+regularMarketTime	1797627601
+regularMarketVolume	1613683
 returnOnAssets	0.00669
 returnOnEquity	0.04158
 revenueGrowth	0.244
@@ -150,7 +150,7 @@ sharesShort	2801646
 sharesShortPreviousMonthDate	1793318400
 sharesShortPriorMonth	2780933
 shortName	MongoDB, Inc.
-shortPercentOfFloat	0.0358
+shortPercentOfFloat	0.0402
 shortRatio	2.28
 sourceInterval	15
 state	NY
@@ -167,13 +167,13 @@ tradeable	False
 trailingAnnualDividendRate	0.0
 trailingAnnualDividendYield	0.0
 trailingEps	1.49
-trailingPE	181.04698
+trailingPE	181.46309
 trailingPegRatio	None
 triggerable	True
-twoHundredDayAverage	328.1985
-twoHundredDayAverageChange	-58.438477
-twoHundredDayAverageChangePercent	-0.17805834
+twoHundredDayAverage	328.3395
+twoHundredDayAverageChange	-57.959503
+twoHundredDayAverageChangePercent	-0.17652309
 typeDisp	Equity
-volume	1679233
+volume	1613683
 website	https://www.mongodb.com
 zip	10019

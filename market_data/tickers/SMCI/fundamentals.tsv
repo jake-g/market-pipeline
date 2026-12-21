@@ -1,6 +1,6 @@
 Metric	Value
-52WeekChange	-0.21552604
-SandP52WeekChange	0.029420972
+52WeekChange	-0.1612488
+SandP52WeekChange	0.061472774
 address1	980 Rock Avenue
 allTimeHigh	122.9
 allTimeLow	0.363
@@ -8,13 +8,13 @@ ask	27.17
 askSize	2
 auditRisk	10
 averageAnalystRating	2.9 - Hold
-averageDailyVolume10Day	32883430
-averageDailyVolume3Month	39376453
-averageVolume	39376453
-averageVolume10days	32883430
+averageDailyVolume10Day	34523390
+averageDailyVolume3Month	39266185
+averageVolume	39266185
+averageVolume10days	34523390
 beta	2.27
-bid	24.0
-bidSize	42
+bid	25.64
+bidSize	1
 boardRisk	10
 bookValue	17.965
 city	San Jose
@@ -25,12 +25,12 @@ corporateActions	[]
 country	United States
 cryptoTradeable	False
 currency	USD
-currentPrice	25.44
+currentPrice	26.06
 currentRatio	3.024
 customPriceAlertConfidence	HIGH
 dateShortInterest	1795996800
-dayHigh	25.48
-dayLow	23.84
+dayHigh	26.155
+dayLow	24.92
 debtToEquity	57.12
 discount_to_intrinsic_value	90.37
 displayName	Super Micro Computer
@@ -44,9 +44,9 @@ earningsTimestampEnd	1801602000
 earningsTimestampStart	1801602000
 ebitda	4551495168
 ebitdaMargins	0.084300004
-enterpriseToEbitda	5.111
-enterpriseToRevenue	0.431
-enterpriseValue	23263117312
+enterpriseToEbitda	5.201
+enterpriseToRevenue	0.438
+enterpriseValue	23671838720
 epsCurrentYear	6.5223
 epsForward	6.94506
 epsTrailingTwelveMonths	4.59
@@ -58,28 +58,28 @@ exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
 fax	408 503 8008
-fiftyDayAverage	29.0822
-fiftyDayAverageChange	-3.6421986
-fiftyDayAverageChangePercent	-0.12523808
-fiftyTwoWeekChangePercent	-21.552605
+fiftyDayAverage	28.358
+fiftyDayAverageChange	-2.2980003
+fiftyDayAverageChangePercent	-0.081035346
+fiftyTwoWeekChangePercent	-16.12488
 fiftyTwoWeekHigh	51.4
-fiftyTwoWeekHighChange	-25.960001
-fiftyTwoWeekHighChangePercent	-0.50505835
+fiftyTwoWeekHighChange	-25.340002
+fiftyTwoWeekHighChangePercent	-0.49299613
 fiftyTwoWeekLow	19.48
-fiftyTwoWeekLowChange	5.960001
-fiftyTwoWeekLowChangePercent	0.30595487
+fiftyTwoWeekLowChange	6.58
+fiftyTwoWeekLowChangePercent	0.33778235
 fiftyTwoWeekRange	19.48 - 51.4
 financialCurrency	USD
 firstTradeDateMilliseconds	1175175000000
-floatShares	559980687
+floatShares	560316893
 forwardEps	6.94506
-forwardPE	3.6630354
+forwardPE	3.7523074
 freeCashflow	-8191506944
 fullExchangeName	NasdaqGS
 fullTimeEmployees	7000
-fulldayChange	1.6099987
-fulldayChangePercent	6.9878416
-fulldayPrice	25.44
+fulldayChange	0.7932987
+fulldayChangePercent	3.1183126
+fulldayPrice	26.06
 gmtOffSetMilliseconds	-18000000
 governanceEpochDate	1796083200
 graham_intrinsic_value	246.98
@@ -87,7 +87,7 @@ grossMargins	0.11378
 grossProfits	6143321088
 hasPrePostMarketData	True
 heldPercentInsiders	0.12619
-heldPercentInstitutions	0.67867994
+heldPercentInstitutions	0.67869
 impliedSharesOutstanding	659227367
 industry	Computer Hardware
 industryDisp	Computer Hardware
@@ -102,8 +102,8 @@ lastSplitFactor	10:1
 longBusinessSummary	Super Micro Computer, Inc., together with its subsidiaries, develops and sells server and storage solutions based on modular and open-standard architecture in the United States, Asia, Europe, and internationally. The company offers liquid and air-cooled AI servers for training and inferencing with integrated graphics processing units (GPUs) or PCIe based architectures; SuperBlade, MicroBlade, FlexTwin, GrandTwin, and BigTwin blade and multi-node systems; SuperStorage systems; Hyper, CloudDC, and WIO and rackmount systems; embedded (5G/IoT/Edge) systems; and MicroCloud server systems. It also provides workstations and networking devices; and modular server subsystems and accessories, including server boards, chassis, power supplies, and other accessories. In addition, the company offers remote system management solutions, such as Server Management suite comprising Supermicro Server Manager, Supermicro Power Management software, Supermicro Update Manager, SuperCloud Composer, SuperCloud Director, and SuperDoctor 5. Further, the company identifies service requirements; creates and executes project plans; conducts verification testing; offers training; and provides technical documentation. Additionally, it provides rack level services from design to deployment for full rack and cluster level deployments of AI and HPC datacenters; help desk services and on-site product support; and warranties, maintenance, and technical support services. The company serves enterprise data centers, cloud computing, artificial intelligence, 5G, and edge computing markets through direct and indirect sales force, distributors, value-added resellers, system integrators, and original equipment manufacturers. Super Micro Computer, Inc. has a strategic alliance with NetApp, Inc. Super Micro Computer, Inc. was incorporated in 1993 and is headquartered in San Jose, California.
 longName	Super Micro Computer, Inc.
 market	us_market
-marketCap	16770745344
-marketState	POSTPOST
+marketCap	17179465728
+marketState	CLOSED
 maxAge	86400
 messageBoardId	finmb_6479558
 mostRecentQuarter	1790726400
@@ -111,22 +111,22 @@ netIncomeToCommon	3294405120
 nextFiscalYearEnd	1814313600
 nonDilutedMarketCap	14272272495
 numberOfAnalystOpinions	15
-open	23.84
+open	24.945
 operatingCashflow	-6326384128
 operatingMargins	0.08326
 overallRisk	10
 payoutRatio	0.0
 pegRatio	0.06
 phone	408 503 8000
-postMarketChange	-0.69000053
-postMarketChangePercent	-2.7122662
-postMarketPrice	24.75
-postMarketTime	1797555554
-previousClose	23.04
-priceEpsCurrentYear	3.9004648
+postMarketChange	0.17329979
+postMarketChangePercent	0.66500306
+postMarketPrice	26.2333
+postMarketTime	1797641989
+previousClose	25.44
+priceEpsCurrentYear	3.9955232
 priceHint	2
-priceToBook	1.4160869
-priceToSalesTrailing12Months	0.3106205
+priceToBook	1.4505984
+priceToSalesTrailing12Months	0.31819063
 profitMargins	0.067719996
 quickRatio	1.526
 quoteSourceName	Nasdaq Real Time Price
@@ -134,16 +134,16 @@ quoteType	EQUITY
 recommendationKey	none
 recommendationMean	2.94444
 region	US
-regularMarketChange	2.4
-regularMarketChangePercent	10.4167
-regularMarketDayHigh	25.48
-regularMarketDayLow	23.84
-regularMarketDayRange	23.84 - 25.48
-regularMarketOpen	23.84
-regularMarketPreviousClose	23.04
-regularMarketPrice	25.44
-regularMarketTime	1797541200
-regularMarketVolume	35852245
+regularMarketChange	0.619999
+regularMarketChangePercent	2.4371
+regularMarketDayHigh	26.155
+regularMarketDayLow	24.92
+regularMarketDayRange	24.92 - 26.155
+regularMarketOpen	24.945
+regularMarketPreviousClose	25.44
+regularMarketPrice	26.06
+regularMarketTime	1797627600
+regularMarketVolume	44428392
 returnOnAssets	0.11212
 returnOnEquity	0.32368
 revenueGrowth	2.975
@@ -158,7 +158,7 @@ sharesShort	83844549
 sharesShortPreviousMonthDate	1793318400
 sharesShortPriorMonth	75016977
 shortName	Super Micro Computer, Inc.
-shortPercentOfFloat	0.1417
+shortPercentOfFloat	0.1609
 shortRatio	1.72
 sourceInterval	15
 state	CA
@@ -175,13 +175,13 @@ tradeable	False
 trailingAnnualDividendRate	0.0
 trailingAnnualDividendYield	0.0
 trailingEps	4.59
-trailingPE	5.542484
+trailingPE	5.6775594
 trailingPegRatio	None
 triggerable	True
-twoHundredDayAverage	31.65595
-twoHundredDayAverageChange	-6.21595
-twoHundredDayAverageChangePercent	-0.1963596
+twoHundredDayAverage	31.589
+twoHundredDayAverageChange	-5.529001
+twoHundredDayAverageChangePercent	-0.17502932
 typeDisp	Equity
-volume	35852245
+volume	44428392
 website	https://www.supermicro.com
 zip	95131

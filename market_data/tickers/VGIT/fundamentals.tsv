@@ -3,10 +3,10 @@ allTimeHigh	70.86
 allTimeLow	56.07
 ask	58.46
 askSize	9
-averageDailyVolume10Day	7180140
-averageDailyVolume3Month	6284373
-averageVolume	6284373
-averageVolume10days	7180140
+averageDailyVolume10Day	7608160
+averageDailyVolume3Month	6388953
+averageVolume	6388953
+averageVolume10days	7608160
 beta3Year	0.85
 bid	58.44
 bidSize	59
@@ -16,8 +16,8 @@ corporateActions	[]
 cryptoTradeable	False
 currency	USD
 customPriceAlertConfidence	HIGH
-dayHigh	57.32
-dayLow	57.19
+dayHigh	57.26
+dayLow	57.205
 displayName	Intm-Term Trsy Idx Fd ETF
 dividendDate	1496793600
 dividendYield	3.99
@@ -27,23 +27,23 @@ exchangeDataDelayedBy	15
 exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
-fiftyDayAverage	57.3092
-fiftyDayAverageChange	-0.11420059
-fiftyDayAverageChangePercent	-0.0019927095
-fiftyTwoWeekChangePercent	-3.865379
+fiftyDayAverage	57.3308
+fiftyDayAverageChange	-0.10079956
+fiftyDayAverageChangePercent	-0.0017582095
+fiftyTwoWeekChangePercent	-4.42552
 fiftyTwoWeekHigh	60.76
-fiftyTwoWeekHighChange	-3.5649986
-fiftyTwoWeekHighChangePercent	-0.05867345
+fiftyTwoWeekHighChange	-3.5299988
+fiftyTwoWeekHighChangePercent	-0.058097415
 fiftyTwoWeekLow	56.35
-fiftyTwoWeekLowChange	0.8450012
-fiftyTwoWeekLowChangePercent	0.014995585
+fiftyTwoWeekLowChange	0.88000107
+fiftyTwoWeekLowChangePercent	0.015616701
 fiftyTwoWeekRange	56.35 - 60.76
 firstTradeDateMilliseconds	1258986600000
-fiveYearAverageReturn	0.0019093
+fiveYearAverageReturn	0.0006802
 fullExchangeName	NasdaqGM
-fulldayChange	-0.24750137
-fulldayChangePercent	-0.43046114
-fulldayPrice	57.195
+fulldayChange	0.034999847
+fulldayChangePercent	0.061193895
+fulldayPrice	57.23
 fundFamily	Vanguard
 fundInceptionDate	1258588800
 gmtOffSetMilliseconds	-18000000
@@ -54,36 +54,36 @@ legalType	Exchange Traded Fund
 longBusinessSummary	Under normal circumstances, the fund invests at least 80% of its net assets, plus the amount of any borrowings for investment purposes, in the bonds that make up the Bloomberg U.S. Treasury 3-10 Year Index. The fund invests by sampling the Target Index, meaning that it holds a range of securities that, in the aggregate, approximates the full Target Index in terms of key risk factors and other characteristics.
 longName	Vanguard Intermediate-Term Treasury Index Fund ETF Shares
 market	us_market
-marketState	POSTPOST
+marketState	CLOSED
 maxAge	86400
 messageBoardId	finmb_81834765
-navPrice	57.68
+navPrice	57.18
 netAssets	50877567000.0
 netExpenseRatio	0.03
-open	57.31
-postMarketChange	0.0542984
-postMarketChangePercent	0.09493557
-postMarketPrice	57.2493
-postMarketTime	1797555238
-previousClose	57.4968
+open	57.22
+postMarketChange	0.0
+postMarketChangePercent	0.0
+postMarketPrice	57.23
+postMarketTime	1797641990
+previousClose	57.195
 priceHint	2
 quoteSourceName	Nasdaq Real Time Price
 quoteType	ETF
 region	US
-regularMarketChange	-0.3018
-regularMarketChangePercent	-0.524898
-regularMarketDayHigh	57.32
-regularMarketDayLow	57.19
-regularMarketDayRange	57.19 - 57.32
-regularMarketOpen	57.31
-regularMarketPreviousClose	57.4968
-regularMarketPrice	57.195
-regularMarketTime	1797541200
-regularMarketVolume	9907517
+regularMarketChange	0.034999847
+regularMarketChangePercent	0.061193895
+regularMarketDayHigh	57.26
+regularMarketDayLow	57.205
+regularMarketDayRange	57.205 - 57.26
+regularMarketOpen	57.22
+regularMarketPreviousClose	57.195
+regularMarketPrice	57.23
+regularMarketTime	1797627601
+regularMarketVolume	9381718
 shortName	Vanguard Intermediate-Term Trea
 sourceInterval	15
 symbol	VGIT
-threeYearAverageReturn	0.029561
+threeYearAverageReturn	0.027762799
 totalAssets	50877566976
 tradeable	False
 trailingAnnualDividendRate	0.0
@@ -92,10 +92,10 @@ trailingPegRatio	None
 trailingThreeMonthNavReturns	-0.0015
 trailingThreeMonthReturns	-0.0015
 triggerable	True
-twoHundredDayAverage	58.3259
-twoHundredDayAverageChange	-1.1309013
-twoHundredDayAverageChangePercent	-0.01938935
+twoHundredDayAverage	58.29745
+twoHundredDayAverageChange	-1.0674515
+twoHundredDayAverageChangePercent	-0.018310431
 typeDisp	ETF
-volume	9907517
+volume	9381718
 yield	0.0399
 ytdReturn	-0.6739

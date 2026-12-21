@@ -1,21 +1,21 @@
 Metric	Value
-52WeekChange	0.03543389
-SandP52WeekChange	0.029420972
+52WeekChange	0.011823058
+SandP52WeekChange	0.061472774
 address1	6900 E Layton Avenue
 address2	Suite 700
 allTimeHigh	135.29
 allTimeLow	7.366667
-ask	0.0
-askSize	100
+ask	107.01
+askSize	200
 auditRisk	5
 averageAnalystRating	1.6 - Buy
-averageDailyVolume10Day	6549250
-averageDailyVolume3Month	6799141
-averageVolume	6799141
-averageVolume10days	6549250
+averageDailyVolume10Day	7084170
+averageDailyVolume3Month	6680143
+averageVolume	6680143
+averageVolume10days	7084170
 beta	0.575
-bid	0.0
-bidSize	200
+bid	106.0
+bidSize	400
 boardRisk	1
 bookValue	34.204
 city	Denver
@@ -26,18 +26,18 @@ corporateActions	[]
 country	United States
 cryptoTradeable	False
 currency	USD
-currentPrice	104.71
+currentPrice	106.12
 currentRatio	2.45
 customPriceAlertConfidence	HIGH
 dateShortInterest	1795996800
-dayHigh	104.9193
-dayLow	102.71
+dayHigh	106.48
+dayLow	102.11
 debtToEquity	15.576
 discount_to_intrinsic_value	70.04
 displayName	Newmont
 dividendDate	1797811200
 dividendRate	1.04
-dividendYield	1.01
+dividendYield	0.99
 earningsCallTimestampEnd	1792704600
 earningsCallTimestampStart	1792704600
 earningsGrowth	0.407
@@ -47,9 +47,9 @@ earningsTimestampEnd	1802984400
 earningsTimestampStart	1802984400
 ebitda	17613000704
 ebitdaMargins	0.66199
-enterpriseToEbitda	6.004
-enterpriseToRevenue	3.975
-enterpriseValue	105745915904
+enterpriseToEbitda	6.087
+enterpriseToRevenue	4.03
+enterpriseValue	107211177984
 epsCurrentYear	9.16857
 epsForward	9.948
 epsTrailingTwelveMonths	8.62
@@ -62,29 +62,29 @@ exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
 fax	303 837 5837
-fiftyDayAverage	111.177
-fiftyDayAverageChange	-6.467003
-fiftyDayAverageChangePercent	-0.05816853
-fiftyTwoWeekChangePercent	3.5433888
+fiftyDayAverage	110.8118
+fiftyDayAverageChange	-4.6917953
+fiftyDayAverageChangePercent	-0.042340215
+fiftyTwoWeekChangePercent	1.1823058
 fiftyTwoWeekHigh	135.29
-fiftyTwoWeekHighChange	-30.579994
-fiftyTwoWeekHighChangePercent	-0.22603293
+fiftyTwoWeekHighChange	-29.16999
+fiftyTwoWeekHighChangePercent	-0.21561085
 fiftyTwoWeekLow	88.75
-fiftyTwoWeekLowChange	15.959999
-fiftyTwoWeekLowChangePercent	0.17983097
+fiftyTwoWeekLowChange	17.370003
+fiftyTwoWeekLowChangePercent	0.19571835
 fiftyTwoWeekRange	88.75 - 135.29
 financialCurrency	USD
 firstTradeDateMilliseconds	322151400000
 fiveYearAvgDividendYield	1.97
 floatShares	1036730297
 forwardEps	9.948
-forwardPE	10.525734
+forwardPE	10.667471
 freeCashflow	9154124800
 fullExchangeName	NYSE
 fullTimeEmployees	17500
-fulldayChange	1.4599991
-fulldayChangePercent	1.4194041
-fulldayPrice	104.71
+fulldayChange	1.840004
+fulldayChangePercent	1.757238
+fulldayPrice	106.12
 gmtOffSetMilliseconds	-18000000
 governanceEpochDate	1796083200
 graham_intrinsic_value	386.59
@@ -92,7 +92,7 @@ grossMargins	0.68041
 grossProfits	18102999040
 hasPrePostMarketData	True
 heldPercentInsiders	0.00337
-heldPercentInstitutions	0.81848
+heldPercentInstitutions	0.81863
 impliedSharesOutstanding	1039193185
 industry	Gold
 industryDisp	Gold
@@ -109,8 +109,8 @@ lastSplitFactor	5:4
 longBusinessSummary	Newmont Corporation operates as a gold producer. It also explores for copper, silver, lead, zinc, and other metals. It has operations and/or assets in the United States, Papua New Guinea, Australia, Ghana, Suriname, Argentina, Dominican Republic, Chile, Peru, Ecuador, Mexico, and Canada. The company was founded in 1916 and is headquartered in Denver, Colorado.
 longName	Newmont Corporation
 market	us_market
-marketCap	108813918208
-marketState	POSTPOST
+marketCap	110279188480
+marketState	CLOSED
 maxAge	86400
 messageBoardId	finmb_291795
 mostRecentQuarter	1790726400
@@ -118,22 +118,22 @@ netIncomeToCommon	9240000512
 nextFiscalYearEnd	1798675200
 nonDilutedMarketCap	104677929525
 numberOfAnalystOpinions	14
-open	103.4
+open	102.99
 operatingCashflow	13098000384
 operatingMargins	0.55562997
 overallRisk	1
 payoutRatio	0.1195
-pegRatio	0.42
+pegRatio	0.43
 phone	303 863 7414
-postMarketChange	-1.2200012
-postMarketChangePercent	-1.1651239
-postMarketPrice	103.49
-postMarketTime	1797554189
-previousClose	102.86
-priceEpsCurrentYear	11.420538
+postMarketChange	0.4300003
+postMarketChangePercent	0.40520194
+postMarketPrice	106.55
+postMarketTime	1797640607
+previousClose	104.71
+priceEpsCurrentYear	11.574325
 priceHint	2
-priceToBook	3.061338
-priceToSalesTrailing12Months	4.089826
+priceToBook	3.1025612
+priceToSalesTrailing12Months	4.1448994
 profitMargins	0.34729
 quickRatio	1.864
 quoteSourceName	Delayed Quote
@@ -141,16 +141,16 @@ quoteType	EQUITY
 recommendationKey	buy
 recommendationMean	1.6
 region	US
-regularMarketChange	1.85
-regularMarketChangePercent	1.79856
-regularMarketDayHigh	104.9193
-regularMarketDayLow	102.71
-regularMarketDayRange	102.71 - 104.9193
-regularMarketOpen	103.4
-regularMarketPreviousClose	102.86
-regularMarketPrice	104.71
-regularMarketTime	1797541202
-regularMarketVolume	5753312
+regularMarketChange	1.41
+regularMarketChangePercent	1.34658
+regularMarketDayHigh	106.48
+regularMarketDayLow	102.11
+regularMarketDayRange	102.11 - 106.48
+regularMarketOpen	102.99
+regularMarketPreviousClose	104.71
+regularMarketPrice	106.12
+regularMarketTime	1797627603
+regularMarketVolume	14633274
 returnOnAssets	0.16371
 returnOnEquity	0.27259
 revenueGrowth	0.152
@@ -180,15 +180,15 @@ totalDebt	5584000000
 totalRevenue	26606000128
 tradeable	False
 trailingAnnualDividendRate	1.04
-trailingAnnualDividendYield	0.01011083
+trailingAnnualDividendYield	0.009932193
 trailingEps	8.62
-trailingPE	12.147332
+trailingPE	12.310905
 trailingPegRatio	None
 triggerable	True
-twoHundredDayAverage	110.5061
-twoHundredDayAverageChange	-5.7961044
-twoHundredDayAverageChangePercent	-0.052450538
+twoHundredDayAverage	110.38295
+twoHundredDayAverageChange	-4.262947
+twoHundredDayAverageChangePercent	-0.038619615
 typeDisp	Equity
-volume	5753312
+volume	14633274
 website	https://www.newmont.com
 zip	80237

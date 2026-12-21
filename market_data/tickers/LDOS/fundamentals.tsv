@@ -1,19 +1,19 @@
 Metric	Value
-52WeekChange	-0.26370108
-SandP52WeekChange	0.029420972
+52WeekChange	-0.25268757
+SandP52WeekChange	0.061472774
 address1	1750 Presidents Street
 allTimeHigh	205.77
 allTimeLow	25.45679
-ask	0.0
+ask	140.31
 askSize	200
 auditRisk	4
 averageAnalystRating	2.4 - Buy
-averageDailyVolume10Day	1327460
-averageDailyVolume3Month	1150863
-averageVolume	1150863
-averageVolume10days	1327460
+averageDailyVolume10Day	1682390
+averageDailyVolume3Month	1176050
+averageVolume	1176050
+averageVolume10days	1682390
 beta	0.571
-bid	0.0
+bid	130.0
 bidSize	100
 boardRisk	1
 bookValue	42.395
@@ -25,18 +25,18 @@ corporateActions	[]
 country	United States
 cryptoTradeable	False
 currency	USD
-currentPrice	134.74
+currentPrice	139.03
 currentRatio	1.599
 customPriceAlertConfidence	HIGH
 dateShortInterest	1795996800
-dayHigh	134.74
-dayLow	130.87
+dayHigh	140.18
+dayLow	134.75
 debtToEquity	125.627
 discount_to_intrinsic_value	68.15
 displayName	Leidos
 dividendDate	1798675200
 dividendRate	1.8
-dividendYield	1.35
+dividendYield	1.34
 earningsCallTimestampEnd	1793710800
 earningsCallTimestampStart	1793710800
 earningsGrowth	0.163
@@ -46,10 +46,10 @@ earningsTimestampEnd	1802179800
 earningsTimestampStart	1802179800
 ebitda	2411000064
 ebitdaMargins	0.13549
-enterpriseToEbitda	9.301
-enterpriseToRevenue	1.26
-enterpriseValue	22424565760
-epsCurrentYear	12.68735
+enterpriseToEbitda	9.518
+enterpriseToRevenue	1.29
+enterpriseValue	22947921920
+epsCurrentYear	12.68221
 epsForward	11.78324
 epsTrailingTwelveMonths	11.55
 eps_normalized_growth	0.16162555127715073
@@ -60,29 +60,29 @@ exchangeDataDelayedBy	20
 exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
-fiftyDayAverage	132.1716
-fiftyDayAverageChange	2.5684052
-fiftyDayAverageChangePercent	0.019432353
-fiftyTwoWeekChangePercent	-26.370108
+fiftyDayAverage	132.9916
+fiftyDayAverageChange	6.0384064
+fiftyDayAverageChangePercent	0.045404423
+fiftyTwoWeekChangePercent	-25.268757
 fiftyTwoWeekHigh	205.0
-fiftyTwoWeekHighChange	-70.259995
-fiftyTwoWeekHighChangePercent	-0.34273168
+fiftyTwoWeekHighChange	-65.97
+fiftyTwoWeekHighChangePercent	-0.32180488
 fiftyTwoWeekLow	98.86
-fiftyTwoWeekLowChange	35.880005
-fiftyTwoWeekLowChangePercent	0.36293754
+fiftyTwoWeekLowChange	40.17
+fiftyTwoWeekLowChangePercent	0.40633217
 fiftyTwoWeekRange	98.86 - 205.0
 financialCurrency	USD
 firstTradeDateMilliseconds	1161091800000
 fiveYearAvgDividendYield	1.19
 floatShares	121177333
 forwardEps	11.78324
-forwardPE	11.434886
+forwardPE	11.798962
 freeCashflow	1037500032
 fullExchangeName	NYSE
 fullTimeEmployees	50000
-fulldayChange	2.0899963
-fulldayChangePercent	1.5665964
-fulldayPrice	134.74
+fulldayChange	4.2899933
+fulldayChangePercent	3.1839046
+fulldayPrice	139.03
 gmtOffSetMilliseconds	-18000000
 governanceEpochDate	1796083200
 graham_intrinsic_value	410.53
@@ -90,7 +90,7 @@ grossMargins	0.17628999
 grossProfits	3136999936
 hasPrePostMarketData	True
 heldPercentInsiders	0.00616
-heldPercentInstitutions	0.85569
+heldPercentInstitutions	0.85566
 impliedSharesOutstanding	121994697
 industry	Information Technology Services
 industryDisp	Information Technology Services
@@ -107,8 +107,8 @@ lastSplitFactor	405:1000
 longBusinessSummary	Leidos Holdings, Inc., together with its subsidiaries, provides services and solutions for government and commercial customers in the United States and internationally. The National Security & Digital segment provides national security software; services by using artificial intelligence and machine learning to coordinate sea, ground, air, and space to help warfighters; offensive, defensive, and physical cyber operation solutions; intelligence analysis, operational support, logistics operations, security, linguistics, force production, biometrics, chemical, biological, radiological, nuclear, and explosives, energetics, training, and other services; and Digital Modernization and transformation services. The Health & Civil segment offers air traffic control systems; health mission software; managed health services; infrastructure management and operation; logistical operations and information technology support; and life science research and development support services. The Commercial & International segment provides power grid engineering and design, grid modernization, utility planning and consulting, energy management and efficiency, technology-driven innovation, and software and application development; people scanners, computed tomography carry-on baggage scanners, checked baggage scanners, and explosive trace detectors; mobile, non-intrusive ports and borders inspection systems; and open-architecture platform that transforms airport security by integrating disparate devices and technologies into a unified management system. The Defense Systems segment offers air and missile defense, maritime, aerospace, and cyber and threat systems; offers airborne training, intelligence, surveillance, and reconnaissance missions; and provides space-based electro-optic infrared systems, multi/hyperspectral, electronic warfare and signals intelligence, and communications payloads. Leidos Holdings, Inc. was founded in 1969 and is headquartered in Reston, Virginia.
 longName	Leidos Holdings, Inc.
 market	us_market
-marketCap	16437566464
-marketState	POSTPOST
+marketCap	16960922624
+marketState	CLOSED
 maxAge	86400
 messageBoardId	finmb_110741
 mostRecentQuarter	1790899200
@@ -116,22 +116,22 @@ netIncomeToCommon	1419000064
 nextFiscalYearEnd	1798848000
 nonDilutedMarketCap	14908971920
 numberOfAnalystOpinions	16
-open	132.2
+open	135.7
 operatingCashflow	2112000000
 operatingMargins	0.1184
 overallRisk	1
 payoutRatio	0.1537
-pegRatio	0.76
+pegRatio	0.77
 phone	571 526 6000
-postMarketChange	0.7599945
-postMarketChangePercent	0.5640452
-postMarketPrice	135.5
-postMarketTime	1797554102
-previousClose	133.41
-priceEpsCurrentYear	10.620028
+postMarketChange	0.0
+postMarketChangePercent	0.0
+postMarketPrice	139.03
+postMarketTime	1797633156
+previousClose	134.74
+priceEpsCurrentYear	10.962601
 priceHint	2
-priceToBook	3.178205
-priceToSalesTrailing12Months	0.9237183
+priceToBook	3.279396
+priceToSalesTrailing12Months	0.9531285
 profitMargins	0.07974
 quickRatio	1.125
 quoteSourceName	Delayed Quote
@@ -139,16 +139,16 @@ quoteType	EQUITY
 recommendationKey	buy
 recommendationMean	2.44444
 region	US
-regularMarketChange	1.33
-regularMarketChangePercent	0.996928
-regularMarketDayHigh	134.74
-regularMarketDayLow	130.87
-regularMarketDayRange	130.87 - 134.74
-regularMarketOpen	132.2
-regularMarketPreviousClose	133.41
-regularMarketPrice	134.74
-regularMarketTime	1797541203
-regularMarketVolume	893718
+regularMarketChange	4.28999
+regularMarketChangePercent	3.1839
+regularMarketDayHigh	140.18
+regularMarketDayLow	134.75
+regularMarketDayRange	134.75 - 140.18
+regularMarketOpen	135.7
+regularMarketPreviousClose	134.74
+regularMarketPrice	139.03
+regularMarketTime	1797627691
+regularMarketVolume	4618118
 returnOnAssets	0.09079
 returnOnEquity	0.28274
 revenueGrowth	0.036
@@ -170,7 +170,7 @@ state	VA
 symbol	LDOS
 targetHighPrice	225.0
 targetLowPrice	120.0
-targetMeanPrice	154.125
+targetMeanPrice	154.75
 targetMedianPrice	155.0
 totalCash	630000000
 totalCashPerShare	5.164
@@ -178,15 +178,15 @@ totalDebt	6563999744
 totalRevenue	17795000320
 tradeable	False
 trailingAnnualDividendRate	1.72
-trailingAnnualDividendYield	0.012892586
+trailingAnnualDividendYield	0.012765326
 trailingEps	11.55
-trailingPE	11.665801
+trailingPE	12.03723
 trailingPegRatio	None
 triggerable	True
-twoHundredDayAverage	133.29256
-twoHundredDayAverageChange	1.4474487
-twoHundredDayAverageChangePercent	0.010859187
+twoHundredDayAverage	132.8996
+twoHundredDayAverageChange	6.1304016
+twoHundredDayAverageChangePercent	0.046128068
 typeDisp	Equity
-volume	893718
+volume	4618118
 website	https://www.leidos.com
 zip	20190

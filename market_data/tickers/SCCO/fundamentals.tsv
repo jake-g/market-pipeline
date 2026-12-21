@@ -1,20 +1,20 @@
 Metric	Value
-52WeekChange	-0.020689249
-SandP52WeekChange	0.029420972
+52WeekChange	0.0045416355
+SandP52WeekChange	0.061472774
 address1	7310 North 16th St
 address2	Suite 135
 allTimeHigh	218.59406
 allTimeLow	1.298494
-ask	0.0
-askSize	100
+ask	145.0
+askSize	200
 auditRisk	8
-averageAnalystRating	3.7 - Underperform
-averageDailyVolume10Day	1587550
-averageDailyVolume3Month	1328686
-averageVolume	1328686
-averageVolume10days	1587550
+averageAnalystRating	3.6 - Underperform
+averageDailyVolume10Day	1833300
+averageDailyVolume3Month	1382316
+averageVolume	1382316
+averageVolume10days	1833300
 beta	1.207
-bid	0.0
+bid	139.58
 bidSize	200
 boardRisk	10
 bookValue	15.367
@@ -26,18 +26,18 @@ corporateActions	[]
 country	United States
 cryptoTradeable	False
 currency	USD
-currentPrice	139.35
+currentPrice	142.08
 currentRatio	4.312
 customPriceAlertConfidence	HIGH
 dateShortInterest	1795996800
-dayHigh	139.46
-dayLow	137.41
+dayHigh	142.205
+dayLow	137.2
 debtToEquity	63.237
 discount_to_intrinsic_value	62.75
 displayName	Southern Copper
 dividendDate	1795046400
 dividendRate	5.2
-dividendYield	3.88
+dividendYield	3.73
 earningsCallTimestampEnd	1792681200
 earningsCallTimestampStart	1792681200
 earningsGrowth	0.627
@@ -46,10 +46,10 @@ earningsTimestampEnd	1800957600
 earningsTimestampStart	1800957600
 ebitda	10974900224
 ebitdaMargins	0.64155
-enterpriseToEbitda	10.89
-enterpriseToRevenue	6.987
-enterpriseValue	119519723520
-epsCurrentYear	7.88724
+enterpriseToEbitda	11.103
+enterpriseToRevenue	7.123
+enterpriseValue	121849208832
+epsCurrentYear	7.88976
 epsForward	7.43991
 epsTrailingTwelveMonths	7.51
 eps_normalized_growth	0.6687612668825429
@@ -61,29 +61,29 @@ exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
 fax	602 264 1397
-fiftyDayAverage	168.16412
-fiftyDayAverageChange	-28.814117
-fiftyDayAverageChangePercent	-0.17134522
-fiftyTwoWeekChangePercent	-2.068925
+fiftyDayAverage	165.88718
+fiftyDayAverageChange	-23.807175
+fiftyDayAverageChangePercent	-0.14351426
+fiftyTwoWeekChangePercent	0.45416355
 fiftyTwoWeekHigh	218.59406
-fiftyTwoWeekHighChange	-79.24405
-fiftyTwoWeekHighChangePercent	-0.36251694
+fiftyTwoWeekHighChange	-76.51405
+fiftyTwoWeekHighChangePercent	-0.35002807
 fiftyTwoWeekLow	130.3
-fiftyTwoWeekLowChange	9.050003
-fiftyTwoWeekLowChangePercent	0.069455124
+fiftyTwoWeekLowChange	11.779999
+fiftyTwoWeekLowChangePercent	0.090406746
 fiftyTwoWeekRange	130.3 - 218.59406
 financialCurrency	USD
 firstTradeDateMilliseconds	820852200000
 fiveYearAvgDividendYield	3.14
 floatShares	93998790
 forwardEps	7.43991
-forwardPE	18.730066
+forwardPE	19.097006
 freeCashflow	5579449856
 fullExchangeName	NYSE
 fullTimeEmployees	16617
-fulldayChange	5.450012
-fulldayChangePercent	4.070211
-fulldayPrice	139.35
+fulldayChange	2.7299957
+fulldayChangePercent	1.9590926
+fulldayPrice	142.08
 gmtOffSetMilliseconds	-18000000
 governanceEpochDate	1796083200
 graham_intrinsic_value	391.31
@@ -91,7 +91,7 @@ grossMargins	0.65842
 grossProfits	11263399936
 hasPrePostMarketData	True
 heldPercentInsiders	0.89944
-heldPercentInstitutions	0.09747
+heldPercentInstitutions	0.09748
 impliedSharesOutstanding	853293305
 industry	Copper
 industryDisp	Copper
@@ -108,8 +108,8 @@ lastSplitFactor	101:100
 longBusinessSummary	Southern Copper Corporation engages in mining, exploring, smelting, and refining copper and other minerals in Mexico, the United States, Peru, Brazil, Chile, and Other American countries. The company is involved in the mining, milling, and flotation of copper ore to produce copper and molybdenum concentrates; smelting of copper concentrates to produce blister and anode copper; refining of anode copper to produce copper cathodes; production of copper-molybdenum concentrates and sulfuric acid; production of refined silver, gold, and other materials; and mining and processing of copper, molybdenum, zinc, silver, gold and lead. It operates the Toquepala and Cuajone open-pit mines, smelter, and refinery in Peru; La Caridad, an open-pit copper mine, as well as copper ore concentrator; and SX-EW plant, a smelter, refinery, and rod plant in Mexico. The company also operates Buenavista, an open-pit copper mine, as well as copper concentrators and operating SX-EW plants in Mexico. In addition, it operates underground mines that produce zinc, lead, copper, silver, and gold; coal mine; and zinc refinery. The company has interests in 164,805 hectares and 505,788 hectares of concessions in Peru and Mexico; and 98,634 hectares and 28,453 hectares of exploration concessions in Argentina and Chile. Southern Copper Corporation was formerly known as Southern Peru Copper Corp. and changed its name to Southern Copper Corporation in July 1996. The company was incorporated in 1952 and is based in Phoenix, Arizona. Southern Copper Corporation operates as a subsidiary of Americas Mining Corporation.
 longName	Southern Copper Corporation
 market	us_market
-marketCap	118906429440
-marketState	POSTPOST
+marketCap	121235914752
+marketState	CLOSED
 maxAge	86400
 messageBoardId	finmb_350405
 mostRecentQuarter	1790726400
@@ -117,39 +117,39 @@ netIncomeToCommon	6356499968
 nextFiscalYearEnd	1798675200
 nonDilutedMarketCap	114358368736
 numberOfAnalystOpinions	17
-open	138.5
+open	138.52
 operatingCashflow	7401600000
 operatingMargins	0.58626
 overallRisk	7
 payoutRatio	0.5226
-pegRatio	1.17
+pegRatio	1.22
 phone	602 264 1375
 postMarketChange	0.0
 postMarketChangePercent	0.0
-postMarketPrice	139.35
-postMarketTime	1797541236
-previousClose	133.9
-priceEpsCurrentYear	17.667778
+postMarketPrice	142.08
+postMarketTime	1797629578
+previousClose	139.35
+priceEpsCurrentYear	18.008152
 priceHint	2
-priceToBook	9.068133
-priceToSalesTrailing12Months	6.9508286
+priceToBook	9.245787
+priceToSalesTrailing12Months	7.0870013
 profitMargins	0.37158
 quickRatio	3.82
 quoteSourceName	Delayed Quote
 quoteType	EQUITY
 recommendationKey	underperform
-recommendationMean	3.66667
+recommendationMean	3.61111
 region	US
-regularMarketChange	5.45001
-regularMarketChangePercent	4.07021
-regularMarketDayHigh	139.46
-regularMarketDayLow	137.41
-regularMarketDayRange	137.41 - 139.46
-regularMarketOpen	138.5
-regularMarketPreviousClose	133.9
-regularMarketPrice	139.35
-regularMarketTime	1797541202
-regularMarketVolume	3656390
+regularMarketChange	2.73
+regularMarketChangePercent	1.95909
+regularMarketDayHigh	142.205
+regularMarketDayLow	137.2
+regularMarketDayRange	137.2 - 142.205
+regularMarketOpen	138.52
+regularMarketPreviousClose	139.35
+regularMarketPrice	142.08
+regularMarketTime	1797627602
+regularMarketVolume	2499289
 returnOnAssets	0.27290002
 returnOnEquity	0.52876997
 revenueGrowth	0.391
@@ -171,7 +171,7 @@ state	AZ
 symbol	SCCO
 targetHighPrice	235.0
 targetLowPrice	143.47913
-targetMeanPrice	168.99487
+targetMeanPrice	168.91342
 targetMedianPrice	160.0
 totalCash	8062900224
 totalCashPerShare	9.449
@@ -179,15 +179,15 @@ totalDebt	8597499904
 totalRevenue	17106799616
 tradeable	False
 trailingAnnualDividendRate	3.803
-trailingAnnualDividendYield	0.028401794
+trailingAnnualDividendYield	0.027290992
 trailingEps	7.51
-trailingPE	18.55526
+trailingPE	18.918776
 trailingPegRatio	None
 triggerable	True
-twoHundredDayAverage	178.69666
-twoHundredDayAverageChange	-39.34665
-twoHundredDayAverageChangePercent	-0.22018683
+twoHundredDayAverage	178.17358
+twoHundredDayAverageChange	-36.093582
+twoHundredDayAverageChangePercent	-0.20257539
 typeDisp	Equity
-volume	3656390
+volume	2499289
 website	https://www.southerncoppercorp.com
 zip	85020
