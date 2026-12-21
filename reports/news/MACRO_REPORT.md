@@ -1,6 +1,6 @@
 # Macroeconomic Regime Report
 
-*Generated 2026-12-20. All statistics are computed on
+*Generated 2026-12-21. All statistics are computed on
 native FRED observations (not the forward-filled daily grid); Δ columns are
 percentage changes for levels and percentage-point (pp) changes for rates,
 spreads and ratios.*
@@ -69,7 +69,7 @@ right rebases commodities and the dollar to 100 at the window start.
 | Indicator     |   Latest | Δ1M     | Δ3M     | Δ1Y     |   5Y Z |   5Y pct | 3M   | As of      |
 |---------------|----------|---------|---------|---------|--------|----------|------|------------|
 | FEDFUNDS      |     3.88 | +0.00pp | +0.25pp | +0.00pp |   -0.1 |       36 | ↑    | 2026-11-01 |
-| US02Y         |     4.81 | +0.01pp | +0.14pp | +1.32pp |    1   |       88 | →    | 2026-12-17 |
+| US02Y         |     4.81 | +0.01pp | +0.14pp | +1.32pp |    1   |       87 | →    | 2026-12-17 |
 | US10Y         |     4.99 | -0.11pp | +0.05pp | +0.83pp |    1.4 |       97 | →    | 2026-12-17 |
 | US30Y         |     5.38 | -0.08pp | +0.09pp | +0.55pp |    1.4 |       98 | →    | 2026-12-17 |
 | YC_10Y_2Y     |     0.18 | -0.12pp | -0.09pp | -0.49pp |    0.3 |       52 | ↓    | 2026-12-17 |

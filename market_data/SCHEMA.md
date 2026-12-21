@@ -22,12 +22,12 @@ This report documents the file structures and column data types used in `market_
 ### `news.tsv` - News Data (RSS + AlphaVantage Sentiment)
 | Column | Type | Example |
 |---|---|---|
-| Date | str | 2026-12-20 |
-| Source | str | Google |
+| Date | str | 2026-12-21 |
+| Source | str | Yahoo |
 | Sentiment | float64 | 0.0 |
-| Headline | str | FXI Apr 2027 29.000 call (FXI270416C00029000) i... |
-| Summary | str | Today's big story: Congress Just Voted To Ban C... |
-| URL | str | https://news.google.com/rss/articles/CBMibEFVX3... |
+| Headline | str | 5 International ETFs That Beat the U.S. Market ... |
+| Summary | str | Some international ETFs have outpaced the S&amp... |
+| URL | str | https://finance.yahoo.com/markets/world-indices... |
 
 ## 2. Topic Files (Example: `Data Center Power`)
 ### `news.tsv` - Topic News
