@@ -1,23 +1,23 @@
 Metric	Value
 allTimeHigh	61.51
 allTimeLow	24.36
-ask	55.4
-askSize	500
-averageDailyVolume10Day	401620
-averageDailyVolume3Month	537221
-averageVolume	537221
-averageVolume10days	401620
+ask	55.51
+askSize	100
+averageDailyVolume10Day	411670
+averageDailyVolume3Month	534974
+averageVolume	534974
+averageVolume10days	411670
 beta3Year	0.33
-bid	54.65
-bidSize	1200
+bid	55.49
+bidSize	2900
 category	Utilities
 companyOfficers	[]
 corporateActions	[]
 cryptoTradeable	False
 currency	USD
 customPriceAlertConfidence	HIGH
-dayHigh	55.16
-dayLow	54.545
+dayHigh	55.62
+dayLow	55.29
 displayName	MSCI Utilities Index ETF
 dividendYield	2.73
 epsTrailingTwelveMonths	3.0970557
@@ -27,23 +27,23 @@ exchangeDataDelayedBy	0
 exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
-fiftyDayAverage	55.4754
-fiftyDayAverageChange	-0.52539825
-fiftyDayAverageChangePercent	-0.009470833
-fiftyTwoWeekChangePercent	-0.16351938
+fiftyDayAverage	55.5098
+fiftyDayAverageChange	0.02519989
+fiftyDayAverageChangePercent	0.0004539719
+fiftyTwoWeekChangePercent	0.0
 fiftyTwoWeekHigh	61.51
-fiftyTwoWeekHighChange	-6.5599976
-fiftyTwoWeekHighChangePercent	-0.10664929
+fiftyTwoWeekHighChange	-5.9749985
+fiftyTwoWeekHighChangePercent	-0.09713866
 fiftyTwoWeekLow	50.53
-fiftyTwoWeekLowChange	4.420002
-fiftyTwoWeekLowChangePercent	0.087472826
+fiftyTwoWeekLowChange	5.005001
+fiftyTwoWeekLowChangePercent	0.09905009
 fiftyTwoWeekRange	50.53 - 61.51
 firstTradeDateMilliseconds	1382621400000
 fiveYearAverageReturn	0.0704921
 fullExchangeName	NYSEArca
-fulldayChange	0.336998
-fulldayChangePercent	0.6171785
-fulldayPrice	54.95
+fulldayChange	0.34500122
+fulldayChangePercent	0.62511545
+fulldayPrice	55.535
 fundFamily	Fidelity Investments
 fundInceptionDate	1382313600
 gmtOffSetMilliseconds	-18000000
@@ -54,32 +54,32 @@ legalType	Exchange Traded Fund
 longBusinessSummary	The fund invests at least 80% of assets in securities included in the fund's underlying index. The fund's underlying index is the MSCI USA IMI Utilities 25/50 Index, which represents the performance of the utilities sector in the U.S. equity market. It may or may not hold all of the securities in the MSCI USA IMI Utilities 25/50 Index. The fund is non-diversified.
 longName	Fidelity MSCI Utilities Index ETF
 market	us_market
-marketState	CLOSED
+marketState	POST
 maxAge	86400
 messageBoardId	finmb_243638577
 navPrice	54.98138
 netAssets	2043001600.0
 netExpenseRatio	0.084
-open	54.7
+open	55.45
 postMarketChange	-0.15340042
 postMarketChangePercent	-0.27896056
 postMarketPrice	54.8366
 postMarketTime	1797541311
-previousClose	54.603
+previousClose	55.19
 priceHint	2
 quoteSourceName	Delayed Quote
 quoteType	ETF
 region	US
-regularMarketChange	0.347
-regularMarketChangePercent	0.635496
-regularMarketDayHigh	55.16
-regularMarketDayLow	54.545
-regularMarketDayRange	54.545 - 55.16
-regularMarketOpen	54.7
-regularMarketPreviousClose	54.603
-regularMarketPrice	54.95
-regularMarketTime	1797627600
-regularMarketVolume	362725
+regularMarketChange	0.34500122
+regularMarketChangePercent	0.62511545
+regularMarketDayHigh	55.62
+regularMarketDayLow	55.29
+regularMarketDayRange	55.29 - 55.62
+regularMarketOpen	55.45
+regularMarketPreviousClose	55.19
+regularMarketPrice	55.535
+regularMarketTime	1797973189
+regularMarketVolume	291427
 shortName	Fidelity MSCI Utilities Index E
 sourceInterval	15
 symbol	FUTY
@@ -88,15 +88,15 @@ totalAssets	2043001600
 tradeable	False
 trailingAnnualDividendRate	0.0
 trailingAnnualDividendYield	0.0
-trailingPE	17.742659
+trailingPE	17.931547
 trailingPegRatio	None
 trailingThreeMonthNavReturns	3.62524
 trailingThreeMonthReturns	3.62524
 triggerable	True
-twoHundredDayAverage	56.8619
-twoHundredDayAverageChange	-1.9118996
-twoHundredDayAverageChangePercent	-0.03362356
+twoHundredDayAverage	56.83695
+twoHundredDayAverageChange	-1.3019485
+twoHundredDayAverageChangePercent	-0.022906728
 typeDisp	ETF
-volume	362725
+volume	291427
 yield	0.0273
 ytdReturn	3.85779

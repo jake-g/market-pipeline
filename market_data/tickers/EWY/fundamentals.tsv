@@ -1,15 +1,15 @@
 Metric	Value
 allTimeHigh	220.89
 allTimeLow	10.32
-ask	126.1
-askSize	200
-averageDailyVolume10Day	15079950
-averageDailyVolume3Month	16166021
-averageVolume	16166021
-averageVolume10days	15079950
+ask	124.28
+askSize	900
+averageDailyVolume10Day	14995280
+averageDailyVolume3Month	16135293
+averageVolume	16135293
+averageVolume10days	14995280
 beta3Year	2.7
-bid	125.67
-bidSize	700
+bid	124.28
+bidSize	900
 bookValue	88.201
 category	Focused Region
 companyOfficers	[]
@@ -17,8 +17,8 @@ corporateActions	[]
 cryptoTradeable	False
 currency	USD
 customPriceAlertConfidence	HIGH
-dayHigh	126.145
-dayLow	123.26
+dayHigh	124.84
+dayLow	123.1094
 dividendYield	1.4
 epsTrailingTwelveMonths	21.45894
 esgPopulated	False
@@ -27,24 +27,24 @@ exchangeDataDelayedBy	0
 exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
-fiftyDayAverage	145.8062
-fiftyDayAverageChange	-20.4262
-fiftyDayAverageChangePercent	-0.14009145
-fiftyTwoWeekChangePercent	36.653946
+fiftyDayAverage	144.8096
+fiftyDayAverageChange	-20.219604
+fiftyDayAverageChangePercent	-0.13962889
+fiftyTwoWeekChangePercent	37.443363
 fiftyTwoWeekHigh	220.89
-fiftyTwoWeekHighChange	-95.51
-fiftyTwoWeekHighChangePercent	-0.43238717
-fiftyTwoWeekLow	91.46
-fiftyTwoWeekLowChange	33.92
-fiftyTwoWeekLowChangePercent	0.3708725
-fiftyTwoWeekRange	91.46 - 220.89
+fiftyTwoWeekHighChange	-96.3
+fiftyTwoWeekHighChangePercent	-0.43596363
+fiftyTwoWeekLow	91.71
+fiftyTwoWeekLowChange	32.879997
+fiftyTwoWeekLowChangePercent	0.3585214
+fiftyTwoWeekRange	91.71 - 220.89
 financialCurrency	USD
 firstTradeDateMilliseconds	958138200000
 fiveYearAverageReturn	0.1513599
 fullExchangeName	NYSEArca
-fulldayChange	-2.7509003
-fulldayChangePercent	-2.136124
-fulldayPrice	125.38
+fulldayChange	-2.9100037
+fulldayChangePercent	-2.283968
+fulldayPrice	124.5
 fundFamily	iShares
 fundInceptionDate	957830400
 gmtOffSetMilliseconds	-18000000
@@ -55,33 +55,33 @@ legalType	Exchange Traded Fund
 longBusinessSummary	The fund generally will invest at least 80% of its assets in the component securities of its underlying index and in investments that have economic characteristics that are substantially identical to the component securities of its underlying index. The index is a free float-adjusted market capitalization-weighted index that is designed to measure the performance of the large- and mid-capitalization segments of the equity market in Korea. The fund is non-diversified.
 longName	iShares MSCI South Korea ETF
 market	us_market
-marketState	CLOSED
+marketState	POST
 maxAge	86400
 messageBoardId	finmb_6456995
 navPrice	128.15675
 netAssets	21188814800.0
 netExpenseRatio	0.59
-open	123.94
-postMarketChange	0.64910126
-postMarketChangePercent	0.51770717
-postMarketPrice	126.0291
-postMarketTime	1797641920
-previousClose	128.78
+open	123.57
+postMarketChange	-0.08999634
+postMarketChangePercent	-0.072234
+postMarketPrice	124.5
+postMarketTime	1797973222
+previousClose	127.41
 priceHint	2
-priceToBook	1.4215258
+priceToBook	1.412569
 quoteSourceName	Nasdaq Real Time Price
 quoteType	ETF
 region	US
-regularMarketChange	-3.4
-regularMarketChangePercent	-2.64016
-regularMarketDayHigh	126.145
-regularMarketDayLow	123.26
-regularMarketDayRange	123.26 - 126.145
-regularMarketOpen	123.94
-regularMarketPreviousClose	128.78
-regularMarketPrice	125.38
-regularMarketTime	1797627600
-regularMarketVolume	14108539
+regularMarketChange	-2.8200073
+regularMarketChangePercent	-2.213333
+regularMarketDayHigh	124.84
+regularMarketDayLow	123.1094
+regularMarketDayRange	123.1094 - 124.84
+regularMarketOpen	123.57
+regularMarketPreviousClose	127.41
+regularMarketPrice	124.59
+regularMarketTime	1797973201
+regularMarketVolume	12560069
 sharesOutstanding	75600000
 shortName	iShares MSCI South Korea ETF
 sourceInterval	15
@@ -90,16 +90,16 @@ threeYearAverageReturn	0.34934682
 totalAssets	21188814848
 tradeable	False
 trailingAnnualDividendRate	0.63
-trailingAnnualDividendYield	0.004892064
-trailingPE	5.842786
+trailingAnnualDividendYield	0.0049446668
+trailingPE	5.8059716
 trailingPegRatio	None
 trailingThreeMonthNavReturns	-20.0067
 trailingThreeMonthReturns	-20.0067
 triggerable	True
-twoHundredDayAverage	164.5833
-twoHundredDayAverageChange	-39.2033
-twoHundredDayAverageChangePercent	-0.23819733
+twoHundredDayAverage	164.5867
+twoHundredDayAverageChange	-39.996704
+twoHundredDayAverageChangePercent	-0.24301298
 typeDisp	ETF
-volume	14108539
+volume	12560069
 yield	0.0139999995
 ytdReturn	47.86289

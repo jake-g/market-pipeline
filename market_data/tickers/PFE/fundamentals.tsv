@@ -1,36 +1,36 @@
 Metric	Value
-52WeekChange	0.023006797
-SandP52WeekChange	0.061472774
+52WeekChange	0.049437284
+SandP52WeekChange	0.06358659
 address1	66 Hudson Boulevard East
 allTimeHigh	61.71
 allTimeLow	0.427439
-ask	25.9
-askSize	6100
+ask	26.29
+askSize	15000
 auditRisk	7
 averageAnalystRating	2.4 - Buy
-averageDailyVolume10Day	48876580
-averageDailyVolume3Month	34993157
-averageVolume	34993157
-averageVolume10days	48876580
+averageDailyVolume10Day	49851050
+averageDailyVolume3Month	35326634
+averageVolume	35326634
+averageVolume10days	49851050
 beta	0.312
-bid	25.84
-bidSize	12400
+bid	26.28
+bidSize	33600
 boardRisk	7
 bookValue	15.614
 city	New York
 companyOfficers	[{'maxAge': 1, 'name': 'Dr. Albert  Bourla D.V.M., Ph.D.', 'age': 63, 'title': 'Chairman of the Board & CEO', 'yearBorn': 1962, 'fiscalYear': 2025, 'totalPay': 9140441, 'exercisedValue': 1641272, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Dr. Chris  Boshoff FMedSci, M.D., Ph.D.', 'age': 61, 'title': 'Chief Scientific Officer and President of Research & Development', 'yearBorn': 1964, 'fiscalYear': 2025, 'totalPay': 5198006, 'exercisedValue': 24800, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Douglas M. Lankler', 'age': 59, 'title': 'Executive VP & Chief Legal Officer', 'yearBorn': 1966, 'fiscalYear': 2025, 'totalPay': 4622375, 'exercisedValue': 503278, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Aamir  Malik', 'age': 49, 'title': 'Executive VP & Chief U.S. Commercial Officer', 'yearBorn': 1976, 'fiscalYear': 2025, 'totalPay': 4898062, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Ms. Cecile  Guegan', 'age': 54, 'title': 'Executive VP & CFO', 'yearBorn': 1971, 'fiscalYear': 2025, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Ms. Jennifer B. Damico', 'age': 56, 'title': 'Senior VP, Controller & Principal Accounting Officer', 'yearBorn': 1969, 'fiscalYear': 2025, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Dennis P. Hancock', 'title': 'Executive VP & Chief Information Officer', 'fiscalYear': 2025, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Ms. Francesca M. DeMartino', 'title': 'Chief Investor Relations Officer', 'fiscalYear': 2025, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Ms. Payal Sahni Becher', 'age': 50, 'title': 'Chief People Experience Officer & Executive VP', 'yearBorn': 1975, 'fiscalYear': 2025, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Dr. Michael S. Vincent M.D., Ph.D.', 'title': 'Senior VP and Chief Scientific Officer of Inflammation & Immunology', 'fiscalYear': 2025, 'exercisedValue': 0, 'unexercisedValue': 0}]
 compensationAsOfEpochDate	1767139200
 compensationRisk	9
-corporateActions	[]
+corporateActions	[{'header': 'Dividend', 'message': 'PFE announced a cash dividend of $0.43 with an ex-date of Jan. 22, 2027', 'meta': {'eventType': 'DIVIDEND', 'dateEpochMs': 1800594000000, 'amount': '0.43'}}]
 country	United States
 cryptoTradeable	False
 currency	USD
-currentPrice	25.79
+currentPrice	26.26
 currentRatio	1.419
 customPriceAlertConfidence	HIGH
 dateShortInterest	1795996800
-dayHigh	26.06
-dayLow	25.59
+dayHigh	26.43
+dayLow	26.1714
 debtToEquity	71.006
 discount_to_intrinsic_value	-143.76
 displayName	Pfizer
@@ -46,10 +46,10 @@ earningsTimestampEnd	1801575000
 earningsTimestampStart	1801575000
 ebitda	24937000960
 ebitdaMargins	0.39194
-enterpriseToEbitda	7.877
-enterpriseToRevenue	3.087
-enterpriseValue	196427235328
-epsCurrentYear	3.03964
+enterpriseToEbitda	7.95
+enterpriseToRevenue	3.116
+enterpriseValue	198251184128
+epsCurrentYear	3.04616
 epsForward	2.87929
 epsTrailingTwelveMonths	0.7
 eps_normalized_growth	-0.042272357374552594
@@ -60,29 +60,29 @@ exchangeDataDelayedBy	20
 exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
-fiftyDayAverage	28.7738
-fiftyDayAverageChange	-2.983799
-fiftyDayAverageChangePercent	-0.10369847
-fiftyTwoWeekChangePercent	2.3006797
+fiftyDayAverage	28.7304
+fiftyDayAverageChange	-2.4703999
+fiftyDayAverageChangePercent	-0.08598557
+fiftyTwoWeekChangePercent	4.9437284
 fiftyTwoWeekHigh	31.44
-fiftyTwoWeekHighChange	-5.6499996
-fiftyTwoWeekHighChangePercent	-0.17970736
+fiftyTwoWeekHighChange	-5.1800003
+fiftyTwoWeekHighChangePercent	-0.16475828
 fiftyTwoWeekLow	23.62
-fiftyTwoWeekLowChange	2.17
-fiftyTwoWeekLowChangePercent	0.0918713
+fiftyTwoWeekLowChange	2.6399994
+fiftyTwoWeekLowChangePercent	0.111769654
 fiftyTwoWeekRange	23.62 - 31.44
 financialCurrency	USD
 firstTradeDateMilliseconds	76253400000
 fiveYearAvgDividendYield	4.89
 floatShares	5692557920
 forwardEps	2.87929
-forwardPE	8.957069
+forwardPE	9.120304
 freeCashflow	13006999552
 fullExchangeName	NYSE
 fullTimeEmployees	75000
-fulldayChange	-0.12820053
-fulldayChangePercent	-0.49288937
-fulldayPrice	25.79
+fulldayChange	0.14999962
+fulldayChangePercent	0.5744911
+fulldayPrice	26.26
 gmtOffSetMilliseconds	-18000000
 governanceEpochDate	1796083200
 graham_intrinsic_value	10.42
@@ -107,8 +107,8 @@ lastSplitFactor	1054:1000
 longBusinessSummary	Pfizer Inc. discovers, develops, manufactures, markets, distributes, and sells biopharmaceutical products in the United States and internationally. It operates in three segments: Biopharma, PC1, and Pfizer Ignite. The company offers internal medicine products, including cardiovascular metabolic diseases products under the Eliquis brand; migraine products under the Nurtec ODT/Vydura and Zavzpret brand; vaccines under the Prevnar family, Abrysvo, Nimenrix, FSME/IMMUN-TicoVac, and Trumenba brands; and Paxlovid for the treatment of COVID-19. It also provides inflammation and immunology products, such as Xeljanz, Enbrel, Cibinqo, Litfulo, Eucrisa, and Velsipity; rare disease products for therapeutic areas comprising amyloidosis, hemophilia, and endocrine diseases under the Vyndaqel family, Genotropin, BeneFIX, Xyntha, Somavert, Ngenla, and Hympavzi brands; and anti-infective and immunoglobulin medicines under the Zavicefta, Octagam, and Panzyga brands. In addition, the company offers oncology products comprising ADCs, small molecules, bispecific, and other immunotherapies for the treatment of cancers, including breast cancer, genitourinary cancer, and hematologic malignancies, as well as melanoma, gastrointestinal, gynecological, and lung cancer under the Ibrance, Xtandi, Padcev, Adcetris, Inlyta, Lorbrena, Bosulif, Tukysa, Braftovi, Mektovi, Orgovyx, Elrexfio, Tivdak, and Talzenna brands. Further, it provides biosimilars under the Inflectra brand; oncology biosimilars comprising Retacrit, Ruxience, Zirabev, Trazimera and Nivestym, and other biosimilars; and sterile injectables, such as Sulperazon, Atgam, Fragmin, Solu Medrol, Solu Cortef, and Bicillin. The company has collaboration agreements with Bristol-Myers Squibb Company; Astellas Pharma US, Inc.; Merck KGaA; and BioNTech SE, as well as a strategic collaboration with Boltz, PBC to develop and deploy biomolecular AI foundation models. Pfizer Inc. was founded in 1849 and is headquartered in New York, New York.
 longName	Pfizer Inc.
 market	us_market
-marketCap	146999230464
-marketState	CLOSED
+marketCap	149678161920
+marketState	POST
 maxAge	86400
 messageBoardId	finmb_162270
 mostRecentQuarter	1790467200
@@ -116,22 +116,22 @@ netIncomeToCommon	4038000128
 nextFiscalYearEnd	1798675200
 nonDilutedMarketCap	156175992284
 numberOfAnalystOpinions	26
-open	25.99
+open	26.32
 operatingCashflow	14172999680
 operatingMargins	0.29066
 overallRisk	7
 payoutRatio	2.4571002
-pegRatio	12.9
+pegRatio	12.95
 phone	212 733 2323
-postMarketChange	0.09179878
-postMarketChangePercent	0.3559472
-postMarketPrice	25.8818
-postMarketTime	1797641799
-previousClose	26.01
-priceEpsCurrentYear	8.484558
+postMarketChange	0.0
+postMarketChangePercent	0.0
+postMarketPrice	26.26
+postMarketTime	1797973300
+previousClose	26.11
+priceEpsCurrentYear	8.620689
 priceHint	2
-priceToBook	1.6517228
-priceToSalesTrailing12Months	2.3104367
+priceToBook	1.681824
+priceToSalesTrailing12Months	2.3525424
 profitMargins	0.06339
 quickRatio	1.004
 quoteSourceName	Nasdaq Real Time Price
@@ -139,16 +139,16 @@ quoteType	EQUITY
 recommendationKey	buy
 recommendationMean	2.39286
 region	US
-regularMarketChange	-0.219999
-regularMarketChangePercent	-0.845826
-regularMarketDayHigh	26.06
-regularMarketDayLow	25.59
-regularMarketDayRange	25.59 - 26.06
-regularMarketOpen	25.99
-regularMarketPreviousClose	26.01
-regularMarketPrice	25.79
-regularMarketTime	1797627737
-regularMarketVolume	97614014
+regularMarketChange	0.14999962
+regularMarketChangePercent	0.5744911
+regularMarketDayHigh	26.43
+regularMarketDayLow	26.1714
+regularMarketDayRange	26.1714 - 26.43
+regularMarketOpen	26.32
+regularMarketPreviousClose	26.11
+regularMarketPrice	26.26
+regularMarketTime	1797973199
+regularMarketVolume	20314522
 returnOnAssets	0.05593
 returnOnEquity	0.04468
 revenueGrowth	-0.004
@@ -178,15 +178,15 @@ totalDebt	63408001024
 totalRevenue	63623999488
 tradeable	False
 trailingAnnualDividendRate	2.15
-trailingAnnualDividendYield	0.08266052
+trailingAnnualDividendYield	0.08234393
 trailingEps	0.7
-trailingPE	36.842857
+trailingPE	37.514286
 trailingPegRatio	None
 triggerable	True
-twoHundredDayAverage	27.0919
-twoHundredDayAverageChange	-1.301899
-twoHundredDayAverageChangePercent	-0.048054915
+twoHundredDayAverage	27.0872
+twoHundredDayAverageChange	-0.82719994
+twoHundredDayAverageChangePercent	-0.030538406
 typeDisp	Equity
-volume	97614014
+volume	20314522
 website	https://www.pfizer.com
 zip	10001-2192

@@ -1,20 +1,20 @@
 Metric	Value
-52WeekChange	0.6519115
-SandP52WeekChange	0.061472774
+52WeekChange	0.574893
+SandP52WeekChange	0.06358659
 address1	9 Andrei Sakharov Street
 address2	PO Box 15067 Matam
 allTimeHigh	91.23
 allTimeLow	6.39
-ask	32.84
-askSize	200
+ask	33.49
+askSize	100
 averageAnalystRating	2.8 - Hold
-averageDailyVolume10Day	1460340
-averageDailyVolume3Month	1474893
-averageVolume	1474893
-averageVolume10days	1460340
+averageDailyVolume10Day	1451320
+averageDailyVolume3Month	1485566
+averageVolume	1485566
+averageVolume10days	1451320
 beta	1.18
-bid	32.75
-bidSize	500
+bid	33.54
+bidSize	200
 bookValue	38.979
 city	Haifa
 companyOfficers	[{'maxAge': 1, 'name': 'Dr. Chen  Lichtenstein Ph.D.', 'age': 58, 'title': 'President, CEO & Director', 'yearBorn': 1967, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Sami  Jubran', 'title': 'EVP & Chief Finance Officer', 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. David Alteras Arbel', 'age': 64, 'title': 'Executive VP & COO', 'yearBorn': 1961, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Eyal  Ben-Amram', 'age': 62, 'title': 'Executive VP & Chief Information Officer', 'yearBorn': 1963, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Ms. Elana  Holzman', 'title': 'Head of Investor Relations', 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Noam  Nativ', 'age': 54, 'title': 'Executive VP, General Counsel & Company Secretary', 'yearBorn': 1971, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Yair  Teitelbaum', 'title': 'Executive Vice President of Global Sales', 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Arik  Elimelech', 'age': 55, 'title': 'Executive Vice President of HR & Organization', 'yearBorn': 1970, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Saar  Dotan', 'age': 54, 'title': 'Executive Vice President of Countries & Business Development', 'yearBorn': 1971, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Nissim  Yochai', 'age': 66, 'title': 'Executive Vice President of ZIM USA President & Latin America BU', 'yearBorn': 1959, 'exercisedValue': 0, 'unexercisedValue': 0}]
@@ -22,12 +22,12 @@ corporateActions	[]
 country	Israel
 cryptoTradeable	False
 currency	USD
-currentPrice	32.84
+currentPrice	33.6
 currentRatio	1.497
 customPriceAlertConfidence	HIGH
 dateShortInterest	1795996800
-dayHigh	32.93
-dayLow	32.562
+dayHigh	33.635
+dayLow	32.9
 debtToEquity	111.277
 discount_to_intrinsic_value	91.85
 displayName	ZIM Integrated Shipping Svcs
@@ -43,9 +43,9 @@ earningsTimestampEnd	1804512600
 earningsTimestampStart	1804512600
 ebitda	1160199936
 ebitdaMargins	0.15734
-enterpriseToEbitda	5.903
-enterpriseToRevenue	0.929
-enterpriseValue	6848506368
+enterpriseToEbitda	5.932
+enterpriseToRevenue	0.933
+enterpriseValue	6882264064
 epsCurrentYear	11.17
 epsForward	8.65
 epsTrailingTwelveMonths	7.01
@@ -57,29 +57,29 @@ exchangeDataDelayedBy	20
 exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
-fiftyDayAverage	30.089
-fiftyDayAverageChange	2.7509995
-fiftyDayAverageChangePercent	0.09142874
-fiftyTwoWeekChangePercent	65.19115
-fiftyTwoWeekHigh	32.93
-fiftyTwoWeekHighChange	-0.09000015
-fiftyTwoWeekHighChangePercent	-0.0027330748
-fiftyTwoWeekLow	19.3
-fiftyTwoWeekLowChange	13.540001
-fiftyTwoWeekLowChangePercent	0.7015545
-fiftyTwoWeekRange	19.3 - 32.93
+fiftyDayAverage	30.1516
+fiftyDayAverageChange	3.4483986
+fiftyDayAverageChangePercent	0.11436868
+fiftyTwoWeekChangePercent	57.4893
+fiftyTwoWeekHigh	33.635
+fiftyTwoWeekHighChange	-0.034999847
+fiftyTwoWeekHighChangePercent	-0.0010405782
+fiftyTwoWeekLow	20.07
+fiftyTwoWeekLowChange	13.529999
+fiftyTwoWeekLowChangePercent	0.67414045
+fiftyTwoWeekRange	20.07 - 33.635
 financialCurrency	USD
 firstTradeDateMilliseconds	1611844200000
 fiveYearAvgDividendYield	9.38
 floatShares	115205689
 forwardEps	8.65
-forwardPE	3.796532
+forwardPE	3.884393
 freeCashflow	1477512448
 fullExchangeName	NYSE
 fullTimeEmployees	4714
-fulldayChange	0.11929703
-fulldayChangePercent	0.3653814
-fulldayPrice	32.84
+fulldayChange	0.47999954
+fulldayChangePercent	1.4492741
+fulldayPrice	33.6
 gmtOffSetMilliseconds	-18000000
 graham_intrinsic_value	362.13
 grossMargins	0.36972
@@ -101,8 +101,8 @@ lastFiscalYearEnd	1767139200
 longBusinessSummary	ZIM Integrated Shipping Services Ltd., together with its subsidiaries, provides container shipping and related services in Israel and internationally. The company offers door-to-door and port-to-port transportation services for various types of customers, including end-users, consolidators, and freight forwarders. It also provides ZIMonitor, a reefer cargo tracking service, a device attached to the engine of the reefer, and allows customers to track and monitor, cargo, such as pharmaceuticals, food and delicate electronics. As of December 31, 2025, it operated a fleet of 128 vessels, such as 115 container vessels and 13 vehicle transport vessels, as well as a network of 56 weekly lines. ZIM Integrated Shipping Services Ltd. was incorporated in 1945 and is headquartered in Haifa, Israel.
 longName	ZIM Integrated Shipping Services Ltd.
 market	us_market
-marketCap	3962115584
-marketState	CLOSED
+marketCap	4053808640
+marketState	POST
 maxAge	86400
 messageBoardId	finmb_13461755
 mostRecentQuarter	1790726400
@@ -110,38 +110,38 @@ netIncomeToCommon	845500032
 nextFiscalYearEnd	1798675200
 nonDilutedMarketCap	3612233215
 numberOfAnalystOpinions	4
-open	32.62
+open	32.81
 operatingCashflow	2272900096
 operatingMargins	0.14398
 payoutRatio	0.1698
 pegRatio	0.11
 phone	972 4 865 2111
-postMarketChange	-0.0707016
-postMarketChangePercent	-0.2152911
-postMarketPrice	32.7693
-postMarketTime	1797639404
-previousClose	32.65
-priceEpsCurrentYear	2.940018
+postMarketChange	0.0
+postMarketChangePercent	0.0
+postMarketPrice	33.6
+postMarketTime	1797973203
+previousClose	33.12
+priceEpsCurrentYear	3.008057
 priceHint	2
-priceToBook	0.8425049
-priceToSalesTrailing12Months	0.53731614
+priceToBook	0.86200255
+priceToSalesTrailing12Months	0.549751
 profitMargins	0.114659995
 quickRatio	1.404
-quoteSourceName	Delayed Quote
+quoteSourceName	Nasdaq Real Time Price
 quoteType	EQUITY
 recommendationKey	hold
 recommendationMean	2.75
 region	US
-regularMarketChange	0.189999
-regularMarketChangePercent	0.581925
-regularMarketDayHigh	32.93
-regularMarketDayLow	32.562
-regularMarketDayRange	32.562 - 32.93
-regularMarketOpen	32.62
-regularMarketPreviousClose	32.65
-regularMarketPrice	32.84
-regularMarketTime	1797627603
-regularMarketVolume	1349659
+regularMarketChange	0.47999954
+regularMarketChangePercent	1.4492741
+regularMarketDayHigh	33.635
+regularMarketDayLow	32.9
+regularMarketDayRange	32.9 - 33.635
+regularMarketOpen	32.81
+regularMarketPreviousClose	33.12
+regularMarketPrice	33.6
+regularMarketTime	1797973199
+regularMarketVolume	1355674
 returnOnAssets	0.05862
 returnOnEquity	0.19404
 revenueGrowth	0.526
@@ -169,15 +169,15 @@ totalDebt	5232999936
 totalRevenue	7373899776
 tradeable	False
 trailingAnnualDividendRate	2.89
-trailingAnnualDividendYield	0.088514544
+trailingAnnualDividendYield	0.08725846
 trailingEps	7.01
-trailingPE	4.684736
+trailingPE	4.7931523
 trailingPegRatio	None
 triggerable	True
-twoHundredDayAverage	27.4679
-twoHundredDayAverageChange	5.372101
-twoHundredDayAverageChangePercent	0.19557741
+twoHundredDayAverage	27.49445
+twoHundredDayAverageChange	6.105549
+twoHundredDayAverageChangePercent	0.22206478
 typeDisp	Equity
-volume	1349659
+volume	1355674
 website	https://www.zim.com
 zip	3190500

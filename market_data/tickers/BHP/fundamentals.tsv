@@ -1,20 +1,20 @@
 Metric	Value
-52WeekChange	0.21803522
-SandP52WeekChange	0.061472774
+52WeekChange	0.23804843
+SandP52WeekChange	0.06358659
 address1	171 Collins Street
 address2	Level 18
 allTimeHigh	98.71
 allTimeLow	1.132095
-ask	74.89
-askSize	600
+ask	74.78
+askSize	400
 averageAnalystRating	2.4 - Buy
-averageDailyVolume10Day	3021140
-averageDailyVolume3Month	3227920
-averageVolume	3227920
-averageVolume10days	3021140
+averageDailyVolume10Day	3144950
+averageDailyVolume3Month	3277906
+averageVolume	3277906
+averageVolume10days	3144950
 beta	0.888
-bid	70.87
-bidSize	400
+bid	74.77
+bidSize	300
 bookValue	20.048
 city	Melbourne
 companyOfficers	[{'maxAge': 1, 'name': 'Mr. Brandon  Craig', 'title': 'CEO & Director', 'fiscalYear': 2026, 'totalPay': 1999000, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Ms. Vandita  Pant B.Com., M.B.A.', 'age': 55, 'title': 'Chief Financial Officer', 'yearBorn': 1970, 'fiscalYear': 2026, 'totalPay': 2378000, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Ms. Geraldine A. Slattery B.Sc., M.Sc.', 'age': 55, 'title': 'President of Australia', 'yearBorn': 1970, 'fiscalYear': 2026, 'totalPay': 2365000, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Johan  van Jaarsveld B.E., Ph.D.', 'age': 53, 'title': 'Chief Technical Officer', 'yearBorn': 1972, 'fiscalYear': 2026, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Dinesh  Bishop', 'title': 'Vice President of Investor Relations', 'fiscalYear': 2026, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Ms. Caroline  Cox B.A., L.L.B., M.A.', 'age': 54, 'title': 'Chief Legal, Governance & External Affairs Officer', 'yearBorn': 1971, 'fiscalYear': 2026, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. James  Agar', 'title': 'Vice President of Communications', 'fiscalYear': 2026, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Michiel  Hovers', 'title': 'Group Sales & Marketing Officer', 'fiscalYear': 2026, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Ms. Jad  Vodopija B.A.', 'title': 'Chief People Officer', 'fiscalYear': 2026, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Rob  Telford', 'title': 'Group Health, Safety and Environment Officer', 'fiscalYear': 2026, 'exercisedValue': 0, 'unexercisedValue': 0}]
@@ -23,12 +23,12 @@ corporateActions	[]
 country	Australia
 cryptoTradeable	False
 currency	USD
-currentPrice	74.02
+currentPrice	74.785
 currentRatio	1.885
 customPriceAlertConfidence	HIGH
 dateShortInterest	1795996800
-dayHigh	74.4
-dayLow	73.21
+dayHigh	75.27
+dayLow	74.11
 debtToEquity	50.473
 displayName	BHP
 dividendDate	1790121600
@@ -43,9 +43,9 @@ earningsTimestampEnd	1802685600
 earningsTimestampStart	1802685600
 ebitda	29902999552
 ebitdaMargins	0.5089
-enterpriseToEbitda	6.798
-enterpriseToRevenue	3.46
-enterpriseValue	203280842752
+enterpriseToEbitda	6.934
+enterpriseToRevenue	3.529
+enterpriseValue	207344959488
 epsCurrentYear	4.53169
 epsForward	4.8155
 epsTrailingTwelveMonths	3.88
@@ -57,29 +57,29 @@ exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
 fax	61 3 9609 3015
-fiftyDayAverage	77.362
-fiftyDayAverageChange	-3.3420029
-fiftyDayAverageChangePercent	-0.04319954
-fiftyTwoWeekChangePercent	21.803522
+fiftyDayAverage	77.1396
+fiftyDayAverageChange	-2.354599
+fiftyDayAverageChangePercent	-0.030523868
+fiftyTwoWeekChangePercent	23.804844
 fiftyTwoWeekHigh	98.71
-fiftyTwoWeekHighChange	-24.690002
-fiftyTwoWeekHighChangePercent	-0.25012666
+fiftyTwoWeekHighChange	-23.924995
+fiftyTwoWeekHighChangePercent	-0.24237661
 fiftyTwoWeekLow	60.27
-fiftyTwoWeekLowChange	13.749996
-fiftyTwoWeekLowChangePercent	0.22813997
+fiftyTwoWeekLowChange	14.515003
+fiftyTwoWeekLowChangePercent	0.24083297
 fiftyTwoWeekRange	60.27 - 98.71
 financialCurrency	USD
 firstTradeDateMilliseconds	322151400000
 fiveYearAvgDividendYield	5.53
 floatShares	2477671745
 forwardEps	4.8155
-forwardPE	15.371197
+forwardPE	15.530061
 freeCashflow	9592375296
 fullExchangeName	NYSE
 fullTimeEmployees	38833
-fulldayChange	0.35999298
-fulldayChangePercent	0.48872247
-fulldayPrice	74.02
+fulldayChange	-0.84000397
+fulldayChangePercent	-1.1108224
+fulldayPrice	74.78
 gmtOffSetMilliseconds	-18000000
 grossMargins	0.85920995
 grossProfits	50487001088
@@ -101,49 +101,49 @@ lastSplitFactor	1121:1000
 longBusinessSummary	BHP Group Limited operates as a resources company in Australia, Europe, China, Japan, India, South Korea, rest of Asia, North America, and South America. The company operates through three segments: Copper, Iron Ore, and Coal. It explores for copper, iron, steelmaking coal, energy coal, nickel, potash, cobalt, sulphide, ammonium sulphate, silver, gold, molybdenum, uranium, and zinc deposits. The company is also involved in the services, marketing, trading, and finance businesses; potash, nickel, and copper development; mining, smelting, refining of nickel; and provision of towing, freight, administrative, and marketing support and other services. BHP Group Limited was founded in 1851 and is headquartered in Melbourne, Australia.
 longName	BHP Group Limited
 market	us_market
-marketCap	188120104960
-marketState	CLOSED
+marketCap	190064361472
+marketState	POST
 maxAge	86400
 messageBoardId	finmb_256654
 mostRecentQuarter	1782777600
-nameChangeDate	2026-12-19
+nameChangeDate	2026-12-21
 netIncomeToCommon	9832999936
 nextFiscalYearEnd	1814313600
 nonDilutedMarketCap	177267286481
 numberOfAnalystOpinions	7
-open	73.275
+open	74.25
 operatingCashflow	21777999872
 operatingMargins	0.42099997
 payoutRatio	0.6884
-pegRatio	2.48
+pegRatio	2.55
 phone	61 3 9609 3333
-postMarketChange	0.0
-postMarketChangePercent	0.0
-postMarketPrice	74.02
-postMarketTime	1797629243
+postMarketChange	-0.005004883
+postMarketChangePercent	-0.0066923616
+postMarketPrice	74.78
+postMarketTime	1797973205
 prevName	BHP Group
-previousClose	73.66
-priceEpsCurrentYear	16.33386
+previousClose	75.62
+priceEpsCurrentYear	16.502674
 priceHint	2
-priceToBook	3.6921387
-priceToSalesTrailing12Months	3.2014995
+priceToBook	3.7302973
+priceToSalesTrailing12Months	3.2345874
 profitMargins	0.16734
 quickRatio	1.434
-quoteSourceName	Delayed Quote
+quoteSourceName	Nasdaq Real Time Price
 quoteType	EQUITY
 recommendationKey	buy
 recommendationMean	2.375
 region	US
-regularMarketChange	0.359993
-regularMarketChangePercent	0.488722
-regularMarketDayHigh	74.4
-regularMarketDayLow	73.21
-regularMarketDayRange	73.21 - 74.4
-regularMarketOpen	73.275
-regularMarketPreviousClose	73.66
-regularMarketPrice	74.02
-regularMarketTime	1797627602
-regularMarketVolume	3832463
+regularMarketChange	-0.8349991
+regularMarketChangePercent	-1.1042039
+regularMarketDayHigh	75.27
+regularMarketDayLow	74.11
+regularMarketDayRange	74.11 - 75.27
+regularMarketOpen	74.25
+regularMarketPreviousClose	75.62
+regularMarketPrice	74.785
+regularMarketTime	1797973199
+regularMarketVolume	2985201
 returnOnAssets	0.13434
 returnOnEquity	0.24002
 revenueGrowth	0.183
@@ -172,15 +172,15 @@ totalDebt	28426999808
 totalRevenue	58759999488
 tradeable	False
 trailingAnnualDividendRate	1.72
-trailingAnnualDividendYield	0.02335053
+trailingAnnualDividendYield	0.022745306
 trailingEps	3.88
-trailingPE	19.077318
+trailingPE	19.274485
 trailingPegRatio	None
 triggerable	True
-twoHundredDayAverage	81.8342
-twoHundredDayAverageChange	-7.8142014
-twoHundredDayAverageChangePercent	-0.09548821
+twoHundredDayAverage	81.85305
+twoHundredDayAverageChange	-7.0680466
+twoHundredDayAverageChangePercent	-0.08635043
 typeDisp	Equity
-volume	3832463
+volume	2985201
 website	https://www.bhp.com
 zip	3000

@@ -1,21 +1,21 @@
 Metric	Value
-52WeekChange	-0.6794621
-SandP52WeekChange	0.061472774
+52WeekChange	-0.6639553
+SandP52WeekChange	0.06358659
 address1	2107 Wilson Boulevard
 address2	Suite 900
 allTimeHigh	39.4
 allTimeLow	3.41
-ask	7.84
-askSize	2
+ask	7.7
+askSize	1
 auditRisk	9
 averageAnalystRating	3.0 - Hold
-averageDailyVolume10Day	8336480
-averageDailyVolume3Month	8158075
-averageVolume	8158075
-averageVolume10days	8336480
+averageDailyVolume10Day	8319570
+averageDailyVolume3Month	8079860
+averageVolume	8079860
+averageVolume10days	8319570
 beta	2.787
-bid	5.5
-bidSize	1
+bid	6.04
+bidSize	3
 boardRisk	9
 bookValue	1.876
 city	Arlington
@@ -26,12 +26,12 @@ corporateActions	[]
 country	United States
 cryptoTradeable	False
 currency	USD
-currentPrice	6.555
+currentPrice	6.07
 currentRatio	1.278
 customPriceAlertConfidence	HIGH
 dateShortInterest	1795996800
-dayHigh	6.58
-dayLow	6.06
+dayHigh	6.405
+dayLow	5.99
 debtToEquity	177.238
 displayName	Fluence Energy
 dividendYield	0.0
@@ -42,40 +42,40 @@ earningsTimestampEnd	1801688400
 earningsTimestampStart	1801688400
 ebitda	-311905984
 ebitdaMargins	-0.13363
-enterpriseToEbitda	-3.65
-enterpriseToRevenue	0.488
-enterpriseValue	1138587264
+enterpriseToEbitda	-3.676
+enterpriseToRevenue	0.491
+enterpriseValue	1146468608
 epsCurrentYear	-0.62943
 epsForward	-0.0229
-epsTrailingTwelveMonths	-1.51
+epsTrailingTwelveMonths	-1.59
 esgPopulated	False
 exchange	NMS
 exchangeDataDelayedBy	15
 exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
-fiftyDayAverage	5.4136
-fiftyDayAverageChange	1.1413999
-fiftyDayAverageChangePercent	0.21083935
-fiftyTwoWeekChangePercent	-67.946205
+fiftyDayAverage	5.3972
+fiftyDayAverageChange	0.67280006
+fiftyDayAverageChangePercent	0.124657236
+fiftyTwoWeekChangePercent	-66.39553
 fiftyTwoWeekHigh	33.51
-fiftyTwoWeekHighChange	-26.954998
-fiftyTwoWeekHighChangePercent	-0.80438673
+fiftyTwoWeekHighChange	-27.439999
+fiftyTwoWeekHighChangePercent	-0.81886005
 fiftyTwoWeekLow	3.41
-fiftyTwoWeekLowChange	3.1449997
-fiftyTwoWeekLowChangePercent	0.9222873
+fiftyTwoWeekLowChange	2.66
+fiftyTwoWeekLowChangePercent	0.7800587
 fiftyTwoWeekRange	3.41 - 33.51
 financialCurrency	USD
 firstTradeDateMilliseconds	1635427800000
 floatShares	89154284
 forwardEps	-0.0229
-forwardPE	-286.24454
+forwardPE	-265.06552
 freeCashflow	-479071360
 fullExchangeName	NasdaqGS
 fullTimeEmployees	1746
-fulldayChange	0.2821002
-fulldayChangePercent	4.528093
-fulldayPrice	6.555
+fulldayChange	-0.53999996
+fulldayChangePercent	-8.169439
+fulldayPrice	6.07
 gmtOffSetMilliseconds	-18000000
 governanceEpochDate	1796083200
 grossMargins	0.00574
@@ -95,8 +95,8 @@ lastFiscalYearEnd	1790726400
 longBusinessSummary	Fluence Energy, Inc., through its subsidiaries, provides intelligent energy storage and optimization software for renewables and storage applications in the Americas, the Asia Pacific, Europe, the Middle East, and Africa. It sells energy storage solutions with integrated hardware, software, and digital intelligence. The company's energy storage products include Gridstack Pro, a large-scale front-of-the-meter application; Gridstack, a front-of-the-meter application; Ultrastack for critical system requirements of distribution and transmission networks; Smartstack, a split architecture design, incorporating embedded intelligence and higher energy density compared to traditional AC systems; Fluence Mosaic, a forecasting and bid optimization software; Fluence Nispera, an asset performance management (APM) software; and Fluence OS, a real-time dispatch and plant control, asset protection, system visibility, cybersecurity, and integration platform. The company also provides operational and maintenance services; and digital applications. It serves independent power producers, developers, conglomerates, utilities/load-serving entities, and commercial and industrial customers. Fluence Energy, Inc. was founded in 2018 and is headquartered in Arlington, Virginia.
 longName	Fluence Energy, Inc.
 market	us_market
-marketCap	1276880512
-marketState	CLOSED
+marketCap	1182404992
+marketState	POST
 maxAge	86400
 messageBoardId	finmb_1683252955
 mostRecentQuarter	1790726400
@@ -104,22 +104,22 @@ netIncomeToCommon	-205654000
 nextFiscalYearEnd	1822262400
 nonDilutedMarketCap	495346014
 numberOfAnalystOpinions	20
-open	6.107
+open	6.341
 operatingCashflow	-370827008
 operatingMargins	-0.14783
 overallRisk	9
 payoutRatio	0.0
 pegRatio	3.18
 phone	833 358 3623
-postMarketChange	-0.04289961
-postMarketChangePercent	-0.6544563
-postMarketPrice	6.5121
-postMarketTime	1797641877
-previousClose	6.23
-priceEpsCurrentYear	-10.414184
+postMarketChange	0.0
+postMarketChangePercent	0.0
+postMarketPrice	6.07
+postMarketTime	1797973229
+previousClose	6.61
+priceEpsCurrentYear	-9.643646
 priceHint	2
-priceToBook	3.4941363
-priceToSalesTrailing12Months	0.5470632
+priceToBook	3.2356076
+priceToSalesTrailing12Months	0.5065863
 profitMargins	-0.08811
 quickRatio	0.597
 quoteSourceName	Nasdaq Real Time Price
@@ -127,16 +127,16 @@ quoteType	EQUITY
 recommendationKey	hold
 recommendationMean	2.95652
 region	US
-regularMarketChange	0.3249998
-regularMarketChangePercent	5.2166905
-regularMarketDayHigh	6.58
-regularMarketDayLow	6.06
-regularMarketDayRange	6.06 - 6.58
-regularMarketOpen	6.107
-regularMarketPreviousClose	6.23
-regularMarketPrice	6.555
-regularMarketTime	1797627600
-regularMarketVolume	8197743
+regularMarketChange	-0.53999996
+regularMarketChangePercent	-8.169439
+regularMarketDayHigh	6.405
+regularMarketDayLow	5.99
+regularMarketDayRange	5.99 - 6.405
+regularMarketOpen	6.341
+regularMarketPreviousClose	6.61
+regularMarketPrice	6.07
+regularMarketTime	1797973201
+regularMarketVolume	6761770
 returnOnAssets	-0.084630005
 returnOnEquity	-0.64829004
 revenueGrowth	-0.286
@@ -167,13 +167,13 @@ totalRevenue	2334064128
 tradeable	False
 trailingAnnualDividendRate	0.0
 trailingAnnualDividendYield	0.0
-trailingEps	-1.51
+trailingEps	-1.59
 trailingPegRatio	None
 triggerable	True
-twoHundredDayAverage	12.64185
-twoHundredDayAverageChange	-6.0868506
-twoHundredDayAverageChangePercent	-0.48148414
+twoHundredDayAverage	12.601
+twoHundredDayAverageChange	-6.5309997
+twoHundredDayAverageChangePercent	-0.5182922
 typeDisp	Equity
-volume	8197743
+volume	6761770
 website	https://fluenceenergy.com
 zip	22201

@@ -1,23 +1,23 @@
 Metric	Value
 allTimeHigh	112.99
 allTimeLow	102.23
-ask	109.88
-askSize	186300
-averageDailyVolume10Day	3356690
-averageDailyVolume3Month	4028604
-averageVolume	4028604
-averageVolume10days	3356690
+ask	109.89
+askSize	209600
+averageDailyVolume10Day	3409850
+averageDailyVolume3Month	4071993
+averageVolume	4071993
+averageVolume10days	3409850
 beta3Year	0.01
-bid	109.86
-bidSize	156700
+bid	109.88
+bidSize	218700
 category	Ultrashort Bond
 companyOfficers	[]
 corporateActions	[]
 cryptoTradeable	False
 currency	USD
 customPriceAlertConfidence	HIGH
-dayHigh	109.87
-dayLow	109.86
+dayHigh	109.89
+dayLow	109.88
 displayName	0–1 Year Treasury Bond ETF
 dividendDate	1522972800
 dividendYield	3.64
@@ -27,23 +27,23 @@ exchangeDataDelayedBy	20
 exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
-fiftyDayAverage	110.191
-fiftyDayAverageChange	-0.32099915
-fiftyDayAverageChangePercent	-0.0029131158
-fiftyTwoWeekChangePercent	-0.15448928
+fiftyDayAverage	110.1852
+fiftyDayAverageChange	-0.3052063
+fiftyDayAverageChangePercent	-0.0027699391
+fiftyTwoWeekChangePercent	-0.14539957
 fiftyTwoWeekHigh	110.45
-fiftyTwoWeekHighChange	-0.5799942
-fiftyTwoWeekHighChangePercent	-0.0052511925
+fiftyTwoWeekHighChange	-0.5699997
+fiftyTwoWeekHighChangePercent	-0.005160704
 fiftyTwoWeekLow	109.86
-fiftyTwoWeekLowChange	0.010002136
-fiftyTwoWeekLowChangePercent	9.1044385e-05
+fiftyTwoWeekLowChange	0.019996643
+fiftyTwoWeekLowChangePercent	0.00018201933
 fiftyTwoWeekRange	109.86 - 110.45
 firstTradeDateMilliseconds	1168525800000
 fiveYearAverageReturn	0.0373492
 fullExchangeName	NYSE
-fulldayChange	0.042999268
-fulldayChangePercent	0.039151818
-fulldayPrice	109.87
+fulldayChange	0.0
+fulldayChangePercent	0.0
+fulldayPrice	109.88
 fundFamily	iShares
 fundInceptionDate	1167955200
 gmtOffSetMilliseconds	-18000000
@@ -54,33 +54,33 @@ legalType	Exchange Traded Fund
 longBusinessSummary	The fund will invest at least 80% of its assets in the component securities of the underlying index, and it will invest at least 90% of its assets in U.S. Treasury securities that BFA believes will help the fund track the underlying index. The index measures the performance of public obligations of the U.S. Treasury that have a remaining maturity of less than or equal to one year.
 longName	iShares 0–1 Year Treasury Bond ETF
 market	us_market
-marketState	CLOSED
+marketState	POST
 maxAge	86400
 messageBoardId	finmb_31131108
 navPrice	110.18586
 netAssets	20918794200.0
 netExpenseRatio	0.15
-open	109.87
+open	109.89
 phone	415-670-2000
 postMarketChange	0.0
 postMarketChangePercent	0.0
 postMarketPrice	109.87
 postMarketTime	1797641956
-previousClose	109.827
+previousClose	109.88
 priceHint	2
-quoteSourceName	Nasdaq Real Time Price
+quoteSourceName	Delayed Quote
 quoteType	ETF
 region	US
-regularMarketChange	0.0429993
-regularMarketChangePercent	0.0391518
-regularMarketDayHigh	109.87
-regularMarketDayLow	109.86
-regularMarketDayRange	109.86 - 109.87
-regularMarketOpen	109.87
-regularMarketPreviousClose	109.827
-regularMarketPrice	109.87
-regularMarketTime	1797627619
-regularMarketVolume	4386583
+regularMarketChange	0.0
+regularMarketChangePercent	0.0
+regularMarketDayHigh	109.89
+regularMarketDayLow	109.88
+regularMarketDayRange	109.88 - 109.89
+regularMarketOpen	109.89
+regularMarketPreviousClose	109.88
+regularMarketPrice	109.88
+regularMarketTime	1797973198
+regularMarketVolume	2994559
 shortName	iShares 0-1 Year Treasury Bond 
 sourceInterval	15
 symbol	SHV
@@ -93,10 +93,10 @@ trailingPegRatio	None
 trailingThreeMonthNavReturns	0.91021
 trailingThreeMonthReturns	0.91021
 triggerable	True
-twoHundredDayAverage	110.2124
-twoHundredDayAverageChange	-0.3423996
-twoHundredDayAverageChangePercent	-0.0031067247
+twoHundredDayAverage	110.211
+twoHundredDayAverageChange	-0.33100128
+twoHundredDayAverageChangePercent	-0.0030033416
 typeDisp	ETF
-volume	4386583
+volume	2994559
 yield	0.0364
 ytdReturn	3.24666

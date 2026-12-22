@@ -1,6 +1,6 @@
 Metric	Value
-52WeekChange	0.6771054
-SandP52WeekChange	0.061472774
+52WeekChange	0.6886718
+SandP52WeekChange	0.06358659
 address1	12500 TI Boulevard
 allTimeHigh	334.03
 allTimeLow	1.21875
@@ -8,10 +8,10 @@ ask	277.12
 askSize	1
 auditRisk	8
 averageAnalystRating	1.9 - Buy
-averageDailyVolume10Day	8974660
-averageDailyVolume3Month	7839212
-averageVolume	7839212
-averageVolume10days	8974660
+averageDailyVolume10Day	8791620
+averageDailyVolume3Month	7783601
+averageVolume	7783601
+averageVolume10days	8791620
 beta	1.393
 bid	271.33
 bidSize	1
@@ -25,12 +25,12 @@ corporateActions	[]
 country	United States
 cryptoTradeable	False
 currency	USD
-currentPrice	299.9
+currentPrice	291.86
 currentRatio	5.595
 customPriceAlertConfidence	HIGH
 dateShortInterest	1795996800
-dayHigh	300.34
-dayLow	284.2463
+dayHigh	292.72
+dayLow	283.85
 debtToEquity	70.654
 discount_to_intrinsic_value	32.1
 displayName	Texas Instruments
@@ -46,12 +46,12 @@ earningsTimestampEnd	1800997200
 earningsTimestampStart	1800997200
 ebitda	10712999936
 ebitdaMargins	0.51589
-enterpriseToEbitda	26.085
-enterpriseToRevenue	13.457
-enterpriseValue	279452712960
+enterpriseToEbitda	26.011
+enterpriseToRevenue	13.419
+enterpriseValue	278657728512
 epsCurrentYear	9.14535
 epsForward	11.77278
-epsTrailingTwelveMonths	7.95
+epsTrailingTwelveMonths	7.71
 eps_normalized_growth	0.9385620775307837
 esgPopulated	False
 exDividendDate	1793318400
@@ -60,29 +60,29 @@ exchangeDataDelayedBy	15
 exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
-fiftyDayAverage	287.3398
-fiftyDayAverageChange	12.560181
-fiftyDayAverageChangePercent	0.04371194
-fiftyTwoWeekChangePercent	67.71054
+fiftyDayAverage	287.6456
+fiftyDayAverageChange	4.214386
+fiftyDayAverageChangePercent	0.014651314
+fiftyTwoWeekChangePercent	68.86718
 fiftyTwoWeekHigh	334.03
-fiftyTwoWeekHighChange	-34.130005
-fiftyTwoWeekHighChangePercent	-0.102176465
+fiftyTwoWeekHighChange	-42.170013
+fiftyTwoWeekHighChangePercent	-0.12624618
 fiftyTwoWeekLow	173.44
-fiftyTwoWeekLowChange	126.45999
-fiftyTwoWeekLowChangePercent	0.7291282
+fiftyTwoWeekLowChange	118.41998
+fiftyTwoWeekLowChangePercent	0.68277204
 fiftyTwoWeekRange	173.44 - 334.03
 financialCurrency	USD
 firstTradeDateMilliseconds	76253400000
 fiveYearAvgDividendYield	2.64
 floatShares	911577267
 forwardEps	11.77278
-forwardPE	25.474016
+forwardPE	24.791084
 freeCashflow	4778625024
 fullExchangeName	NasdaqGS
 fullTimeEmployees	33000
-fulldayChange	9.400909
-fulldayChangePercent	3.2318857
-fulldayPrice	299.9
+fulldayChange	-7.1700134
+fulldayChangePercent	-2.3977573
+fulldayPrice	291.86
 gmtOffSetMilliseconds	-18000000
 governanceEpochDate	1796083200
 graham_intrinsic_value	418.93
@@ -90,7 +90,7 @@ grossMargins	0.60243
 grossProfits	12510000128
 hasPrePostMarketData	True
 heldPercentInsiders	0.00296
-heldPercentInstitutions	0.92599
+heldPercentInstitutions	0.92607003
 impliedSharesOutstanding	913770316
 industry	Semiconductors
 industryDisp	Semiconductors
@@ -107,8 +107,8 @@ lastSplitFactor	2:1
 longBusinessSummary	Texas Instruments Incorporated designs, manufactures, and sells semiconductors to electronics designers and manufacturers in the United States, China, the rest of Asia, Europe, the Middle East, Africa, Japan, and internationally. It operates through Analog and Embedded Processing segments. The Analog segment offers power products to manage power requirements across various voltage levels, including battery-management solutions, DC/DC switching regulators, AC/DC and isolated controllers and converters, power switches, linear regulators, voltage references, multiphase controllers and power stages, and lighting products. This segment also provides signal chain products that sense, condition, and measure real-world signals and convert them into data to be transferred or converted for further processing and control, such as amplifiers, data converters, interface products, motor drives, clocks, and logic and sensing products. The Embedded Processing segment offers microcontrollers, processors, wireless connectivity, and radar products; and applications processors for specific computing activity. It also provides DLP products primarily for use in projecting high-definition images; calculators; and application-specific integrated circuits. Its products are used in various markets, such as industrial, automotive, personal electronics, communications equipment, enterprise systems, calculators, and others. The company markets and sells its semiconductor products through direct sales and distributors, as well as through its website. Texas Instruments Incorporated was founded in 1930 and is headquartered in Dallas, Texas.
 longName	Texas Instruments Incorporated
 market	us_market
-marketCap	274039701504
-marketState	CLOSED
+marketCap	266692984832
+marketState	POST
 maxAge	86400
 messageBoardId	finmb_140283
 mostRecentQuarter	1790726400
@@ -116,22 +116,22 @@ netIncomeToCommon	7072000000
 nextFiscalYearEnd	1798675200
 nonDilutedMarketCap	266080778316
 numberOfAnalystOpinions	29
-open	286.46
+open	289.89
 operatingCashflow	9895999488
 operatingMargins	0.41091
 overallRisk	8
 payoutRatio	0.7367
-pegRatio	50.64
+pegRatio	52.06
 phone	214 479 3773
-postMarketChange	0.3809204
-postMarketChangePercent	0.12701581
-postMarketPrice	300.2809
-postMarketTime	1797638598
-previousClose	290.88
-priceEpsCurrentYear	32.792618
+postMarketChange	0.0
+postMarketChangePercent	0.0
+postMarketPrice	291.86
+postMarketTime	1797973339
+previousClose	299.03
+priceEpsCurrentYear	31.913483
 priceHint	2
-priceToBook	14.287756
-priceToSalesTrailing12Months	13.196557
+priceToBook	13.904716
+priceToSalesTrailing12Months	12.842772
 profitMargins	0.34252998
 quickRatio	3.932
 quoteSourceName	Nasdaq Real Time Price
@@ -139,16 +139,16 @@ quoteType	EQUITY
 recommendationKey	buy
 recommendationMean	1.91429
 region	US
-regularMarketChange	9.019989
-regularMarketChangePercent	3.1009312
-regularMarketDayHigh	300.34
-regularMarketDayLow	284.2463
-regularMarketDayRange	284.2463 - 300.34
-regularMarketOpen	286.46
-regularMarketPreviousClose	290.88
-regularMarketPrice	299.9
-regularMarketTime	1797627601
-regularMarketVolume	28978376
+regularMarketChange	-7.1700134
+regularMarketChangePercent	-2.3977573
+regularMarketDayHigh	292.72
+regularMarketDayLow	283.85
+regularMarketDayRange	283.85 - 292.72
+regularMarketOpen	289.89
+regularMarketPreviousClose	299.03
+regularMarketPrice	291.86
+regularMarketTime	1797973200
+regularMarketVolume	4682300
 returnOnAssets	0.14847
 returnOnEquity	0.39723998
 revenueGrowth	0.277
@@ -178,15 +178,15 @@ totalDebt	13555000320
 totalRevenue	20765999104
 tradeable	False
 trailingAnnualDividendRate	5.68
-trailingAnnualDividendYield	0.019526951
-trailingEps	7.95
-trailingPE	37.72327
+trailingAnnualDividendYield	0.018994749
+trailingEps	7.71
+trailingPE	37.854733
 trailingPegRatio	None
 triggerable	True
-twoHundredDayAverage	272.36975
-twoHundredDayAverageChange	27.530243
-twoHundredDayAverageChangePercent	0.10107673
+twoHundredDayAverage	272.89874
+twoHundredDayAverageChange	18.961243
+twoHundredDayAverageChangePercent	0.06948087
 typeDisp	Equity
-volume	28978376
+volume	4682300
 website	https://www.ti.com
 zip	75243

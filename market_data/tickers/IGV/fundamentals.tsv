@@ -1,15 +1,15 @@
 Metric	Value
 allTimeHigh	117.99
 allTimeLow	3.83
-ask	105.6
-askSize	300
-averageDailyVolume10Day	9585590
-averageDailyVolume3Month	8588814
-averageVolume	8588814
-averageVolume10days	9585590
+ask	103.17
+askSize	700
+averageDailyVolume10Day	9279940
+averageDailyVolume3Month	8552628
+averageVolume	8552628
+averageVolume10days	9279940
 beta3Year	1.15
-bid	104.38
-bidSize	500
+bid	103.15
+bidSize	200
 bookValue	398.979
 category	Technology
 companyOfficers	[]
@@ -17,8 +17,8 @@ corporateActions	[]
 cryptoTradeable	False
 currency	USD
 customPriceAlertConfidence	HIGH
-dayHigh	105.07
-dayLow	101.72
+dayHigh	104.25
+dayLow	102.59
 displayName	Expanded Tech-Software ETF
 dividendYield	0.02
 epsTrailingTwelveMonths	3.2947474
@@ -28,24 +28,24 @@ exchangeDataDelayedBy	0
 exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
-fiftyDayAverage	102.318
-fiftyDayAverageChange	2.1119995
-fiftyDayAverageChangePercent	0.020641524
-fiftyTwoWeekChangePercent	-4.148692
+fiftyDayAverage	102.1568
+fiftyDayAverageChange	1.2532043
+fiftyDayAverageChangePercent	0.012267459
+fiftyTwoWeekChangePercent	-3.2016277
 fiftyTwoWeekHigh	113.7
-fiftyTwoWeekHighChange	-9.269997
-fiftyTwoWeekHighChangePercent	-0.08153032
+fiftyTwoWeekHighChange	-10.289993
+fiftyTwoWeekHighChangePercent	-0.090501264
 fiftyTwoWeekLow	73.93
-fiftyTwoWeekLowChange	30.5
-fiftyTwoWeekLowChangePercent	0.41255242
+fiftyTwoWeekLowChange	29.480003
+fiftyTwoWeekLowChangePercent	0.3987556
 fiftyTwoWeekRange	73.93 - 113.7
 financialCurrency	USD
 firstTradeDateMilliseconds	995376600000
 fiveYearAverageReturn	0.0531413
 fullExchangeName	Cboe US
-fulldayChange	3.880005
-fulldayChangePercent	3.833997
-fulldayPrice	104.43
+fulldayChange	-1.1200027
+fulldayChangePercent	-1.0706459
+fulldayPrice	103.49
 fundFamily	iShares
 fundInceptionDate	994723200
 gmtOffSetMilliseconds	-18000000
@@ -56,34 +56,34 @@ legalType	Exchange Traded Fund
 longBusinessSummary	The fund generally will invest at least 80% of its assets in the component securities of its underlying index and in investments that have economic characteristics that are substantially identical to the component securities of its underlying index. The index measures the performance of U.S.-traded stocks from the software industry and select companies from the interactive home entertainment and interactive media and services sub-industries in the U.S. and Canada. The fund is non-diversified.
 longName	iShares Expanded Tech-Software Sector ETF
 market	us_market
-marketState	CLOSED
+marketState	POST
 maxAge	86400
 messageBoardId	finmb_8796877
 navPrice	101.14001
 netAssets	11991692300.0
 netExpenseRatio	0.38
-open	101.72
+open	104.11
 phone	415-670-2000
-postMarketChange	0.6500015
-postMarketChangePercent	0.62242794
-postMarketPrice	105.08
-postMarketTime	1797641129
-previousClose	101.2
+postMarketChange	0.0799942
+postMarketChangePercent	0.077356346
+postMarketPrice	103.49
+postMarketTime	1797973202
+previousClose	104.61
 priceHint	2
-priceToBook	0.2617431
+priceToBook	0.25918657
 quoteSourceName	Nasdaq Real Time Price
 quoteType	ETF
 region	US
-regularMarketChange	3.23
-regularMarketChangePercent	3.1917
-regularMarketDayHigh	105.07
-regularMarketDayLow	101.72
-regularMarketDayRange	101.72 - 105.07
-regularMarketOpen	101.72
-regularMarketPreviousClose	101.2
-regularMarketPrice	104.43
-regularMarketTime	1797627600
-regularMarketVolume	14452298
+regularMarketChange	-1.199997
+regularMarketChangePercent	-1.147115
+regularMarketDayHigh	104.25
+regularMarketDayLow	102.59
+regularMarketDayRange	102.59 - 104.25
+regularMarketOpen	104.11
+regularMarketPreviousClose	104.61
+regularMarketPrice	103.41
+regularMarketTime	1797973199
+regularMarketVolume	5147351
 sharesOutstanding	12500000
 shortName	iShares Expanded Tech-Software 
 sourceInterval	15
@@ -93,15 +93,15 @@ totalAssets	11991692288
 tradeable	False
 trailingAnnualDividendRate	0.0
 trailingAnnualDividendYield	0.0
-trailingPE	31.695906
+trailingPE	31.386322
 trailingPegRatio	None
 trailingThreeMonthNavReturns	-10.15058
 trailingThreeMonthReturns	-10.15058
 triggerable	True
-twoHundredDayAverage	95.99265
-twoHundredDayAverageChange	8.437347
-twoHundredDayAverageChangePercent	0.087895766
+twoHundredDayAverage	96.07585
+twoHundredDayAverageChange	7.334152
+twoHundredDayAverageChangePercent	0.07633711
 typeDisp	ETF
-volume	14452298
+volume	5147351
 yield	0.0002
 ytdReturn	-6.38303

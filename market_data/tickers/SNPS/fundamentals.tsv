@@ -1,6 +1,6 @@
 Metric	Value
-52WeekChange	-0.0007480383
-SandP52WeekChange	0.061472774
+52WeekChange	-0.006099224
+SandP52WeekChange	0.06358659
 address1	675 Almanor Avenue
 allTimeHigh	651.73
 allTimeLow	5.5625
@@ -8,10 +8,10 @@ ask	429.61
 askSize	1
 auditRisk	1
 averageAnalystRating	1.3 - Strong Buy
-averageDailyVolume10Day	2785750
-averageDailyVolume3Month	2215231
-averageVolume	2215231
-averageVolume10days	2785750
+averageDailyVolume10Day	2686400
+averageDailyVolume3Month	2223468
+averageVolume	2223468
+averageVolume10days	2686400
 beta	1.201
 bid	432.96
 bidSize	2
@@ -25,12 +25,12 @@ corporateActions	[]
 country	United States
 cryptoTradeable	False
 currency	USD
-currentPrice	480.88
+currentPrice	422.1
 currentRatio	1.283
 customPriceAlertConfidence	HIGH
 dateShortInterest	1795996800
-dayHigh	485.125
-dayLow	472.33
+dayHigh	465.22
+dayLow	419.815
 debtToEquity	35.358
 discount_to_intrinsic_value	-861.7
 displayName	Synopsys
@@ -44,12 +44,12 @@ earningsTimestampEnd	1803502800
 earningsTimestampStart	1803502800
 ebitda	2462311936
 ebitdaMargins	0.25193
-enterpriseToEbitda	40.096
-enterpriseToRevenue	10.101
-enterpriseValue	98728370176
-epsCurrentYear	19.19526
-epsForward	23.50872
-epsTrailingTwelveMonths	4.17
+enterpriseToEbitda	39.454
+enterpriseToRevenue	9.939
+enterpriseValue	97147068416
+epsCurrentYear	19.19548
+epsForward	23.52092
+epsTrailingTwelveMonths	4.11
 eps_normalized_growth	-0.5544820694643218
 esgPopulated	False
 exchange	NMS
@@ -58,28 +58,28 @@ exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
 fax	650-965-8637
-fiftyDayAverage	449.264
-fiftyDayAverageChange	31.615997
-fiftyDayAverageChangePercent	0.07037287
-fiftyTwoWeekChangePercent	-0.07480383
+fiftyDayAverage	448.5156
+fiftyDayAverageChange	-26.415588
+fiftyDayAverageChangePercent	-0.058895584
+fiftyTwoWeekChangePercent	-0.6099224
 fiftyTwoWeekHigh	539.48
-fiftyTwoWeekHighChange	-58.599976
-fiftyTwoWeekHighChangePercent	-0.10862308
+fiftyTwoWeekHighChange	-117.379974
+fiftyTwoWeekHighChangePercent	-0.21757986
 fiftyTwoWeekLow	362.55
-fiftyTwoWeekLowChange	118.33002
-fiftyTwoWeekLowChangePercent	0.32638264
+fiftyTwoWeekLowChange	59.55002
+fiftyTwoWeekLowChangePercent	0.16425326
 fiftyTwoWeekRange	362.55 - 539.48
 financialCurrency	USD
 firstTradeDateMilliseconds	699114600000
 floatShares	189204116
-forwardEps	23.50872
-forwardPE	20.455389
+forwardEps	23.52092
+forwardPE	17.945726
 freeCashflow	3470326016
 fullExchangeName	NasdaqGS
 fullTimeEmployees	24800
-fulldayChange	5.6799927
-fulldayChangePercent	1.1975023
-fulldayPrice	480.88
+fulldayChange	-50.47
+fulldayChangePercent	-10.679899
+fulldayPrice	422.1
 gmtOffSetMilliseconds	-18000000
 governanceEpochDate	1796083200
 graham_intrinsic_value	44.44
@@ -87,7 +87,7 @@ grossMargins	0.83378
 grossProfits	8149335040
 hasPrePostMarketData	True
 heldPercentInsiders	0.027709998
-heldPercentInstitutions	0.94481003
+heldPercentInstitutions	0.94488
 impliedSharesOutstanding	190288762
 industry	Software - Infrastructure
 industryDisp	Software - Infrastructure
@@ -99,11 +99,11 @@ language	en-US
 lastFiscalYearEnd	1793404800
 lastSplitDate	1064361600
 lastSplitFactor	2:1
-longBusinessSummary	Synopsys, Inc. provides design IP solutions in the semiconductor and electronics industries. It operates through Design Automation and Design IP segments. The company offers Digital and Custom IC Design solution that provides digital design implementation solutions; Verification solution that offers virtual prototyping, static and formal verification, simulation, emulation, field programmable gate array (FPGA)-based prototyping, and debug solutions; FPGA design products that are programmed to perform specific functions; synopsys technology computer-aided design (TCAD), mask synthesis, and manufacturing analytic solutions; and AI-driven EDA solutions. It also provides pre-verified and silicon-proven IP solutions, logic libraries and embedded memories, security IP solutions, IP Offerings for the automotive market, SOC infrastructure IP, data path and building block IP, and mathematical and floating-point components. Synopsys, Inc. has a strategic collaboration with Arm Holdings plc for development of AGI CPU that provides solutions across its full-stack design portfolio including EDA, interface IP, and hardware-assisted verification (HAV). It has a strategic partnership with OpenAI to revolutionize the design of semiconductors. Synopsys, Inc. has a strategic agreement with Amazon to accelerate Amazon's custom silicon innovation and advance the development of complex AI-powered products and cloud infrastructure. The company was incorporated in 1986 and is headquartered in Sunnyvale, California.
+longBusinessSummary	Synopsys, Inc. provides design IP solutions in the semiconductor and electronics industries. It operates through Design Automation and Design IP segments. The company offers Digital and Custom IC Design solutions that provides digital design implementation solutions; Verification solutions that offers virtual prototyping, static and formal verification, simulation, emulation, field programmable gate array (FPGA)-based prototyping, and debug solutions; FPGA design products that are programmed to perform specific functions; synopsys technology computer-aided design (TCAD), mask synthesis, and manufacturing analytic solutions; and AI-driven EDA solutions. It also provides Multiphysics Analysis solutions, including Multiphysics Fusion, which integrates silicon design automation; Totem-SC, a voltage drop and electromigration multiphysics sign-off solution; RedHawk-SC Electrothermal, a multiphysics simulation platform; PathFinder-SC, which identifies and isolates the root causes of design issues; Exalto, an extraction software solution; and VeloceRF, an inductive device synthesis and modeling tool. In addition, it offers pre-verified and silicon-proven IP solutions, logic libraries and embedded memories, security IP solutions, IP offerings for the automotive market, SOC infrastructure IP, data path and building block IP, and mathematical and floating-point components. Synopsys, Inc. has a strategic collaboration with Arm Holdings plc for development of AGI CPU that provides solutions across its full-stack design portfolio including EDA, interface IP, and hardware-assisted verification (HAV). It has a strategic partnership with OpenAI to revolutionize the design of semiconductors. Synopsys, Inc. has a strategic agreement with Amazon to accelerate Amazon's custom silicon innovation and advance the development of complex AI-powered products and cloud infrastructure. The company was incorporated in 1986 and is headquartered in Sunnyvale, California.
 longName	Synopsys, Inc.
 market	us_market
-marketCap	91506065408
-marketState	CLOSED
+marketCap	80320888832
+marketState	POST
 maxAge	86400
 messageBoardId	finmb_35028
 mostRecentQuarter	1793404800
@@ -111,22 +111,22 @@ netIncomeToCommon	789894976
 nextFiscalYearEnd	1824940800
 nonDilutedMarketCap	75920690045
 numberOfAnalystOpinions	25
-open	473.06
+open	463.85
 operatingCashflow	3293604096
 operatingMargins	0.14455
 overallRisk	5
 payoutRatio	0.0
-pegRatio	34.44
+pegRatio	34.31
 phone	650-584-5000
-postMarketChange	-0.8800049
-postMarketChangePercent	-0.18299885
-postMarketPrice	480.0
-postMarketTime	1797634443
-previousClose	474.32
-priceEpsCurrentYear	25.05202
+postMarketChange	0.0
+postMarketChangePercent	0.0
+postMarketPrice	422.1
+postMarketTime	1797973338
+previousClose	472.57
+priceEpsCurrentYear	21.989552
 priceHint	2
-priceToBook	2.9930787
-priceToSalesTrailing12Months	9.362232
+priceToBook	2.627222
+priceToSalesTrailing12Months	8.217847
 profitMargins	0.080819994
 quickRatio	1.106
 quoteSourceName	Nasdaq Real Time Price
@@ -134,16 +134,16 @@ quoteType	EQUITY
 recommendationKey	strong_buy
 recommendationMean	1.30769
 region	US
-regularMarketChange	6.56
-regularMarketChangePercent	1.38303
-regularMarketDayHigh	485.125
-regularMarketDayLow	472.33
-regularMarketDayRange	472.33 - 485.125
-regularMarketOpen	473.06
-regularMarketPreviousClose	474.32
-regularMarketPrice	480.88
-regularMarketTime	1797627601
-regularMarketVolume	3959109
+regularMarketChange	-50.47
+regularMarketChangePercent	-10.679899
+regularMarketDayHigh	465.22
+regularMarketDayLow	419.815
+regularMarketDayRange	419.815 - 465.22
+regularMarketOpen	463.85
+regularMarketPreviousClose	472.57
+regularMarketPrice	422.1
+regularMarketTime	1797973200
+regularMarketVolume	2969838
 returnOnAssets	0.018339999
 returnOnEquity	0.02678
 revenueGrowth	0.159
@@ -174,14 +174,14 @@ totalRevenue	9773958144
 tradeable	False
 trailingAnnualDividendRate	0.0
 trailingAnnualDividendYield	0.0
-trailingEps	4.17
-trailingPE	115.31895
+trailingEps	4.11
+trailingPE	102.70073
 trailingPegRatio	None
 triggerable	True
-twoHundredDayAverage	441.07196
-twoHundredDayAverageChange	39.808044
-twoHundredDayAverageChangePercent	0.09025295
+twoHundredDayAverage	441.24774
+twoHundredDayAverageChange	-19.147736
+twoHundredDayAverageChangePercent	-0.043394525
 typeDisp	Equity
-volume	3959109
+volume	2969838
 website	https://www.synopsys.com
 zip	94085

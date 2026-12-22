@@ -1,23 +1,23 @@
 Metric	Value
 allTimeHigh	41.941666
 allTimeLow	31.581
-ask	35.29
-askSize	600
-averageDailyVolume10Day	18953460
-averageDailyVolume3Month	17581343
-averageVolume	17581343
-averageVolume10days	18953460
+ask	35.08
+askSize	68400
+averageDailyVolume10Day	20209880
+averageDailyVolume3Month	17937887
+averageVolume	17937887
+averageVolume10days	20209880
 beta3Year	0.56
-bid	34.8
-bidSize	73800
+bid	35.07
+bidSize	76900
 category	High Yield Bond
 companyOfficers	[]
 corporateActions	[]
 cryptoTradeable	False
 currency	USD
 customPriceAlertConfidence	HIGH
-dayHigh	35.05
-dayLow	34.94
+dayHigh	35.0885
+dayLow	35.0223
 displayName	Broad USD HY Corp Bond ETF
 dividendYield	7.18
 epsTrailingTwelveMonths	3.4079502
@@ -27,23 +27,23 @@ exchangeDataDelayedBy	0
 exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
-fiftyDayAverage	35.4415
-fiftyDayAverageChange	-0.4315033
-fiftyDayAverageChangePercent	-0.012175085
-fiftyTwoWeekChangePercent	-6.1394095
+fiftyDayAverage	35.4299
+fiftyDayAverageChange	-0.34490204
+fiftyDayAverageChangePercent	-0.009734773
+fiftyTwoWeekChangePercent	-5.9201717
 fiftyTwoWeekHigh	37.69
-fiftyTwoWeekHighChange	-2.6800003
-fiftyTwoWeekHighChangePercent	-0.071106404
+fiftyTwoWeekHighChange	-2.6049995
+fiftyTwoWeekHighChangePercent	-0.069116466
 fiftyTwoWeekLow	34.935
-fiftyTwoWeekLowChange	0.07499695
-fiftyTwoWeekLowChangePercent	0.0021467567
+fiftyTwoWeekLowChange	0.14999771
+fiftyTwoWeekLowChangePercent	0.0042936224
 fiftyTwoWeekRange	34.935 - 37.69
 firstTradeDateMilliseconds	1509024600000
 fiveYearAverageReturn	0.0359218
 fullExchangeName	Cboe US
-fulldayChange	0.080905914
-fulldayChangePercent	0.23162901
-fulldayPrice	35.01
+fulldayChange	-0.034999847
+fulldayChangePercent	-0.099657886
+fulldayPrice	35.085
 fundFamily	iShares
 fundInceptionDate	1508889600
 gmtOffSetMilliseconds	-18000000
@@ -54,33 +54,33 @@ legalType	Exchange Traded Fund
 longBusinessSummary	The fund will invest at least 80% of its assets in the component securities of the underlying index and it will invest at least 90% of its assets in fixed income securities of the types included in the underlying index that BFA believes will help the fund track the underlying index. The underlying index is designed to provide a broad representation of the U.S. dollar-denominated high yield corporate bond market.
 longName	iShares Broad USD High Yield Corporate Bond ETF
 market	us_market
-marketState	CLOSED
+marketState	POST
 maxAge	86400
 messageBoardId	finmb_533589528
 navPrice	35.10737
 netAssets	27482337300.0
 netExpenseRatio	0.08
-open	34.94
+open	35.05
 phone	415-670-2000
 postMarketChange	0.0
 postMarketChangePercent	0.0
 postMarketPrice	35.01
 postMarketTime	1797640314
-previousClose	34.9291
+previousClose	35.12
 priceHint	2
-quoteSourceName	Nasdaq Real Time Price
+quoteSourceName	Delayed Quote
 quoteType	ETF
 region	US
-regularMarketChange	0.0808983
-regularMarketChangePercent	0.231607
-regularMarketDayHigh	35.05
-regularMarketDayLow	34.94
-regularMarketDayRange	34.94 - 35.05
-regularMarketOpen	34.94
-regularMarketPreviousClose	34.9291
-regularMarketPrice	35.01
-regularMarketTime	1797627600
-regularMarketVolume	24786065
+regularMarketChange	-0.034999847
+regularMarketChangePercent	-0.099657886
+regularMarketDayHigh	35.0885
+regularMarketDayLow	35.0223
+regularMarketDayRange	35.0223 - 35.0885
+regularMarketOpen	35.05
+regularMarketPreviousClose	35.12
+regularMarketPrice	35.085
+regularMarketTime	1797973197
+regularMarketVolume	19098772
 shortName	iShares Broad USD High Yield Co
 sourceInterval	15
 symbol	USHY
@@ -89,15 +89,15 @@ totalAssets	27482337280
 tradeable	False
 trailingAnnualDividendRate	0.0
 trailingAnnualDividendYield	0.0
-trailingPE	10.273037
+trailingPE	10.295045
 trailingPegRatio	None
 trailingThreeMonthNavReturns	-2.29749
 trailingThreeMonthReturns	-2.29749
 triggerable	True
-twoHundredDayAverage	36.441826
-twoHundredDayAverageChange	-1.4318275
-twoHundredDayAverageChangePercent	-0.039290775
+twoHundredDayAverage	36.432823
+twoHundredDayAverageChange	-1.3478241
+twoHundredDayAverageChangePercent	-0.036994774
 typeDisp	ETF
-volume	24786065
+volume	19098772
 yield	0.0718
 ytdReturn	0.32015

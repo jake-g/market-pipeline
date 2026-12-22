@@ -1,23 +1,23 @@
 Metric	Value
 allTimeHigh	1013920.0
 allTimeLow	15.88
-ask	18.8
-askSize	300
-averageDailyVolume10Day	3135330
-averageDailyVolume3Month	4137075
-averageVolume	4137075
-averageVolume10days	3135330
+ask	18.32
+askSize	100
+averageDailyVolume10Day	2976410
+averageDailyVolume3Month	4160212
+averageVolume	4160212
+averageVolume10days	2976410
 beta3Year	-87.41
-bid	18.4
-bidSize	500
+bid	18.31
+bidSize	400
 category	Trading--Miscellaneous
 companyOfficers	[]
 corporateActions	[]
 cryptoTradeable	False
 currency	USD
 customPriceAlertConfidence	HIGH
-dayHigh	19.95
-dayLow	18.45
+dayHigh	18.71
+dayLow	18.195
 displayName	VIX Short-Term Futures ETF
 dividendYield	0.0
 esgPopulated	False
@@ -26,23 +26,23 @@ exchangeDataDelayedBy	0
 exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
-fiftyDayAverage	19.1432
-fiftyDayAverageChange	-0.69319916
-fiftyDayAverageChangePercent	-0.03621125
-fiftyTwoWeekChangePercent	-29.364473
+fiftyDayAverage	19.1806
+fiftyDayAverageChange	-0.83059883
+fiftyDayAverageChangePercent	-0.04330411
+fiftyTwoWeekChangePercent	-30.701756
 fiftyTwoWeekHigh	38.59
-fiftyTwoWeekHighChange	-20.14
-fiftyTwoWeekHighChangePercent	-0.52189684
+fiftyTwoWeekHighChange	-20.24
+fiftyTwoWeekHighChangePercent	-0.5244882
 fiftyTwoWeekLow	15.88
-fiftyTwoWeekLowChange	2.5700006
-fiftyTwoWeekLowChangePercent	0.16183883
+fiftyTwoWeekLowChange	2.4700003
+fiftyTwoWeekLowChangePercent	0.15554158
 fiftyTwoWeekRange	15.88 - 38.59
 firstTradeDateMilliseconds	1294151400000
 fiveYearAverageReturn	-0.4418368
 fullExchangeName	Cboe US
-fulldayChange	-0.9599991
-fulldayChangePercent	-4.933192
-fulldayPrice	18.45
+fulldayChange	0.22999954
+fulldayChangePercent	1.2658203
+fulldayPrice	18.4
 fundFamily	ProShares
 fundInceptionDate	1294012800
 gmtOffSetMilliseconds	-18000000
@@ -53,33 +53,33 @@ legalType	Exchange Traded Fund
 longBusinessSummary	The index seeks to offer exposure to market volatility through publicly traded futures markets and is designed to measure the implied volatility of the S&P 500 over 30 days in the future.
 longName	ProShares VIX Short-Term Futures ETF
 market	us_market
-marketState	CLOSED
+marketState	POST
 maxAge	86400
 messageBoardId	finmb_117792624
 navPrice	19.5
 netAssets	87203824.0
 netExpenseRatio	0.96
-open	19.83
+open	18.41
 phone	240-497-6400
-postMarketChange	0.19999886
-postMarketChangePercent	1.0840046
-postMarketPrice	18.65
-postMarketTime	1797641729
-previousClose	19.46
+postMarketChange	0.049999237
+postMarketChangePercent	0.2724754
+postMarketPrice	18.4
+postMarketTime	1797973323
+previousClose	18.17
 priceHint	2
-quoteSourceName	Delayed Quote
+quoteSourceName	Nasdaq Real Time Price
 quoteType	ETF
 region	US
-regularMarketChange	-1.01
-regularMarketChangePercent	-5.19012
-regularMarketDayHigh	19.95
-regularMarketDayLow	18.45
-regularMarketDayRange	18.45 - 19.95
-regularMarketOpen	19.83
-regularMarketPreviousClose	19.46
-regularMarketPrice	18.45
-regularMarketTime	1797627600
-regularMarketVolume	2344654
+regularMarketChange	0.1800003
+regularMarketChangePercent	0.9906456
+regularMarketDayHigh	18.71
+regularMarketDayLow	18.195
+regularMarketDayRange	18.195 - 18.71
+regularMarketOpen	18.41
+regularMarketPreviousClose	18.17
+regularMarketPrice	18.35
+regularMarketTime	1797973200
+regularMarketVolume	1833598
 shortName	VIX Short-Term Futures ETF
 sourceInterval	15
 symbol	VIXY
@@ -92,10 +92,10 @@ trailingPegRatio	None
 trailingThreeMonthNavReturns	16.78613
 trailingThreeMonthReturns	16.78613
 triggerable	True
-twoHundredDayAverage	22.5279
-twoHundredDayAverageChange	-4.0779
-twoHundredDayAverageChangePercent	-0.18101554
+twoHundredDayAverage	22.4465
+twoHundredDayAverageChange	-4.0965004
+twoHundredDayAverageChangePercent	-0.18250063
 typeDisp	ETF
-volume	2344654
+volume	1833598
 yield	0.0
 ytdReturn	-21.46467

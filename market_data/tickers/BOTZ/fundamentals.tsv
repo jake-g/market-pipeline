@@ -3,10 +3,10 @@ allTimeHigh	41.71
 allTimeLow	14.69
 ask	37.93
 askSize	2
-averageDailyVolume10Day	988380
-averageDailyVolume3Month	918176
-averageVolume	918176
-averageVolume10days	988380
+averageDailyVolume10Day	1221560
+averageDailyVolume3Month	957741
+averageVolume	957741
+averageVolume10days	1221560
 beta3Year	1.78
 bid	37.38
 bidSize	2
@@ -16,8 +16,8 @@ corporateActions	[]
 cryptoTradeable	False
 currency	USD
 customPriceAlertConfidence	HIGH
-dayHigh	31.145
-dayLow	30.67
+dayHigh	31.41
+dayLow	31.0926
 displayName	Robotics & Artificial ETF
 dividendDate	1483660800
 dividendYield	0.57
@@ -28,23 +28,23 @@ exchangeDataDelayedBy	15
 exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
-fiftyDayAverage	31.5098
-fiftyDayAverageChange	-0.4498005
-fiftyDayAverageChangePercent	-0.01427494
-fiftyTwoWeekChangePercent	-15.043765
+fiftyDayAverage	31.4326
+fiftyDayAverageChange	-0.122600555
+fiftyDayAverageChangePercent	-0.003900427
+fiftyTwoWeekChangePercent	-13.818479
 fiftyTwoWeekHigh	41.71
-fiftyTwoWeekHighChange	-10.65
-fiftyTwoWeekHighChangePercent	-0.25533444
+fiftyTwoWeekHighChange	-10.4
+fiftyTwoWeekHighChangePercent	-0.24934068
 fiftyTwoWeekLow	27.205
-fiftyTwoWeekLowChange	3.8549995
-fiftyTwoWeekLowChangePercent	0.14170188
+fiftyTwoWeekLowChange	4.1049995
+fiftyTwoWeekLowChangePercent	0.15089136
 fiftyTwoWeekRange	27.205 - 41.71
 firstTradeDateMilliseconds	1473773400000
 fiveYearAverageReturn	-0.021988101
 fullExchangeName	NasdaqGM
-fulldayChange	0.1400013
-fulldayChangePercent	0.4522006
-fulldayPrice	31.06
+fulldayChange	-0.31000137
+fulldayChangePercent	-0.9800865
+fulldayPrice	31.31
 fundFamily	Global X Funds
 fundInceptionDate	1473638400
 gmtOffSetMilliseconds	-18000000
@@ -55,33 +55,33 @@ legalType	Exchange Traded Fund
 longBusinessSummary	The fund invests at least 80% of its total assets in the securities of the underlying index. The underlying index is designed to provide exposure to exchange-listed companies in developed markets that are involved in the development of robotics and/or artificial intelligence as defined by Indxx, the provider of the underlying index. The fund is non-diversified.
 longName	Global X Robotics & Artificial Intelligence ETF
 market	us_market
-marketState	CLOSED
+marketState	POST
 maxAge	86400
 messageBoardId	finmb_369688055
 navPrice	30.57
 netAssets	2793177600.0
 netExpenseRatio	0.68
-open	30.73
+open	31.28
 phone	+1 8884938631
 postMarketChange	0.040000916
 postMarketChangePercent	0.12878595
 postMarketPrice	31.1
 postMarketTime	1797641700
-previousClose	30.96
+previousClose	31.62
 priceHint	2
-quoteSourceName	Nasdaq Real Time Price
+quoteSourceName	Delayed Quote
 quoteType	ETF
 region	US
-regularMarketChange	0.10000038
-regularMarketChangePercent	0.32299867
-regularMarketDayHigh	31.145
-regularMarketDayLow	30.67
-regularMarketDayRange	30.67 - 31.145
-regularMarketOpen	30.73
-regularMarketPreviousClose	30.96
-regularMarketPrice	31.06
-regularMarketTime	1797627600
-regularMarketVolume	737111
+regularMarketChange	-0.31000137
+regularMarketChangePercent	-0.98039645
+regularMarketDayHigh	31.41
+regularMarketDayLow	31.0926
+regularMarketDayRange	31.0926 - 31.41
+regularMarketOpen	31.28
+regularMarketPreviousClose	31.62
+regularMarketPrice	31.31
+regularMarketTime	1797973201
+regularMarketVolume	1021711
 shortName	Global X Robotics & Artificial 
 sourceInterval	15
 symbol	BOTZ
@@ -90,15 +90,15 @@ totalAssets	2793177600
 tradeable	False
 trailingAnnualDividendRate	0.0
 trailingAnnualDividendYield	0.0
-trailingPE	27.831463
+trailingPE	28.055475
 trailingPegRatio	None
 trailingThreeMonthNavReturns	-14.38869
 trailingThreeMonthReturns	-14.38869
 triggerable	True
-twoHundredDayAverage	35.321476
-twoHundredDayAverageChange	-4.2614765
-twoHundredDayAverageChangePercent	-0.12064832
+twoHundredDayAverage	35.299126
+twoHundredDayAverageChange	-3.9891262
+twoHundredDayAverageChangePercent	-0.11300921
 typeDisp	ETF
-volume	737111
+volume	1021711
 yield	0.0057
 ytdReturn	-14.70145

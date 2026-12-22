@@ -1,12 +1,12 @@
 Metric	Value
-allTimeHigh	117.79
+allTimeHigh	118.41
 allTimeLow	13.92
 ask	99.41
 askSize	1
-averageDailyVolume10Day	3302470
-averageDailyVolume3Month	2585329
-averageVolume	2585329
-averageVolume10days	3302470
+averageDailyVolume10Day	3313120
+averageDailyVolume3Month	2633628
+averageVolume	2633628
+averageVolume10days	3313120
 beta3Year	0.97
 bid	99.03
 bidSize	1
@@ -16,8 +16,8 @@ corporateActions	[]
 cryptoTradeable	False
 currency	USD
 customPriceAlertConfidence	HIGH
-dayHigh	117.79
-dayLow	113.05
+dayHigh	117.44
+dayLow	115.95
 displayName	NASDAQ Cybersecurity ETF
 dividendDate	1483056000
 dividendYield	0.39
@@ -28,23 +28,23 @@ exchangeDataDelayedBy	15
 exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
-fiftyDayAverage	101.8806
-fiftyDayAverageChange	14.479401
-fiftyDayAverageChangePercent	0.14212127
-fiftyTwoWeekChangePercent	58.485424
-fiftyTwoWeekHigh	117.79
-fiftyTwoWeekHighChange	-1.4300003
-fiftyTwoWeekHighChangePercent	-0.012140252
+fiftyDayAverage	102.0406
+fiftyDayAverageChange	14.899399
+fiftyDayAverageChangePercent	0.1460144
+fiftyTwoWeekChangePercent	62.06565
+fiftyTwoWeekHigh	118.41
+fiftyTwoWeekHighChange	-1.4700012
+fiftyTwoWeekHighChangePercent	-0.012414502
 fiftyTwoWeekLow	60.07
-fiftyTwoWeekLowChange	56.29
-fiftyTwoWeekLowChangePercent	0.9370734
-fiftyTwoWeekRange	60.07 - 117.79
+fiftyTwoWeekLowChange	56.870003
+fiftyTwoWeekLowChangePercent	0.9467289
+fiftyTwoWeekRange	60.07 - 118.41
 firstTradeDateMilliseconds	1436275800000
 fiveYearAverageReturn	0.1728
 fullExchangeName	NasdaqGM
-fulldayChange	7.528099
-fulldayChangePercent	6.745609
-fulldayPrice	116.36
+fulldayChange	-1.0599976
+fulldayChangePercent	-0.89830303
+fulldayPrice	116.94
 fundFamily	First Trust
 fundInceptionDate	1436140800
 gmtOffSetMilliseconds	-18000000
@@ -55,33 +55,33 @@ legalType	Exchange Traded Fund
 longBusinessSummary	The fund will normally invest at least 90% of its net assets (including investment borrowings) in the common stocks and depositary receipts that comprise the index. The index includes securities of companies classified as "cyber security" companies by CTA. The fund is non-diversified.
 longName	First Trust NASDAQ Cybersecurity ETF
 market	us_market
-marketState	CLOSED
+marketState	POST
 maxAge	86400
 messageBoardId	finmb_303124248
 navPrice	111.6
 netAssets	18459965400.0
 netExpenseRatio	0.58
-open	113.16
+open	116.825
 phone	630-241-4141
-postMarketChange	2.768097
-postMarketChangePercent	2.3789077
-postMarketPrice	119.1281
-postMarketTime	1797641928
-previousClose	111.6
+postMarketChange	0.0
+postMarketChangePercent	0.0
+postMarketPrice	116.94
+postMarketTime	1797973201
+previousClose	118.0
 priceHint	2
 quoteSourceName	Nasdaq Real Time Price
 quoteType	ETF
 region	US
-regularMarketChange	4.760002
-regularMarketChangePercent	4.265235
-regularMarketDayHigh	117.79
-regularMarketDayLow	113.05
-regularMarketDayRange	113.05 - 117.79
-regularMarketOpen	113.16
-regularMarketPreviousClose	111.6
-regularMarketPrice	116.36
-regularMarketTime	1797627601
-regularMarketVolume	4330225
+regularMarketChange	-1.0599976
+regularMarketChangePercent	-0.898303
+regularMarketDayHigh	117.44
+regularMarketDayLow	115.95
+regularMarketDayRange	115.95 - 117.44
+regularMarketOpen	116.825
+regularMarketPreviousClose	118.0
+regularMarketPrice	116.94
+regularMarketTime	1797973201
+regularMarketVolume	2504777
 shortName	First Trust NASDAQ Cybersecurit
 sourceInterval	15
 symbol	CIBR
@@ -90,15 +90,15 @@ totalAssets	18459965440
 tradeable	False
 trailingAnnualDividendRate	0.0
 trailingAnnualDividendYield	0.0
-trailingPE	34.545666
+trailingPE	34.71786
 trailingPegRatio	None
 trailingThreeMonthNavReturns	1.16296
 trailingThreeMonthReturns	1.16296
 triggerable	True
-twoHundredDayAverage	88.87187
-twoHundredDayAverageChange	27.488129
-twoHundredDayAverageChangePercent	0.30930066
+twoHundredDayAverage	89.131874
+twoHundredDayAverageChange	27.808128
+twoHundredDayAverageChangePercent	0.3119886
 typeDisp	ETF
-volume	4330225
+volume	2504777
 yield	0.0039
 ytdReturn	41.9997

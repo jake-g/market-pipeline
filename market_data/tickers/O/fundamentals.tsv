@@ -1,36 +1,36 @@
 Metric	Value
-52WeekChange	0.025939703
-SandP52WeekChange	0.061472774
+52WeekChange	0.041122794
+SandP52WeekChange	0.06358659
 address1	11995 El Camino Real
 allTimeHigh	82.28682
 allTimeLow	7.388566
-ask	58.48
-askSize	400
+ask	58.96
+askSize	300
 auditRisk	5
 averageAnalystRating	2.5 - Hold
-averageDailyVolume10Day	6284030
-averageDailyVolume3Month	7507703
-averageVolume	7507703
-averageVolume10days	6284030
+averageDailyVolume10Day	6276690
+averageDailyVolume3Month	7463126
+averageVolume	7463126
+averageVolume10days	6276690
 beta	0.624
-bid	58.3
-bidSize	400
+bid	58.95
+bidSize	300
 boardRisk	1
 bookValue	41.528
 city	San Diego
 companyOfficers	[{'maxAge': 1, 'name': 'Mr. Sumit  Roy', 'age': 55, 'title': 'President, CEO & Director', 'yearBorn': 1970, 'fiscalYear': 2025, 'totalPay': 7102435, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Jonathan  Pong C.F.A., CPA', 'title': 'Executive VP, CFO & Treasurer', 'fiscalYear': 2025, 'totalPay': 1870772, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Mark E. Hagan J.D.', 'age': 57, 'title': 'Executive VP & Chief Investment Officer', 'yearBorn': 1968, 'fiscalYear': 2025, 'totalPay': 2417504, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Neil M. Abraham', 'age': 53, 'title': 'President of Realty Income International, Executive VP & Chief Strategy Officer', 'yearBorn': 1972, 'fiscalYear': 2025, 'totalPay': 2450679, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Gregory J. Whyte', 'age': 64, 'title': 'Executive VP & COO', 'yearBorn': 1961, 'fiscalYear': 2025, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Neale W. Redington CPA', 'age': 58, 'title': 'Senior VP & Chief Accounting Officer', 'yearBorn': 1967, 'fiscalYear': 2025, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Alexander John Waters', 'title': 'Vice President of Investor Relations', 'fiscalYear': 2025, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Bianca Stoll Martinez', 'title': 'Senior VP, Associate General Counsel & Assistant Secretary', 'fiscalYear': 2025, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Andrea  Behr', 'title': 'Director of Corporate Communications', 'fiscalYear': 2025, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Ms. Shannon  Kehle', 'age': 51, 'title': 'Executive VP & Chief People Officer', 'yearBorn': 1974, 'fiscalYear': 2025, 'exercisedValue': 0, 'unexercisedValue': 0}]
 compensationAsOfEpochDate	1767139200
 compensationRisk	6
-corporateActions	[{'header': 'Dividend', 'message': 'O announced a cash dividend of $0.275 with an ex-date of Dec. 31, 2026', 'meta': {'eventType': 'DIVIDEND', 'dateEpochMs': 1798693200000, 'amount': '0.275'}}]
+corporateActions	[]
 country	United States
 cryptoTradeable	False
 currency	USD
-currentPrice	58.14
+currentPrice	58.905
 currentRatio	2.169
 customPriceAlertConfidence	HIGH
 dateShortInterest	1795996800
-dayHigh	59.01
-dayLow	58.14
+dayHigh	59.05
+dayLow	58.56
 debtToEquity	75.244
 discount_to_intrinsic_value	21.5
 displayName	Realty Income
@@ -46,9 +46,9 @@ earningsTimestampEnd	1803416400
 earningsTimestampStart	1803416400
 ebitda	5497138176
 ebitdaMargins	0.8843
-enterpriseToEbitda	16.405
-enterpriseToRevenue	14.507
-enterpriseValue	90180239360
+enterpriseToEbitda	16.421
+enterpriseToRevenue	14.521
+enterpriseValue	90265829376
 epsCurrentYear	1.62126
 epsForward	1.58531
 epsTrailingTwelveMonths	1.45
@@ -61,29 +61,29 @@ exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
 fax	(858) 481-4860
-fiftyDayAverage	58.0176
-fiftyDayAverageChange	0.12239838
-fiftyDayAverageChangePercent	0.0021096766
-fiftyTwoWeekChangePercent	2.5939703
+fiftyDayAverage	58.0986
+fiftyDayAverageChange	0.8064003
+fiftyDayAverageChangePercent	0.013879858
+fiftyTwoWeekChangePercent	4.1122794
 fiftyTwoWeekHigh	67.94
-fiftyTwoWeekHighChange	-9.800003
-fiftyTwoWeekHighChangePercent	-0.14424497
+fiftyTwoWeekHighChange	-9.035004
+fiftyTwoWeekHighChangePercent	-0.13298504
 fiftyTwoWeekLow	53.15
-fiftyTwoWeekLowChange	4.989998
-fiftyTwoWeekLowChangePercent	0.09388519
+fiftyTwoWeekLowChange	5.7549973
+fiftyTwoWeekLowChangePercent	0.1082784
 fiftyTwoWeekRange	53.15 - 67.94
 financialCurrency	USD
 firstTradeDateMilliseconds	782487000000
 fiveYearAvgDividendYield	5.11
 floatShares	948971424
 forwardEps	1.58531
-forwardPE	36.674213
+forwardPE	37.15677
 freeCashflow	1630956288
 fullExchangeName	NYSE
 fullTimeEmployees	544
-fulldayChange	-0.27000046
-fulldayChangePercent	-0.46059445
-fulldayPrice	58.14
+fulldayChange	0.670002
+fulldayChangePercent	1.1506131
+fulldayPrice	58.9
 gmtOffSetMilliseconds	-18000000
 governanceEpochDate	1796083200
 graham_intrinsic_value	75.95
@@ -91,7 +91,7 @@ grossMargins	0.92603993
 grossProfits	5756635136
 hasPrePostMarketData	True
 heldPercentInsiders	0.0014
-heldPercentInstitutions	0.79655
+heldPercentInstitutions	0.79657996
 impliedSharesOutstanding	953678856
 industry	REIT - Retail
 industryDisp	REIT - Retail
@@ -108,8 +108,8 @@ lastSplitFactor	1032:1000
 longBusinessSummary	Realty Income Corporation, an S&P 500 company, is real estate partner to the world's leading companies. Founded in 1969, they serve their clients as a full-service real estate capital provider. As of June 30, 2026, they have a portfolio of over 15,500 properties in all 50 U.S. states, the U.K., and eight other countries in Europe. They are known as (The Monthly Dividend Company) and have a mission to invest in people and places to deliver dependable monthly dividends that increase over time. Since their founding, they have declared 676 consecutive monthly dividends and are a member of the S&P 500 Dividend Aristocrats index for having increased dividend for over 31 consecutive years. Realty Income Corporation was founded in 1969 and was incorporated in Maryland.
 longName	Realty Income Corporation
 market	us_market
-marketCap	55446888448
-marketState	CLOSED
+marketCap	56176451584
+marketState	POST
 maxAge	86400
 messageBoardId	finmb_339305
 mostRecentQuarter	1790726400
@@ -117,39 +117,39 @@ netIncomeToCommon	1355747968
 nextFiscalYearEnd	1798675200
 nonDilutedMarketCap	55424107957
 numberOfAnalystOpinions	21
-open	58.575
+open	58.7
 operatingCashflow	4148994048
 operatingMargins	0.46783
 overallRisk	4
 payoutRatio	2.2226
-pegRatio	14.2
+pegRatio	14.11
 phone	(858) 284-5000
-postMarketChange	0.20999908
-postMarketChangePercent	0.36119553
-postMarketPrice	58.35
-postMarketTime	1797640020
-previousClose	58.62
-priceEpsCurrentYear	35.860996
+postMarketChange	-0.0049972534
+postMarketChangePercent	-0.008483581
+postMarketPrice	58.9
+postMarketTime	1797973206
+previousClose	58.23
+priceEpsCurrentYear	36.33285
 priceHint	2
-priceToBook	1.4000193
-priceToSalesTrailing12Months	8.919473
+priceToBook	1.4184406
+priceToSalesTrailing12Months	9.036835
 profitMargins	0.21809
 quickRatio	0.521
-quoteSourceName	Delayed Quote
+quoteSourceName	Nasdaq Real Time Price
 quoteType	EQUITY
 recommendationKey	hold
 recommendationMean	2.52
 region	US
-regularMarketChange	-0.48
-regularMarketChangePercent	-0.818832
-regularMarketDayHigh	59.01
-regularMarketDayLow	58.14
-regularMarketDayRange	58.14 - 59.01
-regularMarketOpen	58.575
-regularMarketPreviousClose	58.62
-regularMarketPrice	58.14
-regularMarketTime	1797627602
-regularMarketVolume	11774870
+regularMarketChange	0.67499924
+regularMarketChangePercent	1.159195
+regularMarketDayHigh	59.05
+regularMarketDayLow	58.56
+regularMarketDayRange	58.56 - 59.05
+regularMarketOpen	58.7
+regularMarketPreviousClose	58.23
+regularMarketPrice	58.905
+regularMarketTime	1797973199
+regularMarketVolume	2763180
 returnOnAssets	0.024360001
 returnOnEquity	0.03479
 revenueGrowth	0.102
@@ -179,15 +179,15 @@ totalDebt	32109957120
 totalRevenue	6216386048
 tradeable	False
 trailingAnnualDividendRate	3.241
-trailingAnnualDividendYield	0.055288296
+trailingAnnualDividendYield	0.055658594
 trailingEps	1.45
-trailingPE	40.09655
+trailingPE	40.624134
 trailingPegRatio	None
 triggerable	True
-twoHundredDayAverage	60.83425
-twoHundredDayAverageChange	-2.694252
-twoHundredDayAverageChangePercent	-0.044288404
+twoHundredDayAverage	60.8004
+twoHundredDayAverageChange	-1.895401
+twoHundredDayAverageChangePercent	-0.031174153
 typeDisp	Equity
-volume	11774870
+volume	2763180
 website	https://www.realtyincome.com
 zip	92130

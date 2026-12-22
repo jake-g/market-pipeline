@@ -1,15 +1,15 @@
 Metric	Value
 allTimeHigh	70.15
 allTimeLow	9.69
-ask	60.12
-askSize	57200
-averageDailyVolume10Day	35279740
-averageDailyVolume3Month	33728701
-averageVolume	33728701
-averageVolume10days	35279740
+ask	61.5
+askSize	42900
+averageDailyVolume10Day	35991440
+averageDailyVolume3Month	33559730
+averageVolume	33559730
+averageVolume10days	35991440
 beta3Year	-0.04
-bid	60.06
-bidSize	32600
+bid	61.48
+bidSize	2300
 bookValue	52.115
 category	Equity Energy
 companyOfficers	[]
@@ -17,8 +17,8 @@ corporateActions	[]
 cryptoTradeable	False
 currency	USD
 customPriceAlertConfidence	HIGH
-dayHigh	60.1764
-dayLow	58.98
+dayHigh	61.765
+dayLow	61.1325
 displayName	Energy Select Sector SPDR ETF
 dividendYield	2.45
 epsTrailingTwelveMonths	4.536779
@@ -28,24 +28,24 @@ exchangeDataDelayedBy	0
 exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
-fiftyDayAverage	63.8232
-fiftyDayAverageChange	-3.773201
-fiftyDayAverageChangePercent	-0.059119582
-fiftyTwoWeekChangePercent	35.828995
+fiftyDayAverage	63.7326
+fiftyDayAverageChange	-2.2975998
+fiftyDayAverageChangePercent	-0.03605062
+fiftyTwoWeekChangePercent	36.067413
 fiftyTwoWeekHigh	70.15
-fiftyTwoWeekHighChange	-10.100002
-fiftyTwoWeekHighChangePercent	-0.14397722
+fiftyTwoWeekHighChange	-8.715
+fiftyTwoWeekHighChangePercent	-0.12423378
 fiftyTwoWeekLow	43.99
-fiftyTwoWeekLowChange	16.059998
-fiftyTwoWeekLowChangePercent	0.3650829
+fiftyTwoWeekLowChange	17.445
+fiftyTwoWeekLowChangePercent	0.39656737
 fiftyTwoWeekRange	43.99 - 70.15
 financialCurrency	USD
 firstTradeDateMilliseconds	914337000000
 fiveYearAverageReturn	0.20783791
 fullExchangeName	NYSEArca
-fulldayChange	1.4000015
-fulldayChangePercent	2.3854175
-fulldayPrice	60.05
+fulldayChange	0.96520233
+fulldayChangePercent	1.5940584
+fulldayPrice	61.5152
 fundFamily	State Street Investment Management
 fundInceptionDate	913766400
 gmtOffSetMilliseconds	-18000000
@@ -57,33 +57,33 @@ longBusinessSummary	In seeking to track the performance of the index, the fund e
 longName	State Street Energy Select Sector SPDR ETF
 market	us_market
 marketCap	10758529024
-marketState	CLOSED
+marketState	POST
 maxAge	86400
 messageBoardId	finmb_8795479
 navPrice	58.70643
 netAssets	39193612000.0
 netExpenseRatio	0.08
-open	59.22
-postMarketChange	0.060001373
-postMarketChangePercent	0.09991902
-postMarketPrice	60.11
-postMarketTime	1797641729
-previousClose	58.69
+open	61.47
+postMarketChange	0.080200195
+postMarketChangePercent	0.1305448
+postMarketPrice	61.5152
+postMarketTime	1797973371
+previousClose	60.55
 priceHint	2
-priceToBook	1.1522593
-quoteSourceName	Delayed Quote
+priceToBook	1.1788353
+quoteSourceName	Nasdaq Real Time Price
 quoteType	ETF
 region	US
-regularMarketChange	1.36
-regularMarketChangePercent	2.31726
-regularMarketDayHigh	60.1764
-regularMarketDayLow	58.98
-regularMarketDayRange	58.98 - 60.1764
-regularMarketOpen	59.22
-regularMarketPreviousClose	58.69
-regularMarketPrice	60.05
-regularMarketTime	1797627600
-regularMarketVolume	50094714
+regularMarketChange	0.88500214
+regularMarketChangePercent	1.4616055
+regularMarketDayHigh	61.765
+regularMarketDayLow	61.1325
+regularMarketDayRange	61.1325 - 61.765
+regularMarketOpen	61.47
+regularMarketPreviousClose	60.55
+regularMarketPrice	61.435
+regularMarketTime	1797973199
+regularMarketVolume	31897127
 sharesOutstanding	186424000
 shortName	State Street Energy Select Sect
 sourceInterval	15
@@ -92,16 +92,16 @@ threeYearAverageReturn	0.1523015
 totalAssets	39193612288
 tradeable	False
 trailingAnnualDividendRate	2.16
-trailingAnnualDividendYield	0.036803547
-trailingPE	13.236263
+trailingAnnualDividendYield	0.035673
+trailingPE	13.541546
 trailingPegRatio	None
 trailingThreeMonthNavReturns	-2.09909
 trailingThreeMonthReturns	-2.09909
 triggerable	True
-twoHundredDayAverage	60.2971
-twoHundredDayAverageChange	-0.24710083
-twoHundredDayAverageChangePercent	-0.004098055
+twoHundredDayAverage	60.317
+twoHundredDayAverageChange	1.118
+twoHundredDayAverageChangePercent	0.018535405
 typeDisp	ETF
-volume	50094714
+volume	31897127
 yield	0.024500001
 ytdReturn	41.85212

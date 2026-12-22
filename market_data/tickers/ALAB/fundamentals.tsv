@@ -1,6 +1,6 @@
 Metric	Value
-52WeekChange	0.3939289
-SandP52WeekChange	0.061472774
+52WeekChange	0.3296808
+SandP52WeekChange	0.06358659
 address1	2345 North First Street
 allTimeHigh	499.476
 allTimeLow	36.215
@@ -8,13 +8,13 @@ ask	237.5
 askSize	1
 auditRisk	7
 averageAnalystRating	1.8 - Buy
-averageDailyVolume10Day	4247490
-averageDailyVolume3Month	4809893
-averageVolume	4809893
-averageVolume10days	4247490
+averageDailyVolume10Day	4303330
+averageDailyVolume3Month	4777339
+averageVolume	4777339
+averageVolume10days	4303330
 beta	3.934
-bid	232.93
-bidSize	1
+bid	202.51
+bidSize	8
 boardRisk	7
 bookValue	11.442
 city	San Jose
@@ -25,12 +25,12 @@ corporateActions	[]
 country	United States
 cryptoTradeable	False
 currency	USD
-currentPrice	240.62
+currentPrice	208.36
 currentRatio	8.027
 customPriceAlertConfidence	HIGH
 dateShortInterest	1795996800
-dayHigh	244.0
-dayLow	227.8801
+dayHigh	209.62
+dayLow	201.5501
 debtToEquity	2.25
 discount_to_intrinsic_value	-66.32
 displayName	Astera Labs
@@ -44,9 +44,9 @@ earningsTimestampEnd	1802206800
 earningsTimestampStart	1802206800
 ebitda	412622016
 ebitdaMargins	0.26514
-enterpriseToEbitda	98.693
-enterpriseToRevenue	26.167
-enterpriseValue	40722812928
+enterpriseToEbitda	91.86
+enterpriseToRevenue	24.356
+enterpriseValue	37903577088
 epsCurrentYear	4.38357
 epsForward	7.23386
 epsTrailingTwelveMonths	2.53
@@ -57,28 +57,28 @@ exchangeDataDelayedBy	15
 exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
-fiftyDayAverage	234.1782
-fiftyDayAverageChange	6.4417877
-fiftyDayAverageChangePercent	0.027508058
-fiftyTwoWeekChangePercent	39.392887
+fiftyDayAverage	231.8238
+fiftyDayAverageChange	-23.463806
+fiftyDayAverageChangePercent	-0.10121396
+fiftyTwoWeekChangePercent	32.96808
 fiftyTwoWeekHigh	499.476
-fiftyTwoWeekHighChange	-258.85602
-fiftyTwoWeekHighChangePercent	-0.5182552
+fiftyTwoWeekHighChange	-291.11603
+fiftyTwoWeekHighChangePercent	-0.5828429
 fiftyTwoWeekLow	97.89
-fiftyTwoWeekLowChange	142.73
-fiftyTwoWeekLowChangePercent	1.4580652
+fiftyTwoWeekLowChange	110.47
+fiftyTwoWeekLowChangePercent	1.1285117
 fiftyTwoWeekRange	97.89 - 499.476
 financialCurrency	USD
 firstTradeDateMilliseconds	1710941400000
 floatShares	157531084
 forwardEps	7.23386
-forwardPE	33.263016
+forwardPE	28.803432
 freeCashflow	131361376
 fullExchangeName	NasdaqGS
 fullTimeEmployees	756
-fulldayChange	3.1900024
-fulldayChangePercent	1.341408
-fulldayPrice	240.62
+fulldayChange	-16.130005
+fulldayChangePercent	-7.1851773
+fulldayPrice	208.36
 gmtOffSetMilliseconds	-18000000
 governanceEpochDate	1796083200
 graham_intrinsic_value	131.83
@@ -86,7 +86,7 @@ grossMargins	0.73892
 grossProfits	1149934976
 hasPrePostMarketData	True
 heldPercentInsiders	0.10127
-heldPercentInstitutions	0.74474996
+heldPercentInstitutions	0.74474
 impliedSharesOutstanding	174782075
 industry	Semiconductors
 industryDisp	Semiconductors
@@ -99,8 +99,8 @@ lastFiscalYearEnd	1767139200
 longBusinessSummary	Astera Labs, Inc. designs, manufactures, and sells semiconductor-based connectivity solutions for cloud and AI infrastructure in Taiwan and the United States. It offers an intelligent connectivity platform, comprised of semiconductor-based, high-speed, mixed-signal connectivity products that integrate a matrix of microcontrollers and sensors, and COSMOS. The company provides COSMOS software suite, a connectivity system management and optimization software that enables management and optimization of resources for large fleets at cloud-scale via link, fleet, and RAS management capabilities. In addition, it offers PCIe/CXL smart DSP retimers and cable modules; ethernet smart cable modules for cloud and AI infrastructure; CXL memory connectivity controllers; and smart fabric switches. The company serves hyperscalers and system original equipment manufacturers. Astera Labs, Inc. was incorporated in 2017 and is based in San Jose, California.
 longName	Astera Labs, Inc.
 market	us_market
-marketCap	42056065024
-marketState	CLOSED
+marketCap	36417593344
+marketState	POST
 maxAge	86400
 messageBoardId	finmb_558258765
 mostRecentQuarter	1790726400
@@ -108,22 +108,22 @@ netIncomeToCommon	461324000
 nextFiscalYearEnd	1798675200
 nonDilutedMarketCap	31521947226
 numberOfAnalystOpinions	24
-open	232.78
+open	209.05
 operatingCashflow	436742016
 operatingMargins	0.25516
 overallRisk	7
 payoutRatio	0.0
-pegRatio	0.88
+pegRatio	0.83
 phone	408 766 3806
-postMarketChange	0.38000488
-postMarketChangePercent	0.1579274
-postMarketPrice	241.0
-postMarketTime	1797641886
-previousClose	237.81
-priceEpsCurrentYear	54.89133
+postMarketChange	0.0
+postMarketChangePercent	0.0
+postMarketPrice	208.36
+postMarketTime	1797973205
+previousClose	224.49
+priceEpsCurrentYear	47.532032
 priceHint	2
-priceToBook	21.02954
-priceToSalesTrailing12Months	27.0241
+priceToBook	18.210102
+priceToSalesTrailing12Months	23.400969
 profitMargins	0.29643
 quickRatio	7.037
 quoteSourceName	Nasdaq Real Time Price
@@ -131,16 +131,16 @@ quoteType	EQUITY
 recommendationKey	buy
 recommendationMean	1.75
 region	US
-regularMarketChange	2.8099976
-regularMarketChangePercent	1.1816146
-regularMarketDayHigh	244.0
-regularMarketDayLow	227.8801
-regularMarketDayRange	227.8801 - 244.0
-regularMarketOpen	232.78
-regularMarketPreviousClose	237.81
-regularMarketPrice	240.62
-regularMarketTime	1797627602
-regularMarketVolume	5497332
+regularMarketChange	-16.130005
+regularMarketChangePercent	-7.1856575
+regularMarketDayHigh	209.62
+regularMarketDayLow	201.5501
+regularMarketDayRange	201.5501 - 209.62
+regularMarketOpen	209.05
+regularMarketPreviousClose	224.49
+regularMarketPrice	208.36
+regularMarketTime	1797973199
+regularMarketVolume	4244765
 returnOnAssets	0.1341
 returnOnEquity	0.28205
 revenueGrowth	1.537
@@ -172,13 +172,13 @@ tradeable	False
 trailingAnnualDividendRate	0.0
 trailingAnnualDividendYield	0.0
 trailingEps	2.53
-trailingPE	95.10672
+trailingPE	82.355736
 trailingPegRatio	None
 triggerable	True
-twoHundredDayAverage	265.42776
-twoHundredDayAverageChange	-24.80777
-twoHundredDayAverageChangePercent	-0.093463354
+twoHundredDayAverage	265.95422
+twoHundredDayAverageChange	-57.594223
+twoHundredDayAverageChangePercent	-0.2165569
 typeDisp	Equity
-volume	5497332
+volume	4244765
 website	https://www.asteralabs.com
 zip	95131

@@ -1,23 +1,23 @@
 Metric	Value
 allTimeHigh	31.18
 allTimeLow	21.42
-ask	23.8
-askSize	9300
-averageDailyVolume10Day	4570410
-averageDailyVolume3Month	4246242
-averageVolume	4246242
-averageVolume10days	4570410
+ask	23.63
+askSize	68400
+averageDailyVolume10Day	4548290
+averageDailyVolume3Month	4312433
+averageVolume	4312433
+averageVolume10days	4548290
 beta3Year	0.41
-bid	23.44
-bidSize	50200
+bid	23.62
+bidSize	54200
 category	High Yield Bond
 companyOfficers	[]
 corporateActions	[]
 cryptoTradeable	False
 currency	USD
 customPriceAlertConfidence	HIGH
-dayHigh	23.8
-dayLow	23.725
+dayHigh	23.64
+dayLow	23.6
 displayName	Bloomberg Short HY Bond ETF
 dividendYield	7.27
 epsTrailingTwelveMonths	27.58
@@ -27,23 +27,23 @@ exchangeDataDelayedBy	0
 exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
-fiftyDayAverage	23.9606
-fiftyDayAverageChange	-0.18059921
-fiftyDayAverageChangePercent	-0.007537341
-fiftyTwoWeekChangePercent	-5.859065
+fiftyDayAverage	23.9526
+fiftyDayAverageChange	-0.32760048
+fiftyDayAverageChangePercent	-0.013677032
+fiftyTwoWeekChangePercent	-5.777603
 fiftyTwoWeekHigh	25.49
-fiftyTwoWeekHighChange	-1.7099991
-fiftyTwoWeekHighChangePercent	-0.067085095
-fiftyTwoWeekLow	23.62
-fiftyTwoWeekLowChange	0.15999985
-fiftyTwoWeekLowChangePercent	0.0067739137
-fiftyTwoWeekRange	23.62 - 25.49
+fiftyTwoWeekHighChange	-1.8649998
+fiftyTwoWeekHighChangePercent	-0.07316594
+fiftyTwoWeekLow	23.6
+fiftyTwoWeekLowChange	0.024999619
+fiftyTwoWeekLowChangePercent	0.0010593059
+fiftyTwoWeekRange	23.6 - 25.49
 firstTradeDateMilliseconds	1333978200000
 fiveYearAverageReturn	0.0434134
 fullExchangeName	NYSEArca
-fulldayChange	0.050001144
-fulldayChangePercent	0.210753
-fulldayPrice	23.78
+fulldayChange	-0.01709938
+fulldayChangePercent	-0.07232598
+fulldayPrice	23.625
 fundFamily	State Street Investment Management
 fundInceptionDate	1331683200
 gmtOffSetMilliseconds	-18000000
@@ -54,32 +54,32 @@ legalType	Exchange Traded Fund
 longBusinessSummary	Under normal market conditions, the fund will invest at least 80% of its net assets (plus the amount of borrowings for investment purposes) in the securities comprising the index it seeks to track. The index is designed to measure the performance of short-term publicly issued U.S. dollar-denominated high yield corporate bonds.
 longName	State Street SPDR Bloomberg Short Term High Yield Bond ETF
 market	us_market
-marketState	CLOSED
+marketState	POST
 maxAge	86400
 messageBoardId	finmb_182187069
 navPrice	23.68648
 netAssets	4236155390.0
 netExpenseRatio	0.4
-open	23.74
+open	23.62
 postMarketChange	0.017398834
 postMarketChangePercent	0.0734748
 postMarketPrice	23.6974
 postMarketTime	1797285900
-previousClose	23.73
+previousClose	23.6421
 priceHint	2
 quoteSourceName	Delayed Quote
 quoteType	ETF
 region	US
-regularMarketChange	0.0500011
-regularMarketChangePercent	0.210709
-regularMarketDayHigh	23.8
-regularMarketDayLow	23.725
-regularMarketDayRange	23.725 - 23.8
-regularMarketOpen	23.74
-regularMarketPreviousClose	23.73
-regularMarketPrice	23.78
-regularMarketTime	1797627600
-regularMarketVolume	2382321
+regularMarketChange	-0.01709938
+regularMarketChangePercent	-0.07232598
+regularMarketDayHigh	23.64
+regularMarketDayLow	23.6
+regularMarketDayRange	23.6 - 23.64
+regularMarketOpen	23.62
+regularMarketPreviousClose	23.6421
+regularMarketPrice	23.625
+regularMarketTime	1797973196
+regularMarketVolume	6602314
 shortName	State Street SPDR Bloomberg Sho
 sourceInterval	15
 symbol	SJNK
@@ -88,15 +88,15 @@ totalAssets	4236155392
 tradeable	False
 trailingAnnualDividendRate	0.0
 trailingAnnualDividendYield	0.0
-trailingPE	0.86221904
+trailingPE	0.856599
 trailingPegRatio	None
 trailingThreeMonthNavReturns	-2.25701
 trailingThreeMonthReturns	-2.25701
 triggerable	True
-twoHundredDayAverage	24.6508
-twoHundredDayAverageChange	-0.8708
-twoHundredDayAverageChangePercent	-0.035325427
+twoHundredDayAverage	24.645
+twoHundredDayAverageChange	-1.0200005
+twoHundredDayAverageChangePercent	-0.041387722
 typeDisp	ETF
-volume	2382321
+volume	6602314
 yield	0.0727
 ytdReturn	0.11985

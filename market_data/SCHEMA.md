@@ -22,12 +22,12 @@ This report documents the file structures and column data types used in `market_
 ### `news.tsv` - News Data (RSS + AlphaVantage Sentiment)
 | Column | Type | Example |
 |---|---|---|
-| Date | str | 2026-12-21 |
-| Source | str | Yahoo |
-| Sentiment | float64 | 0.0 |
-| Headline | str | 5 International ETFs That Beat the U.S. Market ... |
+| Date | str | 2026-12-22 |
+| Source | str | Google |
+| Sentiment | float64 | 1.0 |
+| Headline | str | Which of These Three ETFs Faces the Greatest Ev... |
 | Summary | str | Some international ETFs have outpaced the S&amp... |
-| URL | str | https://finance.yahoo.com/markets/world-indices... |
+| URL | str | https://news.google.com/rss/articles/CBMi6gJBVV... |
 
 ## 2. Topic Files (Example: `Data Center Power`)
 ### `news.tsv` - Topic News

@@ -1,15 +1,15 @@
 Metric	Value
 allTimeHigh	781.62
 allTimeLow	42.8125
-ask	728.55
-askSize	160
-averageDailyVolume10Day	62188610
-averageDailyVolume3Month	51787676
-averageVolume	51787676
-averageVolume10days	62188610
+ask	728.02
+askSize	2080
+averageDailyVolume10Day	63187880
+averageDailyVolume3Month	52050130
+averageVolume	52050130
+averageVolume10days	63187880
 beta3Year	0.97
-bid	728.4
-bidSize	160
+bid	728.01
+bidSize	40
 bookValue	429.22
 category	Large Blend
 companyOfficers	[]
@@ -17,8 +17,8 @@ corporateActions	[]
 cryptoTradeable	False
 currency	USD
 customPriceAlertConfidence	HIGH
-dayHigh	728.45
-dayLow	714.7
+dayHigh	729.05
+dayLow	724.55
 displayName	S&P 500 ETF Trust
 dividendYield	1.03
 epsTrailingTwelveMonths	32.96435
@@ -28,24 +28,24 @@ exchangeDataDelayedBy	0
 exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
-fiftyDayAverage	741.9984
-fiftyDayAverageChange	-14.608398
-fiftyDayAverageChangePercent	-0.019687911
-fiftyTwoWeekChangePercent	6.2146783
+fiftyDayAverage	741.0566
+fiftyDayAverageChange	-12.490967
+fiftyDayAverageChangePercent	-0.016855618
+fiftyTwoWeekChangePercent	6.325948
 fiftyTwoWeekHigh	781.62
-fiftyTwoWeekHighChange	-54.22998
-fiftyTwoWeekHighChangePercent	-0.06938151
+fiftyTwoWeekHighChange	-53.054382
+fiftyTwoWeekHighChangePercent	-0.067877464
 fiftyTwoWeekLow	629.28
-fiftyTwoWeekLowChange	98.109985
-fiftyTwoWeekLowChangePercent	0.15590832
+fiftyTwoWeekLowChange	99.28558
+fiftyTwoWeekLowChangePercent	0.15777647
 fiftyTwoWeekRange	629.28 - 781.62
 financialCurrency	USD
 firstTradeDateMilliseconds	728317800000
 fiveYearAverageReturn	0.1075184
 fullExchangeName	NYSEArca
-fulldayChange	11.606018
-fulldayChangePercent	1.6191363
-fulldayPrice	727.39
+fulldayChange	-2.7600098
+fulldayChangePercent	-0.37731856
+fulldayPrice	728.72
 fundFamily	State Street Investment Management
 fundInceptionDate	727660800
 gmtOffSetMilliseconds	-18000000
@@ -57,33 +57,33 @@ longBusinessSummary	The trust seeks to achieve its investment objective by holdi
 longName	State Street SPDR S&P 500 ETF Trust
 market	us_market
 marketCap	653176274944
-marketState	CLOSED
+marketState	POST
 maxAge	86400
 messageBoardId	finmb_6160262
 navPrice	718.748
 netAssets	783604780000.0
 netExpenseRatio	0.0945
-open	716.97
-postMarketChange	1.0189819
-postMarketChangePercent	0.14008743
-postMarketPrice	728.409
-postMarketTime	1797641988
-previousClose	716.803
+open	728.9
+postMarketChange	0.15435791
+postMarketChangePercent	0.02118655
+postMarketPrice	728.72
+postMarketTime	1797973350
+previousClose	731.48
 priceHint	2
-priceToBook	1.6946788
+priceToBook	1.6974176
 quoteSourceName	Nasdaq Real Time Price
 quoteType	ETF
 region	US
-regularMarketChange	10.587
-regularMarketChangePercent	1.47698
-regularMarketDayHigh	728.45
-regularMarketDayLow	714.7
-regularMarketDayRange	714.7 - 728.45
-regularMarketOpen	716.97
-regularMarketPreviousClose	716.803
-regularMarketPrice	727.39
-regularMarketTime	1797627600
-regularMarketVolume	99914002
+regularMarketChange	-2.9143677
+regularMarketChangePercent	-0.3984207
+regularMarketDayHigh	729.05
+regularMarketDayLow	724.55
+regularMarketDayRange	724.55 - 729.05
+regularMarketOpen	728.9
+regularMarketPreviousClose	731.48
+regularMarketPrice	728.5656
+regularMarketTime	1797973200
+regularMarketVolume	37098625
 sharesOutstanding	917782016
 shortName	State Street SPDR S&P 500 ETF T
 sourceInterval	15
@@ -92,16 +92,16 @@ threeYearAverageReturn	0.16529208
 totalAssets	783604776960
 tradeable	False
 trailingAnnualDividendRate	5.662
-trailingAnnualDividendYield	0.007898963
-trailingPE	22.065958
+trailingAnnualDividendYield	0.007740472
+trailingPE	22.101622
 trailingPegRatio	None
 trailingThreeMonthNavReturns	-4.19581
 trailingThreeMonthReturns	-4.19581
 triggerable	True
-twoHundredDayAverage	735.8845
-twoHundredDayAverageChange	-8.494507
-twoHundredDayAverageChangePercent	-0.011543261
+twoHundredDayAverage	736.18005
+twoHundredDayAverageChange	-7.614441
+twoHundredDayAverageChangePercent	-0.010343177
 typeDisp	ETF
-volume	99914002
+volume	37098625
 yield	0.010299999
 ytdReturn	8.32861

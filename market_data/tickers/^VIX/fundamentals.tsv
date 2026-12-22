@@ -1,5 +1,5 @@
 Metric	Value
-52WeekChange	23.508526
+52WeekChange	21.428574
 allTimeHigh	89.53
 allTimeLow	8.56
 ask	0.0
@@ -14,53 +14,53 @@ corporateActions	[]
 cryptoTradeable	False
 currency	USD
 customPriceAlertConfidence	LOW
-dayHigh	21.19
-dayLow	17.15
+dayHigh	18.22
+dayLow	17.08
 esgPopulated	False
 exchange	CXI
 exchangeDataDelayedBy	15
 exchangeTimezoneName	America/Chicago
 exchangeTimezoneShortName	CST
-fiftyDayAverage	21.343
-fiftyDayAverageChange	-3.953001
-fiftyDayAverageChangePercent	-0.185213
-fiftyTwoWeekChangePercent	23.508526
+fiftyDayAverage	21.3788
+fiftyDayAverageChange	-3.9988003
+fiftyDayAverageChangePercent	-0.18704513
+fiftyTwoWeekChangePercent	21.428574
 fiftyTwoWeekHigh	40.03
-fiftyTwoWeekHighChange	-22.64
-fiftyTwoWeekHighChangePercent	-0.56557584
+fiftyTwoWeekHighChange	-22.65
+fiftyTwoWeekHighChangePercent	-0.56582564
 fiftyTwoWeekLow	13.38
-fiftyTwoWeekLowChange	4.0099993
-fiftyTwoWeekLowChangePercent	0.29970098
+fiftyTwoWeekLowChange	3.999999
+fiftyTwoWeekLowChangePercent	0.2989536
 fiftyTwoWeekRange	13.38 - 40.03
 firstTradeDateMilliseconds	631267200000
 fullExchangeName	Cboe Indices
-fulldayChange	-2.9899998
-fulldayChangePercent	-14.671246
-fulldayPrice	17.39
+fulldayChange	0.37999916
+fulldayChangePercent	2.235289
+fulldayPrice	17.38
 gmtOffSetMilliseconds	-21600000
 hasPrePostMarketData	False
 isCMEFuture	False
 language	en-US
 longName	CBOE Volatility Index
 market	cboe_market
-marketState	CLOSED
+marketState	REGULAR
 maxAge	86400
 messageBoardId	finmb_INDEXVIX
-open	21.19
-previousClose	20.38
+open	17.5
+previousClose	17.39
 priceHint	2
 quoteSourceName	Delayed Quote
 quoteType	INDEX
 region	US
-regularMarketChange	-2.9899998
-regularMarketChangePercent	-14.671246
-regularMarketDayHigh	21.19
-regularMarketDayLow	17.15
-regularMarketDayRange	17.15 - 21.19
-regularMarketOpen	21.19
-regularMarketPreviousClose	20.38
-regularMarketPrice	17.39
-regularMarketTime	1797628501
+regularMarketChange	0.37999916
+regularMarketChangePercent	2.235289
+regularMarketDayHigh	18.22
+regularMarketDayLow	17.08
+regularMarketDayRange	17.08 - 18.22
+regularMarketOpen	17.5
+regularMarketPreviousClose	17.39
+regularMarketPrice	17.38
+regularMarketTime	1797972481
 regularMarketVolume	0
 shortName	CBOE Volatility Index
 sourceInterval	15
@@ -68,8 +68,8 @@ symbol	^VIX
 tradeable	False
 trailingPegRatio	None
 triggerable	False
-twoHundredDayAverage	18.83685
-twoHundredDayAverageChange	-1.4468498
-twoHundredDayAverageChangePercent	-0.07680955
+twoHundredDayAverage	18.8007
+twoHundredDayAverageChange	-1.4207001
+twoHundredDayAverageChangePercent	-0.075566344
 typeDisp	Index
 volume	0

@@ -1,20 +1,20 @@
 Metric	Value
-52WeekChange	0.057086587
-SandP52WeekChange	0.061472774
+52WeekChange	0.03736627
+SandP52WeekChange	0.06358659
 address1	300 Cadwell Drive
 allTimeHigh	99.42
 allTimeLow	5.5
-ask	70.18
-askSize	200
+ask	68.7
+askSize	300
 auditRisk	7
 averageAnalystRating	2.8 - Hold
-averageDailyVolume10Day	3397990
-averageDailyVolume3Month	3038703
-averageVolume	3038703
-averageVolume10days	3397990
+averageDailyVolume10Day	3315420
+averageDailyVolume3Month	3044520
+averageVolume	3044520
+averageVolume10days	3315420
 beta	0.635
-bid	67.0
-bidSize	200
+bid	68.69
+bidSize	100
 boardRisk	6
 bookValue	43.563
 city	Springfield
@@ -25,12 +25,12 @@ corporateActions	[]
 country	United States
 cryptoTradeable	False
 currency	USD
-currentPrice	69.81
+currentPrice	68.71
 currentRatio	0.755
 customPriceAlertConfidence	HIGH
 dateShortInterest	1795996800
-dayHigh	69.845
-dayLow	68.965
+dayHigh	69.47
+dayLow	68.24
 debtToEquity	176.04
 discount_to_intrinsic_value	-151.97
 dividendDate	1798675200
@@ -45,9 +45,9 @@ earningsTimestampEnd	1802379600
 earningsTimestampStart	1802379600
 ebitda	4883169792
 ebitdaMargins	0.35497
-enterpriseToEbitda	11.29
-enterpriseToRevenue	4.007
-enterpriseValue	55129362432
+enterpriseToEbitda	11.216
+enterpriseToRevenue	3.981
+enterpriseValue	54767415296
 epsCurrentYear	4.6577
 epsForward	4.91295
 epsTrailingTwelveMonths	3.79
@@ -59,29 +59,29 @@ exchangeDataDelayedBy	20
 exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
-fiftyDayAverage	69.5268
-fiftyDayAverageChange	0.2831955
-fiftyDayAverageChangePercent	0.0040731844
-fiftyTwoWeekChangePercent	5.7086587
+fiftyDayAverage	69.5892
+fiftyDayAverageChange	-0.8792038
+fiftyDayAverageChangePercent	-0.012634198
+fiftyTwoWeekChangePercent	3.736627
 fiftyTwoWeekHigh	76.57
-fiftyTwoWeekHighChange	-6.760002
-fiftyTwoWeekHighChangePercent	-0.08828526
+fiftyTwoWeekHighChange	-7.8600006
+fiftyTwoWeekHighChangePercent	-0.10265118
 fiftyTwoWeekLow	62.72
-fiftyTwoWeekLowChange	7.0899963
-fiftyTwoWeekLowChangePercent	0.113042034
+fiftyTwoWeekLowChange	5.989998
+fiftyTwoWeekLowChangePercent	0.09550379
 fiftyTwoWeekRange	62.72 - 76.57
 financialCurrency	USD
 firstTradeDateMilliseconds	99153000000
 fiveYearAvgDividendYield	3.89
 floatShares	376326284
 forwardEps	4.91295
-forwardPE	14.209385
+forwardPE	13.985487
 freeCashflow	-797589376
 fullExchangeName	NYSE
 fullTimeEmployees	10731
-fulldayChange	0.76999664
-fulldayChangePercent	1.1152906
-fulldayPrice	69.81
+fulldayChange	-0.13999939
+fulldayChangePercent	-0.20333971
+fulldayPrice	68.71
 gmtOffSetMilliseconds	-18000000
 governanceEpochDate	1796083200
 graham_intrinsic_value	28.69
@@ -89,7 +89,7 @@ grossMargins	0.51739
 grossProfits	7117542912
 hasPrePostMarketData	True
 heldPercentInsiders	0.00207
-heldPercentInstitutions	0.89019996
+heldPercentInstitutions	0.89024
 impliedSharesOutstanding	376674754
 industry	Utilities - Regulated Electric
 industryDisp	Utilities - Regulated Electric
@@ -104,8 +104,8 @@ lastFiscalYearEnd	1767139200
 longBusinessSummary	Eversource Energy, a public utility holding company, engages in the energy delivery business. The company operates through Electric Distribution, Electric Transmission, Natural Gas Distribution, and Water Distribution segments. It is involved in the transmission and distribution of electricity; solar power facilities; and distribution of natural gas. The company also operates regulated water utilities that provides water services to residential, commercial, industrial, municipal and fire protection, and other customers in Connecticut, Massachusetts, and New Hampshire. The company was formerly known as Northeast Utilities and changed its name to Eversource Energy in April 2015. Eversource Energy was incorporated in 1927 and is headquartered in Springfield, Massachusetts.
 longName	Eversource Energy
 market	us_market
-marketCap	26295662592
-marketState	CLOSED
+marketCap	25881321472
+marketState	POST
 maxAge	86400
 messageBoardId	finmb_292525
 mostRecentQuarter	1790726400
@@ -113,39 +113,39 @@ netIncomeToCommon	1427842048
 nextFiscalYearEnd	1798675200
 nonDilutedMarketCap	26913411173
 numberOfAnalystOpinions	15
-open	69.17
+open	69.47
 operatingCashflow	3984364032
 operatingMargins	0.23618001
 overallRisk	5
 payoutRatio	0.8219
-pegRatio	9.31
+pegRatio	9.28
 phone	800 286 5000
 postMarketChange	0.0
 postMarketChangePercent	0.0
-postMarketPrice	69.81
-postMarketTime	1797633541
-previousClose	69.04
-priceEpsCurrentYear	14.988084
+postMarketPrice	68.71
+postMarketTime	1797973204
+previousClose	68.85
+priceEpsCurrentYear	14.751916
 priceHint	2
-priceToBook	1.6025066
-priceToSalesTrailing12Months	1.9114889
+priceToBook	1.577256
+priceToSalesTrailing12Months	1.8813695
 profitMargins	0.10379
 quickRatio	0.309
-quoteSourceName	Delayed Quote
+quoteSourceName	Nasdaq Real Time Price
 quoteType	EQUITY
 recommendationKey	hold
 recommendationMean	2.77778
 region	US
-regularMarketChange	0.769997
-regularMarketChangePercent	1.11529
-regularMarketDayHigh	69.845
-regularMarketDayLow	68.965
-regularMarketDayRange	68.965 - 69.845
-regularMarketOpen	69.17
-regularMarketPreviousClose	69.04
-regularMarketPrice	69.81
-regularMarketTime	1797627602
-regularMarketVolume	5558585
+regularMarketChange	-0.13999939
+regularMarketChangePercent	-0.20333971
+regularMarketDayHigh	69.47
+regularMarketDayLow	68.24
+regularMarketDayRange	68.24 - 69.47
+regularMarketOpen	69.47
+regularMarketPreviousClose	68.85
+regularMarketPrice	68.71
+regularMarketTime	1797973198
+regularMarketVolume	2304848
 returnOnAssets	0.032679997
 returnOnEquity	0.087629996
 revenueGrowth	-0.075
@@ -175,15 +175,15 @@ totalDebt	29178906624
 totalRevenue	13756639232
 tradeable	False
 trailingAnnualDividendRate	3.115
-trailingAnnualDividendYield	0.04511877
+trailingAnnualDividendYield	0.045243282
 trailingEps	3.79
-trailingPE	18.419525
+trailingPE	18.129288
 trailingPegRatio	None
 triggerable	True
-twoHundredDayAverage	69.938
-twoHundredDayAverageChange	-0.12800598
-twoHundredDayAverageChangePercent	-0.0018302778
+twoHundredDayAverage	69.91005
+twoHundredDayAverageChange	-1.2000504
+twoHundredDayAverageChangePercent	-0.017165635
 typeDisp	Equity
-volume	5558585
+volume	2304848
 website	https://www.eversource.com
 zip	01104

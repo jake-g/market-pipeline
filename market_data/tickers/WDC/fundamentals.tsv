@@ -1,6 +1,6 @@
 Metric	Value
-52WeekChange	1.0655127
-SandP52WeekChange	0.061472774
+52WeekChange	1.0558205
+SandP52WeekChange	0.06358659
 address1	5601 Great Oaks Parkway
 allTimeHigh	799.87
 allTimeLow	0.519652
@@ -8,10 +8,10 @@ ask	340.0
 askSize	1
 auditRisk	5
 averageAnalystRating	1.5 - Buy
-averageDailyVolume10Day	6782660
-averageDailyVolume3Month	8207340
-averageVolume	8207340
-averageVolume10days	6782660
+averageDailyVolume10Day	6926290
+averageDailyVolume3Month	8170825
+averageVolume	8170825
+averageVolume10days	6926290
 beta	2.37
 bid	375.0
 bidSize	1
@@ -25,12 +25,12 @@ corporateActions	[]
 country	United States
 cryptoTradeable	False
 currency	USD
-currentPrice	365.1
+currentPrice	351.5
 currentRatio	1.434
 customPriceAlertConfidence	HIGH
 dateShortInterest	1795996800
-dayHigh	380.05
-dayLow	352.755
+dayHigh	353.38
+dayLow	340.6101
 debtToEquity	9.863
 discount_to_intrinsic_value	79.75
 displayName	Western Digital
@@ -46,12 +46,12 @@ earningsTimestampEnd	1801170000
 earningsTimestampStart	1801170000
 ebitda	6312000000
 ebitdaMargins	0.43585
-enterpriseToEbitda	21.59
-enterpriseToRevenue	9.41
-enterpriseValue	136273428480
+enterpriseToEbitda	21.67
+enterpriseToRevenue	9.445
+enterpriseValue	136778760192
 epsCurrentYear	24.68322
 epsForward	39.69512
-epsTrailingTwelveMonths	27.31
+epsTrailingTwelveMonths	28.43
 eps_normalized_growth	1.1737381782499963
 esgPopulated	False
 exDividendDate	1796342400
@@ -60,29 +60,29 @@ exchangeDataDelayedBy	15
 exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
-fiftyDayAverage	327.0754
-fiftyDayAverageChange	38.024597
-fiftyDayAverageChangePercent	0.11625636
-fiftyTwoWeekChangePercent	106.55127
+fiftyDayAverage	326.4588
+fiftyDayAverageChange	25.041199
+fiftyDayAverageChangePercent	0.07670554
+fiftyTwoWeekChangePercent	105.58205
 fiftyTwoWeekHigh	799.87
-fiftyTwoWeekHighChange	-434.77
-fiftyTwoWeekHighChangePercent	-0.5435508
+fiftyTwoWeekHighChange	-448.37
+fiftyTwoWeekHighChangePercent	-0.5605536
 fiftyTwoWeekLow	171.26
-fiftyTwoWeekLowChange	193.84001
-fiftyTwoWeekLowChangePercent	1.1318464
+fiftyTwoWeekLowChange	180.24
+fiftyTwoWeekLowChangePercent	1.0524349
 fiftyTwoWeekRange	171.26 - 799.87
 financialCurrency	USD
 firstTradeDateMilliseconds	278692200000
 fiveYearAvgDividendYield	2.55
 floatShares	372582666
 forwardEps	39.69512
-forwardPE	9.197604
+forwardPE	8.854992
 freeCashflow	2729499904
 fullExchangeName	NasdaqGS
 fullTimeEmployees	40000
-fulldayChange	-12.70929
-fulldayChangePercent	-3.344286
-fulldayPrice	365.1
+fulldayChange	-14.950012
+fulldayChangePercent	-4.0796866
+fulldayPrice	351.5
 gmtOffSetMilliseconds	-18000000
 governanceEpochDate	1796083200
 graham_intrinsic_value	1588.17
@@ -90,7 +90,7 @@ grossMargins	0.52603
 grossProfits	7617999872
 hasPrePostMarketData	True
 heldPercentInsiders	0.00373
-heldPercentInstitutions	0.89218
+heldPercentInstitutions	0.89216006
 impliedSharesOutstanding	374323269
 industry	Computer Hardware
 industryDisp	Computer Hardware
@@ -107,8 +107,8 @@ lastSplitFactor	1323:1000
 longBusinessSummary	Western Digital Corporation engages in the development, manufacture, and sale of data storage devices and solutions based on hard disk drive (HDD) technology in the United States, Asia, Europe, the Middle East, and Africa. The company offers internal HDDs, data center drives, data center platforms, external drives, portable drives, NAS for home and office, and accessories. It sells its data storage devices and solutions through its computer sales personnel, dealers, distributors, retailers, and subsidiaries. The company has a collaboration with Open Quantum Design for the development of quantum error correction technology and related systems to advance reliable quantum computing. Western Digital Corporation was founded in 1970 and is headquartered in San Jose, California.
 longName	Western Digital Corporation
 market	us_market
-marketCap	136665423872
-marketState	CLOSED
+marketCap	131574628352
+marketState	POST
 maxAge	86400
 messageBoardId	finmb_314057
 mostRecentQuarter	1790899200
@@ -116,22 +116,22 @@ netIncomeToCommon	9912999936
 nextFiscalYearEnd	1814572800
 nonDilutedMarketCap	111267591710
 numberOfAnalystOpinions	24
-open	372.633
+open	351.42
 operatingCashflow	4861000192
 operatingMargins	0.40884998
 overallRisk	2
 payoutRatio	0.019299999
-pegRatio	0.31
+pegRatio	0.3
 phone	408 717 6000
-postMarketChange	2.2207031
-postMarketChangePercent	0.60824513
-postMarketPrice	367.3207
-postMarketTime	1797641832
-previousClose	380.03
-priceEpsCurrentYear	14.791426
+postMarketChange	0.0
+postMarketChangePercent	0.0
+postMarketPrice	351.5
+postMarketTime	1797973339
+previousClose	366.45
+priceEpsCurrentYear	14.240443
 priceHint	2
-priceToBook	14.606921
-priceToSalesTrailing12Months	9.436916
+priceToBook	14.062812
+priceToSalesTrailing12Months	9.085391
 profitMargins	0.69196
 quickRatio	0.867
 quoteSourceName	Nasdaq Real Time Price
@@ -139,16 +139,16 @@ quoteType	EQUITY
 recommendationKey	buy
 recommendationMean	1.53846
 region	US
-regularMarketChange	-14.929993
-regularMarketChangePercent	-3.9286354
-regularMarketDayHigh	380.05
-regularMarketDayLow	352.755
-regularMarketDayRange	352.755 - 380.05
-regularMarketOpen	372.633
-regularMarketPreviousClose	380.03
-regularMarketPrice	365.1
-regularMarketTime	1797627601
-regularMarketVolume	13163255
+regularMarketChange	-14.950012
+regularMarketChangePercent	-4.0796866
+regularMarketDayHigh	353.38
+regularMarketDayLow	340.6101
+regularMarketDayRange	340.6101 - 353.38
+regularMarketOpen	351.42
+regularMarketPreviousClose	366.45
+regularMarketPrice	351.5
+regularMarketTime	1797973200
+regularMarketVolume	5679806
 returnOnAssets	0.2588
 returnOnEquity	1.29596
 revenueGrowth	0.555
@@ -178,15 +178,15 @@ totalDebt	922000000
 totalRevenue	14481999872
 tradeable	False
 trailingAnnualDividendRate	0.55
-trailingAnnualDividendYield	0.0014472542
-trailingEps	27.31
-trailingPE	13.36873
+trailingAnnualDividendYield	0.0015008869
+trailingEps	28.43
+trailingPE	12.3637
 trailingPegRatio	None
 triggerable	True
-twoHundredDayAverage	425.992
-twoHundredDayAverageChange	-60.892
-twoHundredDayAverageChangePercent	-0.14294164
+twoHundredDayAverage	426.598
+twoHundredDayAverageChange	-75.09799
+twoHundredDayAverageChangePercent	-0.17603925
 typeDisp	Equity
-volume	13163255
+volume	5679806
 website	https://www.westerndigital.com
 zip	95119

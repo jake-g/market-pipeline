@@ -1,18 +1,18 @@
 Metric	Value
-52WeekChange	0.021286607
-SandP52WeekChange	0.061472774
+52WeekChange	0.01729083
+SandP52WeekChange	0.06358659
 address1	Building 5
 address2	2655 Seely Avenue
 allTimeHigh	416.69
 allTimeLow	0.861111
-ask	324.85
+ask	279.51
 askSize	1
 auditRisk	3
 averageAnalystRating	1.3 - Strong Buy
-averageDailyVolume10Day	2610200
-averageDailyVolume3Month	2358625
-averageVolume	2358625
-averageVolume10days	2610200
+averageDailyVolume10Day	2520770
+averageDailyVolume3Month	2336209
+averageVolume	2336209
+averageVolume10days	2520770
 beta	1.114
 bid	297.56
 bidSize	1
@@ -26,12 +26,12 @@ corporateActions	[]
 country	United States
 cryptoTradeable	False
 currency	USD
-currentPrice	324.33
+currentPrice	277.71
 currentRatio	1.36
 customPriceAlertConfidence	HIGH
 dateShortInterest	1795996800
-dayHigh	329.64
-dayLow	320.0
+dayHigh	315.0
+dayLow	276.845
 debtToEquity	40.908
 discount_to_intrinsic_value	-682.62
 displayName	Cadence Design Systems
@@ -45,12 +45,12 @@ earningsTimestampEnd	1802984400
 earningsTimestampStart	1802984400
 ebitda	2220476928
 ebitdaMargins	0.36211
-enterpriseToEbitda	40.648
-enterpriseToRevenue	14.719
-enterpriseValue	90258644992
+enterpriseToEbitda	40.411
+enterpriseToRevenue	14.633
+enterpriseValue	89731833856
 epsCurrentYear	8.42226
 epsForward	9.85887
-epsTrailingTwelveMonths	5.06
+epsTrailingTwelveMonths	5.03
 eps_normalized_growth	-0.025666792925251536
 esgPopulated	False
 exchange	NMS
@@ -59,28 +59,28 @@ exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
 fax	408 428 5001
-fiftyDayAverage	317.0904
-fiftyDayAverageChange	7.2395935
-fiftyDayAverageChangePercent	0.022831324
-fiftyTwoWeekChangePercent	2.1286607
+fiftyDayAverage	316.4818
+fiftyDayAverageChange	-38.77182
+fiftyDayAverageChangePercent	-0.12250884
+fiftyTwoWeekChangePercent	1.7290831
 fiftyTwoWeekHigh	416.69
-fiftyTwoWeekHighChange	-92.360016
-fiftyTwoWeekHighChangePercent	-0.22165163
+fiftyTwoWeekHighChange	-138.98001
+fiftyTwoWeekHighChangePercent	-0.33353335
 fiftyTwoWeekLow	262.75
-fiftyTwoWeekLowChange	61.579987
-fiftyTwoWeekLowChangePercent	0.23436722
+fiftyTwoWeekLowChange	14.959991
+fiftyTwoWeekLowChangePercent	0.05693622
 fiftyTwoWeekRange	262.75 - 416.69
 financialCurrency	USD
 firstTradeDateMilliseconds	550330200000
 floatShares	273355566
 forwardEps	9.85887
-forwardPE	32.897278
+forwardPE	28.168543
 freeCashflow	1746447872
 fullExchangeName	NasdaqGS
 fullTimeEmployees	13800
-fulldayChange	3.8399963
-fulldayChangePercent	1.1919532
-fulldayPrice	324.33
+fulldayChange	-44.700012
+fulldayChangePercent	-13.864337
+fulldayPrice	277.71
 gmtOffSetMilliseconds	-18000000
 governanceEpochDate	1796083200
 graham_intrinsic_value	39.22
@@ -88,7 +88,7 @@ grossMargins	0.85678
 grossProfits	5253856768
 hasPrePostMarketData	True
 heldPercentInsiders	0.00404
-heldPercentInstitutions	0.91168
+heldPercentInstitutions	0.91176003
 impliedSharesOutstanding	274379000
 industry	Software - Application
 industryDisp	Software - Application
@@ -103,8 +103,8 @@ lastSplitFactor	2:1
 longBusinessSummary	Cadence Design Systems, Inc. develops computational, AI-driven software, hardware, and silicon intellectual property products and solutions. The company offers functional verification services, such as Jasper, a formal verification platform; Xcelium, a parallel logic simulation platform; Verisium, a generative AI solution; Palladium, an enterprise emulation platform; and Protium, a prototyping platform for chip verification, as well as digital IC design and sign off products, including Innovus platform; and custom IC design and simulation product include Virtuoso, a platform to design and verify analog. It also provides Xcelium logic simulator and other front-end verification and virtual prototyping technologies; controllers and physical interfaces; PCI Express, universal accelerator and compute express links, and multiple memory interfaces; and Tensilica, a digital signal processor. In addition, the company's design IP portfolio includes serializer/deserializer, peripheral component interconnect, USB, and other standard protocols; and Secure-IC, a solution for embedded security IP. Additionally, it provides System Design and Analysis (SD&A) platform, a solution that enables end-to-end system-level design and verification across chips, packages, PCBs, and electronic systems; Allegro X and Orca X platforms for PCB and advanced packaging; Sigrity X for signal and power integrity; AIR for RF design; Fidelity for computational fluid dynamics; Celsius for thermal and airflow analysis; Clarity 3D solver for electromagnetic and power electronics analysis and simulation; Integrity 3D-IC solution for 3D-IC and multi-chiplet designs; the Optimality Intelligent System Explorer, Reality digital twin, and Millennium enterprise multiphasic platforms; Allegro system design platform; and molecular modeling and simulation solutions and services. The company has a strategic collaboration with NVIDIA. The company was incorporated in 1987 and is headquartered in San Jose, California.
 longName	Cadence Design Systems, Inc.
 market	us_market
-marketCap	88989343744
-marketState	CLOSED
+marketCap	76197789696
+marketState	POST
 maxAge	86400
 messageBoardId	finmb_25941
 mostRecentQuarter	1790726400
@@ -112,22 +112,22 @@ netIncomeToCommon	1380619008
 nextFiscalYearEnd	1798675200
 nonDilutedMarketCap	83446885270
 numberOfAnalystOpinions	24
-open	321.42
+open	315.0
 operatingCashflow	1967931008
 operatingMargins	0.29937
 overallRisk	1
 payoutRatio	0.0
 pegRatio	4.22
 phone	408 943 1234
-postMarketChange	1.6700134
-postMarketChangePercent	0.51491183
-postMarketPrice	326.0
-postMarketTime	1797638901
-previousClose	322.16
-priceEpsCurrentYear	38.508663
+postMarketChange	0.0
+postMarketChangePercent	0.0
+postMarketPrice	277.71
+postMarketTime	1797973211
+previousClose	322.41
+priceEpsCurrentYear	32.97333
 priceHint	2
-priceToBook	12.943688
-priceToSalesTrailing12Months	14.51206
+priceToBook	11.083131
+priceToSalesTrailing12Months	12.42606
 profitMargins	0.22514999
 quickRatio	1.093
 quoteSourceName	Nasdaq Real Time Price
@@ -135,16 +135,16 @@ quoteType	EQUITY
 recommendationKey	strong_buy
 recommendationMean	1.32
 region	US
-regularMarketChange	2.169983
-regularMarketChangePercent	0.673573
-regularMarketDayHigh	329.64
-regularMarketDayLow	320.0
-regularMarketDayRange	320.0 - 329.64
-regularMarketOpen	321.42
-regularMarketPreviousClose	322.16
-regularMarketPrice	324.33
-regularMarketTime	1797627601
-regularMarketVolume	4170297
+regularMarketChange	-44.700012
+regularMarketChangePercent	-13.864338
+regularMarketDayHigh	315.0
+regularMarketDayLow	276.845
+regularMarketDayRange	276.845 - 315.0
+regularMarketOpen	315.0
+regularMarketPreviousClose	322.41
+regularMarketPrice	277.71
+regularMarketTime	1797973201
+regularMarketVolume	3867263
 returnOnAssets	0.10515001
 returnOnEquity	0.22869
 revenueGrowth	0.22
@@ -175,14 +175,14 @@ totalRevenue	6132096000
 tradeable	False
 trailingAnnualDividendRate	0.0
 trailingAnnualDividendYield	0.0
-trailingEps	5.06
-trailingPE	64.09683
+trailingEps	5.03
+trailingPE	55.21073
 trailingPegRatio	None
 triggerable	True
-twoHundredDayAverage	329.5037
-twoHundredDayAverageChange	-5.173706
-twoHundredDayAverageChangePercent	-0.015701512
+twoHundredDayAverage	329.63104
+twoHundredDayAverageChange	-51.92105
+twoHundredDayAverageChangePercent	-0.15751262
 typeDisp	Equity
-volume	4170297
+volume	3867263
 website	https://www.cadence.com
 zip	95134

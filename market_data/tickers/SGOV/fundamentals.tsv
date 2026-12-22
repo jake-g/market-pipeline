@@ -1,23 +1,23 @@
 Metric	Value
 allTimeHigh	100.75
 allTimeLow	99.96
-ask	100.3
-askSize	165200
-averageDailyVolume10Day	26945920
-averageDailyVolume3Month	25263623
-averageVolume	25263623
-averageVolume10days	26945920
+ask	0.0
+askSize	464600
+averageDailyVolume10Day	26875160
+averageDailyVolume3Month	25401923
+averageVolume	25401923
+averageVolume10days	26875160
 beta3Year	0.0
-bid	100.29
-bidSize	449600
+bid	0.0
+bidSize	898200
 category	Ultrashort Bond
 companyOfficers	[]
 corporateActions	[]
 cryptoTradeable	False
 currency	USD
 customPriceAlertConfidence	HIGH
-dayHigh	100.3
-dayLow	100.28
+dayHigh	100.31
+dayLow	100.3
 displayName	0-3 Month Treasury Bond ETF
 dividendYield	3.62
 esgPopulated	False
@@ -26,23 +26,23 @@ exchangeDataDelayedBy	20
 exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
-fiftyDayAverage	100.559
-fiftyDayAverageChange	-0.2689972
-fiftyDayAverageChangePercent	-0.0026750185
-fiftyTwoWeekChangePercent	0.009977818
+fiftyDayAverage	100.5548
+fiftyDayAverageChange	-0.24980164
+fiftyDayAverageChangePercent	-0.0024842338
+fiftyTwoWeekChangePercent	0.009965897
 fiftyTwoWeekHigh	100.74
-fiftyTwoWeekHighChange	-0.44999695
-fiftyTwoWeekHighChangePercent	-0.0044669146
+fiftyTwoWeekHighChange	-0.43499756
+fiftyTwoWeekHighChangePercent	-0.004318022
 fiftyTwoWeekLow	100.28
-fiftyTwoWeekLowChange	0.010002136
-fiftyTwoWeekLowChangePercent	9.974209e-05
+fiftyTwoWeekLowChange	0.025001526
+fiftyTwoWeekLowChangePercent	0.00024931718
 fiftyTwoWeekRange	100.28 - 100.74
 firstTradeDateMilliseconds	1591018200000
 fiveYearAverageReturn	0.0395017
 fullExchangeName	NYSE
-fulldayChange	0.051994324
-fulldayChangePercent	0.05186673
-fulldayPrice	100.29
+fulldayChange	0.0026931763
+fulldayChangePercent	0.0026851208
+fulldayPrice	100.3027
 fundFamily	iShares
 fundInceptionDate	1590451200
 gmtOffSetMilliseconds	-18000000
@@ -53,33 +53,33 @@ legalType	Exchange Traded Fund
 longBusinessSummary	The index measures the performance of public obligations of the U.S. Treasury that have a remaining maturity of less than or equal to three months. The fund will invest at least 80% of its assets in the component securities of the underlying index, and the fund will invest at least 90% of its assets in U.S. Treasury securities that BFA believes will help the fund track the underlying index.
 longName	iShares 0-3 Month Treasury Bond ETF
 market	us_market
-marketState	CLOSED
+marketState	POST
 maxAge	86400
 messageBoardId	finmb_662509181
 navPrice	100.58422
 netAssets	121451389000.0
 netExpenseRatio	0.09
-open	100.29
+open	100.31
 phone	415-670-2000
-postMarketChange	0.0079956055
-postMarketChangePercent	0.007972485
-postMarketPrice	100.298
-postMarketTime	1797641996
-previousClose	100.246
+postMarketChange	-0.0023040771
+postMarketChangePercent	-0.002297071
+postMarketPrice	100.3027
+postMarketTime	1797973341
+previousClose	100.3
 priceHint	2
 quoteSourceName	Nasdaq Real Time Price
 quoteType	ETF
 region	US
-regularMarketChange	0.0439987
-regularMarketChangePercent	0.0438907
-regularMarketDayHigh	100.3
-regularMarketDayLow	100.28
-regularMarketDayRange	100.28 - 100.3
-regularMarketOpen	100.29
-regularMarketPreviousClose	100.246
-regularMarketPrice	100.29
-regularMarketTime	1797627784
-regularMarketVolume	35705601
+regularMarketChange	0.0049972534
+regularMarketChangePercent	0.004982306
+regularMarketDayHigh	100.31
+regularMarketDayLow	100.3
+regularMarketDayRange	100.3 - 100.31
+regularMarketOpen	100.31
+regularMarketPreviousClose	100.3
+regularMarketPrice	100.305
+regularMarketTime	1797973199
+regularMarketVolume	23744894
 shortName	iShares 0-3 Month Treasury Bond
 sourceInterval	15
 symbol	SGOV
@@ -90,10 +90,10 @@ trailingPegRatio	None
 trailingThreeMonthNavReturns	0.95886
 trailingThreeMonthReturns	0.95886
 triggerable	True
-twoHundredDayAverage	100.54825
-twoHundredDayAverageChange	-0.25824738
-twoHundredDayAverageChangePercent	-0.0025683925
+twoHundredDayAverage	100.5475
+twoHundredDayAverageChange	-0.2425003
+twoHundredDayAverageChangePercent	-0.0024117983
 typeDisp	ETF
-volume	35705601
+volume	23744894
 yield	0.036199998
 ytdReturn	3.38815

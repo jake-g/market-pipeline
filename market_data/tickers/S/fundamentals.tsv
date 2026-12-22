@@ -1,21 +1,21 @@
 Metric	Value
-52WeekChange	1.2779639
-SandP52WeekChange	0.061472774
+52WeekChange	1.3084745
+SandP52WeekChange	0.06358659
 address1	444 Castro Street
 address2	Suite 400
 allTimeHigh	78.53
 allTimeLow	11.81
-ask	34.3
-askSize	100
+ask	33.88
+askSize	900
 auditRisk	2
 averageAnalystRating	2.1 - Buy
-averageDailyVolume10Day	14476860
-averageDailyVolume3Month	11983251
-averageVolume	11983251
-averageVolume10days	14476860
+averageDailyVolume10Day	12185130
+averageDailyVolume3Month	12073795
+averageVolume	12073795
+averageVolume10days	12185130
 beta	0.546
-bid	34.04
-bidSize	300
+bid	33.89
+bidSize	400
 boardRisk	6
 bookValue	3.437
 city	Mountain View
@@ -26,12 +26,12 @@ corporateActions	[]
 country	United States
 cryptoTradeable	False
 currency	USD
-currentPrice	34.01
+currentPrice	34.04
 currentRatio	2.924
 customPriceAlertConfidence	HIGH
 dateShortInterest	1795996800
-dayHigh	34.715
-dayLow	32.8141
+dayHigh	34.235
+dayLow	33.217
 debtToEquity	118.789
 displayName	SentinelOne
 dividendYield	0.0
@@ -42,40 +42,40 @@ earningsTimestampEnd	1804798800
 earningsTimestampStart	1804798800
 ebitda	-205976000
 ebitdaMargins	-0.17841999
-enterpriseToEbitda	-56.17
-enterpriseToRevenue	10.022
-enterpriseValue	11569630208
+enterpriseToEbitda	-56.237
+enterpriseToRevenue	10.034
+enterpriseValue	11583507456
 epsCurrentYear	0.34458
-epsForward	0.48304
-epsTrailingTwelveMonths	-0.95
+epsForward	0.48334
+epsTrailingTwelveMonths	-1.01
 esgPopulated	False
 exchange	NYQ
 exchangeDataDelayedBy	20
 exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
-fiftyDayAverage	25.6146
-fiftyDayAverageChange	8.395399
-fiftyDayAverageChangePercent	0.32775837
-fiftyTwoWeekChangePercent	127.79639
-fiftyTwoWeekHigh	34.715
-fiftyTwoWeekHighChange	-0.70500183
-fiftyTwoWeekHighChangePercent	-0.020308277
+fiftyDayAverage	25.7702
+fiftyDayAverageChange	8.2698
+fiftyDayAverageChangePercent	0.32090554
+fiftyTwoWeekChangePercent	130.84746
+fiftyTwoWeekHigh	34.947
+fiftyTwoWeekHighChange	-0.9069977
+fiftyTwoWeekHighChangePercent	-0.025953522
 fiftyTwoWeekLow	11.81
-fiftyTwoWeekLowChange	22.199997
-fiftyTwoWeekLowChangePercent	1.8797625
-fiftyTwoWeekRange	11.81 - 34.715
+fiftyTwoWeekLowChange	22.23
+fiftyTwoWeekLowChangePercent	1.882303
+fiftyTwoWeekRange	11.81 - 34.947
 financialCurrency	USD
 firstTradeDateMilliseconds	1625059800000
 floatShares	312540627
-forwardEps	0.48304
-forwardPE	70.40824
+forwardEps	0.48334
+forwardPE	70.42662
 freeCashflow	300426752
 fullExchangeName	NYSE
 fullTimeEmployees	2900
-fulldayChange	2.0063972
-fulldayChangePercent	6.258257
-fulldayPrice	34.01
+fulldayChange	-0.02999878
+fulldayChangePercent	-0.08810215
+fulldayPrice	34.02
 gmtOffSetMilliseconds	-18000000
 governanceEpochDate	1796083200
 grossMargins	0.72289
@@ -95,8 +95,8 @@ lastFiscalYearEnd	1769817600
 longBusinessSummary	SentinelOne, Inc. operates as a cybersecurity provider in the United States and internationally. The company's Singularity Platform delivers an artificial intelligence-powered autonomous threat prevention, detection, and response capabilities across an organization's endpoints, cloud workloads, and identify credentials, which enables seamless and autonomous protection against a spectrum of cyber threats. It also offers generative AI-security agent (Purple AI), security information and event management, endpoint security, cloud security, identity security, exposure and vulnerability management, and threat services. The company has a collaboration with Amazon Web Services (AWS) to deliver unified AI governance for customers building on Amazon Bedrock. The company was formerly known as Sentinel Labs, Inc. and changed its name to SentinelOne, Inc. in March 2021. SentinelOne, Inc. was incorporated in 2013 and is headquartered in Mountain View, California.
 longName	SentinelOne, Inc.
 market	us_market
-marketCap	11798633472
-marketState	CLOSED
+marketCap	11809041408
+marketState	POST
 maxAge	86400
 messageBoardId	finmb_243722644
 mostRecentQuarter	1793404800
@@ -104,20 +104,20 @@ netIncomeToCommon	-320548992
 nextFiscalYearEnd	1801353600
 nonDilutedMarketCap	8523722874
 numberOfAnalystOpinions	30
-open	32.88
+open	33.71
 operatingCashflow	69627000
 operatingMargins	-0.22288
 overallRisk	10
 phone	855 868 3733
-postMarketChange	0.0564003
-postMarketChangePercent	0.16583447
-postMarketPrice	34.0664
-postMarketTime	1797641929
-previousClose	32.06
-priceEpsCurrentYear	98.69986
+postMarketChange	-0.020000458
+postMarketChangePercent	-0.058755748
+postMarketPrice	34.02
+postMarketTime	1797973205
+previousClose	34.05
+priceEpsCurrentYear	98.786934
 priceHint	2
-priceToBook	9.895257
-priceToSalesTrailing12Months	10.219984
+priceToBook	9.903986
+priceToSalesTrailing12Months	10.228999
 profitMargins	-0.27766
 quickRatio	2.749
 quoteSourceName	Nasdaq Real Time Price
@@ -125,16 +125,16 @@ quoteType	EQUITY
 recommendationKey	buy
 recommendationMean	2.05882
 region	US
-regularMarketChange	1.95
-regularMarketChangePercent	6.08234
-regularMarketDayHigh	34.715
-regularMarketDayLow	32.8141
-regularMarketDayRange	32.8141 - 34.715
-regularMarketOpen	32.88
-regularMarketPreviousClose	32.06
-regularMarketPrice	34.01
-regularMarketTime	1797627603
-regularMarketVolume	19923610
+regularMarketChange	-0.0099983215
+regularMarketChangePercent	-0.029367961
+regularMarketDayHigh	34.235
+regularMarketDayLow	33.217
+regularMarketDayRange	33.217 - 34.235
+regularMarketOpen	33.71
+regularMarketPreviousClose	34.05
+regularMarketPrice	34.04
+regularMarketTime	1797973200
+regularMarketVolume	6145310
 returnOnAssets	-0.054169998
 returnOnEquity	-0.23437001
 revenueGrowth	0.215
@@ -154,7 +154,7 @@ shortRatio	2.77
 sourceInterval	15
 state	CA
 symbol	S
-syntheticPEG	3.2748018604651166
+syntheticPEG	3.2756567441860467
 targetHighPrice	40.0
 targetLowPrice	20.0
 targetMeanPrice	32.8
@@ -166,13 +166,13 @@ totalRevenue	1154466944
 tradeable	False
 trailingAnnualDividendRate	0.0
 trailingAnnualDividendYield	0.0
-trailingEps	-0.95
+trailingEps	-1.01
 trailingPegRatio	None
 triggerable	True
-twoHundredDayAverage	19.7923
-twoHundredDayAverageChange	14.217699
-twoHundredDayAverageChangePercent	0.718345
+twoHundredDayAverage	19.8916
+twoHundredDayAverageChange	14.148401
+twoHundredDayAverageChangePercent	0.71127516
 typeDisp	Equity
-volume	19923610
+volume	6145310
 website	https://www.sentinelone.com
 zip	94041

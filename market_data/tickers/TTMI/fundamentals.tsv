@@ -1,6 +1,6 @@
 Metric	Value
-52WeekChange	0.06459808
-SandP52WeekChange	0.061472774
+52WeekChange	0.044419646
+SandP52WeekChange	0.06358659
 address1	200 East Sandpointe
 address2	Suite 400
 allTimeHigh	223.83
@@ -9,10 +9,10 @@ ask	79.22
 askSize	2
 auditRisk	1
 averageAnalystRating	1.2 - Strong Buy
-averageDailyVolume10Day	2903070
-averageDailyVolume3Month	3854307
-averageVolume	3854307
-averageVolume10days	2903070
+averageDailyVolume10Day	2885490
+averageDailyVolume3Month	3880134
+averageVolume	3880134
+averageVolume10days	2885490
 beta	2.309
 bid	69.06
 bidSize	2
@@ -26,12 +26,12 @@ corporateActions	[]
 country	United States
 cryptoTradeable	False
 currency	USD
-currentPrice	75.48
+currentPrice	69.57
 currentRatio	1.67
 customPriceAlertConfidence	HIGH
 dateShortInterest	1795996800
-dayHigh	75.53
-dayLow	72.25
+dayHigh	70.83
+dayLow	68.4
 debtToEquity	87.757
 discount_to_intrinsic_value	52.53
 displayName	TTM
@@ -45,9 +45,9 @@ earningsTimestampEnd	1801661400
 earningsTimestampStart	1801661400
 ebitda	585497024
 ebitdaMargins	0.15293999
-enterpriseToEbitda	15.13
-enterpriseToRevenue	2.314
-enterpriseValue	8858809344
+enterpriseToEbitda	15.003
+enterpriseToRevenue	2.295
+enterpriseValue	8783992832
 epsCurrentYear	4.956
 epsForward	8.336
 epsTrailingTwelveMonths	2.5
@@ -58,28 +58,28 @@ exchangeDataDelayedBy	15
 exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
-fiftyDayAverage	76.7936
-fiftyDayAverageChange	-1.3135986
-fiftyDayAverageChangePercent	-0.017105574
-fiftyTwoWeekChangePercent	6.4598083
+fiftyDayAverage	75.8688
+fiftyDayAverageChange	-6.2987976
+fiftyDayAverageChangePercent	-0.083022244
+fiftyTwoWeekChangePercent	4.4419646
 fiftyTwoWeekHigh	223.83
-fiftyTwoWeekHighChange	-148.35
-fiftyTwoWeekHighChangePercent	-0.6627798
+fiftyTwoWeekHighChange	-154.26001
+fiftyTwoWeekHighChangePercent	-0.6891838
 fiftyTwoWeekLow	52.66
-fiftyTwoWeekLowChange	22.820004
-fiftyTwoWeekLowChangePercent	0.43334606
+fiftyTwoWeekLowChange	16.91
+fiftyTwoWeekLowChangePercent	0.3211166
 fiftyTwoWeekRange	52.66 - 223.83
 financialCurrency	USD
 firstTradeDateMilliseconds	969888600000
 floatShares	103604158
 forwardEps	8.336
-forwardPE	9.054703
+forwardPE	8.345729
 freeCashflow	27334624
 fullExchangeName	NasdaqGS
 fullTimeEmployees	18200
-fulldayChange	1.640007
-fulldayChangePercent	2.2135336
-fulldayPrice	75.48
+fulldayChange	-5.199997
+fulldayChangePercent	-6.954657
+fulldayPrice	69.57
 gmtOffSetMilliseconds	-18000000
 governanceEpochDate	1796083200
 graham_intrinsic_value	141.21
@@ -87,7 +87,7 @@ grossMargins	0.22224002
 grossProfits	850771968
 hasPrePostMarketData	True
 heldPercentInsiders	0.01832
-heldPercentInstitutions	0.96566004
+heldPercentInstitutions	0.96569
 impliedSharesOutstanding	105375520
 industry	Electronic Components
 industryDisp	Electronic Components
@@ -100,8 +100,8 @@ lastFiscalYearEnd	1766966400
 longBusinessSummary	TTM Technologies, Inc. manufactures and sells mission systems, radio frequency (RF) components, RF microwave/microelectronic assemblies, and printed circuit boards (PCBs) and substrates in the United States, Taiwan, and internationally. It operates in three segments, A&D, Commercial, and RF&S Components. The company offers various engineered systems and RF and microwave assemblies; PCBs and IC substrates, custom assemblies and integrated systems, passive and advanced ceramic RF components, hi-reliability multi-chip modules, and beamforming and switching networks; and design-for-manufacturability, PCB layout design, simulation and testing, quick turnaround (QTA) production, and specialized RF assembly and testing. It also provides multi-mode surveillance and weather avoidance radar systems for fixed- and rotary-wing aircraft, Unmanned Aerial Vehicles, and shipboard platforms; AN/APS-153 multi-mode radar; communications suite within the MH-60R/S multi-mission helicopters; and supports maritime surveillance, counter UAS, and advanced air mobility end markets under MOSAIC brand. In addition, the company offers identification friend; monopulse secondary surveillance radars, and air traffic control systems; wired and wireless communication systems; designs, produces, and tests specialized multi-chip RF modules and components; and manufactures off-the-shelf surface mount microwave components. Further, it provides thick-film ceramic substrates, custom designed application specific integrated circuits, and conventional PCBs; custom electronic assemblies; QTA services; and thermal management. The company serves original equipment manufacturers, electronic manufacturing services providers, original design manufacturers, distributors, and government agencies; and aerospace and defense, data center computing, automotive, medical, industrial, instrumentation, and networking markets. TTM Technologies, Inc. was incorporated in 1978 and is headquartered in Santa Ana, California.
 longName	TTM Technologies, Inc.
 market	us_market
-marketCap	7953744384
-marketState	CLOSED
+marketCap	7330974720
+marketState	POST
 maxAge	86400
 messageBoardId	finmb_93196
 mostRecentQuarter	1790553600
@@ -109,22 +109,22 @@ netIncomeToCommon	268523008
 nextFiscalYearEnd	1798502400
 nonDilutedMarketCap	7231921937
 numberOfAnalystOpinions	5
-open	72.25
+open	70.075
 operatingCashflow	335812992
 operatingMargins	0.11121
 overallRisk	1
 payoutRatio	0.0
-pegRatio	1.1
+pegRatio	1.11
 phone	714 327 3000
-postMarketChange	0.25
-postMarketChangePercent	0.33121356
-postMarketPrice	75.73
-postMarketTime	1797639761
-previousClose	74.09
-priceEpsCurrentYear	15.230025
+postMarketChange	0.0
+postMarketChangePercent	0.0
+postMarketPrice	69.57
+postMarketTime	1797973338
+previousClose	74.77
+priceEpsCurrentYear	14.037531
 priceHint	2
-priceToBook	3.8941343
-priceToSalesTrailing12Months	2.0776694
+priceToBook	3.5892277
+priceToSalesTrailing12Months	1.9149901
 profitMargins	0.07014
 quickRatio	1.419
 quoteSourceName	Nasdaq Real Time Price
@@ -132,16 +132,16 @@ quoteType	EQUITY
 recommendationKey	none
 recommendationMean	1.2
 region	US
-regularMarketChange	1.390007
-regularMarketChangePercent	1.8761061
-regularMarketDayHigh	75.53
-regularMarketDayLow	72.25
-regularMarketDayRange	72.25 - 75.53
-regularMarketOpen	72.25
-regularMarketPreviousClose	74.09
-regularMarketPrice	75.48
-regularMarketTime	1797627601
-regularMarketVolume	6036699
+regularMarketChange	-5.199997
+regularMarketChangePercent	-6.954657
+regularMarketDayHigh	70.83
+regularMarketDayLow	68.4
+regularMarketDayRange	68.4 - 70.83
+regularMarketOpen	70.075
+regularMarketPreviousClose	74.77
+regularMarketPrice	69.57
+regularMarketTime	1797973200
+regularMarketVolume	1580730
 returnOnAssets	0.05732
 returnOnEquity	0.14345
 revenueGrowth	0.599
@@ -173,13 +173,13 @@ tradeable	False
 trailingAnnualDividendRate	0.0
 trailingAnnualDividendYield	0.0
 trailingEps	2.5
-trailingPE	30.192001
+trailingPE	27.828
 trailingPegRatio	None
 triggerable	True
-twoHundredDayAverage	122.7917
-twoHundredDayAverageChange	-47.3117
-twoHundredDayAverageChangePercent	-0.38530046
+twoHundredDayAverage	122.726
+twoHundredDayAverageChange	-53.156
+twoHundredDayAverageChangePercent	-0.43312743
 typeDisp	Equity
-volume	6036699
+volume	1580730
 website	https://www.ttm.com
 zip	92707

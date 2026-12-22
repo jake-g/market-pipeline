@@ -1,15 +1,15 @@
 Metric	Value
 allTimeHigh	109.83
 allTimeLow	8.45
-ask	38.7
-askSize	4400
-averageDailyVolume10Day	19278150
-averageDailyVolume3Month	20137576
-averageVolume	20137576
-averageVolume10days	19278150
+ask	37.33
+askSize	15000
+averageDailyVolume10Day	19439770
+averageDailyVolume3Month	20287944
+averageVolume	20287944
+averageVolume10days	19439770
 beta3Year	1.35
-bid	38.68
-bidSize	5200
+bid	37.32
+bidSize	14700
 bookValue	21.348
 category	Commodities Focused
 companyOfficers	[]
@@ -17,8 +17,8 @@ corporateActions	[]
 cryptoTradeable	False
 currency	USD
 customPriceAlertConfidence	HIGH
-dayHigh	38.87
-dayLow	38.05
+dayHigh	37.6396
+dayLow	37.015
 dividendYield	0.0
 epsTrailingTwelveMonths	-3.46
 esgPopulated	False
@@ -27,24 +27,24 @@ exchangeDataDelayedBy	0
 exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
-fiftyDayAverage	44.438
-fiftyDayAverageChange	-5.9280014
-fiftyDayAverageChangePercent	-0.13339938
-fiftyTwoWeekChangePercent	-38.35441
+fiftyDayAverage	44.1004
+fiftyDayAverageChange	-6.6954
+fiftyDayAverageChangePercent	-0.15182176
+fiftyTwoWeekChangePercent	-41.548424
 fiftyTwoWeekHigh	109.83
-fiftyTwoWeekHighChange	-71.32001
-fiftyTwoWeekHighChangePercent	-0.6493673
+fiftyTwoWeekHighChange	-72.425
+fiftyTwoWeekHighChangePercent	-0.65942824
 fiftyTwoWeekLow	34.48
-fiftyTwoWeekLowChange	4.029999
-fiftyTwoWeekLowChangePercent	0.116879314
+fiftyTwoWeekLowChange	2.9249992
+fiftyTwoWeekLowChangePercent	0.08483177
 fiftyTwoWeekRange	34.48 - 109.83
 financialCurrency	USD
 firstTradeDateMilliseconds	1146231000000
 fiveYearAverageReturn	0.1369629
 fullExchangeName	NYSEArca
-fulldayChange	-0.5699997
-fulldayChangePercent	-1.45075
-fulldayPrice	38.51
+fulldayChange	-0.5376015
+fulldayChangePercent	-1.4184735
+fulldayPrice	37.3624
 fundFamily	iShares
 fundInceptionDate	1145577600
 gmtOffSetMilliseconds	-18000000
@@ -55,33 +55,33 @@ legalType	Exchange Traded Fund
 longBusinessSummary	The Trust seeks to reflect such performance before payment of the Trust's expenses and liabilities. It is not actively managed. The Trust does not engage in any activities designed to obtain a profit from, or to ameliorate losses caused by, changes in the price of silver.
 longName	iShares Silver Trust
 market	us_market
-marketState	CLOSED
+marketState	POST
 maxAge	86400
 messageBoardId	finmb_22769902
 navPrice	38.9141
 netAssets	21983103000.0
 netExpenseRatio	0.5
-open	38.11
-postMarketChange	0.19000244
-postMarketChangePercent	0.49338472
-postMarketPrice	38.7
-postMarketTime	1797641963
-previousClose	39.29
+open	37.13
+postMarketChange	-0.042598724
+postMarketChangePercent	-0.11388511
+postMarketPrice	37.3624
+postMarketTime	1797973323
+previousClose	37.9
 priceHint	2
-priceToBook	1.803916
-quoteSourceName	Delayed Quote
+priceToBook	1.7521547
+quoteSourceName	Nasdaq Real Time Price
 quoteType	ETF
 region	US
-regularMarketChange	-0.780003
-regularMarketChangePercent	-1.98524
-regularMarketDayHigh	38.87
-regularMarketDayLow	38.05
-regularMarketDayRange	38.05 - 38.87
-regularMarketOpen	38.11
-regularMarketPreviousClose	39.29
-regularMarketPrice	38.51
-regularMarketTime	1797627600
-regularMarketVolume	21334066
+regularMarketChange	-0.49500275
+regularMarketChangePercent	-1.3060758
+regularMarketDayHigh	37.6396
+regularMarketDayLow	37.015
+regularMarketDayRange	37.015 - 37.6396
+regularMarketOpen	37.13
+regularMarketPreviousClose	37.9
+regularMarketPrice	37.405
+regularMarketTime	1797973198
+regularMarketVolume	14737572
 sharesOutstanding	341449984
 shortName	iShares Silver Trust
 sourceInterval	15
@@ -95,10 +95,10 @@ trailingPegRatio	None
 trailingThreeMonthNavReturns	-37.9184
 trailingThreeMonthReturns	-37.9184
 triggerable	True
-twoHundredDayAverage	57.675
-twoHundredDayAverageChange	-19.165
-twoHundredDayAverageChangePercent	-0.33229303
+twoHundredDayAverage	57.4848
+twoHundredDayAverageChange	-20.0798
+twoHundredDayAverageChangePercent	-0.34930626
 typeDisp	ETF
-volume	21334066
+volume	14737572
 yield	0.0
 ytdReturn	-39.61494
