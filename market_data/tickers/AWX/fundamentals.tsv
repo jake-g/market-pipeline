@@ -1,18 +1,18 @@
 Metric	Value
-52WeekChange	0.14516127
-SandP52WeekChange	0.06358659
+52WeekChange	0.122529626
+SandP52WeekChange	0.07579923
 address1	One American Way
 allTimeHigh	20.2
 allTimeLow	0.92
-ask	2.88
-askSize	100
-averageDailyVolume10Day	6800
-averageDailyVolume3Month	9146
-averageVolume	9146
-averageVolume10days	6800
+ask	0.0
+askSize	1000
+averageDailyVolume10Day	11210
+averageDailyVolume3Month	10275
+averageVolume	10275
+averageVolume10days	11210
 beta	0.578
 bid	2.8
-bidSize	100
+bidSize	500
 bookValue	10.435
 city	Warren
 companyOfficers	[{'maxAge': 1, 'name': 'Mr. Ronald E. Klingle', 'age': 77, 'title': 'Chairman & CEO', 'yearBorn': 1948, 'fiscalYear': 2025, 'totalPay': 255000, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Michael J. Havalo', 'age': 40, 'title': 'CFO, Treasurer, Secretary & Director', 'yearBorn': 1985, 'fiscalYear': 2025, 'totalPay': 207303, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Kenneth J. McMahon', 'age': 72, 'title': 'CEO & President of American Waste Management Services Inc', 'yearBorn': 1953, 'fiscalYear': 2025, 'totalPay': 480669, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Clifford P. Davis', 'age': 62, 'title': 'Chief Technology Officer', 'yearBorn': 1963, 'fiscalYear': 2025, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Ms. Frances R. Klingle', 'age': 78, 'title': 'Chief Administrative Officer', 'yearBorn': 1947, 'fiscalYear': 2025, 'totalPay': 105000, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Ms. Christine M. Bell', 'age': 56, 'title': 'President of Avalon Golf & Country Club The Grand Resort and Director', 'yearBorn': 1969, 'fiscalYear': 2025, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Marjorie J. Patterson', 'title': 'Controller', 'fiscalYear': 2025, 'exercisedValue': 0, 'unexercisedValue': 0}]
@@ -21,12 +21,12 @@ corporateActions	[]
 country	United States
 cryptoTradeable	False
 currency	USD
-currentPrice	2.83
+currentPrice	2.859
 currentRatio	1.18
 customPriceAlertConfidence	HIGH
-dateShortInterest	1795996800
-dayHigh	2.91
-dayLow	2.775
+dateShortInterest	1797292800
+dayHigh	2.859
+dayLow	2.8236
 debtToEquity	86.467
 discount_to_intrinsic_value	-12.21
 displayName	Avalon
@@ -49,16 +49,16 @@ exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
 fax	330 856 8480
-fiftyDayAverage	2.6716
-fiftyDayAverageChange	0.15839982
-fiftyDayAverageChangePercent	0.059290245
-fiftyTwoWeekChangePercent	14.516127
+fiftyDayAverage	2.7004
+fiftyDayAverageChange	0.15859985
+fiftyDayAverageChangePercent	0.058731984
+fiftyTwoWeekChangePercent	12.252962
 fiftyTwoWeekHigh	2.91
-fiftyTwoWeekHighChange	-0.08000016
-fiftyTwoWeekHighChangePercent	-0.027491463
+fiftyTwoWeekHighChange	-0.05100012
+fiftyTwoWeekHighChangePercent	-0.017525813
 fiftyTwoWeekLow	2.43
-fiftyTwoWeekLowChange	0.39999986
-fiftyTwoWeekLowChangePercent	0.16460899
+fiftyTwoWeekLowChange	0.4289999
+fiftyTwoWeekLowChangePercent	0.17654316
 fiftyTwoWeekRange	2.43 - 2.91
 financialCurrency	USD
 firstTradeDateMilliseconds	898608600000
@@ -67,9 +67,9 @@ forwardPE	36.23
 freeCashflow	1364000
 fullExchangeName	NYSE American
 fullTimeEmployees	799
-fulldayChange	-0.00999999
-fulldayChangePercent	-0.35211235
-fulldayPrice	2.83
+fulldayChange	0.019000053
+fulldayChangePercent	0.669016
+fulldayPrice	2.859
 gmtOffSetMilliseconds	-18000000
 graham_intrinsic_value	2.31
 grossMargins	0.21646999
@@ -88,15 +88,15 @@ lastFiscalYearEnd	1767139200
 longBusinessSummary	Avalon Holdings Corporation provides waste management services to industrial, commercial, municipal, and governmental customers in the United States. It operates through Waste Management Services, and Golf and Related Operations segments. The Waste Management Services segment offers hazardous and nonhazardous waste disposal brokerage and management services; captive landfill management services; and turnkey services, including daily operations, facilities management, and management reporting. This segment also engages in the saltwater injection well operations. The Golf and Related Operations segment is involved in the operation and management of golf courses and related clubhouses and facilities; and a hotel and its associated resort amenities, as well as an athletic centers. The company's golf and country club facilities offer swimming pools, fitness centers, tennis courts, dining and banquet, conference facilities, salon, and spa services. It also owns and operates hotel under the brand of The Grand Resort. Avalon Holdings Corporation was incorporated in 1998 and is headquartered in Warren, Ohio.
 longName	Avalon Holdings Corporation
 market	us_market
-marketCap	11035392
-marketState	POST
+marketCap	11148476
+marketState	REGULAR
 maxAge	86400
 messageBoardId	finmb_385420
 mostRecentQuarter	1790726400
 netIncomeToCommon	1978000
 nextFiscalYearEnd	1798675200
 nonDilutedMarketCap	10177514
-open	2.9
+open	2.8528
 operatingCashflow	4443000
 operatingMargins	0.04586
 payoutRatio	0.0
@@ -106,26 +106,26 @@ postMarketChange	0.0037999153
 postMarketChangePercent	0.13638343
 postMarketPrice	2.79
 postMarketTime	1796858976
-previousClose	2.82
+previousClose	2.84
 priceHint	4
-priceToBook	0.27120265
-priceToSalesTrailing12Months	0.13085963
+priceToBook	0.27398178
+priceToSalesTrailing12Months	0.1322006
 profitMargins	0.023459999
 quickRatio	1.037
-quoteSourceName	Delayed Quote
+quoteSourceName	Nasdaq Real Time Price
 quoteType	EQUITY
 recommendationKey	none
 region	US
-regularMarketChange	0.00999999
-regularMarketChangePercent	0.36099744
-regularMarketDayHigh	2.91
-regularMarketDayLow	2.775
-regularMarketDayRange	2.775 - 2.91
-regularMarketOpen	2.9
-regularMarketPreviousClose	2.82
-regularMarketPrice	2.83
-regularMarketTime	1797970445
-regularMarketVolume	7816
+regularMarketChange	0.019000053
+regularMarketChangePercent	0.669016
+regularMarketDayHigh	2.859
+regularMarketDayLow	2.8236
+regularMarketDayRange	2.8236 - 2.859
+regularMarketOpen	2.8528
+regularMarketPreviousClose	2.84
+regularMarketPrice	2.859
+regularMarketTime	1798570503
+regularMarketVolume	4834
 returnOnAssets	0.02701
 returnOnEquity	0.045250002
 revenueGrowth	-0.056
@@ -134,13 +134,13 @@ sector	Industrials
 sectorDisp	Industrials
 sectorKey	industrials
 sharesOutstanding	3287647
-sharesPercentSharesOut	0.0019
-sharesShort	7446
-sharesShortPreviousMonthDate	1793318400
-sharesShortPriorMonth	12146
+sharesPercentSharesOut	0.0025
+sharesShort	9757
+sharesShortPreviousMonthDate	1794528000
+sharesShortPriorMonth	13800
 shortName	Avalon Holdings Corporation
-shortPercentOfFloat	0.0039
-shortRatio	0.5
+shortPercentOfFloat	0.0050999997
+shortRatio	1.09
 sourceInterval	15
 state	OH
 symbol	AWX
@@ -152,13 +152,13 @@ tradeable	False
 trailingAnnualDividendRate	0.0
 trailingAnnualDividendYield	0.0
 trailingEps	0.51
-trailingPE	5.5490193
+trailingPE	5.605882
 trailingPegRatio	None
 triggerable	True
-twoHundredDayAverage	2.5971
-twoHundredDayAverageChange	0.2328999
-twoHundredDayAverageChangePercent	0.08967691
+twoHundredDayAverage	2.6026
+twoHundredDayAverageChange	0.25639987
+twoHundredDayAverageChangePercent	0.098516814
 typeDisp	Equity
-volume	7816
+volume	4834
 website	https://www.avalonholdings.com
 zip	44484-5555

@@ -3,10 +3,10 @@ allTimeHigh	71.82
 allTimeLow	22.02
 ask	36.73
 askSize	30
-averageDailyVolume10Day	69910830
-averageDailyVolume3Month	56897109
-averageVolume	56897109
-averageVolume10days	69910830
+averageDailyVolume10Day	60743440
+averageDailyVolume3Month	58778279
+averageVolume	58778279
+averageVolume10days	60743440
 beta3Year	0.0
 bid	36.71
 bidSize	31
@@ -16,8 +16,8 @@ corporateActions	[]
 cryptoTradeable	False
 currency	USD
 customPriceAlertConfidence	HIGH
-dayHigh	26.625
-dayLow	25.4
+dayHigh	27.4899
+dayLow	27.0
 displayName	iShares Bitcoin Trust
 dividendYield	0.0
 esgPopulated	False
@@ -26,22 +26,22 @@ exchangeDataDelayedBy	15
 exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
-fiftyDayAverage	37.5197
-fiftyDayAverageChange	-10.929699
-fiftyDayAverageChangePercent	-0.2913056
-fiftyTwoWeekChangePercent	-49.103725
+fiftyDayAverage	35.9609
+fiftyDayAverageChange	-8.9459
+fiftyDayAverageChangePercent	-0.24876742
+fiftyTwoWeekChangePercent	-44.772224
 fiftyTwoWeekHigh	55.6
-fiftyTwoWeekHighChange	-29.009998
-fiftyTwoWeekHighChangePercent	-0.52176255
+fiftyTwoWeekHighChange	-28.585
+fiftyTwoWeekHighChangePercent	-0.51411873
 fiftyTwoWeekLow	24.02
-fiftyTwoWeekLowChange	2.5699997
-fiftyTwoWeekLowChangePercent	0.10699416
+fiftyTwoWeekLowChange	2.994999
+fiftyTwoWeekLowChangePercent	0.12468772
 fiftyTwoWeekRange	24.02 - 55.6
 firstTradeDateMilliseconds	1704983400000
 fullExchangeName	NasdaqGM
-fulldayChange	1.2600002
-fulldayChangePercent	4.9861503
-fulldayPrice	26.53
+fulldayChange	-0.50500107
+fulldayChangePercent	-1.8350329
+fulldayPrice	27.015
 fundFamily	iShares
 fundInceptionDate	1704412800
 gmtOffSetMilliseconds	-18000000
@@ -53,32 +53,32 @@ legalType	Exchange Traded Fund
 longBusinessSummary	The shares are intended to constitute a simple means of making an investment similar to an investment in bitcoin rather than by acquiring, holding and trading bitcoin directly on a peer-to-peer or other basis or via a digital asset exchange. The fund is non-diversified.
 longName	iShares Bitcoin Trust ETF
 market	us_market
-marketState	POST
+marketState	REGULAR
 maxAge	86400
 messageBoardId	finmb_1843774300
-navPrice	26.01647
+navPrice	27.50278
 netAssets	42875412000.0
 netExpenseRatio	0.25
-open	25.59
-postMarketChange	-0.059999466
-postMarketChangePercent	-0.22564673
-postMarketPrice	26.53
-postMarketTime	1797973281
-previousClose	25.27
+open	27.33
+postMarketChange	-0.6400013
+postMarketChangePercent	-2.2775846
+postMarketPrice	27.46
+postMarketTime	1798147784
+previousClose	27.52
 priceHint	2
 quoteSourceName	Nasdaq Real Time Price
 quoteType	ETF
 region	US
-regularMarketChange	1.3199997
-regularMarketChangePercent	5.2235837
-regularMarketDayHigh	26.625
-regularMarketDayLow	25.4
-regularMarketDayRange	25.4 - 26.625
-regularMarketOpen	25.59
-regularMarketPreviousClose	25.27
-regularMarketPrice	26.59
-regularMarketTime	1797973201
-regularMarketVolume	64908769
+regularMarketChange	-0.50500107
+regularMarketChangePercent	-1.8350329
+regularMarketDayHigh	27.4899
+regularMarketDayLow	27.0
+regularMarketDayRange	27.0 - 27.4899
+regularMarketOpen	27.33
+regularMarketPreviousClose	27.52
+regularMarketPrice	27.015
+regularMarketTime	1798572093
+regularMarketVolume	26377632
 shortName	iShares Bitcoin Trust ETF
 sourceInterval	15
 symbol	IBIT
@@ -90,10 +90,10 @@ trailingPegRatio	None
 trailingThreeMonthNavReturns	-26.61049
 trailingThreeMonthReturns	-26.61049
 triggerable	True
-twoHundredDayAverage	39.933826
-twoHundredDayAverageChange	-13.343826
-twoHundredDayAverageChangePercent	-0.33414847
+twoHundredDayAverage	39.683926
+twoHundredDayAverageChange	-12.668926
+twoHundredDayAverageChangePercent	-0.3192458
 typeDisp	ETF
-volume	64908769
+volume	26377632
 yield	0.0
 ytdReturn	-33.66732

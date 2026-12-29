@@ -1,19 +1,19 @@
 Metric	Value
-52WeekChange	-0.6327591
-SandP52WeekChange	0.06358659
+52WeekChange	-0.59128594
+SandP52WeekChange	0.07579923
 address1	1850 Towers Crescent Plaza
 allTimeHigh	543.0
 allTimeLow	0.42
-ask	61.04
-askSize	2
+ask	65.5
+askSize	1
 auditRisk	9
 averageAnalystRating	1.3 - Strong Buy
-averageDailyVolume10Day	34916330
-averageDailyVolume3Month	24970187
-averageVolume	24970187
-averageVolume10days	34916330
+averageDailyVolume10Day	33489330
+averageDailyVolume3Month	26049211
+averageVolume	26049211
+averageVolume10days	33489330
 beta	3.713
-bid	53.52
+bid	59.09
 bidSize	2
 boardRisk	10
 bookValue	131.384
@@ -25,12 +25,12 @@ corporateActions	[]
 country	United States
 cryptoTradeable	False
 currency	USD
-currentPrice	61.51
+currentPrice	61.5899
 currentRatio	4.041
 customPriceAlertConfidence	HIGH
-dateShortInterest	1795996800
-dayHigh	61.7599
-dayLow	57.11
+dateShortInterest	1797292800
+dayHigh	65.61
+dayLow	61.58
 debtToEquity	9.893
 displayName	Strategy
 dividendDate	1747872000
@@ -44,9 +44,9 @@ earningsTimestampEnd	1801774800
 earningsTimestampStart	1801774800
 ebitda	-5445264896
 ebitdaMargins	0.0
-enterpriseToEbitda	-7.055
-enterpriseToRevenue	77.592
-enterpriseValue	38414684160
+enterpriseToEbitda	-7.491
+enterpriseToRevenue	82.387
+enterpriseValue	40788316160
 epsCurrentYear	-17.35
 epsForward	17.24
 epsTrailingTwelveMonths	-52.33
@@ -57,36 +57,36 @@ exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
 fax	703 848 8610
-fiftyDayAverage	105.0394
-fiftyDayAverageChange	-43.5294
-fiftyDayAverageChangePercent	-0.4144102
-fiftyTwoWeekChangePercent	-63.27591
+fiftyDayAverage	98.1
+fiftyDayAverageChange	-36.510098
+fiftyDayAverageChangePercent	-0.37217227
+fiftyTwoWeekChangePercent	-59.128593
 fiftyTwoWeekHigh	197.0
-fiftyTwoWeekHighChange	-135.49
-fiftyTwoWeekHighChangePercent	-0.68776655
+fiftyTwoWeekHighChange	-135.4101
+fiftyTwoWeekHighChangePercent	-0.6873609
 fiftyTwoWeekLow	51.65
-fiftyTwoWeekLowChange	9.859997
-fiftyTwoWeekLowChangePercent	0.19090022
+fiftyTwoWeekLowChange	9.939899
+fiftyTwoWeekLowChangePercent	0.19244723
 fiftyTwoWeekRange	51.65 - 197.0
 financialCurrency	USD
 firstTradeDateMilliseconds	897571800000
-floatShares	402115374
+floatShares	402111151
 forwardEps	17.24
-forwardPE	3.5678654
+forwardPE	3.5725
 freeCashflow	-3240532992
 fullExchangeName	NasdaqGS
 fullTimeEmployees	1513
-fulldayChange	3.619999
-fulldayChangePercent	6.2435303
-fulldayPrice	61.6
+fulldayChange	-2.0100975
+fulldayChangePercent	-3.1605308
+fulldayPrice	61.5899
 gmtOffSetMilliseconds	-18000000
 governanceEpochDate	1796083200
 grossMargins	0.67836
 grossProfits	335843008
 hasPrePostMarketData	True
 heldPercentInsiders	0.00208
-heldPercentInstitutions	0.62628
-impliedSharesOutstanding	435632723
+heldPercentInstitutions	0.62634
+impliedSharesOutstanding	440503488
 industry	Software - Application
 industryDisp	Software - Application
 industryKey	software-application
@@ -100,33 +100,33 @@ lastSplitFactor	10:1
 longBusinessSummary	Strategy Inc, together with its subsidiaries, operates as a bitcoin treasury company in the United States, Europe, the Middle East, Africa, and internationally. It offers investors varying degrees of economic exposure to Bitcoin by offering a range of securities, including equity and fixed income instruments. The company also provides AI-powered enterprise analytics software, including Strategy One, which provides non-technical users with the ability to directly access novel and actionable insights for decision-making. In addition, the company provides Strategy Mosaic, a universal intelligence layer that offers enterprises with consistent definitions and governance across data sources, regardless of where that data resides or which tools access it. The company was formerly known as MicroStrategy Incorporated and changed its name to Strategy Inc in August 2025. The company was incorporated in 1989 and is headquartered in Tysons Corner, Virginia.
 longName	Strategy Inc
 market	us_market
-marketCap	26795769856
-marketState	POST
+marketCap	27130566656
+marketState	REGULAR
 maxAge	86400
 messageBoardId	finmb_384976
 mostRecentQuarter	1790726400
-nameChangeDate	2026-12-21
+nameChangeDate	2026-12-28
 netIncomeToCommon	-14893532160
 nextFiscalYearEnd	1798675200
 nonDilutedMarketCap	35908725674
 numberOfAnalystOpinions	15
-open	58.135
+open	63.28
 operatingCashflow	-7362000
 operatingMargins	-11.00134
 overallRisk	9
 payoutRatio	0.0
 pegRatio	2.85
 phone	703 848 8600
-postMarketChange	0.09000015
-postMarketChangePercent	0.14631793
-postMarketPrice	61.6
-postMarketTime	1797973312
+postMarketChange	-1.0169983
+postMarketChangePercent	-1.5432447
+postMarketPrice	64.883
+postMarketTime	1798148022
 prevName	MicroStrategy Incorporated
-previousClose	57.98
-priceEpsCurrentYear	-3.5452447
+previousClose	63.6
+priceEpsCurrentYear	-3.5498502
 priceHint	2
-priceToBook	0.46816963
-priceToSalesTrailing12Months	54.12379
+priceToBook	0.46877778
+priceToSalesTrailing12Months	54.800037
 profitMargins	0.0
 quickRatio	4.005
 quoteSourceName	Nasdaq Real Time Price
@@ -134,16 +134,16 @@ quoteType	EQUITY
 recommendationKey	strong_buy
 recommendationMean	1.25
 region	US
-regularMarketChange	3.5299988
-regularMarketChangePercent	6.088304
-regularMarketDayHigh	61.7599
-regularMarketDayLow	57.11
-regularMarketDayRange	57.11 - 61.7599
-regularMarketOpen	58.135
-regularMarketPreviousClose	57.98
-regularMarketPrice	61.51
-regularMarketTime	1797973201
-regularMarketVolume	33266318
+regularMarketChange	-2.0100975
+regularMarketChangePercent	-3.1605308
+regularMarketDayHigh	65.61
+regularMarketDayLow	61.58
+regularMarketDayRange	61.58 - 65.61
+regularMarketOpen	63.28
+regularMarketPreviousClose	63.6
+regularMarketPrice	61.5899
+regularMarketTime	1798572120
+regularMarketVolume	16585047
 returnOnAssets	-0.04516
 returnOnEquity	-0.21587
 revenueGrowth	-0.025
@@ -152,14 +152,14 @@ sector	Technology
 sectorDisp	Technology
 sectorKey	technology
 shareHolderRightsRisk	9
-sharesOutstanding	415992473
-sharesPercentSharesOut	0.0714
-sharesShort	30383777
-sharesShortPreviousMonthDate	1793318400
-sharesShortPriorMonth	26819445
+sharesOutstanding	420863238
+sharesPercentSharesOut	0.0875
+sharesShort	38099441
+sharesShortPreviousMonthDate	1794528000
+sharesShortPriorMonth	27408676
 shortName	Strategy Inc
-shortPercentOfFloat	0.075
-shortRatio	1.33
+shortPercentOfFloat	0.091800004
+shortRatio	1.1
 sourceInterval	15
 state	VA
 symbol	MSTR
@@ -177,10 +177,10 @@ trailingAnnualDividendYield	0.0
 trailingEps	-52.33
 trailingPegRatio	None
 triggerable	True
-twoHundredDayAverage	125.4418
-twoHundredDayAverageChange	-63.931805
-twoHundredDayAverageChangePercent	-0.5096531
+twoHundredDayAverage	123.9385
+twoHundredDayAverageChange	-62.3486
+twoHundredDayAverageChangePercent	-0.50306076
 typeDisp	Equity
-volume	33266318
+volume	16585071
 website	https://www.strategy.com
 zip	22182

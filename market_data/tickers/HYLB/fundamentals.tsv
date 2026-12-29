@@ -1,23 +1,23 @@
 Metric	Value
 allTimeHigh	41.248
 allTimeLow	30.432
-ask	34.64
-askSize	24500
-averageDailyVolume10Day	1639370
-averageDailyVolume3Month	1977411
-averageVolume	1977411
-averageVolume10days	1639370
+ask	34.71
+askSize	7500
+averageDailyVolume10Day	1449830
+averageDailyVolume3Month	1897629
+averageVolume	1897629
+averageVolume10days	1449830
 beta3Year	0.59
-bid	34.63
-bidSize	5300
+bid	34.7
+bidSize	16500
 category	High Yield Bond
 companyOfficers	[]
 corporateActions	[]
 cryptoTradeable	False
 currency	USD
 customPriceAlertConfidence	HIGH
-dayHigh	34.655
-dayLow	34.6
+dayHigh	34.7375
+dayLow	34.69
 displayName	USD High Yield Corp Bond ETF
 dividendYield	6.78
 esgPopulated	False
@@ -26,23 +26,23 @@ exchangeDataDelayedBy	0
 exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
-fiftyDayAverage	34.9716
-fiftyDayAverageChange	-0.3415985
-fiftyDayAverageChangePercent	-0.009767883
-fiftyTwoWeekChangePercent	-5.736816
+fiftyDayAverage	34.9372
+fiftyDayAverageChange	-0.22719955
+fiftyDayAverageChangePercent	-0.0065030847
+fiftyTwoWeekChangePercent	-5.8041754
 fiftyTwoWeekHigh	37.11
-fiftyTwoWeekHighChange	-2.4799995
-fiftyTwoWeekHighChangePercent	-0.06682833
+fiftyTwoWeekHighChange	-2.4000015
+fiftyTwoWeekHighChangePercent	-0.064672634
 fiftyTwoWeekLow	34.57
-fiftyTwoWeekLowChange	0.060001373
-fiftyTwoWeekLowChangePercent	0.0017356486
+fiftyTwoWeekLowChange	0.13999939
+fiftyTwoWeekLowChangePercent	0.0040497365
 fiftyTwoWeekRange	34.57 - 37.11
 firstTradeDateMilliseconds	1481639400000
-fiveYearAverageReturn	0.0346804
+fiveYearAverageReturn	0.0340233
 fullExchangeName	NYSEArca
-fulldayChange	-0.0399971
-fulldayChangePercent	-0.11536516
-fulldayPrice	34.63
+fulldayChange	-0.020000458
+fulldayChangePercent	-0.05758842
+fulldayPrice	34.71
 fundFamily	Xtrackers
 fundInceptionDate	1480982400
 gmtOffSetMilliseconds	-18000000
@@ -50,40 +50,40 @@ hasPrePostMarketData	True
 isCMEFuture	False
 language	en-US
 legalType	Exchange Traded Fund
-longBusinessSummary	The fund will normally invest at least 80% of its net assets, plus the amount of any borrowings for investment purposes, in high yield corporate bonds. The index comprised of U.S. dollar-denominated high yield corporate bonds. It will concentrate its investments (i.e., hold 25% or more of its total assets) in a particular industry or group of industries to the extent that its underlying index is concentrated.
+longBusinessSummary	The fund will normally invest at least 80% of its net assets, plus the amount of any borrowings for investment purposes, in high yield corporate bonds. The index comprised of U.S. dollar-denominated high yield corporate bonds.
 longName	Xtrackers USD High Yield Corporate Bond ETF
 market	us_market
-marketState	POST
+marketState	REGULAR
 maxAge	86400
 messageBoardId	finmb_382117293
-navPrice	34.722
+navPrice	34.75
 netAssets	3339775740.0
 netExpenseRatio	0.05
-open	34.65
+open	34.71
 phone	2122505883
 postMarketChange	0.0
 postMarketChangePercent	0.0
 postMarketPrice	34.81
 postMarketTime	1797627795
-previousClose	34.67
+previousClose	34.73
 priceHint	2
-quoteSourceName	Delayed Quote
+quoteSourceName	Nasdaq Real Time Price
 quoteType	ETF
 region	US
-regularMarketChange	-0.0399971
-regularMarketChangePercent	-0.11536516
-regularMarketDayHigh	34.655
-regularMarketDayLow	34.6
-regularMarketDayRange	34.6 - 34.655
-regularMarketOpen	34.65
-regularMarketPreviousClose	34.67
-regularMarketPrice	34.63
-regularMarketTime	1797973199
-regularMarketVolume	1528345
+regularMarketChange	-0.020000458
+regularMarketChangePercent	-0.05758842
+regularMarketDayHigh	34.7375
+regularMarketDayLow	34.69
+regularMarketDayRange	34.69 - 34.7375
+regularMarketOpen	34.71
+regularMarketPreviousClose	34.73
+regularMarketPrice	34.71
+regularMarketTime	1798572093
+regularMarketVolume	707947
 shortName	Xtrackers USD High Yield Corpor
 sourceInterval	15
 symbol	HYLB
-threeYearAverageReturn	0.0583181
+threeYearAverageReturn	0.0583603
 totalAssets	3339775744
 tradeable	False
 trailingAnnualDividendRate	0.0
@@ -92,10 +92,10 @@ trailingPegRatio	None
 trailingThreeMonthNavReturns	-2.31599
 trailingThreeMonthReturns	-2.31599
 triggerable	True
-twoHundredDayAverage	35.9481
-twoHundredDayAverageChange	-1.3181
-twoHundredDayAverageChangePercent	-0.036666747
+twoHundredDayAverage	35.91235
+twoHundredDayAverageChange	-1.2023506
+twoHundredDayAverageChangePercent	-0.033480145
 typeDisp	ETF
-volume	1528345
+volume	707947
 yield	0.0678
 ytdReturn	0.18436

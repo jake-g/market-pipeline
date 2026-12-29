@@ -1,20 +1,20 @@
 Metric	Value
-52WeekChange	-0.048938155
-SandP52WeekChange	0.06358659
+52WeekChange	-0.032071173
+SandP52WeekChange	0.07579923
 address1	Building Two
 address2	Parkmore Business Park West
 allTimeHigh	135.89
 allTimeLow	0.129883
-ask	93.01
-askSize	400
+ask	93.24
+askSize	100
 auditRisk	8
 averageAnalystRating	1.7 - Buy
-averageDailyVolume10Day	10853410
-averageDailyVolume3Month	17131492
-averageVolume	17131492
-averageVolume10days	10853410
+averageDailyVolume10Day	9252730
+averageDailyVolume3Month	16478382
+averageVolume	16478382
+averageVolume10days	9252730
 beta	0.566
-bid	93.03
+bid	93.21
 bidSize	300
 boardRisk	8
 bookValue	38.542
@@ -22,16 +22,16 @@ city	Galway
 companyOfficers	[{'maxAge': 1, 'name': 'Mr. Geoffrey Straub Martha', 'age': 55, 'title': 'Chairman of the Board & CEO', 'yearBorn': 1970, 'fiscalYear': 2026, 'totalPay': 4092494, 'exercisedValue': 460404, 'unexercisedValue': 245414}, {'maxAge': 1, 'name': 'Mr. Michael  Marinaro', 'age': 54, 'title': 'President', 'yearBorn': 1971, 'fiscalYear': 2026, 'totalPay': 1915981, 'exercisedValue': 35449, 'unexercisedValue': 84361}, {'maxAge': 1, 'name': 'Mr. Thierry  Pieton', 'age': 55, 'title': 'Executive VP & CFO', 'yearBorn': 1970, 'fiscalYear': 2026, 'totalPay': 4216777, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Ms. Michelle  Quinn', 'age': 56, 'title': 'Executive VP, General Counsel & Secretary', 'yearBorn': 1969, 'fiscalYear': 2026, 'totalPay': 2487488, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Rogerio  Branco', 'title': 'SVP & Chief Operations and Supply Chain Officer', 'fiscalYear': 2026, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Ms. Denise L. Blomquist', 'title': 'VP, Global Controller & Chief Accounting Officer', 'fiscalYear': 2026, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Dr. Laura  Mauri M.D., M.Sc.', 'age': 55, 'title': 'Senior VP and Chief Scientific & Medical Officer', 'yearBorn': 1970, 'fiscalYear': 2026, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Ms. Ingrid  Goldberg', 'title': 'Vice President & Head of Investor Relations', 'fiscalYear': 2026, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Matthew R. Walter', 'age': 46, 'title': 'Senior Vice President of Human Resources, IT and Global Communications & Corporate Marketing', 'yearBorn': 1979, 'fiscalYear': 2026, 'exercisedValue': 0, 'unexercisedValue': 0}, {'maxAge': 1, 'name': 'Mr. Alex  Gu', 'title': 'Senior VP & President of Greater China Region', 'fiscalYear': 2026, 'exercisedValue': 0, 'unexercisedValue': 0}]
 compensationAsOfEpochDate	1798675200
 compensationRisk	6
-corporateActions	[{'header': 'Dividend', 'message': 'MDT announced a cash dividend of $0.72 with an ex-date of Dec. 23, 2026', 'meta': {'eventType': 'DIVIDEND', 'dateEpochMs': 1798002000000, 'amount': '0.72'}}]
+corporateActions	[]
 country	Ireland
 cryptoTradeable	False
 currency	USD
-currentPrice	93.08
+currentPrice	93.1501
 currentRatio	2.041
 customPriceAlertConfidence	HIGH
-dateShortInterest	1795996800
-dayHigh	93.68
-dayLow	92.75
+dateShortInterest	1797292800
+dayHigh	93.45
+dayLow	92.9368
 debtToEquity	57.624
 discount_to_intrinsic_value	55.33
 displayName	Medtronic
@@ -47,9 +47,9 @@ earningsTimestampEnd	1803389400
 earningsTimestampStart	1803389400
 ebitda	10279999488
 ebitdaMargins	0.27091998
-enterpriseToEbitda	12.993
-enterpriseToRevenue	3.52
-enterpriseValue	133569847296
+enterpriseToEbitda	13.096
+enterpriseToRevenue	3.548
+enterpriseValue	134624550912
 epsCurrentYear	5.96183
 epsForward	6.31129
 epsTrailingTwelveMonths	5.19
@@ -62,29 +62,29 @@ exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
 fax	353 1 438 1798
-fiftyDayAverage	96.5236
-fiftyDayAverageChange	-3.443596
-fiftyDayAverageChangePercent	-0.035676207
-fiftyTwoWeekChangePercent	-4.8938155
+fiftyDayAverage	96.5164
+fiftyDayAverageChange	-3.3663025
+fiftyDayAverageChangePercent	-0.034878034
+fiftyTwoWeekChangePercent	-3.2071173
 fiftyTwoWeekHigh	106.2
-fiftyTwoWeekHighChange	-13.119995
-fiftyTwoWeekHighChangePercent	-0.123540446
+fiftyTwoWeekHighChange	-13.049896
+fiftyTwoWeekHighChangePercent	-0.122880384
 fiftyTwoWeekLow	73.31
-fiftyTwoWeekLowChange	19.770004
-fiftyTwoWeekLowChangePercent	0.26967677
+fiftyTwoWeekLowChange	19.840103
+fiftyTwoWeekLowChangePercent	0.27063298
 fiftyTwoWeekRange	73.31 - 106.2
 financialCurrency	USD
 firstTradeDateMilliseconds	105197400000
-fiveYearAvgDividendYield	3.08
-floatShares	1224077463
+fiveYearAvgDividendYield	3.09
+floatShares	1224101991
 forwardEps	6.31129
-forwardPE	14.748175
+forwardPE	14.759281
 freeCashflow	6567875072
 fullExchangeName	NYSE
 fullTimeEmployees	90000
-fulldayChange	0.40000153
-fulldayChangePercent	0.43150112
-fulldayPrice	93.1
+fulldayChange	-0.40989685
+fulldayChangePercent	-0.43806484
+fulldayPrice	93.1501
 gmtOffSetMilliseconds	-18000000
 governanceEpochDate	1796083200
 graham_intrinsic_value	212.07
@@ -92,7 +92,7 @@ grossMargins	0.65015
 grossProfits	24669999104
 hasPrePostMarketData	True
 heldPercentInsiders	0.00435
-heldPercentInstitutions	0.96839
+heldPercentInstitutions	0.96774
 impliedSharesOutstanding	1226395350
 industry	Medical Devices
 industryDisp	Medical Devices
@@ -100,7 +100,7 @@ industryKey	medical-devices
 isCMEFuture	False
 isEarningsDateEstimate	True
 language	en-US
-lastDividendDate	1790294400
+lastDividendDate	1797984000
 lastDividendValue	0.72
 lastFiscalYearEnd	1776988800
 lastSplitDate	938390400
@@ -108,8 +108,8 @@ lastSplitFactor	2:1
 longBusinessSummary	Medtronic plc develops, manufactures, and sells device-based medical therapies to healthcare systems, physicians, clinicians, and patients in the United States, Ireland, and internationally. It operates through three segments: The Cardiovascular Portfolio, Neuroscience Portfolio, and Medical Surgical Portfolio. The Cardiovascular Portfolio segment offers implantable cardiac pacemakers, cardioverter defibrillators, and cardiac resynchronization therapy devices; cardiac ablation products; insertable cardiac monitor systems; TYRX products; and remote monitoring and patient-centered software. It also provides aortic valves, surgical valve replacement and repair products, endovascular stent grafts and accessories, and transcatheter pulmonary valves, left atrial appendage exclusion systems, extracorporeal membrane oxygenation (ECMO) systems and percutaneous coronary intervention products, percutaneous angioplasty balloons, and endovenous products. The Neuroscience Portfolio segment offers medical devices and implants, biologic solutions, spinal cord stimulation and brain modulation systems, implantable drug infusion systems, and interventional products, as well as nerve ablation system under the Accurian name. This segment offers its products for spinal surgeons, neurosurgeons, neurologists, pain management specialists, anesthesiologists, orthopedic surgeons, urologists, urogynecologists, and interventional radiologists, as well as ear, nose, and throat specialists, and energy surgical instruments. The Medical Surgical Portfolio segment offers surgical stapling devices, vessel sealing instruments, wound closure and electrosurgery products, AI-powered surgical video and analytics platform, robotic-assisted surgery products, hernia mechanical devices, mesh implants, gynecology products, gastrointestinal and hepatologic diagnostics and therapies, and therapies to treat diseases and conditions, and patient monitoring and airway management products, as well as insulin pumps and consumables, continuous glucose monitoring systems, and sensors. Medtronic plc was founded in 1949 and is headquartered in Galway, Ireland.
 longName	Medtronic plc
 market	us_market
-marketCap	114152882176
-marketState	POST
+marketCap	114238857216
+marketState	REGULAR
 maxAge	86400
 messageBoardId	finmb_31348
 mostRecentQuarter	1793318400
@@ -117,22 +117,22 @@ netIncomeToCommon	6658999808
 nextFiscalYearEnd	1808524800
 nonDilutedMarketCap	128834768280
 numberOfAnalystOpinions	28
-open	93.48
+open	93.34
 operatingCashflow	8832000000
 operatingMargins	0.19423
 overallRisk	7
 payoutRatio	0.55
-pegRatio	2.12
+pegRatio	2.14
 phone	353 1 438 1700
-postMarketChange	0.019996643
-postMarketChangePercent	0.021483285
-postMarketPrice	93.1
-postMarketTime	1797973205
-previousClose	92.7
-priceEpsCurrentYear	15.612656
+postMarketChange	-0.2554016
+postMarketChangePercent	-0.2709544
+postMarketPrice	94.0046
+postMarketTime	1798140047
+previousClose	93.56
+priceEpsCurrentYear	15.6244135
 priceHint	2
-priceToBook	2.4150279
-priceToSalesTrailing12Months	3.0083776
+priceToBook	2.4168465
+priceToSalesTrailing12Months	3.0106432
 profitMargins	0.17548999
 quickRatio	1.269
 quoteSourceName	Nasdaq Real Time Price
@@ -140,16 +140,16 @@ quoteType	EQUITY
 recommendationKey	buy
 recommendationMean	1.74194
 region	US
-regularMarketChange	0.38000488
-regularMarketChangePercent	0.40992978
-regularMarketDayHigh	93.68
-regularMarketDayLow	92.75
-regularMarketDayRange	92.75 - 93.68
-regularMarketOpen	93.48
-regularMarketPreviousClose	92.7
-regularMarketPrice	93.08
-regularMarketTime	1797973198
-regularMarketVolume	5283016
+regularMarketChange	-0.40989685
+regularMarketChangePercent	-0.43806484
+regularMarketDayHigh	93.45
+regularMarketDayLow	92.9368
+regularMarketDayRange	92.9368 - 93.45
+regularMarketOpen	93.34
+regularMarketPreviousClose	93.56
+regularMarketPrice	93.1501
+regularMarketTime	1798572109
+regularMarketVolume	1463038
 returnOnAssets	0.05111
 returnOnEquity	0.13909
 revenueGrowth	0.045
@@ -159,13 +159,13 @@ sectorDisp	Healthcare
 sectorKey	healthcare
 shareHolderRightsRisk	6
 sharesOutstanding	1226395350
-sharesPercentSharesOut	0.015800001
-sharesShort	19431401
-sharesShortPreviousMonthDate	1793318400
-sharesShortPriorMonth	22952253
+sharesPercentSharesOut	0.0179
+sharesShort	22004108
+sharesShortPreviousMonthDate	1794528000
+sharesShortPriorMonth	20504637
 shortName	Medtronic plc.
-shortPercentOfFloat	0.0159
-shortRatio	2.3
+shortPercentOfFloat	0.018
+shortRatio	2.4
 sourceInterval	15
 symbol	MDT
 targetHighPrice	121.0
@@ -178,15 +178,15 @@ totalDebt	27360999424
 totalRevenue	37944999936
 tradeable	False
 trailingAnnualDividendRate	2.86
-trailingAnnualDividendYield	0.030852212
+trailingAnnualDividendYield	0.030568618
 trailingEps	5.19
-trailingPE	17.93449
+trailingPE	17.947996
 trailingPegRatio	None
 triggerable	True
-twoHundredDayAverage	87.8413
-twoHundredDayAverageChange	5.238701
-twoHundredDayAverageChangePercent	0.059638243
+twoHundredDayAverage	87.9247
+twoHundredDayAverageChange	5.225403
+twoHundredDayAverageChangePercent	0.05943043
 typeDisp	Equity
-volume	5283016
+volume	1463038
 website	https://www.medtronic.com
 zip	H91 4K49

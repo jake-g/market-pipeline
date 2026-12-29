@@ -1,20 +1,20 @@
 Metric	Value
-52WeekChange	-0.3806696
-SandP52WeekChange	0.06358659
+52WeekChange	-0.40312356
+SandP52WeekChange	0.07579923
 address1	2300 Oracle Way
 allTimeHigh	345.72
 allTimeLow	0.040123
-ask	117.62
+ask	115.81
 askSize	200
 auditRisk	1
 averageAnalystRating	1.5 - Strong Buy
-averageDailyVolume10Day	47061680
-averageDailyVolume3Month	36966277
-averageVolume	36966277
-averageVolume10days	47061680
+averageDailyVolume10Day	40773870
+averageDailyVolume3Month	35608627
+averageVolume	35608627
+averageVolume10days	40773870
 beta	1.813
-bid	117.63
-bidSize	300
+bid	115.73
+bidSize	100
 boardRisk	10
 bookValue	24.301
 city	Austin
@@ -25,18 +25,18 @@ corporateActions	[{'header': 'Dividend', 'message': 'ORCL announced a cash divid
 country	United States
 cryptoTradeable	False
 currency	USD
-currentPrice	118.02
+currentPrice	115.58
 currentRatio	0.965
 customPriceAlertConfidence	HIGH
-dateShortInterest	1795996800
-dayHigh	118.8527
-dayLow	116.132
+dateShortInterest	1797292800
+dayHigh	118.97
+dayLow	115.35
 debtToEquity	229.895
 discount_to_intrinsic_value	61.53
 displayName	Oracle
 dividendDate	1800835200
 dividendRate	2.0
-dividendYield	1.67
+dividendYield	1.7
 earningsCallTimestampEnd	1797285600
 earningsCallTimestampStart	1797285600
 earningsGrowth	-0.248
@@ -46,9 +46,9 @@ earningsTimestampEnd	1804798800
 earningsTimestampStart	1804798800
 ebitda	39654998016
 ebitdaMargins	0.50965
-enterpriseToEbitda	13.576
-enterpriseToRevenue	6.919
-enterpriseValue	538358284288
+enterpriseToEbitda	13.317
+enterpriseToRevenue	6.787
+enterpriseValue	528092299264
 epsCurrentYear	8.20201
 epsForward	10.86842
 epsTrailingTwelveMonths	5.86
@@ -60,29 +60,29 @@ exchangeDataDelayedBy	20
 exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
-fiftyDayAverage	117.9566
-fiftyDayAverageChange	0.06340027
-fiftyDayAverageChangePercent	0.0005374881
-fiftyTwoWeekChangePercent	-38.06696
+fiftyDayAverage	116.517
+fiftyDayAverageChange	-0.93699646
+fiftyDayAverageChangePercent	-0.008041714
+fiftyTwoWeekChangePercent	-40.312355
 fiftyTwoWeekHigh	250.25
-fiftyTwoWeekHighChange	-132.23001
-fiftyTwoWeekHighChangePercent	-0.52839166
+fiftyTwoWeekHighChange	-134.67
+fiftyTwoWeekHighChangePercent	-0.53814185
 fiftyTwoWeekLow	92.27
-fiftyTwoWeekLowChange	25.75
-fiftyTwoWeekLowChangePercent	0.27907228
+fiftyTwoWeekLowChange	23.310005
+fiftyTwoWeekLowChangePercent	0.2526282
 fiftyTwoWeekRange	92.27 - 250.25
 financialCurrency	USD
 firstTradeDateMilliseconds	511021800000
 fiveYearAvgDividendYield	1.21
-floatShares	1974743557
+floatShares	1974774952
 forwardEps	10.86842
-forwardPE	10.858984
+forwardPE	10.634481
 freeCashflow	-53859749888
 fullExchangeName	NYSE
 fullTimeEmployees	141000
-fulldayChange	-2.9800034
-fulldayChangePercent	-2.46322
-fulldayPrice	118.0
+fulldayChange	-2.1299973
+fulldayChangePercent	-1.8096833
+fulldayPrice	115.58
 gmtOffSetMilliseconds	-18000000
 governanceEpochDate	1796083200
 graham_intrinsic_value	287.1
@@ -90,7 +90,7 @@ grossMargins	0.61937
 grossProfits	48192000000
 hasPrePostMarketData	True
 heldPercentInsiders	0.37087002
-heldPercentInstitutions	0.44169998
+heldPercentInstitutions	0.44173
 impliedSharesOutstanding	3139447000
 industry	Software - Infrastructure
 industryDisp	Software - Infrastructure
@@ -107,8 +107,8 @@ lastSplitFactor	2:1
 longBusinessSummary	Oracle Corporation offers products and services that build, run and support enterprise information technology frameworks worldwide. Its Oracle cloud software as a service offering includes various cloud software applications, including Oracle Fusion cloud enterprise resource planning ERP, Oracle Fusion cloud enterprise performance management EPM, Oracle Fusion cloud supply chain and manufacturing management SCM, Oracle Fusion cloud human capital management HCM, and NetSuite applications suite, Oracle Health applications, as well as Oracle Fusion Sales, Service, and Marketing. The company also offers cloud-based industry solutions for various industries; Oracle cloud license and on-premise license; and Oracle license support services. In addition, it provides cloud and license business' infrastructure technologies, such as the Oracle Database and MySQL Database; Java, a software development language; and middleware, including development tools and others. The company's cloud and license business' infrastructure technologies also comprise cloud-based compute, storage, and networking capabilities; and Oracle autonomous database, as well as AI, Internet-of-Things, machine learning, digital assistant, and blockchain. Further, it provides hardware products and other hardware-related software offerings, including Oracle engineered systems, enterprise servers, storage solutions, industry-specific hardware, virtualization software, operating systems, management software, and related hardware support services, and consulting and advanced customer services. It markets and sells its cloud, license, hardware, support, and services offerings directly to businesses in various industries, government agencies, and educational institutions, as well as through indirect channels. Oracle Corporation has a strategic alliance with Metron, Inc. The company was founded in 1977 and is headquartered in Austin, Texas.
 longName	Oracle Corporation
 market	us_market
-marketCap	370517540864
-marketState	POST
+marketCap	362857299968
+marketState	REGULAR
 maxAge	86400
 messageBoardId	finmb_22247
 mostRecentQuarter	1795996800
@@ -116,22 +116,22 @@ netIncomeToCommon	17476999168
 nextFiscalYearEnd	1811721600
 nonDilutedMarketCap	354421050669
 numberOfAnalystOpinions	41
-open	117.755
+open	118.15
 operatingCashflow	51280998400
 operatingMargins	0.35271
 overallRisk	10
 payoutRatio	0.3413
-pegRatio	1.87
+pegRatio	1.85
 phone	(737) 867-1000
-postMarketChange	-0.019996643
-postMarketChangePercent	-0.016943436
-postMarketPrice	118.0
-postMarketTime	1797973309
-previousClose	120.98
-priceEpsCurrentYear	14.389155
+postMarketChange	-0.91999817
+postMarketChangePercent	-0.76640964
+postMarketPrice	119.12
+postMarketTime	1798148013
+previousClose	117.71
+priceEpsCurrentYear	14.091668
 priceHint	2
-priceToBook	4.85659
-priceToSalesTrailing12Months	4.7619467
+priceToBook	4.7561827
+priceToSalesTrailing12Months	4.663496
 profitMargins	0.22804001
 quickRatio	0.822
 quoteSourceName	Nasdaq Real Time Price
@@ -139,16 +139,16 @@ quoteType	EQUITY
 recommendationKey	strong_buy
 recommendationMean	1.48837
 region	US
-regularMarketChange	-2.9600067
-regularMarketChangePercent	-2.446691
-regularMarketDayHigh	118.8527
-regularMarketDayLow	116.132
-regularMarketDayRange	116.132 - 118.8527
-regularMarketOpen	117.755
-regularMarketPreviousClose	120.98
-regularMarketPrice	118.02
-regularMarketTime	1797973201
-regularMarketVolume	17634748
+regularMarketChange	-2.1299973
+regularMarketChangePercent	-1.8096833
+regularMarketDayHigh	118.97
+regularMarketDayLow	115.35
+regularMarketDayRange	115.35 - 118.97
+regularMarketOpen	118.15
+regularMarketPreviousClose	117.71
+regularMarketPrice	115.58
+regularMarketTime	1798572131
+regularMarketVolume	9096708
 returnOnAssets	0.062989995
 returnOnEquity	0.31636
 revenueGrowth	0.376
@@ -158,13 +158,13 @@ sectorDisp	Technology
 sectorKey	technology
 shareHolderRightsRisk	5
 sharesOutstanding	3139447000
-sharesPercentSharesOut	0.0163
-sharesShort	51259257
-sharesShortPreviousMonthDate	1793318400
-sharesShortPriorMonth	46405138
+sharesPercentSharesOut	0.0176
+sharesShort	55258790
+sharesShortPreviousMonthDate	1794528000
+sharesShortPriorMonth	52367533
 shortName	Oracle Corporation
-shortPercentOfFloat	0.025999999
-shortRatio	1.31
+shortPercentOfFloat	0.027999999
+shortRatio	1.53
 sourceInterval	15
 state	TX
 symbol	ORCL
@@ -178,15 +178,15 @@ totalDebt	187853996032
 totalRevenue	77808001024
 tradeable	False
 trailingAnnualDividendRate	2.0
-trailingAnnualDividendYield	0.016531657
+trailingAnnualDividendYield	0.01699091
 trailingEps	5.86
-trailingPE	20.13993
+trailingPE	19.723549
 trailingPegRatio	None
 triggerable	True
-twoHundredDayAverage	148.5751
-twoHundredDayAverageChange	-30.555107
-twoHundredDayAverageChangePercent	-0.2056543
+twoHundredDayAverage	147.82706
+twoHundredDayAverageChange	-32.247055
+twoHundredDayAverageChangePercent	-0.21814041
 typeDisp	Equity
-volume	17634748
+volume	9096708
 website	https://www.oracle.com
 zip	78741

@@ -1,23 +1,23 @@
 Metric	Value
 allTimeHigh	38.53
 allTimeLow	6.0
-ask	33.53
-askSize	18500
-averageDailyVolume10Day	1318280
-averageDailyVolume3Month	1271555
-averageVolume	1271555
-averageVolume10days	1318280
+ask	34.35
+askSize	1000
+averageDailyVolume10Day	1171890
+averageDailyVolume3Month	1209279
+averageVolume	1209279
+averageVolume10days	1171890
 beta3Year	0.0
-bid	33.52
-bidSize	24200
+bid	34.35
+bidSize	7300
 category	Equity Energy
 companyOfficers	[]
 corporateActions	[]
 cryptoTradeable	False
 currency	USD
 customPriceAlertConfidence	HIGH
-dayHigh	33.665
-dayLow	33.335
+dayHigh	34.38
+dayLow	34.06
 dividendYield	2.32
 epsTrailingTwelveMonths	2.581729
 esgPopulated	False
@@ -26,23 +26,23 @@ exchangeDataDelayedBy	0
 exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
-fiftyDayAverage	34.8608
-fiftyDayAverageChange	-1.3558006
-fiftyDayAverageChangePercent	-0.038891837
-fiftyTwoWeekChangePercent	33.84677
+fiftyDayAverage	34.6198
+fiftyDayAverageChange	-0.28480148
+fiftyDayAverageChangePercent	-0.008226549
+fiftyTwoWeekChangePercent	36.316216
 fiftyTwoWeekHigh	38.53
-fiftyTwoWeekHighChange	-5.0249977
-fiftyTwoWeekHighChangePercent	-0.1304178
-fiftyTwoWeekLow	24.38
-fiftyTwoWeekLowChange	9.125002
-fiftyTwoWeekLowChangePercent	0.3742823
-fiftyTwoWeekRange	24.38 - 38.53
+fiftyTwoWeekHighChange	-4.1949997
+fiftyTwoWeekHighChangePercent	-0.1088762
+fiftyTwoWeekLow	24.65
+fiftyTwoWeekLowChange	9.684999
+fiftyTwoWeekLowChangePercent	0.3929006
+fiftyTwoWeekRange	24.65 - 38.53
 firstTradeDateMilliseconds	1382621400000
-fiveYearAverageReturn	0.2047793
+fiveYearAverageReturn	0.2139551
 fullExchangeName	NYSEArca
-fulldayChange	0.4850006
-fulldayChangePercent	1.4685863
-fulldayPrice	33.505
+fulldayChange	0.36499786
+fulldayChangePercent	1.0744711
+fulldayPrice	34.335
 fundFamily	Fidelity Investments
 fundInceptionDate	1382313600
 gmtOffSetMilliseconds	-18000000
@@ -53,49 +53,49 @@ legalType	Exchange Traded Fund
 longBusinessSummary	The fund invests at least 80% of assets in securities included in the fund's underlying index. The fund's underlying index is the MSCI USA IMI Energy 25/50 Index, which represents the performance of the energy sector in the U.S. equity market. It may or may not hold all of the securities in the MSCI USA IMI Energy 25/50 Index. The fund is non-diversified.
 longName	Fidelity MSCI Energy Index ETF
 market	us_market
-marketState	POST
+marketState	REGULAR
 maxAge	86400
 messageBoardId	finmb_243638582
-navPrice	32.02633
+navPrice	33.83186
 netAssets	2092008830.0
 netExpenseRatio	0.084
-open	33.44
+open	34.11
 postMarketChange	0.0
 postMarketChangePercent	0.0
 postMarketPrice	32.02
 postMarketTime	1797541836
-previousClose	33.02
+previousClose	33.97
 priceHint	2
-quoteSourceName	Delayed Quote
+quoteSourceName	Nasdaq Real Time Price
 quoteType	ETF
 region	US
-regularMarketChange	0.4850006
-regularMarketChangePercent	1.4685863
-regularMarketDayHigh	33.665
-regularMarketDayLow	33.335
-regularMarketDayRange	33.335 - 33.665
-regularMarketOpen	33.44
-regularMarketPreviousClose	33.02
-regularMarketPrice	33.505
-regularMarketTime	1797973195
-regularMarketVolume	745524
+regularMarketChange	0.36499786
+regularMarketChangePercent	1.0744711
+regularMarketDayHigh	34.38
+regularMarketDayLow	34.06
+regularMarketDayRange	34.06 - 34.38
+regularMarketOpen	34.11
+regularMarketPreviousClose	33.97
+regularMarketPrice	34.335
+regularMarketTime	1798572060
+regularMarketVolume	662352
 shortName	Fidelity MSCI Energy Index ETF
 sourceInterval	15
 symbol	FENY
-threeYearAverageReturn	0.1481193
+threeYearAverageReturn	0.1646569
 totalAssets	2092008832
 tradeable	False
 trailingAnnualDividendRate	0.0
 trailingAnnualDividendYield	0.0
-trailingPE	12.977737
+trailingPE	13.299227
 trailingPegRatio	None
 trailingThreeMonthNavReturns	-3.59101
 trailingThreeMonthReturns	-3.59101
 triggerable	True
-twoHundredDayAverage	33.3654
-twoHundredDayAverageChange	0.13960266
-twoHundredDayAverageChangePercent	0.004184055
+twoHundredDayAverage	33.41145
+twoHundredDayAverageChange	0.92354965
+twoHundredDayAverageChangePercent	0.027641712
 typeDisp	ETF
-volume	745524
+volume	662352
 yield	0.0232
 ytdReturn	39.6766

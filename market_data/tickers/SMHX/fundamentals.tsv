@@ -3,10 +3,10 @@ allTimeHigh	68.36
 allTimeLow	18.46
 ask	58.67
 askSize	1
-averageDailyVolume10Day	125480
-averageDailyVolume3Month	107565
-averageVolume	107565
-averageVolume10days	125480
+averageDailyVolume10Day	80410
+averageDailyVolume3Month	107738
+averageVolume	107738
+averageVolume10days	80410
 beta3Year	0.0
 bid	58.5
 bidSize	1
@@ -17,7 +17,7 @@ cryptoTradeable	False
 currency	USD
 customPriceAlertConfidence	HIGH
 dayHigh	48.86
-dayLow	48.063
+dayLow	48.25
 displayName	Fabless Semiconductor ETF
 dividendYield	0.02
 epsTrailingTwelveMonths	1.1808146
@@ -27,22 +27,22 @@ exchangeDataDelayedBy	15
 exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
-fiftyDayAverage	49.50194
-fiftyDayAverageChange	-0.84194183
-fiftyDayAverageChangePercent	-0.017008258
-fiftyTwoWeekChangePercent	32.037663
+fiftyDayAverage	48.79492
+fiftyDayAverageChange	-0.5249214
+fiftyDayAverageChangePercent	-0.010757706
+fiftyTwoWeekChangePercent	27.994179
 fiftyTwoWeekHigh	68.36
-fiftyTwoWeekHighChange	-19.7
-fiftyTwoWeekHighChangePercent	-0.28818023
+fiftyTwoWeekHighChange	-20.09
+fiftyTwoWeekHighChangePercent	-0.29388532
 fiftyTwoWeekLow	34.74
-fiftyTwoWeekLowChange	13.919998
-fiftyTwoWeekLowChangePercent	0.40069076
+fiftyTwoWeekLowChange	13.529999
+fiftyTwoWeekLowChangePercent	0.38946453
 fiftyTwoWeekRange	34.74 - 68.36
 firstTradeDateMilliseconds	1724851800000
 fullExchangeName	NasdaqGM
-fulldayChange	-2.5
-fulldayChangePercent	-4.8894973
-fulldayPrice	48.66
+fulldayChange	-0.9399986
+fulldayChangePercent	-1.9101781
+fulldayPrice	48.27
 fundFamily	VanEck
 fundInceptionDate	1724716800
 gmtOffSetMilliseconds	-18000000
@@ -54,33 +54,33 @@ legalType	Exchange Traded Fund
 longBusinessSummary	The fund normally invests at least 80% of its total assets in securities that comprise the fund’s benchmark index. The Fabless Index is composed of U.S.-listed common stocks of companies that derive at least 50% of their revenues from the semiconductor industry and operate as fabless semiconductor companies. The fund is non-diversified.
 longName	VanEck Fabless Semiconductor ETF
 market	us_market
-marketState	POST
+marketState	REGULAR
 maxAge	86400
 messageBoardId	finmb_1885852102
-navPrice	50.97
+navPrice	49.22
 netAssets	191492720.0
 netExpenseRatio	0.35
-open	48.83
+open	48.86
 phone	888-658-8287
 postMarketChange	-1.3199997
 postMarketChangePercent	-2.589758
 postMarketPrice	49.65
 postMarketTime	1797552295
-previousClose	51.16
+previousClose	49.21
 priceHint	2
-quoteSourceName	Delayed Quote
+quoteSourceName	Nasdaq Real Time Price
 quoteType	ETF
 region	US
-regularMarketChange	-2.5
-regularMarketChangePercent	-4.88663
+regularMarketChange	-0.9399986
+regularMarketChangePercent	-1.9101781
 regularMarketDayHigh	48.86
-regularMarketDayLow	48.063
-regularMarketDayRange	48.063 - 48.86
-regularMarketOpen	48.83
-regularMarketPreviousClose	51.16
-regularMarketPrice	48.66
-regularMarketTime	1797973200
-regularMarketVolume	68359
+regularMarketDayLow	48.25
+regularMarketDayRange	48.25 - 48.86
+regularMarketOpen	48.86
+regularMarketPreviousClose	49.21
+regularMarketPrice	48.27
+regularMarketTime	1798571359
+regularMarketVolume	17825
 shortName	VanEck Fabless Semiconductor ET
 sourceInterval	15
 symbol	SMHX
@@ -88,15 +88,15 @@ totalAssets	191492720
 tradeable	False
 trailingAnnualDividendRate	0.0
 trailingAnnualDividendYield	0.0
-trailingPE	41.20884
+trailingPE	40.87856
 trailingPegRatio	None
 trailingThreeMonthNavReturns	-17.05914
 trailingThreeMonthReturns	-17.05914
 triggerable	True
-twoHundredDayAverage	53.101654
-twoHundredDayAverageChange	-4.441654
-twoHundredDayAverageChangePercent	-0.08364437
+twoHundredDayAverage	53.324734
+twoHundredDayAverageChange	-5.0547333
+twoHundredDayAverageChangePercent	-0.09479153
 typeDisp	ETF
-volume	68359
+volume	17825
 yield	0.0002
 ytdReturn	21.35718
