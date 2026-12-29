@@ -2741,7 +2741,7 @@ def synthetic_bond_total_return(yields_pct: pd.Series,
     return pd.Series(dtype=float)
   n_total = int(round(maturity_years * periods_per_year))
   idx = [100.0]
-  values = y.values
+  values = y.to_numpy(dtype=float)
   for i in range(1, len(values)):
     c = values[i - 1] / periods_per_year  # coupon set at purchase
     ynew = values[i] / periods_per_year  # new periodic yield
@@ -2750,7 +2750,7 @@ def synthetic_bond_total_return(yields_pct: pd.Series,
       price = 1.0 + c * n
     else:
       price = c * (1 - (1 + ynew)**(-n)) / ynew + (1 + ynew)**(-n)
-    idx.append(idx[-1] * (price + c))
+    idx.append(float(idx[-1] * (price + c)))
   return pd.Series(idx, index=y.index, name=f"TR_{maturity_years:g}Y")
 
 
@@ -3078,7 +3078,7 @@ def cluster_order(corr: pd.DataFrame) -> List[str]:
   n = len(labels)
   if n <= 2:
     return labels
-  dist = 1.0 - corr.values.astype(float)
+  dist = 1.0 - corr.to_numpy(dtype=float)
   clusters: List[List[int]] = [[i] for i in range(n)]
   while len(clusters) > 1:
     best, pair = np.inf, (0, 1)
@@ -3150,8 +3150,8 @@ def effective_number_of_bets(weights: pd.Series, cov: pd.DataFrame) -> float:
   held = w_full[w_full.abs() > 1e-12].index
   if len(held) == 0:
     return float("nan")
-  sub = cov.loc[held, held].values
-  w = w_full[held].values
+  sub = cov.loc[held, held].to_numpy(dtype=float)
+  w = w_full[held].to_numpy(dtype=float)
   eigval, eigvec = np.linalg.eigh(sub)
   eigval = np.clip(eigval, 0, None)
   pw = eigvec.T @ w
@@ -3166,9 +3166,10 @@ def effective_number_of_bets(weights: pd.Series, cov: pd.DataFrame) -> float:
 
 def diversification_ratio(weights: pd.Series, cov: pd.DataFrame) -> float:
   """Weighted average vol divided by portfolio vol (1 = no diversification)."""
-  w = weights.reindex(cov.index).fillna(0).values.astype(float)
-  vols = np.sqrt(np.diag(cov.values))
-  port_vol = float(np.sqrt(w @ cov.values @ w))
+  w = weights.reindex(cov.index).fillna(0).to_numpy(dtype=float)
+  cov_arr = cov.to_numpy(dtype=float)
+  vols = np.sqrt(np.diag(cov_arr))
+  port_vol = float(np.sqrt(w @ cov_arr @ w))
   return float((w * vols).sum() / port_vol) if port_vol > 0 else float("nan")
 
 
@@ -3348,6 +3349,7 @@ def random_portfolio_cloud(returns: pd.DataFrame,
   r = returns.dropna()
   mu = r.mean().to_numpy(dtype=float) * periods_per_year
   cov = r.cov() * periods_per_year
+  cov_arr = cov.to_numpy(dtype=float)
   rng = np.random.default_rng(seed)
   rows: List[Dict[str, Any]] = []
   k = r.shape[1]
@@ -3355,7 +3357,7 @@ def random_portfolio_cloud(returns: pd.DataFrame,
     w = rng.dirichlet(np.ones(k) * 0.6)
     if w.max() > max_weight:
       continue
-    vol = float(np.sqrt(w @ cov.values @ w))
+    vol = float(np.sqrt(w @ cov_arr @ w))
     ret = float(w @ mu)
     rows.append({
         "vol": vol * 100,
@@ -3379,7 +3381,9 @@ def portfolio_point(returns: pd.DataFrame,
   w = w / w.sum()
   mu = r.mean() * periods_per_year
   cov = r.cov() * periods_per_year
-  vol = float(np.sqrt(w.values @ cov.values @ w.values))
+  w_arr = w.to_numpy(dtype=float)
+  cov_arr = cov.to_numpy(dtype=float)
+  vol = float(np.sqrt(w_arr @ cov_arr @ w_arr))
   ret = float((w * mu).sum())
   return {
       "ret": ret * 100,

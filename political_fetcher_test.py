@@ -181,7 +181,7 @@ class PoliticalFetcherTest(unittest.TestCase):
       elif "/events" in url:
         resp.json.return_value = [_event(1)]
       else:
-        resp.json.return_value = []  # VoteHub: no polls
+        resp.json.return_value = {"items": [], "total": 0}  # VoteHub: no polls
       return resp
 
     mock_get.side_effect = fake
@@ -197,6 +197,47 @@ class PoliticalFetcherTest(unittest.TestCase):
     self.assertAlmostEqual(df.iloc[1]["Prob"], 0.35)
     self.assertTrue(self.fetcher.odds_file.exists())
     self.assertTrue(self.fetcher.events_file.exists())
+
+  @patch("political_fetcher.requests.get")
+  def test_fetch_approval_paginated_envelope(self, mock_get):
+    today = datetime.date.today()
+    d0 = (today - datetime.timedelta(days=2)).strftime("%Y-%m-%d")
+    d1 = (today - datetime.timedelta(days=1)).strftime("%Y-%m-%d")
+    resp = unittest.mock.MagicMock()
+    resp.raise_for_status.return_value = None
+    resp.json.return_value = {
+        "items": [{
+            "end_date":
+                d0,
+            "answers": [{
+                "choice": "Approve",
+                "pct": 40
+            }, {
+                "choice": "Disapprove",
+                "pct": 56
+            }]
+        }, {
+            "end_date":
+                d1,
+            "answers": [{
+                "choice": "Approve",
+                "pct": 42
+            }, {
+                "choice": "Disapprove",
+                "pct": 54
+            }]
+        }],
+        "total": 2,
+    }
+    mock_get.return_value = resp
+    df = self.fetcher.fetch_approval(days=2)
+    self.assertFalse(df.empty)
+    appr = df[(df["Date"] == d1) & (df["Outcome"] == "Approve")]
+    self.assertAlmostEqual(appr["Prob"].item(), 0.41)
+    call_url = mock_get.call_args[0][0]
+    call_params = mock_get.call_args[1]["params"]
+    self.assertEqual(call_url, "https://polling.votehub.com/polls")
+    self.assertEqual(call_params["subject"], "Donald Trump")
 
 
 if __name__ == "__main__":

@@ -28,9 +28,10 @@ import config
 
 GAMMA_URL = "https://gamma-api.polymarket.com"
 CLOB_HISTORY_URL = "https://clob.polymarket.com/prices-history"
-VOTEHUB_URL = "https://api.votehub.com/polls"
-APPROVAL_SUBJECT = "Trump"
+VOTEHUB_URL = "https://polling.votehub.com/polls"
+APPROVAL_SUBJECT = "Donald Trump"
 APPROVAL_WINDOW_DAYS = 14
+VOTEHUB_LIMIT = 500
 MAX_OUTCOMES = 6  # Cap per event (e.g. 128-candidate nominee markets).
 ODDS_COLUMNS = [
     "Date", "Key", "Category", "Question", "Outcome", "Prob", "Volume_USD",
@@ -300,10 +301,16 @@ class PoliticalFetcher:
     """Fetches approval polls and returns the last `days` of daily averages."""
     today = datetime.date.today()
     start = (today - datetime.timedelta(days=days)).strftime("%Y-%m-%d")
-    polls = self._get_json(VOTEHUB_URL, {
-        "poll_type": "approval",
-        "subject": APPROVAL_SUBJECT
-    }, f"votehub_{today:%Y%m%d}")
+    fetch_start = (today - datetime.timedelta(days=days + APPROVAL_WINDOW_DAYS)
+                  ).strftime("%Y-%m-%d")
+    payload = self._get_json(
+        VOTEHUB_URL, {
+            "poll_type": "approval",
+            "subject": APPROVAL_SUBJECT,
+            "start_date": fetch_start,
+            "limit": VOTEHUB_LIMIT,
+        }, f"votehub_{today:%Y%m%d}_{fetch_start}")
+    polls = payload.get("items", []) if isinstance(payload, dict) else payload
     if not polls:
       self.logger.warning("VoteHub approval polls unavailable")
       return pd.DataFrame(columns=ODDS_COLUMNS)

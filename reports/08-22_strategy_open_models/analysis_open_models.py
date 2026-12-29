@@ -195,12 +195,12 @@ def compute_ewma_correlation(returns_df: pd.DataFrame,
 
   weighted_mean = np.zeros(num_cols)
   for col_idx, col in enumerate(cols):
-    series = clean_returns[col].fillna(0.0).values
+    series = clean_returns[col].fillna(0.0).to_numpy(dtype=float)
     weighted_mean[col_idx] = np.sum(weights * series)
 
-  centered = np.zeros_like(clean_returns.values)
+  centered = np.zeros_like(clean_returns.to_numpy(dtype=float))
   for col_idx, col in enumerate(cols):
-    series = clean_returns[col].fillna(0.0).values
+    series = clean_returns[col].fillna(0.0).to_numpy(dtype=float)
     centered[:, col_idx] = series - weighted_mean[col_idx]
 
   for i in range(num_cols):
