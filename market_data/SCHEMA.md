@@ -22,12 +22,12 @@ This report documents the file structures and column data types used in `market_
 ### `news.tsv` - News Data (RSS + AlphaVantage Sentiment)
 | Column | Type | Example |
 |---|---|---|
-| Date | str | 2026-12-29 |
-| Source | str | Google |
-| Sentiment | float64 | 0.0 |
-| Headline | str | 31.22 [FXIUSDT] Futures, FXI/USDT Perpetual Con... |
-| Summary | str | A bigger yield looks like an easy win until you... |
-| URL | str | https://news.google.com/rss/articles/CBMiTEFVX3... |
+| Date | str | 2026-12-30 |
+| Source | str | Yahoo |
+| Sentiment | float64 | 0.021 |
+| Headline | str | $500,000 In Cash Fund SGOV: Stay, Or Lock In A ... |
+| Summary | str | Say you keep $500,000 of cash in SGOV, a fund t... |
+| URL | str | https://www.trefis.com/stock/sgov/articles/6395... |
 
 ## 2. Topic Files (Example: `Data Center Power`)
 ### `news.tsv` - Topic News
