@@ -3,7 +3,6 @@
 
 .PHONY: help setup format test test-unit test-auth server server-bg server-stop server-status fetch fetch-data sync-notebooklm sync pull private-pull sync-pc sync-vault market-fetch shipping-fetch political-fetch reports-macro portfolio portfolio-offline sync-news reports-periodic sync-reports dashboard-build yahoo-creds schwab-auth schwab-check-auth deploy-preview reports-historical notebooklm-auth backup-reports git-audit git-compact git-backup git-prune-pngs clean
 
-PYTHON_BIN := $(shell which python3.11 2>/dev/null || which python3)
 export PYTHONSAFEPATH := 1
 export PYTHONPATH := $(CURDIR)
 
@@ -182,8 +181,10 @@ sync: fetch
 
 # Fast-forward pull public (and private, if present) git repositories
 pull:
-	@git pull --ff-only origin main
+	@git diff --quiet && git diff --cached --quiet
+	$(if $(wildcard .private_git),@$(PRIVATE_GIT) diff --quiet && $(PRIVATE_GIT) diff --cached --quiet)
 	$(if $(wildcard .private_git),@$(MAKE) private-pull)
+	@git fetch origin main && git merge-base --is-ancestor HEAD origin/main && git reset --hard origin/main
 
 # Best-effort remote PC pull if PC_SSH and PC_REPO are set in .env or environment
 sync-pc:
