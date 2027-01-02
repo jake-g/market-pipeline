@@ -361,7 +361,45 @@ TICKER_SEARCH_TERMS: Dict[str, str] = {
     "AI Safety Pause":
         '("AI safety pause" OR "Anthropic delay" OR "Dario Amodei" OR "frontier AI safety")',
     "Bitcoin Quantum Resistance":
-        '("Bitcoin quantum" OR "BIP 360" OR "P2MR" OR "quantum resistant bitcoin")'
+        '("Bitcoin quantum" OR "BIP 360" OR "P2MR" OR "quantum resistant bitcoin")',
+    "NVIDIA Leadership":
+        '("Jensen Huang" OR "NVIDIA CEO" OR "NVIDIA board" OR "NVIDIA leadership")',
+    "OpenAI":
+        '("OpenAI" AND ("governance" OR "lawsuit" OR "cash burn" OR "restructuring" OR "departures" OR "IPO"))',
+    "Anthropic Crackdown":
+        '("Anthropic crackdown" OR "Anthropic ban" OR "Anthropic distillation" OR "Claude terms of service" OR "Anthropic API")',
+    "Open Source AI":
+        '("open source AI" OR "open-weight AI" OR "open weights" OR "DeepSeek" OR "Qwen" OR "Meta Llama")',
+    "GPU vs TPU":
+        '("GPU vs TPU" OR "Google TPU" OR "Ironwood TPU" OR "NVIDIA vs TPU" OR "AI ASIC vs GPU")',
+    "AI Model Race 2027":
+        '("frontier AI model" OR "OpenAI Anthropic Google" OR "AI benchmark leader")',
+    "AGI Timeline":
+        '("AGI timeline" OR "artificial general intelligence" OR "recursive self-improvement")',
+    "US Iran Strikes":
+        '("US strikes Iran" OR "US Iran strikes" OR "Israel Iran strikes" OR "Iran ceasefire")',
+    "Iran Regime Change":
+        '("Iran regime change" OR "Iran leadership change" OR "Iran supreme leader")',
+    "Cuba":
+        '("Cuba economy" OR "US Cuba" OR "Cuba crisis")',
+    "Cuba Sanctions":
+        '("Cuba sanctions" OR "US Cuba ceasefire" OR "Cuba blockade")',
+    "Cuba Regime Change":
+        '("Cuba regime" OR "Diaz-Canel" OR "Cuba leadership")',
+    "Taiwan Blockade":
+        '("Taiwan blockade" OR "PLA Taiwan" OR "Taiwan Strait drills")',
+    "Shipping & Freight":
+        '("Ocean freight shipping" OR "Maritime logistics" OR "Container rates")',
+    "Tariffs & Trade War":
+        '("US tariffs" OR "Trade war" OR "Customs tariffs")',
+    "HBM Memory Shortage":
+        '("HBM shortage" OR "High Bandwidth Memory" OR "HBM4" OR "DRAM shortage")',
+    "AI Debt Issuance":
+        '("AI debt financing" OR "AI bond issuance" OR "data center debt")',
+    "NSA CNSA 2.0":
+        '("CNSA 2.0" OR "NSA post-quantum" OR "ML-KEM" OR "ML-DSA")',
+    "Venezuela Oil":
+        '("Venezuela oil" OR "PDVSA" OR "Venezuela crude")'
 }
 
 # FRED Economic Data Series

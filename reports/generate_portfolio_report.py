@@ -53,7 +53,7 @@ load_env_file(env_path)
 
 env_active = os.environ.get("ACTIVE_TRADING_PORTFOLIOS", "")
 if env_active:
-  # Normalise to the TSV basename form (e.g. 'vanguard__individual_8479')
+  # Normalise to the TSV basename form (e.g. 'brokerage__individual_0001')
   # so membership tests against filenames actually match.
   ACTIVE_TRADING_PORTFOLIOS = [
       safe_portfolio_name(p) for p in env_active.split(",") if p.strip()
@@ -222,13 +222,8 @@ def _summarize_snapshot_df(
     return None
   clean = df[~df["Portfolio_Name"].astype(str).str.
              contains("Example", case=False, na=False)].copy()
-  names_low = clean["Portfolio_Name"].astype(str).str.lower()
-  # Exclude deprecated Vanguard accounts only once Schwab Roth is present
-  # (post-ACATS), preserving seamless continuity across pre-transfer history.
-  has_schwab_roth = names_low.str.contains("charles schwab.*roth").any()
-  if has_schwab_roth:
-    clean = clean[~clean["Portfolio_Name"].astype(str).
-                  apply(is_deprecated_account)]
+  clean = clean[~clean["Portfolio_Name"].astype(str).apply(is_deprecated_account
+                                                          )]
   if clean.empty:
     return None
 
@@ -358,7 +353,7 @@ def create_net_worth_timeline_chart(nw_df: pd.DataFrame, filename: str) -> str:
       ("K401", "401(k)", "#2A9D8F"),
       ("Wealthfront_Cash", "Wealthfront / Cash", "#457B9D"),
       ("Equity_Plan_Crypto", "Equity Plan & Crypto", "#E9C46A"),
-      ("HSA", "HSA (Schwab + HealthEquity)", "#F4A261"),
+      ("HSA", "HSA (Schwab)", "#F4A261"),
       ("Roth_IRA", "Roth IRA", "#E76F51"),
   ]
   stacks = [
@@ -824,7 +819,7 @@ def generate_report():
           ("401(k)", "K401"),
           ("Wealthfront / Cash", "Wealthfront_Cash"),
           ("Equity Plan & Crypto", "Equity_Plan_Crypto"),
-          ("HSA (Schwab + HealthEquity)", "HSA"),
+          ("HSA (Schwab)", "HSA"),
           ("Roth IRA", "Roth_IRA"),
           ("**Total Tracked Net Worth**", "Total_Net_Worth"),
       ]

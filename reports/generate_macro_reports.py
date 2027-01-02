@@ -66,12 +66,19 @@ POLITICAL_DASHBOARD: List[Tuple[str, str, Optional[str]]] = [
     ("Fed hikes in 2027 (top)", "fed_hikes_2027", None),
     ("Fed funds end-2027 (top)", "fed_rate_end_2027", None),
     ("US recession 2027", "us_recession_2027", "Yes"),
-    ("Shutdown by Dec 31", "gov_shutdown", "December 31"),
+    ("Gov shutdown (top)", "gov_shutdown", None),
     ("Taiwan invasion by 2027", "china_taiwan_invasion_2027", "Yes"),
+    ("US–Iran ceasefire (Feb '27)", "us_iran_ceasefire", "February 28, 2027"),
+    ("Israel–Iran ceasefire (Feb '27)", "israel_iran_ceasefire",
+     "February 28, 2027"),
+    ("Iran regime falls Q1 '27", "iran_regime_fall_q1_2027", "Yes"),
     ("Iran blockade end (top)", "iran_blockade_end", None),
-    ("AI bubble burst (top)", "ai_bubble_burst", None),
+    ("Hormuz normal (Dec '27)", "hormuz_traffic_normal", "December 31, 2027"),
+    ("Cuba regime falls (top)", "cuba_regime_falls", None),
+    ("US–Cuba ceasefire (Jan 15)", "us_cuba_ceasefire", "January 15, 2027"),
+    ("Jensen out again (top)", "jensen_out_again", None),
     ("AI default <2028 (top)", "ai_companies_default_2028", None),
-    ("Best AI model end-2026", "best_ai_model_2026", None),
+    ("Best AI model 2027 (top)", "best_ai_model_2027", None),
     ("House → Democrats (resolved)", "house_2026", "Democratic Party"),
     ("Senate → Democrats (resolved)", "senate_2026", "Democratic Party"),
     ("Trump approve (14d)", "approval_trump", "Approve"),
@@ -80,23 +87,27 @@ POLITICAL_DASHBOARD: List[Tuple[str, str, Optional[str]]] = [
 # (label, key, outcome) for the geopolitics tail-risk dashboard.
 POLITICAL_TAIL_RISKS: List[Tuple[str, str, Optional[str]]] = [
     ("China invades Taiwan by 2027", "china_taiwan_invasion_2027", "Yes"),
-    ("China–Taiwan clash", "china_taiwan_clash", "Yes"),
-    ("China–Taiwan blockade", "china_taiwan_blockade", "Yes"),
-    ("US–China military clash", "us_china_military_clash", "Yes"),
+    ("China–Taiwan blockade (top)", "china_taiwan_blockade", None),
+    ("US–Iran ceasefire (Feb '27)", "us_iran_ceasefire", "February 28, 2027"),
+    ("Israel–Iran ceasefire (Feb '27)", "israel_iran_ceasefire",
+     "February 28, 2027"),
+    ("Iran leadership change (top)", "iran_leadership_change", None),
+    ("Iran regime falls Q1 '27", "iran_regime_fall_q1_2027", "Yes"),
     ("Iran blockade ends (top)", "iran_blockade_end", None),
-    ("Hormuz traffic normal", "hormuz_traffic_normal", "Yes"),
-    ("US invades Iran", "us_invade_iran", "Yes"),
-    ("Iran regime falls 2026", "iran_regime_fall_2026", "Yes"),
-    ("US strikes Cuba", "us_strike_cuba", "Yes"),
-    ("NK invades SK", "nk_invade_sk", "Yes"),
-    ("India–Pakistan strike", "india_pakistan_strike", "Yes"),
-    ("Ukraine joins NATO", "ukraine_nato", "Yes"),
-    ("US default 2027", "us_default_2027", "Yes"),
+    ("Hormuz normal (Dec '27)", "hormuz_traffic_normal", "December 31, 2027"),
+    ("Cuba regime falls (top)", "cuba_regime_falls", None),
+    ("US–Cuba ceasefire (Jan 15)", "us_cuba_ceasefire", "January 15, 2027"),
+    ("Russia–Ukraine ceasefire (Dec '27)", "russia_ukraine_ceasefire",
+     "December 31, 2027"),
+    ("India–Pakistan clash (top)", "india_pakistan_clash", None),
     ("US recession 2027", "us_recession_2027", "Yes"),
     ("S&P 500 bear market (top)", "sp500_bear_market", None),
-    ("AI bubble burst (top)", "ai_bubble_burst", None),
-    ("AI company default <2028", "ai_companies_default_2028", None),
-    ("DeepSeek Blackwell confirmed", "deepseek_blackwell_chips", None),
+    ("Jensen out again (top)", "jensen_out_again", None),
+    ("AI company default <2028 (top)", "ai_companies_default_2028", None),
+    ("Anthropic bankruptcy (top)", "anthropic_bankruptcy", None),
+    ("Open-source #1 Arena (top)", "open_source_arena_1", None),
+    ("BTC crypto broken (top)", "btc_crypto_broken", None),
+    ("DeepSeek Blackwell (top)", "deepseek_blackwell_chips", None),
 ]
 # Section title -> (categories, plots embedded under the section).
 POLITICAL_SECTIONS: Dict[str, Tuple[List[str], List[str]]] = {
@@ -1220,12 +1231,25 @@ def _political_read_through(get: Any) -> List[str]:
     else:
       bullets.append(f"**Jan 2027 FOMC contested**: top outcome "
                      f"`{fomc['outcome']}` only {p:.0f}%.")
-  hormuz = get("hormuz_traffic_normal", "Yes")
+  hormuz = get("hormuz_traffic_normal", "December 31, 2027")
   if hormuz:
     p = hormuz["prob"] * 100
-    bullets.append(
-        f"**Oil tail open**: Hormuz-normal-by-Dec-31 only {p:.0f}%." if p <
-        25 else f"**Hormuz normalization priced** at {p:.0f}%.")
+    bullets.append(f"**Oil / Hormuz risk**: normal traffic by Dec '27 only "
+                   f"{p:.0f}%.")
+  iran_rf = get("iran_regime_fall_q1_2027", "Yes")
+  iran_cf = get("us_iran_ceasefire", "February 28, 2027")
+  cuba_rf = get("cuba_regime_falls", None)
+  if iran_rf or iran_cf or cuba_rf:
+    parts = []
+    if iran_cf:
+      parts.append(f"US–Iran ceasefire `{iran_cf['outcome']}` "
+                   f"({iran_cf['prob']*100:.0f}%)")
+    if iran_rf:
+      parts.append(f"Iran regime fall Q1 '27 ({iran_rf['prob']*100:.0f}%)")
+    if cuba_rf:
+      parts.append(f"Cuba regime falls `{cuba_rf['outcome']}` "
+                   f"({cuba_rf['prob']*100:.0f}%)")
+    bullets.append("**Active conflict watch**: " + "; ".join(parts) + ".")
   house, senate = get("house_2026",
                       "Democratic Party"), get("senate_2026",
                                                "Democratic Party")
@@ -1253,9 +1277,9 @@ def _political_read_through(get: Any) -> List[str]:
         f"**Recession risk elevated**: {yr_label} recession {p:.0f}%." if p >
         30 else
         f"**Growth scare contained**: {yr_label} recession priced at {p:.0f}%.")
-  sd = get("gov_shutdown", "December 31")
+  sd = get("gov_shutdown", None)
   if sd and sd["prob"] * 100 > 50:
-    bullets.append(f"**Fiscal noise ahead**: shutdown by Dec 31 at "
+    bullets.append(f"**Fiscal noise ahead**: shutdown `{sd['outcome']}` at "
                    f"{sd['prob']*100:.0f}%.")
   return bullets[:6]
 

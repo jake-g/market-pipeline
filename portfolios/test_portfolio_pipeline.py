@@ -34,10 +34,10 @@ class TestPortfolioPipeline(unittest.TestCase):
   def test_safe_portfolio_name_matches_tsv_basename(self):
     """Raw .env names must normalise to the TSV filename stem."""
     cases = {
-        "Vanguard : INDIVIDUAL -8479":
-            "vanguard__individual_8479",
-        "Charles Schwab : HEALTH_SAVINGS_ACCOUNT_HSA -451":
-            "charles_schwab__health_savings_account_hsa_451",
+        "Brokerage : INDIVIDUAL -5678":
+            "brokerage__individual_5678",
+        "Brokerage : HEALTH_SAVINGS_ACCOUNT_HSA -1234":
+            "brokerage__health_savings_account_hsa_1234",
         "Coinbase: Crypto":
             "coinbase_crypto",
         "example_active_account":
@@ -513,7 +513,7 @@ class TestSchwabPortfolioFetcher(unittest.TestCase):
             "Daily_Gain_Pct": 0.02,
         },
         {
-            "Portfolio_Name": "Vanguard : INDIVIDUAL -7991",
+            "Portfolio_Name": "Brokerage : INDIVIDUAL -1234",
             "Total_Value": 19500.0,
             "Position_Count": 2,
             "Total_Gain_Net": 4000.0,
@@ -523,7 +523,7 @@ class TestSchwabPortfolioFetcher(unittest.TestCase):
         },
         {
             "Portfolio_Name":
-                "Vanguard : EMPLOYEE_RETIREMENT_ACCOUNT_401K -3926",
+                "Vanguard : EMPLOYEE_RETIREMENT_ACCOUNT_401K -0000",
             "Total_Value":
                 40000.0,
             "Position_Count":
@@ -604,7 +604,7 @@ class TestSchwabPortfolioFetcher(unittest.TestCase):
             "Day_Change_Pct": 0.0,
         },
     ]).to_csv(
-        os.path.join(tsvs_dir, "vanguard__individual_7991.tsv"),
+        os.path.join(tsvs_dir, "brokerage__individual_1234.tsv"),
         sep="\t",
         index=False,
     )
@@ -681,7 +681,7 @@ class TestSchwabPortfolioFetcher(unittest.TestCase):
     }]).to_csv(
         os.path.join(
             tsvs_dir,
-            "vanguard__employee_retirement_account_401k_3926.tsv",
+            "vanguard__employee_retirement_account_401k_0000.tsv",
         ),
         sep="\t",
         index=False,
@@ -727,7 +727,7 @@ class TestSchwabPortfolioFetcher(unittest.TestCase):
     env_overrides = {
         "PORTFOLIOS_DATA_DIR": self.temp_dir,
         "SCHWAB_ACCOUNT_NAMES": acct_map,
-        "ACTIVE_TRADING_PORTFOLIOS": ("Vanguard : INDIVIDUAL -7991,"
+        "ACTIVE_TRADING_PORTFOLIOS": ("Brokerage : INDIVIDUAL -1234,"
                                       "Charles Schwab : INDIVIDUAL -0001,"
                                       "Charles Schwab : ROTH_IRA -0002"),
         "IGNORED_PORTFOLIO_PREFIXES": "",
@@ -767,8 +767,8 @@ class TestSchwabPortfolioFetcher(unittest.TestCase):
                            15250.0,
                            places=2)
 
-    self.assertIn("Vanguard : INDIVIDUAL -7991", names)
-    self.assertIn("Vanguard : EMPLOYEE_RETIREMENT_ACCOUNT_401K -3926", names)
+    self.assertIn("Brokerage : INDIVIDUAL -1234", names)
+    self.assertIn("Vanguard : EMPLOYEE_RETIREMENT_ACCOUNT_401K -0000", names)
     self.assertIn("Charles Schwab : PERFORMANCE_PLAN", names)
     self.assertEqual(names.count("Wealthfront : BROKERAGE_CASH"), 2)
 
@@ -851,7 +851,7 @@ class TestSchwabPortfolioFetcher(unittest.TestCase):
         "Unrealized_PnL_Net": 500.0,
         "Day_Change_Net": 10.0,
     }]).to_csv(
-        os.path.join(tsvs_dir, "vanguard__individual_7991.tsv"),
+        os.path.join(tsvs_dir, "brokerage__individual_1234.tsv"),
         sep="\t",
         index=False,
     )
@@ -877,7 +877,7 @@ class TestSchwabPortfolioFetcher(unittest.TestCase):
     }]).to_csv(
         os.path.join(
             tsvs_dir,
-            "vanguard__employee_retirement_account_401k_3926.tsv",
+            "vanguard__employee_retirement_account_401k_0000.tsv",
         ),
         sep="\t",
         index=False,
@@ -885,7 +885,7 @@ class TestSchwabPortfolioFetcher(unittest.TestCase):
 
     schwab_portfolio_fetcher.rebuild_aggregates_from_tsvs(
         portfolios_base_dir=self.temp_dir,
-        active_portfolios=["vanguard__individual_7991"],
+        active_portfolios=["brokerage__individual_1234"],
     )
 
     comb_all = pd.read_csv(
@@ -1066,14 +1066,14 @@ class TestPortfolioLookthrough(unittest.TestCase):
               "Ticker": "GOOG",
               "Current_Value": 2000.0
           },
-      ]).to_csv(tsvs / "charles_schwab__individual_351.tsv",
+      ]).to_csv(tsvs / "charles_schwab__individual_0001.tsv",
                 sep="\t",
                 index=False)
       # Deprecated Vanguard account (must be skipped!)
       pd.DataFrame([{
           "Ticker": "VTI",
           "Current_Value": 99999.0
-      }]).to_csv(tsvs / "vanguard__individual_7991.tsv", sep="\t", index=False)
+      }]).to_csv(tsvs / "vanguard__individual_0000.tsv", sep="\t", index=False)
       # Example account (must be skipped!)
       pd.DataFrame([{
           "Ticker": "AAPL",
@@ -1089,7 +1089,7 @@ class TestPortfolioLookthrough(unittest.TestCase):
       self.assertTrue((tsvs / LOOKTHROUGH_TSV_NAME).exists())
       self.assertTrue((tsvs / LOOKTHROUGH_SUMMARY_NAME).exists())
       self.assertEqual(meta["accounts_included"],
-                       ["charles_schwab__individual_351"])
+                       ["charles_schwab__individual_0001"])
       self.assertAlmostEqual(float(meta["total_portfolio_value"]), 12000.0)
       by_t = df.set_index("Ticker").to_dict(orient="index")
       self.assertAlmostEqual(float(by_t["MSFT"]["ETF_Value"]), 6000.0)
@@ -1099,7 +1099,7 @@ class TestPortfolioLookthrough(unittest.TestCase):
       loaded_df, loaded_meta = load_lookthrough_portfolio(pdir)
       self.assertEqual(len(loaded_df), len(df))
       self.assertEqual(loaded_meta["accounts_included"],
-                       ["charles_schwab__individual_351"])
+                       ["charles_schwab__individual_0001"])
 
       # Cached load returns persisted artifact without calling export.
       cached_df, cached_meta = load_or_compute_lookthrough(
@@ -1112,7 +1112,7 @@ class TestPortfolioLookthrough(unittest.TestCase):
       self.assertEqual(cached_meta["total_portfolio_value"], 12000.0)
 
       # Updating an account TSV with a newer mtime triggers automatic refresh.
-      acct_path = tsvs / "charles_schwab__individual_351.tsv"
+      acct_path = tsvs / "charles_schwab__individual_0001.tsv"
       pd.DataFrame([
           {
               "Ticker": "VTI",
