@@ -1,15 +1,15 @@
 Metric	Value
 allTimeHigh	51.26
 allTimeLow	48.08
-ask	49.31
-askSize	38800
-averageDailyVolume10Day	2761530
-averageDailyVolume3Month	1965725
-averageVolume	1965725
-averageVolume10days	2761530
+ask	0.0
+askSize	14900
+averageDailyVolume10Day	2857280
+averageDailyVolume3Month	1978374
+averageVolume	1978374
+averageVolume10days	2857280
 beta3Year	0.11
-bid	49.3
-bidSize	20800
+bid	0.0
+bidSize	6000
 category	Ultrashort Bond
 companyOfficers	[]
 corporateActions	[]
@@ -17,7 +17,7 @@ cryptoTradeable	False
 currency	USD
 customPriceAlertConfidence	HIGH
 dayHigh	49.31
-dayLow	49.29
+dayLow	49.28
 displayName	Ultra-Short Bond ETF Shares
 dividendYield	4.27
 esgPopulated	False
@@ -26,23 +26,23 @@ exchangeDataDelayedBy	0
 exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
-fiftyDayAverage	49.4461
-fiftyDayAverageChange	-0.14109802
-fiftyDayAverageChangePercent	-0.0028535724
-fiftyTwoWeekChangePercent	-1.0935009
+fiftyDayAverage	49.4334
+fiftyDayAverageChange	-0.15340042
+fiftyDayAverageChangePercent	-0.0031031736
+fiftyTwoWeekChangePercent	-1.1434317
 fiftyTwoWeekHigh	50.03
-fiftyTwoWeekHighChange	-0.7249985
-fiftyTwoWeekHighChangePercent	-0.014491275
+fiftyTwoWeekHighChange	-0.75
+fiftyTwoWeekHighChangePercent	-0.014991006
 fiftyTwoWeekLow	49.23
-fiftyTwoWeekLowChange	0.07500076
-fiftyTwoWeekLowChangePercent	0.0015234768
+fiftyTwoWeekLowChange	0.049999237
+fiftyTwoWeekLowChangePercent	0.0010156254
 fiftyTwoWeekRange	49.23 - 50.03
 firstTradeDateMilliseconds	1617802200000
-fiveYearAverageReturn	0.0382463
+fiveYearAverageReturn	0.0381836
 fullExchangeName	Cboe US
-fulldayChange	0.010002136
-fulldayChangePercent	0.020290367
-fulldayPrice	49.305
+fulldayChange	-0.010101318
+fulldayChangePercent	-0.020485334
+fulldayPrice	49.28
 fundFamily	Vanguard
 fundInceptionDate	1617667200
 gmtOffSetMilliseconds	-18000000
@@ -53,37 +53,37 @@ legalType	Exchange Traded Fund
 longBusinessSummary	The fund employs an active management approach, investing in a diversified portfolio of high-quality and, to a lesser extent, medium-quality bonds. It is expected to maintain a dollar-weighted average maturity of 0 to 2 years. Under normal circumstances, the fund will invest at least 80% of its assets in fixed income securities.
 longName	Vanguard Ultra-Short Bond ETF
 market	us_market
-marketState	REGULAR
+marketState	CLOSED
 maxAge	86400
 messageBoardId	finmb_702253379
-navPrice	49.3
+navPrice	49.28
 netAssets	10156126200.0
 netExpenseRatio	0.1
-open	49.29
+open	49.3
 phone	800-523-1036
-postMarketChange	-0.0048980713
-postMarketChangePercent	-0.00993826
-postMarketPrice	49.2801
-postMarketTime	1798142975
-previousClose	49.295
+postMarketChange	0.019901276
+postMarketChangePercent	0.040384084
+postMarketPrice	49.2999
+postMarketTime	1798756917
+previousClose	49.31
 priceHint	2
 quoteSourceName	Nasdaq Real Time Price
 quoteType	ETF
 region	US
-regularMarketChange	0.010002136
-regularMarketChangePercent	0.020290367
+regularMarketChange	-0.0300026
+regularMarketChangePercent	-0.0608448
 regularMarketDayHigh	49.31
-regularMarketDayLow	49.29
-regularMarketDayRange	49.29 - 49.31
-regularMarketOpen	49.29
-regularMarketPreviousClose	49.295
-regularMarketPrice	49.305
-regularMarketTime	1798572145
-regularMarketVolume	1109194
+regularMarketDayLow	49.28
+regularMarketDayRange	49.28 - 49.31
+regularMarketOpen	49.3
+regularMarketPreviousClose	49.31
+regularMarketPrice	49.28
+regularMarketTime	1798750800
+regularMarketVolume	2114231
 shortName	Vanguard Ultra-Short Bond ETF
 sourceInterval	15
 symbol	VUSB
-threeYearAverageReturn	0.047474697
+threeYearAverageReturn	0.0468394
 totalAssets	10156126208
 tradeable	False
 trailingAnnualDividendRate	0.0
@@ -92,10 +92,10 @@ trailingPegRatio	None
 trailingThreeMonthNavReturns	0.6647
 trailingThreeMonthReturns	0.6647
 triggerable	True
-twoHundredDayAverage	49.614876
-twoHundredDayAverageChange	-0.3098755
-twoHundredDayAverageChangePercent	-0.0062456164
+twoHundredDayAverage	49.6083
+twoHundredDayAverageChange	-0.32830048
+twoHundredDayAverageChangePercent	-0.006617854
 typeDisp	ETF
-volume	1109194
+volume	2114231
 yield	0.0427
 ytdReturn	3.0197

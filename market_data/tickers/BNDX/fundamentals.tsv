@@ -1,12 +1,12 @@
 Metric	Value
 allTimeHigh	59.27
-allTimeLow	46.63
+allTimeLow	46.6
 ask	47.99
 askSize	22
-averageDailyVolume10Day	7654170
-averageDailyVolume3Month	5838612
-averageVolume	5838612
-averageVolume10days	7654170
+averageDailyVolume10Day	7593330
+averageDailyVolume3Month	5807042
+averageVolume	5807042
+averageVolume10days	7593330
 beta3Year	0.61
 bid	47.91
 bidSize	11
@@ -16,8 +16,8 @@ corporateActions	[]
 cryptoTradeable	False
 currency	USD
 customPriceAlertConfidence	HIGH
-dayHigh	46.88
-dayLow	46.81
+dayHigh	46.72
+dayLow	46.6
 displayName	Total Intl Bond Idx Fd ETF
 dividendDate	1496793600
 dividendYield	4.63
@@ -27,23 +27,23 @@ exchangeDataDelayedBy	15
 exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
-fiftyDayAverage	47.4098
-fiftyDayAverageChange	-0.5300026
-fiftyDayAverageChangePercent	-0.011179178
-fiftyTwoWeekChangePercent	-2.9350996
+fiftyDayAverage	47.3918
+fiftyDayAverageChange	-0.7817993
+fiftyDayAverageChangePercent	-0.016496511
+fiftyTwoWeekChangePercent	-3.518939
 fiftyTwoWeekHigh	49.23
-fiftyTwoWeekHighChange	-2.3502007
-fiftyTwoWeekHighChangePercent	-0.047739197
-fiftyTwoWeekLow	46.63
-fiftyTwoWeekLowChange	0.24979782
-fiftyTwoWeekLowChangePercent	0.0053570196
-fiftyTwoWeekRange	46.63 - 49.23
+fiftyTwoWeekHighChange	-2.619999
+fiftyTwoWeekHighChangePercent	-0.05321956
+fiftyTwoWeekLow	46.6
+fiftyTwoWeekLowChange	0.010002136
+fiftyTwoWeekLowChangePercent	0.00021463813
+fiftyTwoWeekRange	46.6 - 49.23
 firstTradeDateMilliseconds	1370352600000
-fiveYearAverageReturn	0.0044869
+fiveYearAverageReturn	0.0037113
 fullExchangeName	NasdaqGM
-fulldayChange	-0.080200195
-fulldayChangePercent	-0.17078407
-fulldayPrice	46.8798
+fulldayChange	-0.23999786
+fulldayChangePercent	-0.5120501
+fulldayPrice	46.61
 fundFamily	Vanguard
 fundInceptionDate	1369958400
 gmtOffSetMilliseconds	-18000000
@@ -54,36 +54,36 @@ legalType	Exchange Traded Fund
 longBusinessSummary	The fund employs an indexing investment approach designed to track the performance of the Bloomberg Global Aggregate ex-USD Float Adjusted RIC Capped Index (USD Hedged). This index provides a broad-based measure of the global, investment-grade, fixed-rate bond markets. It is non-diversified.
 longName	Vanguard Total International Bond Index Fund ETF Shares
 market	us_market
-marketState	REGULAR
+marketState	CLOSED
 maxAge	86400
 messageBoardId	finmb_204607725
-navPrice	46.88
+navPrice	46.78
 netAssets	124574188000.0
 netExpenseRatio	0.07
-open	46.81
-postMarketChange	0.014801025
-postMarketChangePercent	0.03151837
-postMarketPrice	46.9748
-postMarketTime	1798147700
-previousClose	46.96
+open	46.7
+postMarketChange	0.020000458
+postMarketChangePercent	0.04291023
+postMarketPrice	46.63
+postMarketTime	1798757214
+previousClose	46.87
 priceHint	2
 quoteSourceName	Nasdaq Real Time Price
 quoteType	ETF
 region	US
-regularMarketChange	-0.080200195
-regularMarketChangePercent	-0.17078407
-regularMarketDayHigh	46.88
-regularMarketDayLow	46.81
-regularMarketDayRange	46.81 - 46.88
-regularMarketOpen	46.81
-regularMarketPreviousClose	46.96
-regularMarketPrice	46.8798
-regularMarketTime	1798572032
-regularMarketVolume	2935142
+regularMarketChange	-0.259998
+regularMarketChangePercent	-0.554722
+regularMarketDayHigh	46.72
+regularMarketDayLow	46.6
+regularMarketDayRange	46.6 - 46.72
+regularMarketOpen	46.7
+regularMarketPreviousClose	46.87
+regularMarketPrice	46.61
+regularMarketTime	1798750801
+regularMarketVolume	6242979
 shortName	Vanguard Total International Bo
 sourceInterval	15
 symbol	BNDX
-threeYearAverageReturn	0.0262424
+threeYearAverageReturn	0.023928398
 totalAssets	124574187520
 tradeable	False
 trailingAnnualDividendRate	0.0
@@ -92,10 +92,10 @@ trailingPegRatio	None
 trailingThreeMonthNavReturns	1.24265
 trailingThreeMonthReturns	1.24265
 triggerable	True
-twoHundredDayAverage	47.6979
-twoHundredDayAverageChange	-0.8181
-twoHundredDayAverageChangePercent	-0.017151698
+twoHundredDayAverage	47.67715
+twoHundredDayAverageChange	-1.0671501
+twoHundredDayAverageChangePercent	-0.022382842
 typeDisp	ETF
-volume	2935142
+volume	6242979
 yield	0.0463
 ytdReturn	1.12797

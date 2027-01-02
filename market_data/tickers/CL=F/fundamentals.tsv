@@ -3,10 +3,10 @@ allTimeHigh	147.27
 allTimeLow	-40.32
 ask	78.77
 askSize	1
-averageDailyVolume10Day	148736
-averageDailyVolume3Month	244039
-averageVolume	244039
-averageVolume10days	148736
+averageDailyVolume10Day	147192
+averageDailyVolume3Month	239102
+averageVolume	239102
+averageVolume10days	147192
 bid	78.76
 bidSize	0
 contractSymbol	False
@@ -23,33 +23,33 @@ exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 expireDate	1800403200
 expireIsoDate	2027-01-20T00:00:00Z
-fiftyDayAverage	87.6422
-fiftyDayAverageChange	-8.8722
-fiftyDayAverageChangePercent	-0.10123206
-fiftyTwoWeekChangePercent	37.860226
+fiftyDayAverage	86.3134
+fiftyDayAverageChange	-5.673401
+fiftyDayAverageChangePercent	-0.065730244
+fiftyTwoWeekChangePercent	41.085136
 fiftyTwoWeekHigh	119.48
-fiftyTwoWeekHighChange	-40.710007
-fiftyTwoWeekHighChangePercent	-0.34072652
+fiftyTwoWeekHighChange	-38.840004
+fiftyTwoWeekHighChangePercent	-0.32507536
 fiftyTwoWeekLow	55.76
-fiftyTwoWeekLowChange	23.009998
-fiftyTwoWeekLowChangePercent	0.41266137
+fiftyTwoWeekLowChange	24.880001
+fiftyTwoWeekLowChangePercent	0.44619802
 fiftyTwoWeekRange	55.76 - 119.48
 firstTradeDateMilliseconds	967003200000
 fullExchangeName	NY Mercantile
 fulldayChange	-1.1200027
 fulldayChangePercent	-1.401931
-fulldayPrice	78.77
+fulldayPrice	80.64
 gmtOffSetMilliseconds	-18000000
 hasPrePostMarketData	False
 headSymbolAsString	CL=F
 isCMEFuture	True
 language	en-US
 market	us24_market
-marketState	REGULAR
+marketState	CLOSED
 maxAge	86400
 open	80.12
 openInterest	227094
-previousClose	79.89
+previousClose	76.36
 priceHint	2
 quoteSourceName	Delayed Quote
 quoteType	FUTURE
@@ -60,9 +60,9 @@ regularMarketDayHigh	81.18
 regularMarketDayLow	78.75
 regularMarketDayRange	78.75 - 81.18
 regularMarketOpen	80.12
-regularMarketPreviousClose	79.89
-regularMarketPrice	78.77
-regularMarketTime	1798571450
+regularMarketPreviousClose	76.36
+regularMarketPrice	80.64
+regularMarketTime	1798754398
 regularMarketVolume	111877
 shortName	Crude Oil Feb 27
 sourceInterval	30
@@ -70,9 +70,9 @@ symbol	CL=F
 tradeable	False
 trailingPegRatio	None
 triggerable	False
-twoHundredDayAverage	89.1333
-twoHundredDayAverageChange	-10.363304
-twoHundredDayAverageChangePercent	-0.11626748
+twoHundredDayAverage	88.9201
+twoHundredDayAverageChange	-8.280098
+twoHundredDayAverageChangePercent	-0.09311841
 typeDisp	Futures
 underlyingExchangeSymbol	CLG27.NYM
 underlyingSymbol	CLG27.NYM

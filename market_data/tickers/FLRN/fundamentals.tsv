@@ -1,23 +1,23 @@
 Metric	Value
 allTimeHigh	45.6
 allTimeLow	25.93
-ask	30.69
-askSize	1500
-averageDailyVolume10Day	1584210
-averageDailyVolume3Month	1518550
-averageVolume	1518550
-averageVolume10days	1584210
+ask	0.0
+askSize	37900
+averageDailyVolume10Day	1392910
+averageDailyVolume3Month	1527700
+averageVolume	1527700
+averageVolume10days	1392910
 beta3Year	0.0
-bid	30.68
-bidSize	43400
+bid	0.0
+bidSize	24600
 category	Ultrashort Bond
 companyOfficers	[]
 corporateActions	[]
 cryptoTradeable	False
 currency	USD
 customPriceAlertConfidence	HIGH
-dayHigh	30.69
-dayLow	30.67
+dayHigh	30.7
+dayLow	30.68
 displayName	Bloomberg Inv Grade Fltg Rt ETF
 dividendYield	4.24
 esgPopulated	False
@@ -26,23 +26,23 @@ exchangeDataDelayedBy	0
 exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
-fiftyDayAverage	30.7522
-fiftyDayAverageChange	-0.06719971
-fiftyDayAverageChangePercent	-0.0021852
-fiftyTwoWeekChangePercent	-0.13024807
+fiftyDayAverage	30.7462
+fiftyDayAverageChange	-0.0461998
+fiftyDayAverageChangePercent	-0.0015026182
+fiftyTwoWeekChangePercent	-0.1301229
 fiftyTwoWeekHigh	30.87
-fiftyTwoWeekHighChange	-0.18500137
-fiftyTwoWeekHighChangePercent	-0.005992918
+fiftyTwoWeekHighChange	-0.17000008
+fiftyTwoWeekHighChangePercent	-0.005506967
 fiftyTwoWeekLow	30.63
-fiftyTwoWeekLowChange	0.055000305
-fiftyTwoWeekLowChangePercent	0.0017956352
+fiftyTwoWeekLowChange	0.0700016
+fiftyTwoWeekLowChangePercent	0.0022853937
 fiftyTwoWeekRange	30.63 - 30.87
 firstTradeDateMilliseconds	1322749800000
-fiveYearAverageReturn	0.046409704
+fiveYearAverageReturn	0.0466143
 fullExchangeName	NYSEArca
-fulldayChange	0.01499939
-fulldayChangePercent	0.048913553
-fulldayPrice	30.685
+fulldayChange	0.0
+fulldayChangePercent	0.0
+fulldayPrice	30.7
 fundFamily	State Street Investment Management
 fundInceptionDate	1322611200
 gmtOffSetMilliseconds	-18000000
@@ -53,36 +53,36 @@ legalType	Exchange Traded Fund
 longBusinessSummary	Under normal market conditions, the fund will invest at least 80% of its net assets (plus the amount of borrowings for investment purposes) in the securities comprising the index it seeks to track. The index is designed to measure the performance of U.S. dollar-denominated, investment grade floating rate notes.
 longName	State Street SPDR Bloomberg Investment Grade Floating Rate ETF
 market	us_market
-marketState	REGULAR
+marketState	CLOSED
 maxAge	86400
 messageBoardId	finmb_143773983
-navPrice	30.66108
+navPrice	30.67461
 netAssets	3455377410.0
 netExpenseRatio	0.15
-open	30.67
-postMarketChange	0.0
-postMarketChangePercent	0.0
-postMarketPrice	30.76
-postMarketTime	1797631500
-previousClose	30.67
+open	30.68
+postMarketChange	-0.010000229
+postMarketChangePercent	-0.032574035
+postMarketPrice	30.69
+postMarketTime	1798752680
+previousClose	30.69
 priceHint	2
-quoteSourceName	Nasdaq Real Time Price
+quoteSourceName	Delayed Quote
 quoteType	ETF
 region	US
-regularMarketChange	0.01499939
-regularMarketChangePercent	0.048913553
-regularMarketDayHigh	30.69
-regularMarketDayLow	30.67
-regularMarketDayRange	30.67 - 30.69
-regularMarketOpen	30.67
-regularMarketPreviousClose	30.67
-regularMarketPrice	30.685
-regularMarketTime	1798572047
-regularMarketVolume	525925
+regularMarketChange	0.0100002
+regularMarketChangePercent	0.0325846
+regularMarketDayHigh	30.7
+regularMarketDayLow	30.68
+regularMarketDayRange	30.68 - 30.7
+regularMarketOpen	30.68
+regularMarketPreviousClose	30.69
+regularMarketPrice	30.7
+regularMarketTime	1798750800
+regularMarketVolume	1864746
 shortName	State Street SPDR Bloomberg Inv
 sourceInterval	15
 symbol	FLRN
-threeYearAverageReturn	0.0519071
+threeYearAverageReturn	0.0517911
 totalAssets	3455377408
 tradeable	False
 trailingAnnualDividendRate	0.0
@@ -91,10 +91,10 @@ trailingPegRatio	None
 trailingThreeMonthNavReturns	0.97463
 trailingThreeMonthReturns	0.97463
 triggerable	True
-twoHundredDayAverage	30.7734
-twoHundredDayAverageChange	-0.08839989
-twoHundredDayAverageChangePercent	-0.0028726072
+twoHundredDayAverage	30.77305
+twoHundredDayAverageChange	-0.073049545
+twoHundredDayAverageChangePercent	-0.0023738155
 typeDisp	ETF
-volume	525925
+volume	1864746
 yield	0.0424
 ytdReturn	3.83253

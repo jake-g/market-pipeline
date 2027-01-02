@@ -22,12 +22,12 @@ This report documents the file structures and column data types used in `market_
 ### `news.tsv` - News Data (RSS + AlphaVantage Sentiment)
 | Column | Type | Example |
 |---|---|---|
-| Date | str | 2026-12-30 |
+| Date | str | 2027-01-01 |
 | Source | str | Yahoo |
-| Sentiment | float64 | 0.021 |
-| Headline | str | $500,000 In Cash Fund SGOV: Stay, Or Lock In A ... |
-| Summary | str | Say you keep $500,000 of cash in SGOV, a fund t... |
-| URL | str | https://www.trefis.com/stock/sgov/articles/6395... |
+| Sentiment | float64 | 0.336 |
+| Headline | str | Are Long-Term Bonds Really Safe Money? |
+| Summary | str | You own bonds to soften the blow when your stoc... |
+| URL | str | https://www.trefis.com/stock/tlt/articles/64092... |
 
 ## 2. Topic Files (Example: `Data Center Power`)
 ### `news.tsv` - Topic News
@@ -60,14 +60,14 @@ This report documents the file structures and column data types used in `market_
 | CORN_PRICE | float64 | 210.2919 |
 | WHEAT_PRICE | float64 | 196.3506 |
 | SUGAR_PRICE | float64 | 18.189 |
-| WTI_CRUDE | float64 | 86.64 |
+| WTI_CRUDE | float64 | 80.9 |
 | NAT_GAS_PRICE | float64 | 3.2433 |
 | COPPER_PRICE | float64 | 13108.5581 |
 | ELECTRIC_POWER_INDEX | float64 | 106.2887 |
 | RD_INVESTMENT | float64 | 969.545 |
 | US_BIRTH_RATE | float64 | 10.6 |
 | LIFE_EXPECTANCY | float64 | 78.8902 |
-| US_POPULATION | float64 | 342716.375 |
+| US_POPULATION | float64 | 342719.143 |
 | DISPOSABLE_INCOME | float64 | 18509.0 |
 | HOUSEHOLD_NET_WORTH | float64 | 196262455.0 |
 | CREDIT_CARD_DELINQUENCY | float64 | 2.62 |
@@ -80,29 +80,29 @@ This report documents the file structures and column data types used in `market_
 | SAVINGS_RATE | float64 | 4.2 |
 | M2_MONEY | float64 | 23623.4 |
 | M2_VELOCITY | float64 | 1.419 |
-| FED_ASSETS | float64 | 6758063.0 |
+| FED_ASSETS | float64 | 6750637.0 |
 | CPI | float64 | 337.196 |
 | FEDFUNDS | float64 | 3.88 |
-| US02Y | float64 | 4.85 |
-| US10Y | float64 | 5.04 |
-| US30Y | float64 | 5.43 |
-| HY_SPREAD | float64 | 3.52 |
+| US02Y | float64 | 4.83 |
+| US10Y | float64 | 5.06 |
+| US30Y | float64 | 5.47 |
+| HY_SPREAD | float64 | 3.56 |
 | CORP_SPREAD | float64 | 0.96 |
-| BAA_SPREAD | float64 | 1.58 |
-| AAA_SPREAD | float64 | 1.09 |
+| BAA_SPREAD | float64 | 1.59 |
+| AAA_SPREAD | float64 | 1.1 |
 | FEDFUNDS_UPPER | float64 | 4.25 |
-| SOFR | float64 | 4.22 |
+| SOFR | float64 | 4.2 |
 | US03M | float64 | 4.46 |
-| US01Y | float64 | 4.77 |
-| US05Y | float64 | 4.86 |
-| US10Y_REAL | float64 | 2.87 |
-| BREAKEVEN_10Y | float64 | 2.17 |
-| TERM_PREMIUM_10Y | float64 | 0.8779 |
-| HY_YIELD | float64 | 8.37 |
-| CORP_YIELD | float64 | 5.98 |
-| US_POLICY_UNCERTAINTY | float64 | 779.88 |
-| EUROPE_POLICY_UNCERTAINTY | float64 | 408.0419 |
+| US01Y | float64 | 4.74 |
+| US05Y | float64 | 4.87 |
+| US10Y_REAL | float64 | 2.9 |
+| BREAKEVEN_10Y | float64 | 2.2 |
+| TERM_PREMIUM_10Y | float64 | 0.8966 |
+| HY_YIELD | float64 | 8.4 |
+| CORP_YIELD | float64 | 5.99 |
+| US_POLICY_UNCERTAINTY | float64 | 982.46 |
+| EUROPE_POLICY_UNCERTAINTY | float64 | 338.0994 |
 | GLOBAL_POLICY_UNCERTAINTY | float64 | 308.1449 |
-| ST_LOUIS_FIN_STRESS | float64 | -0.2358 |
+| ST_LOUIS_FIN_STRESS | float64 | -0.7245 |
 | KANSAS_CITY_FIN_STRESS | float64 | -0.6239 |
 | CHICAGO_FED_ACTIVITY | float64 | -0.15 |

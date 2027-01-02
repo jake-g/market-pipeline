@@ -1,23 +1,23 @@
 Metric	Value
 allTimeHigh	60.43
 allTimeLow	9.77
-ask	53.24
-askSize	100
-averageDailyVolume10Day	2201940
-averageDailyVolume3Month	1793625
-averageVolume	1793625
-averageVolume10days	2201940
+ask	0.0
+askSize	1300
+averageDailyVolume10Day	1713440
+averageDailyVolume3Month	1782044
+averageVolume	1782044
+averageVolume10days	1713440
 beta3Year	1.25
-bid	53.23
-bidSize	1300
+bid	0.0
+bidSize	200
 category	Infrastructure
 companyOfficers	[]
 corporateActions	[]
 cryptoTradeable	False
 currency	USD
 customPriceAlertConfidence	HIGH
-dayHigh	53.48
-dayLow	53.094
+dayHigh	52.22
+dayLow	51.165
 displayName	U.S. Infrastructure Dev ETF
 dividendYield	0.82
 epsTrailingTwelveMonths	2.0879397
@@ -27,23 +27,23 @@ exchangeDataDelayedBy	0
 exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
-fiftyDayAverage	52.5265
-fiftyDayAverageChange	0.72449875
-fiftyDayAverageChangePercent	0.013793014
-fiftyTwoWeekChangePercent	10.802984
+fiftyDayAverage	52.5055
+fiftyDayAverageChange	-1.0354996
+fiftyDayAverageChangePercent	-0.019721735
+fiftyTwoWeekChangePercent	5.363357
 fiftyTwoWeekHigh	60.43
-fiftyTwoWeekHighChange	-7.179001
-fiftyTwoWeekHighChangePercent	-0.11879862
-fiftyTwoWeekLow	47.77
-fiftyTwoWeekLowChange	5.480999
-fiftyTwoWeekLowChangePercent	0.11473726
-fiftyTwoWeekRange	47.77 - 60.43
+fiftyTwoWeekHighChange	-8.959999
+fiftyTwoWeekHighChangePercent	-0.14827071
+fiftyTwoWeekLow	47.93
+fiftyTwoWeekLowChange	3.540001
+fiftyTwoWeekLowChangePercent	0.073857725
+fiftyTwoWeekRange	47.93 - 60.43
 firstTradeDateMilliseconds	1488983400000
-fiveYearAverageReturn	0.1437
+fiveYearAverageReturn	0.1322478
 fullExchangeName	Cboe US
-fulldayChange	-0.28900146
-fulldayChangePercent	-0.53978604
-fulldayPrice	53.251
+fulldayChange	-0.8199997
+fulldayChangePercent	-1.5677272
+fulldayPrice	51.47
 fundFamily	Global X Funds
 fundInceptionDate	1488758400
 gmtOffSetMilliseconds	-18000000
@@ -54,48 +54,48 @@ legalType	Exchange Traded Fund
 longBusinessSummary	The fund invests at least 80% of its total assets in the securities of the underlying index. The underlying index is designed to measure the performance of U.S. listed companies that provide exposure to domestic infrastructure development, including companies involved in construction and engineering; production of infrastructure raw materials, composites and products; industrial transportation; and producers/distributors of heavy construction equipment.
 longName	Global X U.S. Infrastructure Development ETF
 market	us_market
-marketState	REGULAR
+marketState	CLOSED
 maxAge	86400
 messageBoardId	finmb_415556335
-navPrice	53.51
+navPrice	51.5
 netAssets	13139466200.0
 netExpenseRatio	0.47
-open	53.41
+open	52.15
 phone	+1 8884938631
 postMarketChange	0.0
 postMarketChangePercent	0.0
 postMarketPrice	52.27
 postMarketTime	1797631778
-previousClose	53.54
+previousClose	52.32
 priceHint	2
-quoteSourceName	Nasdaq Real Time Price
+quoteSourceName	Delayed Quote
 quoteType	ETF
 region	US
-regularMarketChange	-0.28900146
-regularMarketChangePercent	-0.53978604
-regularMarketDayHigh	53.48
-regularMarketDayLow	53.094
-regularMarketDayRange	53.094 - 53.48
-regularMarketOpen	53.41
-regularMarketPreviousClose	53.54
-regularMarketPrice	53.251
-regularMarketTime	1798572089
-regularMarketVolume	652730
+regularMarketChange	-0.849998
+regularMarketChangePercent	-1.62461
+regularMarketDayHigh	52.22
+regularMarketDayLow	51.165
+regularMarketDayRange	51.165 - 52.22
+regularMarketOpen	52.15
+regularMarketPreviousClose	52.32
+regularMarketPrice	51.47
+regularMarketTime	1798750800
+regularMarketVolume	1522596
 shortName	Global X U.S. Infrastructure De
 sourceInterval	15
 symbol	PAVE
-threeYearAverageReturn	0.1653734
+threeYearAverageReturn	0.1523436
 totalAssets	13139466240
 tradeable	False
-trailingPE	25.504087
+trailingPE	24.651094
 trailingPegRatio	None
 trailingThreeMonthNavReturns	-3.93125
 trailingThreeMonthReturns	-3.93125
 triggerable	True
-twoHundredDayAverage	54.61215
-twoHundredDayAverageChange	-1.3611488
-twoHundredDayAverageChangePercent	-0.02492392
+twoHundredDayAverage	54.6393
+twoHundredDayAverageChange	-3.1693
+twoHundredDayAverageChangePercent	-0.058004037
 typeDisp	ETF
-volume	652730
+volume	1522596
 yield	0.0082
 ytdReturn	10.178

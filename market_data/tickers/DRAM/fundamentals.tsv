@@ -1,23 +1,23 @@
 Metric	Value
 allTimeHigh	81.34
 allTimeLow	26.14
-ask	38.92
-askSize	3400
-averageDailyVolume10Day	29223550
-averageDailyVolume3Month	38040591
-averageVolume	38040591
-averageVolume10days	29223550
+ask	0.0
+askSize	10400
+averageDailyVolume10Day	26959170
+averageDailyVolume3Month	37673544
+averageVolume	37673544
+averageVolume10days	26959170
 beta3Year	0.0
-bid	38.92
-bidSize	4200
+bid	0.0
+bidSize	300
 category	Technology
 companyOfficers	[]
 corporateActions	[]
 cryptoTradeable	False
 currency	USD
 customPriceAlertConfidence	HIGH
-dayHigh	40.185
-dayLow	38.905
+dayHigh	38.01
+dayLow	37.0
 epsTrailingTwelveMonths	6.3183637
 esgPopulated	False
 exchange	BTS
@@ -25,22 +25,22 @@ exchangeDataDelayedBy	0
 exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
-fiftyDayAverage	42.521
-fiftyDayAverageChange	-3.4959984
-fiftyDayAverageChangePercent	-0.08221816
-fiftyTwoWeekChangePercent	43.98415
+fiftyDayAverage	41.9506
+fiftyDayAverageChange	-4.6306
+fiftyDayAverageChangePercent	-0.110382214
+fiftyTwoWeekChangePercent	34.438038
 fiftyTwoWeekHigh	81.34
-fiftyTwoWeekHighChange	-42.314995
-fiftyTwoWeekHighChangePercent	-0.52022374
+fiftyTwoWeekHighChange	-44.019997
+fiftyTwoWeekHighChangePercent	-0.54118514
 fiftyTwoWeekLow	26.14
-fiftyTwoWeekLowChange	12.885002
-fiftyTwoWeekLowChangePercent	0.4929228
+fiftyTwoWeekLowChange	11.18
+fiftyTwoWeekLowChangePercent	0.42769703
 fiftyTwoWeekRange	26.14 - 81.34
 firstTradeDateMilliseconds	1775136600000
 fullExchangeName	Cboe US
-fulldayChange	-0.9449997
-fulldayChangePercent	-2.3642724
-fulldayPrice	39.025
+fulldayChange	-0.44269943
+fulldayChangePercent	-1.1745807
+fulldayPrice	37.32
 fundFamily	Roundhill Investments
 fundInceptionDate	1775001600
 gmtOffSetMilliseconds	-18000000
@@ -51,44 +51,44 @@ legalType	Exchange Traded Fund
 longBusinessSummary	The fund will generally seek to invest primarily in the equity securities of “Memory Companies,” but may also seek exposure to Memory Companies through derivative instruments, such as swap agreements and forward contracts. Under normal circumstances, it invests at least 80% of its net assets (plus borrowings for investment purposes) in equity securities or instruments (i.e., swap agreements or forward contracts) that provide exposure to Memory Companies. The fund is non-diversified.
 longName	Roundhill Memory ETF
 market	us_market
-marketState	REGULAR
+marketState	CLOSED
 maxAge	86400
 messageBoardId	finmb_1985020478
-navPrice	39.5788
+navPrice	38.1352
 netAssets	13096993800.0
 netExpenseRatio	0.65
-open	39.87
-postMarketChange	-0.19249725
-postMarketChangePercent	-0.47683245
-postMarketPrice	40.1775
-postMarketTime	1798147938
-previousClose	39.97
+open	37.62
+postMarketChange	-0.07999802
+postMarketChangePercent	-0.21435696
+postMarketPrice	37.24
+postMarketTime	1798765174
+previousClose	37.69
 priceHint	2
-quoteSourceName	Nasdaq Real Time Price
+quoteSourceName	Delayed Quote
 quoteType	ETF
 region	US
-regularMarketChange	-0.9449997
-regularMarketChangePercent	-2.3642724
-regularMarketDayHigh	40.185
-regularMarketDayLow	38.905
-regularMarketDayRange	38.905 - 40.185
-regularMarketOpen	39.87
-regularMarketPreviousClose	39.97
-regularMarketPrice	39.025
-regularMarketTime	1798572066
-regularMarketVolume	14271681
+regularMarketChange	-0.369999
+regularMarketChangePercent	-0.98169
+regularMarketDayHigh	38.01
+regularMarketDayLow	37.0
+regularMarketDayRange	37.0 - 38.01
+regularMarketOpen	37.62
+regularMarketPreviousClose	37.69
+regularMarketPrice	37.32
+regularMarketTime	1798750800
+regularMarketVolume	23145859
 shortName	Roundhill Memory ETF
 sourceInterval	15
 symbol	DRAM
 totalAssets	13096993792
 tradeable	False
-trailingPE	6.176441
+trailingPE	5.9065924
 trailingPegRatio	None
 trailingThreeMonthNavReturns	-28.37394
 trailingThreeMonthReturns	-28.37394
 triggerable	True
-twoHundredDayAverage	51.478012
-twoHundredDayAverageChange	-12.453011
-twoHundredDayAverageChangePercent	-0.24190931
+twoHundredDayAverage	51.26397
+twoHundredDayAverageChange	-13.94397
+twoHundredDayAverageChangePercent	-0.27200332
 typeDisp	ETF
-volume	14271681
+volume	23145859

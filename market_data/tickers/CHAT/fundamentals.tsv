@@ -1,14 +1,14 @@
 Metric	Value
 allTimeHigh	105.2
 allTimeLow	25.11
-ask	73.6
-askSize	300
-averageDailyVolume10Day	275090
-averageDailyVolume3Month	390437
-averageVolume	390437
-averageVolume10days	275090
+ask	0.0
+askSize	200
+averageDailyVolume10Day	251530
+averageDailyVolume3Month	388225
+averageVolume	388225
+averageVolume10days	251530
 beta3Year	2.3
-bid	73.48
+bid	0.0
 bidSize	300
 category	Technology
 companyOfficers	[]
@@ -16,8 +16,8 @@ corporateActions	[]
 cryptoTradeable	False
 currency	USD
 customPriceAlertConfidence	HIGH
-dayHigh	74.55
-dayLow	73.32
+dayHigh	73.0
+dayLow	71.07
 displayName	Generative AI & Technology ETF
 dividendYield	2.44
 epsTrailingTwelveMonths	3.4916635
@@ -27,22 +27,22 @@ exchangeDataDelayedBy	0
 exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
-fiftyDayAverage	71.879
-fiftyDayAverageChange	1.491005
-fiftyDayAverageChangePercent	0.020743262
-fiftyTwoWeekChangePercent	25.295115
+fiftyDayAverage	71.4598
+fiftyDayAverageChange	0.41020203
+fiftyDayAverageChangePercent	0.0057403184
+fiftyTwoWeekChangePercent	19.00977
 fiftyTwoWeekHigh	105.2
-fiftyTwoWeekHighChange	-31.829994
-fiftyTwoWeekHighChangePercent	-0.3025665
+fiftyTwoWeekHighChange	-33.329994
+fiftyTwoWeekHighChangePercent	-0.31682506
 fiftyTwoWeekLow	57.66
-fiftyTwoWeekLowChange	15.710003
-fiftyTwoWeekLowChangePercent	0.2724593
+fiftyTwoWeekLowChange	14.210003
+fiftyTwoWeekLowChangePercent	0.24644473
 fiftyTwoWeekRange	57.66 - 105.2
 firstTradeDateMilliseconds	1684416600000
 fullExchangeName	NYSEArca
-fulldayChange	-0.9300003
-fulldayChangePercent	-1.2516828
-fulldayPrice	73.37
+fulldayChange	-1.5400009
+fulldayChangePercent	-2.1130638
+fulldayPrice	71.87
 fundFamily	Roundhill Investments
 fundInceptionDate	1684281600
 gmtOffSetMilliseconds	-18000000
@@ -53,49 +53,49 @@ legalType	Exchange Traded Fund
 longBusinessSummary	The fund is an actively managed exchange-traded fund (ETF) that seeks to achieve its investment objective by investing in the equity securities of exchange-listed companies globally, including those in emerging markets, which are involved in the investment theme of artificial intelligence (AI), focused on generative AI and related technologies. Under normal circumstances, the fund will invest at least 80% of its net assets, plus borrowings for investment purposes, in equity securities of AI and Technology Companies. The fund is non-diversified.
 longName	Roundhill Generative AI & Technology ETF
 market	us_market
-marketState	REGULAR
+marketState	CLOSED
 maxAge	86400
 messageBoardId	finmb_1832202240
-navPrice	74.1643
+navPrice	72.1446
 netAssets	1443120770.0
 netExpenseRatio	0.75
-open	74.21
-postMarketChange	-0.40000153
-postMarketChangePercent	-0.53440416
-postMarketPrice	74.45
-postMarketTime	1798147873
-previousClose	74.3
+open	72.68
+postMarketChange	-0.5300064
+postMarketChangePercent	-0.7374515
+postMarketPrice	71.34
+postMarketTime	1798759531
+previousClose	72.88
 priceHint	2
-quoteSourceName	Nasdaq Real Time Price
+quoteSourceName	Delayed Quote
 quoteType	ETF
 region	US
-regularMarketChange	-0.9300003
-regularMarketChangePercent	-1.2516828
-regularMarketDayHigh	74.55
-regularMarketDayLow	73.32
-regularMarketDayRange	73.32 - 74.55
-regularMarketOpen	74.21
-regularMarketPreviousClose	74.3
-regularMarketPrice	73.37
-regularMarketTime	1798572037
-regularMarketVolume	134445
+regularMarketChange	-1.00999
+regularMarketChangePercent	-1.38583
+regularMarketDayHigh	73.0
+regularMarketDayLow	71.07
+regularMarketDayRange	71.07 - 73.0
+regularMarketOpen	72.68
+regularMarketPreviousClose	72.88
+regularMarketPrice	71.87
+regularMarketTime	1798750800
+regularMarketVolume	195840
 shortName	Roundhill Generative AI & Techn
 sourceInterval	15
 symbol	CHAT
-threeYearAverageReturn	0.3603046
+threeYearAverageReturn	0.3375026
 totalAssets	1443120768
 tradeable	False
 trailingAnnualDividendRate	0.0
 trailingAnnualDividendYield	0.0
-trailingPE	21.012907
+trailingPE	20.583313
 trailingPegRatio	None
 trailingThreeMonthNavReturns	-21.51125
 trailingThreeMonthReturns	-21.51125
 triggerable	True
-twoHundredDayAverage	81.8164
-twoHundredDayAverageChange	-8.446396
-twoHundredDayAverageChangePercent	-0.103235975
+twoHundredDayAverage	81.94185
+twoHundredDayAverageChange	-10.071846
+twoHundredDayAverageChangePercent	-0.12291456
 typeDisp	ETF
-volume	134445
+volume	195840
 yield	0.024400001
 ytdReturn	16.65887

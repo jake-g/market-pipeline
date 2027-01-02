@@ -1,6 +1,6 @@
 Metric	Value
-52WeekChange	0.50241697
-SandP52WeekChange	0.07579923
+52WeekChange	0.55212235
+SandP52WeekChange	0.059363127
 address1	801 Brickell Avenue
 allTimeHigh	75.333336
 allTimeLow	4.416667
@@ -8,10 +8,10 @@ ask	63.69
 askSize	2
 auditRisk	1
 averageAnalystRating	2.9 - Hold
-averageDailyVolume10Day	4165580
-averageDailyVolume3Month	4400388
-averageVolume	4400388
-averageVolume10days	4165580
+averageDailyVolume10Day	3394313
+averageDailyVolume3Month	4357755
+averageVolume	4357755
+averageVolume10days	3394313
 beta	0.718
 bid	35.82
 bidSize	2
@@ -44,8 +44,8 @@ ebitdaMargins	-0.19415002
 enterpriseToEbitda	-40.505
 enterpriseToRevenue	7.864
 enterpriseValue	5630467584
-epsCurrentYear	0.20516
-epsForward	0.41077
+epsCurrentYear	0.19771
+epsForward	0.39667
 epsTrailingTwelveMonths	-1.32
 esgPopulated	False
 exchange	NMS
@@ -53,10 +53,10 @@ exchangeDataDelayedBy	15
 exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
-fiftyDayAverage	49.2858
-fiftyDayAverageChange	0.4441986
-fiftyDayAverageChangePercent	0.009012709
-fiftyTwoWeekChangePercent	50.241695
+fiftyDayAverage	49.3622
+fiftyDayAverageChange	0.36779785
+fiftyDayAverageChangePercent	0.0074510016
+fiftyTwoWeekChangePercent	55.212234
 fiftyTwoWeekHigh	50.31
 fiftyTwoWeekHighChange	-0.58000183
 fiftyTwoWeekHighChangePercent	-0.011528559
@@ -67,8 +67,8 @@ fiftyTwoWeekRange	19.7 - 50.31
 financialCurrency	USD
 firstTradeDateMilliseconds	1393597800000
 floatShares	111971051
-forwardEps	0.41077
-forwardPE	121.065315
+forwardEps	0.39667
+forwardPE	125.36869
 freeCashflow	158130624
 fullExchangeName	NasdaqGS
 fullTimeEmployees	2658
@@ -92,18 +92,18 @@ language	en-US
 lastFiscalYearEnd	1767139200
 lastSplitDate	1615766400
 lastSplitFactor	3:1
-longBusinessSummary	Varonis Systems, Inc. provides software products and services that continuously discover and classify critical data, remediate exposures, and detect advanced threats with AI-powered technology in North America, Europe, APAC, and rest of worlds. The company offers Varonis Data Security Platform, a Software-as-a-Service solution which includes Data security posture management, Data access intelligence, Data discovery & classification, Discovery policy library, least privilege automation, Data activity monitoring, Data detection and response, and User & entity behavior analytics. It also provides Protection Packages, such as Microsoft 365, Windows & NAS, Hybrid, and Cloud Environments, as well as Database and Email Security Capabilities and On-Premises Subscription Products. It serves the financial services, public, healthcare, industrial, insurance, energy and utilities, technology, construction and engineering, education, and consumer and retail industries. Varonis Systems, Inc. was incorporated in 2004 and is headquartered in Miami, Florida.
+longBusinessSummary	Varonis Systems, Inc. provides software products and services that continuously discover and classify critical data, remediate exposures, and detect advanced threats with AI-powered technology in North America, Europe, APAC, and rest of worlds. The company offers Varonis Data Security Platform, a Software-as-a-Service solution which includes Data security posture management, Data access intelligence, Data discovery & classification, Discovery policy library, least privilege automation, Data activity monitoring, Data detection and response, and User & entity behavior analytics. It also provides Protection Packages, such as Microsoft 365, Windows & NAS, Hybrid, and Cloud Environments, as well as Database and Email Security Capabilities and On-Premises Subscription Products. It serves the financial services, public, healthcare, industrial, insurance, energy and utilities, technology, construction and engineering, education, and consumer and retail industries. Varonis Systems, Inc. was incorporated in 2004 and is headquartered in Miami, Florida. As of December 28, 2026, Varonis Systems, Inc. operates as a subsidiary of Proofpoint, Inc.
 longName	Varonis Systems, Inc.
 market	us_market
 marketCap	5733797888
-marketState	REGULAR
+marketState	CLOSED
 maxAge	86400
 messageBoardId	finmb_21813301
 mostRecentQuarter	1790726400
 netIncomeToCommon	-153086000
 nextFiscalYearEnd	1798675200
 nonDilutedMarketCap	5674995516
-numberOfAnalystOpinions	13
+numberOfAnalystOpinions	9
 open	49.76
 operatingCashflow	132980000
 operatingMargins	-0.22530001
@@ -114,7 +114,7 @@ postMarketChangePercent	0.0
 postMarketPrice	49.73
 postMarketTime	1798135866
 previousClose	49.73
-priceEpsCurrentYear	242.39616
+priceEpsCurrentYear	251.53001
 priceHint	2
 priceToBook	13.215519
 priceToSalesTrailing12Months	8.008332
@@ -123,7 +123,7 @@ quickRatio	1.273
 quoteSourceName	Nasdaq Real Time Price
 quoteType	EQUITY
 recommendationKey	hold
-recommendationMean	2.875
+recommendationMean	2.86667
 region	US
 regularMarketChange	0.0
 regularMarketChangePercent	0.0
@@ -154,10 +154,10 @@ shortRatio	2.04
 sourceInterval	15
 state	FL
 symbol	VRNS
-syntheticPEG	6.997995086705203
+syntheticPEG	7.246745086705204
 targetHighPrice	50.0
 targetLowPrice	48.0
-targetMeanPrice	49.63462
+targetMeanPrice	49.58333
 targetMedianPrice	49.75
 totalCash	631441984
 totalCashPerShare	5.477
@@ -169,9 +169,9 @@ trailingAnnualDividendYield	0.0
 trailingEps	-1.32
 trailingPegRatio	None
 triggerable	True
-twoHundredDayAverage	39.888725
-twoHundredDayAverageChange	9.841274
-twoHundredDayAverageChangePercent	0.2467182
+twoHundredDayAverage	40.69885
+twoHundredDayAverageChange	9.031151
+twoHundredDayAverageChangePercent	0.22190188
 typeDisp	Equity
 volume	8035101
 website	https://www.varonis.com

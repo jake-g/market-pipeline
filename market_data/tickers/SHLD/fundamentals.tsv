@@ -1,14 +1,14 @@
 Metric	Value
 allTimeHigh	78.493
 allTimeLow	23.7
-ask	66.35
-askSize	1200
-averageDailyVolume10Day	1227290
-averageDailyVolume3Month	1455974
-averageVolume	1455974
-averageVolume10days	1227290
+ask	0.0
+askSize	100
+averageDailyVolume10Day	971960
+averageDailyVolume3Month	1425239
+averageVolume	1425239
+averageVolume10days	971960
 beta3Year	0.61
-bid	66.33
+bid	0.0
 bidSize	200
 category	Industrials
 companyOfficers	[]
@@ -16,8 +16,8 @@ corporateActions	[]
 cryptoTradeable	False
 currency	USD
 customPriceAlertConfidence	HIGH
-dayHigh	66.825
-dayLow	66.1361
+dayHigh	66.369
+dayLow	65.22
 dividendYield	0.7
 earningsTimestampEnd	1527760807
 earningsTimestampStart	1527760807
@@ -29,23 +29,23 @@ exchangeDataDelayedBy	0
 exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 executiveTeam	[]
-fiftyDayAverage	61.7438
-fiftyDayAverageChange	4.516201
-fiftyDayAverageChangePercent	0.073144205
-fiftyTwoWeekChangePercent	1.3939977
+fiftyDayAverage	62.0308
+fiftyDayAverageChange	3.759201
+fiftyDayAverageChangePercent	0.06060217
+fiftyTwoWeekChangePercent	-0.9634197
 fiftyTwoWeekHigh	78.493
-fiftyTwoWeekHighChange	-12.232994
-fiftyTwoWeekHighChangePercent	-0.15584822
+fiftyTwoWeekHighChange	-12.702995
+fiftyTwoWeekHighChangePercent	-0.16183603
 fiftyTwoWeekLow	55.135
-fiftyTwoWeekLowChange	11.125004
-fiftyTwoWeekLowChangePercent	0.20177753
+fiftyTwoWeekLowChange	10.655003
+fiftyTwoWeekLowChangePercent	0.19325298
 fiftyTwoWeekRange	55.135 - 78.493
 firstTradeDateMilliseconds	1694698200000
-forwardPE	-6.7750516
+forwardPE	-6.726994
 fullExchangeName	NYSEArca
-fulldayChange	0.069999695
-fulldayChangePercent	0.105755694
-fulldayPrice	66.26
+fulldayChange	-0.8069992
+fulldayChangePercent	-1.2177445
+fulldayPrice	65.79
 fundFamily	Global X Funds
 fundInceptionDate	1694390400
 gmtOffSetMilliseconds	-18000000
@@ -56,48 +56,48 @@ legalType	Exchange Traded Fund
 longBusinessSummary	The fund invests at least 80% of its net assets, plus borrowings for investment purposes (if any), in the securities of the Global X Defense Tech Index, which may include common stocks, American Depositary Receipts ("ADRs") and Global Depositary Receipts ("GDRs") based on the securities in the underlying index. The underlying index is owned and was developed by Global X Management Company LLC, an affiliate of the fund and the fund's investment adviser. The fund is non-diversified.
 longName	Global X Defense Tech ETF
 market	us_market
-marketState	REGULAR
+marketState	CLOSED
 maxAge	86400
 messageBoardId	finmb_1838113289
-navPrice	66.1
+navPrice	66.0
 netAssets	5002949100.0
 netExpenseRatio	0.5
-open	66.27
+open	66.24
 phone	+1 8884938631
-postMarketChange	-0.11000061
-postMarketChangePercent	-0.16576342
-postMarketPrice	66.25
-postMarketTime	1798141252
-previousClose	66.19
+postMarketChange	-0.32700348
+postMarketChangePercent	-0.4970413
+postMarketPrice	65.463
+postMarketTime	1798760400
+previousClose	66.27
 priceHint	2
-quoteSourceName	Nasdaq Real Time Price
+quoteSourceName	Delayed Quote
 quoteType	ETF
 region	US
-regularMarketChange	0.069999695
-regularMarketChangePercent	0.105755694
-regularMarketDayHigh	66.825
-regularMarketDayLow	66.1361
-regularMarketDayRange	66.1361 - 66.825
-regularMarketOpen	66.27
-regularMarketPreviousClose	66.19
-regularMarketPrice	66.26
-regularMarketTime	1798572149
-regularMarketVolume	613850
+regularMarketChange	-0.479996
+regularMarketChangePercent	-0.724303
+regularMarketDayHigh	66.369
+regularMarketDayLow	65.22
+regularMarketDayRange	65.22 - 66.369
+regularMarketOpen	66.24
+regularMarketPreviousClose	66.27
+regularMarketPrice	65.79
+regularMarketTime	1798750800
+regularMarketVolume	587509
 shortName	Global X Defense Tech ETF
 sourceInterval	15
 symbol	SHLD
-threeYearAverageReturn	0.345967
+threeYearAverageReturn	0.34070277
 totalAssets	5002949120
 tradeable	False
-trailingPE	29.424938
+trailingPE	29.216219
 trailingPegRatio	None
 trailingThreeMonthNavReturns	-7.89795
 trailingThreeMonthReturns	-7.89795
 triggerable	True
-twoHundredDayAverage	64.6101
-twoHundredDayAverageChange	1.6499023
-twoHundredDayAverageChangePercent	0.025536291
+twoHundredDayAverage	64.45645
+twoHundredDayAverageChange	1.3335495
+twoHundredDayAverageChangePercent	0.020689154
 typeDisp	ETF
-volume	613850
+volume	587509
 yield	0.0069999998
 ytdReturn	-6.7792

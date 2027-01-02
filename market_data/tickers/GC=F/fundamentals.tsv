@@ -3,10 +3,10 @@ allTimeHigh	5586.2
 allTimeLow	255.0
 ask	3557.5
 askSize	8
-averageDailyVolume10Day	95501
-averageDailyVolume3Month	157698
-averageVolume	157698
-averageVolume10days	95501
+averageDailyVolume10Day	96835
+averageDailyVolume3Month	155920
+averageVolume	155920
+averageVolume10days	96835
 bid	3557.3
 bidSize	14
 contractSymbol	False
@@ -23,33 +23,33 @@ exchangeTimezoneName	America/New_York
 exchangeTimezoneShortName	EST
 expireDate	1803427200
 expireIsoDate	2027-02-24T00:00:00Z
-fiftyDayAverage	3826.2
-fiftyDayAverageChange	-268.80005
-fiftyDayAverageChangePercent	-0.070252486
-fiftyTwoWeekChangePercent	-17.855597
+fiftyDayAverage	3791.036
+fiftyDayAverageChange	-202.13599
+fiftyDayAverageChangePercent	-0.05331946
+fiftyTwoWeekChangePercent	-16.92766
 fiftyTwoWeekHigh	5586.2
-fiftyTwoWeekHighChange	-2028.8003
-fiftyTwoWeekHighChangePercent	-0.36318073
+fiftyTwoWeekHighChange	-1997.3003
+fiftyTwoWeekHighChangePercent	-0.35754183
 fiftyTwoWeekLow	3425.2
-fiftyTwoWeekLowChange	132.19995
-fiftyTwoWeekLowChangePercent	0.038596272
+fiftyTwoWeekLowChange	163.69995
+fiftyTwoWeekLowChangePercent	0.047792815
 fiftyTwoWeekRange	3425.2 - 5586.2
 firstTradeDateMilliseconds	967608000000
 fullExchangeName	COMEX
 fulldayChange	-45.700195
 fulldayChangePercent	-1.2683576
-fulldayPrice	3557.4
+fulldayPrice	3588.9
 gmtOffSetMilliseconds	-18000000
 hasPrePostMarketData	False
 headSymbolAsString	GC=F
 isCMEFuture	True
 language	en-US
 market	us24_market
-marketState	REGULAR
+marketState	CLOSED
 maxAge	86400
 open	3609.2
 openInterest	261888
-previousClose	3603.1
+previousClose	3533.6
 priceHint	2
 quoteSourceName	Delayed Quote
 quoteType	FUTURE
@@ -60,9 +60,9 @@ regularMarketDayHigh	3637.7
 regularMarketDayLow	3555.5
 regularMarketDayRange	3555.5 - 3637.7
 regularMarketOpen	3609.2
-regularMarketPreviousClose	3603.1
-regularMarketPrice	3557.4
-regularMarketTime	1798571475
+regularMarketPreviousClose	3533.6
+regularMarketPrice	3588.9
+regularMarketTime	1798754395
 regularMarketVolume	92468
 shortName	Gold Feb 27
 sourceInterval	15
@@ -70,9 +70,9 @@ symbol	GC=F
 tradeable	False
 trailingPegRatio	None
 triggerable	False
-twoHundredDayAverage	4254.942
-twoHundredDayAverageChange	-697.542
-twoHundredDayAverageChangePercent	-0.1639369
+twoHundredDayAverage	4241.4937
+twoHundredDayAverageChange	-652.59375
+twoHundredDayAverageChangePercent	-0.15385942
 typeDisp	Futures
 underlyingExchangeSymbol	GCG27.CMX
 underlyingSymbol	GCG27.CMX
